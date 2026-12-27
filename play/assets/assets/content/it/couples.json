@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "it",
+  "category": "couples",
+  "pack": "couples",
+  "cases": [
+    {
+      "id": "couples-001",
+      "title": "L'album di nozze",
+      "charge": "Avete sostituito tutte le foto dell'album di nozze dei vostri amici con selfie di voi due.",
+      "brief": "I Ferretti hanno aperto l'album per un brunch di decimo anniversario. Tutte e 212 le pagine mostrano voi due, quasi sempre dal basso, nel bagno degli ospiti.",
+      "place": "Casa dei Ferretti, mensola bassa",
+      "time": "Sabato, tra gli spumanti e la torta salata",
+      "known": [
+        "Le foto originali sono state trovate in un sacchetto da freezer, in ordine alfabetico per zia.",
+        "Nel selfie di pagina uno, uno di voi tiene il bouquet della sposa, ormai secco.",
+        "Una tipografia ha stampato 212 foto lucide a nome 'signora Ferretti'."
+      ],
+      "questions": [
+        "Cosa state facendo tutti e due nel selfie di copertina?",
+        "Dov'era esattamente l'album la prima volta che l'avete aperto?",
+        "Cosa fa la sposa nella foto che avete sostituito per ultima?",
+        "Chi dei due teneva il telefono?",
+        "Cosa avete detto che stavate facendo in bagno per tutto quel tempo?",
+        "Di che colore sono le pagine dell'album?"
+      ],
+      "followUps": [
+        "Che faccia fate a pagina cinquanta?",
+        "Quale foto originale vi siete tenuti?",
+        "Chi ha pagato in tipografia, e con cosa?",
+        "Con cosa avete staccato le vecchie foto senza strapparle?"
+      ],
+      "evidence": [
+        {
+          "tag": "Colla stick",
+          "text": "Una colla stick viola, consumata fino in fondo, è stata trovata in una delle vostre tasche con un capello grigio lungo attaccato.",
+          "ask": "Di chi è quel capello grigio?"
+        },
+        {
+          "tag": "Invito al brunch",
+          "text": "Il vostro invito ha scritto in fondo: 'Arriviamo quaranta minuti prima, non alzatevi.'",
+          "ask": "Per cosa avete detto che vi servivano quei quaranta minuti in più?"
+        },
+        {
+          "tag": "Pagina 88",
+          "text": "Un selfie mostra una terza persona nello specchio, in accappatoio, che fa il pollice in su.",
+          "ask": "Chi c'è nell'accappatoio?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La signora Ferretti dice che preferisce il nuovo album e ne ha ordinato un secondo volume.",
+          "ask": "Che tema ha chiesto per il secondo volume?"
+        },
+        {
+          "text": "Il sacchetto da freezer si è scongelato. Manca una foto della nonna dello sposo.",
+          "ask": "Dov'è finita la foto della nonna dello sposo?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-002",
+      "title": "Ventitré sì",
+      "charge": "Avete fatto la proposta in ventitré ristoranti diversi per avere il dolce gratis.",
+      "brief": "Tra gennaio e maggio, in ventitré sale da pranzo della provincia, uno di voi ha fatto la proposta, ha pianto e ha ricevuto un sì. I camerieri hanno un gruppo WhatsApp e hanno confrontato le foto.",
+      "place": "Catene e trattorie, via Emilia",
+      "time": "Sere infrasettimanali, verso le 19:40",
+      "known": [
+        "In ogni foto c'è lo stesso anello, e ha già cominciato a far diventare verde un dito.",
+        "In un locale tutto lo staff ha cantato, e uno di voi ha chiesto di ricominciare.",
+        "Gli ultimi tre dolci sono stati incartati da portare via."
+      ],
+      "questions": [
+        "Chi dei due faceva la proposta in ginocchio?",
+        "Da dove viene l'anello, e quanto è costato?",
+        "Qual è stato il dolce migliore, e in quale locale?",
+        "Quali sono state le prime parole della proposta?",
+        "Dov'era nascosto l'anello prima di uscire?",
+        "In quale ristorante non tornerete mai più?"
+      ],
+      "followUps": [
+        "Cosa avete fatto la sera che c'era un conoscente al tavolo accanto?",
+        "Quale ginocchio fa male a chi faceva la proposta?",
+        "Che nomi vi siete dati quando avete dato un nome falso all'ingresso?",
+        "Quante volte ha pianto davvero chi faceva la proposta?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lavagna del locale",
+          "text": "Una trattoria vi ha messi sulla sua parete degli innamorati con un cuore e la data. Due giorni dopo un altro locale ha postato la stessa posa.",
+          "ask": "Chi indossava lo stesso capo in entrambe le foto, e quale capo?"
+        },
+        {
+          "tag": "Buono regalo",
+          "text": "Un gestore commosso vi ha spedito 50 euro per la cena di prova. Sono stati spesi il pomeriggio dopo.",
+          "ask": "Cosa ci avete comprato?"
+        },
+        {
+          "tag": "Nota del cameriere",
+          "text": "Una cameriera di nome Marisol ha scritto sullo scontrino: 'Terza volta, cara. Il gelato fritto lo offro io.'",
+          "ask": "Cosa avete risposto a Marisol?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Uno dei ristoranti si è offerto di ospitare il vero matrimonio, offerto da loro, questo sabato.",
+          "ask": "Cosa avete scelto per il menù?"
+        },
+        {
+          "text": "Un orefice conferma che l'anello è vero e vale novemila euro.",
+          "ask": "Come è finito un anello così nelle vostre tasche?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-003",
+      "title": "Casa campione",
+      "charge": "Avete vissuto quattro giorni in un negozio di mobili, tra i divani in esposizione.",
+      "brief": "I commessi di Divani Boschetti hanno trovato uno spazzolino in Camera Toscana e una pentola elettrica nel soggiorno in vetrina. Per quattro giorni vi avevano presi per clienti molto seri.",
+      "place": "Divani Boschetti, terzo padiglione, in fondo",
+      "time": "Da lunedì all'apertura a venerdì, ore 9:14",
+      "known": [
+        "Una foto incorniciata di voi due ora è sul comodino in esposizione.",
+        "Il guardiano dice che uno di voi gli ha dato la buonanotte chiamandolo per nome.",
+        "Qualcuno ha risistemato il soggiorno, e quel giorno stesso è stato venduto."
+      ],
+      "questions": [
+        "In che letto avete dormito, e chi dei due stava a sinistra?",
+        "Dove vi siete lavati?",
+        "Cosa avete cucinato nella pentola elettrica?",
+        "Dove andavate ogni mattina all'apertura?",
+        "Come si chiama il guardiano?",
+        "Su cosa avete litigato la seconda notte?"
+      ],
+      "followUps": [
+        "Cosa c'era in televisione, visto che è di cartone?",
+        "Quale cartellino del prezzo vi è rimasto addosso per sbaglio?",
+        "Chi è venuto a trovarvi, e dove si è seduto?",
+        "Cosa avete rotto, e quale cuscino lo nasconde?"
+      ],
+      "evidence": [
+        {
+          "tag": "Consegna pizza",
+          "text": "Un fattorino ha portato una pizza grande 'al divano angolare blu' e racconta di essere stato pagato con una pera decorativa.",
+          "ask": "Chi ha aperto la porta, e c'era una porta?"
+        },
+        {
+          "tag": "Modulo reclami",
+          "text": "Modulo reclami del negozio, di vostro pugno: 'Materasso ottimo. Spegnete le luci del parcheggio entro le dieci.'",
+          "ask": "Di cos'altro vi siete lamentati?"
+        },
+        {
+          "tag": "Scontrino lavanderia",
+          "text": "Una lavanderia dall'altra parte della strada ha il vostro ordine: due accappatoi e una tovaglia col cartellino del negozio ancora attaccato.",
+          "ask": "Cosa si è rovesciato sulla tovaglia?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Boschetti vuole assumervi per fare i manichini viventi durante i saldi di gennaio.",
+          "ask": "Qual è la vostra unica condizione?"
+        },
+        {
+          "text": "Una seconda coppia dice che dorme nel reparto poltrone da agosto.",
+          "ask": "Che accordo avete fatto con loro?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-004",
+      "title": "Seduta numero nove",
+      "charge": "Vi hanno cacciati dalla terapia di coppia, e dopo la terapista ha chiuso lo studio.",
+      "brief": "La dottoressa Cerasa esercitava da ventisei anni. Ha interrotto la vostra nona seduta, ha disdetto gli altri appuntamenti del pomeriggio e ora vende casette per uccelli a due paesi di distanza.",
+      "place": "Studio Cerasa, stanza 2B",
+      "time": "Martedì, ore 16:23",
+      "known": [
+        "Un cartellone con un grafico a torta è rimasto nello studio.",
+        "La segretaria ha sentito uno di voi dire: 'Falle vedere le slide.'",
+        "La dottoressa ha lasciato gli occhiali da lettura, la laurea e uno yogurt a metà."
+      ],
+      "questions": [
+        "Cosa ha messo uno di voi in lavastoviglie, per far partire tutto?",
+        "Cosa c'era nella fetta più grande del grafico a torta?",
+        "Dove si è messo ciascuno di voi?",
+        "Qual è stata l'ultima cosa che la dottoressa vi ha detto?",
+        "Cosa avete portato alla seduta in una borsa?",
+        "A chi ha dato ragione per primo la dottoressa?"
+      ],
+      "followUps": [
+        "Quale parente avete chiamato in vivavoce?",
+        "Con che oggetto uno di voi ha imitato l'altro?",
+        "A che ora ha iniziato a piangere, e perché proprio allora?",
+        "Dove siete andati a mangiare subito dopo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Appunti di seduta",
+          "text": "I suoi appunti sulla seduta nove sono una riga, sottolineata tre volte: 'La lavastoviglie. Di nuovo. Con i testimoni.'",
+          "ask": "Chi erano i testimoni?"
+        },
+        {
+          "tag": "Casetta per uccelli",
+          "text": "Una casetta per uccelli è arrivata alla vostra porta. Ha due ingressi separati e un muro in mezzo.",
+          "ask": "Cosa avete scritto in risposta?"
+        },
+        {
+          "tag": "Video del parcheggio",
+          "text": "Le telecamere mostrano la dottoressa che esce di corsa mentre uno di voi la segue con un mestolo in mano.",
+          "ask": "Di chi è il mestolo, e a cosa serviva?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La dottoressa tornerebbe in servizio per un'altra ora, se riuscite a essere d'accordo su una cosa sola.",
+          "ask": "Su cosa siete d'accordo?"
+        },
+        {
+          "text": "Ha scritto un libro. Il capitolo nove parla di una coppia chiamata 'D. e R.'",
+          "ask": "Come si intitola il capitolo nove?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-005",
+      "title": "L'ultimo piano della torta",
+      "charge": "Siete usciti dal matrimonio di due sconosciuti con il piano più alto della torta.",
+      "brief": "Al ricevimento dei Rovelli mancava un piano prima del taglio. Due invitati che nessuno conosceva sono usciti dalla porta laterale con una cappelliera tenuta ben dritta.",
+      "place": "Sala civica Le Robinie, porta laterale",
+      "time": "Sabato, ore 20:51",
+      "known": [
+        "Lo zio della sposa dice che vi siete presentati come 'quelli della torta'.",
+        "Gli sposini di plastica sono rimasti lì, in piedi nella salsiera.",
+        "La vostra macchina ha una striscia di crema al burro sul sedile davanti."
+      ],
+      "questions": [
+        "Che gusto era?",
+        "Chi l'ha portata fino alla macchina?",
+        "Da dove è saltata fuori la cappelliera?",
+        "Cosa avete detto a chi vi ha tenuto la porta?",
+        "Dove l'avete mangiata, e con quali posate?",
+        "Di che colore erano i fiori sulla cima?"
+      ],
+      "followUps": [
+        "Che nome avete firmato sul libro degli ospiti?",
+        "Chi dei due ha preso il bouquet uscendo?",
+        "Cosa è successo alla torta alla prima frenata?",
+        "Quanto ne resta, e in quale frigo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Macchina usa e getta",
+          "text": "Una macchina fotografica usa e getta del tavolo nove contiene una sola foto di voi due con i segnaposto 'Gigi' e 'Ospite di Gigi'.",
+          "ask": "Chi dei due era Gigi?"
+        },
+        {
+          "tag": "Biglietto di ringraziamento",
+          "text": "Gli sposini vi hanno ringraziati per una pentola elettrica. Il biglietto aggiunge: 'Abbiamo trovato il foglietto dentro.' Voi non avevate portato niente.",
+          "ask": "Cosa c'era scritto sul foglietto?"
+        },
+        {
+          "tag": "Scontrino della pasticceria",
+          "text": "Una pasticceria dall'altra parte della città ha preso un ordine urgente per un piano piccolo. Il cliente l'ha disegnato a memoria.",
+          "ask": "Cosa avete sbagliato nel disegno?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La coppia teneva quel piano da parte per il primo anniversario. È tra undici mesi.",
+          "ask": "Che programmi avete per l'anniversario?"
+        },
+        {
+          "text": "Dentro il piano c'era un anello inciso. La madre dello sposo lo rivuole.",
+          "ask": "Cosa c'è scritto nell'incisione?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-006",
+      "title": "Credenziali in arrivo",
+      "charge": "Vi siete spacciati per consulenti di coppia in un villaggio turistico e avete preso appuntamenti.",
+      "brief": "Gli ospiti di Cala Corallo raccontano di sedute nella cabina 6 con una coppia che portava il cordino con il badge. Il compenso si pagava in buoni drink.",
+      "place": "Villaggio Cala Corallo, cabina 6",
+      "time": "Tutta la settimana, dalle 10 all'aperitivo",
+      "known": [
+        "Un foglio appeso al banco degli asciugamani elenca quattordici coppie e una lista d'attesa.",
+        "Nei portabadge appesi al collo avevate le tessere della palestra.",
+        "Un marito ora finisce ogni frase con 'e ti ascolto'."
+      ],
+      "questions": [
+        "Come si chiamava il vostro studio?",
+        "Chi si presentava come dottore e in cosa diceva di essere laureato?",
+        "Qual era il vostro unico esercizio?",
+        "Che consiglio avete dato ai Bergamini?",
+        "Quanti buoni drink costava una seduta?",
+        "Cosa usavate come cartellina?"
+      ],
+      "followUps": [
+        "A quale coppia avete detto di lasciarsi?",
+        "Su cosa avete litigato davanti a un cliente?",
+        "Dove avete detto di aver studiato?",
+        "Cosa significava il segnale tra voi due?"
+      ],
+      "evidence": [
+        {
+          "tag": "Schema sul tovagliolo",
+          "text": "Un tovagliolo del bar mostra un triangolo con scritto 'fiducia', 'snack' e 'chi guida'.",
+          "ask": "Cosa va al centro del triangolo?"
+        },
+        {
+          "tag": "Registro delle gite",
+          "text": "Avete portato sei coppie in gita con le tavole da sup. Sono tornate cinque tavole.",
+          "ask": "Cosa è successo là fuori?"
+        },
+        {
+          "tag": "Video testimonianza",
+          "text": "Una donna in pensione racconta alla telecamera che i vostri consigli le hanno salvato il matrimonio. Indica un uomo che non è suo marito.",
+          "ask": "Chi è quell'uomo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il villaggio vi rivuole a giugno come relatori principali. Gli serve un tema entro oggi.",
+          "ask": "Come si intitola il vostro intervento?"
+        },
+        {
+          "text": "Una vostra cliente è una vera consulente di coppia. Ha preso appunti.",
+          "ask": "Quale errore ha segnato per prima cosa?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-007",
+      "title": "Coppia sbagliata",
+      "charge": "Avete organizzato una proposta con flash mob per la coppia sbagliata, e hanno detto sì.",
+      "brief": "Un cliente aveva pagato una sorpresa davanti alla fontana dell'area ristorazione. I ballerini hanno circondato un'altra coppia, al secondo appuntamento. Adesso due famiglie chiedono indietro la caparra.",
+      "place": "Centro commerciale Il Fontanile, fontana",
+      "time": "Sabato, ore 13:15",
+      "known": [
+        "Lo striscione diceva 'Nadia, sei sempre stata tu'. La ragazza si chiama Pamela.",
+        "Un uomo con la giacca a vento gialla se ne stava lì con la scatola dell'anello in mano, ad aspettare.",
+        "Uno di voi ha fatto il pollice in su che ha fatto partire la musica."
+      ],
+      "questions": [
+        "Su che canzone hanno ballato?",
+        "Cosa indossavate voi due come segnale?",
+        "Che aspetto aveva il cliente?",
+        "Chi ha fatto il pollice in su?",
+        "Cosa ha detto Pamela subito dopo il sì?",
+        "Dove eravate quando avete capito?"
+      ],
+      "followUps": [
+        "Cosa avete offerto all'uomo con la giacca a vento?",
+        "Chi ha lasciato il gruppo su due piedi?",
+        "Cosa vi ha sussurrato l'uomo del secondo appuntamento?",
+        "Dov'è finito il resto dello striscione?"
+      ],
+      "evidence": [
+        {
+          "tag": "Chat del telefono",
+          "text": "Un messaggio dal vostro telefono alle 13:02 dice: 'Trovati. Camicia blu. Quasi sicuro. Settanta per cento.'",
+          "ask": "Chi ha mandato il messaggio e quale dettaglio lasciava il dubbio?"
+        },
+        {
+          "tag": "Scontrino del chiosco",
+          "text": "Due panini e una limonata comprati alle 13:09, a pochi passi dal punto segnato dal cliente.",
+          "ask": "Di chi è stata l'idea della sosta al chiosco?"
+        },
+        {
+          "tag": "Partecipazione",
+          "text": "Pamela vi ha spedito una partecipazione. Sotto i vostri nomi c'è scritto 'senza i quali'.",
+          "ask": "Che regalo portate?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Nadia ha visto il video. Chiede chi fosse l'uomo con la giacca a vento.",
+          "ask": "Cosa avete risposto a Nadia?"
+        },
+        {
+          "text": "Il centro commerciale vi ha fatturato la riparazione della fontana.",
+          "ask": "Cosa è finito dentro la fontana?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-008",
+      "title": "Barca in cortile",
+      "charge": "Avete comprato una barca e l'avete nascosta nel vialetto del vicino, per non far sapere niente alle famiglie.",
+      "brief": "Il signor Terzi è tornato da tre settimane in Croazia e ha trovato un pontone di sei metri sotto un lenzuolo matrimoniale a fiori. Gli avete detto che era sempre stato lì.",
+      "place": "Via dei Tigli 14, il lato del vicino",
+      "time": "3 giugno, dopo mezzanotte",
+      "known": [
+        "Il nome della barca è dipinto solo a metà sul fianco.",
+        "La madre di uno di voi ha chiesto del lenzuolo e le è stato detto che era 'una macchina alta'.",
+        "Nessuno di voi due è mai stato su un lago insieme."
+      ],
+      "questions": [
+        "Che nome stavate dipingendo sulla barca?",
+        "Quanto è costata, e da quale conto è uscito?",
+        "Chi avete detto che l'aveva parcheggiata lì?",
+        "Chi l'ha fatta entrare in retromarcia nel vialetto?",
+        "Cosa c'è dentro la barca in questo momento?",
+        "Quale familiare è andato più vicino a scoprire che sotto il lenzuolo c'era una barca?"
+      ],
+      "followUps": [
+        "Di che colore è il fiore più grande del lenzuolo?",
+        "Chi dei due esce di nascosto a sedersi dentro?",
+        "Cosa vi ha regalato il venditore?",
+        "Che scusa avete per i giubbotti salvagente nell'armadio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cappello da capitano",
+          "text": "Un cappello da capitano con il nome di uno di voi ricamato dentro è stato trovato sul vostro cuscino.",
+          "ask": "Chi chiama l'altro 'capitano'?"
+        },
+        {
+          "tag": "Lettera del condominio",
+          "text": "L'amministratore ha multato il signor Terzi di 40 euro al giorno. Una busta con dentro contanti continua a comparire sotto il suo zerbino.",
+          "ask": "Quanti soldi ci sono nella busta?"
+        },
+        {
+          "tag": "Frigo portatile",
+          "text": "Un frigo portatile sul ponte contiene succhi, un barattolo di olive e una lista intitolata 'Cose da dire se ci scoprono'.",
+          "ask": "Cos'è il punto uno della lista?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il signor Terzi ha portato la barca fuori. Dice che si guida bene e che i fine settimana li tiene lui.",
+          "ask": "A che turni avete acconsentito?"
+        },
+        {
+          "text": "Domenica vengono tutte e due le famiglie per la grigliata. Il vialetto si vede benissimo.",
+          "ask": "Con cosa la coprite questa volta?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-009",
+      "title": "Cinquant'anni d'oro",
+      "charge": "Vi siete imbucati alla cena delle nozze d'oro di una compagnia di crociera, dicendo che eravate sposati da cinquant'anni.",
+      "brief": "La cena era riservata a chi era sposato da mezzo secolo. Voi avete trent'anni. Vi siete tinti i capelli di grigio e avete detto al comandante che il segreto è dormire con due piumoni separati.",
+      "place": "Ponte 9, sala da pranzo della Duchessa del Mare",
+      "time": "Quarta notte, secondo turno",
+      "known": [
+        "Al tavolo due avete detto di esservi conosciuti in una sala da bowling, al tavolo sei in un rifugio per l'alluvione.",
+        "Uno di voi camminava con una racchetta da tennis usata come bastone.",
+        "Avete vinto un orologio di cristallo per il ballo lento più lungo."
+      ],
+      "questions": [
+        "Dove vi siete conosciuti, secondo la vostra versione?",
+        "In che anno vi siete sposati?",
+        "Quanti nipoti avete, e come si chiama il più grande?",
+        "Cosa ha indossato uno di voi per sembrare più vecchio?",
+        "Su che canzone avete ballato il lento?",
+        "Su cosa avete detto al comandante che litigate ogni domenica?"
+      ],
+      "followUps": [
+        "Com'era il primo appartamento?",
+        "Quale nipote è quello che vi ha delusi?",
+        "Cosa avete raccontato che uno di voi ha fatto in una guerra a cui non ha partecipato?",
+        "Chi dei due stava per trasferirsi a Bolzano nel 1988?"
+      ],
+      "evidence": [
+        {
+          "tag": "Federa macchiata",
+          "text": "La federa del vostro cuscino in cabina è grigio uniforme. La cameriera ci ha attaccato un biglietto: 'Congratulazioni a tutti e due.'",
+          "ask": "Dove avete comprato la tinta grigia?"
+        },
+        {
+          "tag": "Giornale di bordo",
+          "text": "Il giornale di bordo del giorno cita uno di voi: 'Allora non avevamo niente, solo noi due e un prosciutto.'",
+          "ask": "Qual è la storia del prosciutto?"
+        },
+        {
+          "tag": "Invito a cena",
+          "text": "Una coppia vera, sposata da 54 anni, vi ha invitati a cena la domenica per conoscere la figlia.",
+          "ask": "Cosa portate, e come vi presentate?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il comandante si offre di rinnovare le promesse all'alba. Gli serve la data del matrimonio per il certificato.",
+          "ask": "Che data gli avete dato?"
+        },
+        {
+          "text": "Una vostra foto è adesso sul depliant della compagnia. Il vostro capo colleziona depliant.",
+          "ask": "Cosa direte lunedì in ufficio?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-010",
+      "title": "Due frullatori",
+      "charge": "Avete fatto la lista nozze per un matrimonio che non si sarebbe mai fatto, e vi siete tenuti due frullatori.",
+      "brief": "Sessantuno invitati hanno comprato regali per un matrimonio a giugno. Non avevate prenotato neanche la sala. A casa vostra ora c'è un frullatore in cucina e uno, senza spiegazione, in camera da letto.",
+      "place": "Casa vostra, soprattutto l'armadio del corridoio",
+      "time": "Da febbraio al 'grande giorno'",
+      "known": [
+        "Il vostro sito di nozze indica come location 'un casale, dettagli presto'.",
+        "Una prozia ha mandato una salsiera e ha già comprato il vestito.",
+        "Nella lista nozze c'era anche un kayak."
+      ],
+      "questions": [
+        "Che data avete messo sulle partecipazioni?",
+        "Qual è la cosa più cara che vi hanno regalato?",
+        "Perché c'è un frullatore in camera da letto?",
+        "Che storia avete raccontato per annullare tutto?",
+        "Chi doveva fare il testimone?",
+        "In quale negozio era la lista nozze?"
+      ],
+      "followUps": [
+        "Cosa avete fatto con il primo frullatore?",
+        "Quale regalo uno di voi ha riportato di nascosto?",
+        "Cosa avete fatto del kayak in un appartamento al secondo piano?",
+        "Chi ha mandato solo un biglietto, e cosa c'era scritto?"
+      ],
+      "evidence": [
+        {
+          "tag": "Prova dell'abito",
+          "text": "Una sartoria ha fissato a uno di voi una seconda prova per la settimana prossima, già pagata dalla madre di qualcuno.",
+          "ask": "Chi si presenterà all'appuntamento?"
+        },
+        {
+          "tag": "Piastra per waffle",
+          "text": "È arrivata una piastra per waffle con le iniziali. Le iniziali sono tre.",
+          "ask": "Di chi è la terza iniziale?"
+        },
+        {
+          "tag": "Discorso del testimone",
+          "text": "Il vostro amico Teo ha mandato una bozza di undici minuti e vi chiede di confermare la storia del traghetto.",
+          "ask": "Cos'è successo sul traghetto?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le famiglie hanno raccolto i soldi e prenotato un casale vero come sorpresa. È tra nove giorni.",
+          "ask": "Cosa fate in nove giorni?"
+        },
+        {
+          "text": "La prozia Gina rivuole la salsiera e ha già scelto il regalo sostitutivo che accetterà.",
+          "ask": "Cosa ha chiesto la prozia Gina?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-011",
+      "title": "Partenza per Lisbona",
+      "charge": "Avete detto a ciascuna famiglia che il pranzo lo offriva l'altra, e poi siete partiti per il Portogallo.",
+      "brief": "Alle 14 una coppia di genitori era sul portico di casa vostra, l'altra davanti a casa propria. Avevano tutti una teglia in mano. Voi mangiavate sardine alla griglia a Lisbona.",
+      "place": "Due portici in Brianza, un bar a Lisbona",
+      "time": "Pasqua, ore 14:00",
+      "known": [
+        "Tutte e due le famiglie hanno ricevuto lo stesso messaggio, con un solo nome cambiato.",
+        "Un cappone è stato consegnato a un indirizzo che è di un dentista.",
+        "La vacanza era prenotata da agosto."
+      ],
+      "questions": [
+        "Cosa diceva il messaggio, parola per parola?",
+        "Chi ha premuto invio, e da dove?",
+        "Cosa avete pubblicato che vi ha traditi?",
+        "Che contorno avete ordinato con le sardine?",
+        "Quale genitore ha chiamato per primo?",
+        "Che scusa avete dato quando avete risposto?"
+      ],
+      "followUps": [
+        "Per cosa avete fatto passare il rumore del mare?",
+        "Di quale teglia avete sentito parlare di più?",
+        "Che souvenir avete portato a ciascuna madre?",
+        "Chi innaffia le vostre piante, e lo sa?"
+      ],
+      "evidence": [
+        {
+          "tag": "Citofono con telecamera",
+          "text": "L'audio del citofono registra una madre che dice: 'Ma mi hanno detto che eri tu,' seguita da quaranta secondi di silenzio.",
+          "ask": "Cosa è successo dopo il silenzio?"
+        },
+        {
+          "tag": "Cartolina",
+          "text": "Una cartolina con scritto 'vorrei che foste qui' è stata spedita a tutte e due le famiglie prima ancora che partiste.",
+          "ask": "Cosa c'è disegnato sul davanti?"
+        },
+        {
+          "tag": "Modulo della dogana",
+          "text": "Il vostro modulo di rientro dichiara una forma di formaggio e 'un regalo di scuse, grande'.",
+          "ask": "Qual è il regalo di scuse grande?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le due famiglie hanno mangiato insieme all'autogrill, si sono divertite e non vi hanno invitati a Ferragosto.",
+          "ask": "Come rientrate per Ferragosto?"
+        },
+        {
+          "text": "Una nonna ha comprato un biglietto per Lisbona. Atterra stasera.",
+          "ask": "Dove dorme la nonna?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-012",
+      "title": "Serata giochi con l'auricolare",
+      "charge": "Avete barato alla serata giochi delle coppie con un paio di auricolari.",
+      "brief": "Dopo tre anni di sconfitte, sabato avete vinto con quaranta punti di vantaggio. Poi il cane dei Bianchi ha ingoiato qualcosa dal tappeto e quella cosa ha continuato a parlare.",
+      "place": "Tavernetta dei Bianchi, tavolo verde",
+      "time": "Primo sabato del mese, ore 21:37",
+      "known": [
+        "Uno di voi ha indovinato 'l'Unità d'Italia' da un disegno che era uno stivale.",
+        "Negli auricolari si sentiva una terza voce che leggeva da un posto silenzioso.",
+        "Tutti e due avevate il berretto di lana in testa, a luglio, in casa."
+      ],
+      "questions": [
+        "Chi c'era dall'altra parte dell'auricolare?",
+        "Quanto pagavate quella persona?",
+        "Qual era la vostra parola d'ordine per i guai?",
+        "A che gioco stavate giocando?",
+        "Dove avete comprato gli auricolari?",
+        "Quale risposta vi ha traditi?"
+      ],
+      "followUps": [
+        "Cosa ha detto il cane, esattamente?",
+        "Chi dei due si esercitava allo specchio del bagno?",
+        "Qual era il premio, e dov'è adesso?",
+        "Cosa ha ordinato il vostro aiuto mentre era in servizio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fattura del veterinario",
+          "text": "I Bianchi vi hanno inoltrato una fattura di 610 euro con la voce 'oggetto elettronico, chiacchierone, uno dei due'.",
+          "ask": "Chi paga, e in quante rate?"
+        },
+        {
+          "tag": "Schede di prova",
+          "text": "Ottanta schede nel vostro cassetto dell'auto. Una dice: 'Se disegnano uno stivale, dì qualcosa di intelligente.'",
+          "ask": "Cosa dice la scheda numero uno?"
+        },
+        {
+          "tag": "Registro della biblioteca",
+          "text": "Il vostro aiuto ha prenotato una saletta per 'urgente questione coniugale' dalle 19 alle 23.",
+          "ask": "Cosa gli avete detto che era in gioco?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "I Bianchi ammettono che dallo scorso autunno usano uno specchio dietro la vostra sedia.",
+          "ask": "Che accordo avete fatto con loro?"
+        },
+        {
+          "text": "La serata si sposta in una casa sul lago senza campo, e il trofeo è in palio.",
+          "ask": "Qual è il nuovo sistema?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-013",
+      "title": "È un gatto",
+      "charge": "Avete fatto credere agli invitati che la festa fosse per un bebè in arrivo. Al taglio della torta è emerso che era per il gatto.",
+      "brief": "Ventidue persone hanno portato body, un passeggino e consigli sul sonno. Alle 15:30 è uscita la torta con il ritratto in crema di Budino, nove anni.",
+      "place": "Il vostro soggiorno, con i festoni",
+      "time": "Domenica, ore 15:30",
+      "known": [
+        "Gli inviti dicevano 'il nostro piccolo' e chiedevano di non fare domande sul nome.",
+        "Budino è stato presente sotto una coperta, in una culla, per novanta minuti.",
+        "Uno di voi ha parlato di una lunga attesa e di molte pratiche."
+      ],
+      "questions": [
+        "Che data di nascita c'era sull'invito?",
+        "Chi ha tagliato la torta?",
+        "Quale regalo state usando davvero?",
+        "Cosa avete detto quando qualcuno ha chiesto di tenere in braccio il bambino?",
+        "A che giochi hanno giocato gli invitati?",
+        "Chi è andato via per primo?"
+      ],
+      "followUps": [
+        "Che gusto c'era sotto la faccia di Budino?",
+        "Quale invitata aveva già fatto qualcosa a maglia a mano?",
+        "Cosa ha detto vostra madre in cucina?",
+        "Chi dei due ha indossato la fascia da gravidanza?"
+      ],
+      "evidence": [
+        {
+          "tag": "Barattolo delle stime",
+          "text": "Gli invitati hanno scritto quanto secondo loro avrebbe pesato il bebè alla nascita. Su un foglietto si legge: «Sei chili. Ho visto la coda.»",
+          "ask": "Chi l'ha scritto, e quando ha capito?"
+        },
+        {
+          "tag": "Scatola del passeggino",
+          "text": "Un passeggino da 300 euro è montato nel corridoio. Budino ci sale solo al contrario, di notte.",
+          "ask": "Chi porta fuori Budino, e dove andate?"
+        },
+        {
+          "tag": "Busta del regalo",
+          "text": "Nella busta del nonno ci sono buoni postali da 500 euro intestati a un bambino che porta il suo nome.",
+          "ask": "Che nome avete detto al nonno?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "I vostri colleghi non erano alla festa. Vi hanno appena fissato il congedo parentale.",
+          "ask": "Come passate le sei settimane?"
+        },
+        {
+          "text": "Gli invitati hanno deciso di organizzare il primo compleanno di Budino e lo mettono sul vostro conto.",
+          "ask": "Che tema hanno scelto?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-014",
+      "title": "Le chiavi",
+      "charge": "Avete passato quaranta minuti a cercare di entrare in casa vostra pur di non dire chi aveva perso le chiavi.",
+      "brief": "I vicini hanno segnalato due persone in abito buono che lavoravano a una finestra del seminterrato con una paletta da cucina. Al posto di polizia ciascuno dei due ha detto che l'altro 'se ne stava occupando'.",
+      "place": "Il vostro cortile, lato finestra",
+      "time": "Venerdì, ore 23:06",
+      "known": [
+        "Una scala è stata presa in prestito da un vicino che dormiva.",
+        "A uno di voi manca il fondo di un paio di pantaloni buoni.",
+        "La chiave di riserva era in macchina da tutto il tempo, sotto un pass per il parcheggio."
+      ],
+      "questions": [
+        "Dov'eravate quella sera?",
+        "Chi ha avuto le chiavi per ultimo?",
+        "Cosa avete provato per prima cosa?",
+        "Chi è entrato dalla finestra?",
+        "Su cosa è finito dentro?",
+        "Cosa avete detto all'agente che facevate di lavoro?"
+      ],
+      "followUps": [
+        "Dove sono saltate fuori le chiavi alla fine?",
+        "Che parole esatte avete detto alla finestra?",
+        "Chi dei due ha proposto di chiamare qualcuno, e chi ha detto no?",
+        "Che aspetto aveva la paletta dopo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Gattaiola",
+          "text": "Nella vostra gattaiola adesso c'è incastrata la fibbia di una cintura. Un gatto non ce l'avete.",
+          "ask": "Perché avete una gattaiola, e di chi è la fibbia?"
+        },
+        {
+          "tag": "Taccuino dell'agente",
+          "text": "L'agente Bellini ha scritto: 'La coppia insiste che è un'attività da serata romantica. Uno piange un po'.'",
+          "ask": "Chi piangeva, e per cosa?"
+        },
+        {
+          "tag": "Scontrino del guardaroba",
+          "text": "Un ristorante ha ancora un cappotto non ritirato, scontrino numero 17, e tintinna.",
+          "ask": "Di chi è il cappotto, e cos'altro c'è in tasca?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La porta d'ingresso era aperta da tutto il tempo.",
+          "ask": "Chi doveva controllare la porta d'ingresso?"
+        },
+        {
+          "text": "La finestra che avete forzato è della casa identica accanto.",
+          "ask": "Cosa avete mangiato prima di accorgervene?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-015",
+      "title": "Affitto breve",
+      "charge": "Avete affittato la casa dei genitori di uno di voi mentre erano fuori a cena.",
+      "brief": "Gina e Rino sono usciti a cena alle 18. Alle 18:20 una famiglia di cinque persone arrivata da Copenaghen disfaceva le valigie nella loro stanza degli ospiti. Nell'annuncio l'avevate chiamata «chic da nonna».",
+      "place": "Casa di Gina e Rino, su due livelli",
+      "time": "Mercoledì, dalle 18:20 alle 20:45",
+      "known": [
+        "Nell'annuncio c'era la foto del bagno di Gina con gli asciugamani buoni.",
+        "Sul portico è comparsa una cassetta delle chiavi a forma di rana.",
+        "Rino è rientrato e ha trovato uno sconosciuto sulla sua poltrona, che gli ha chiesto di togliersi le scarpe."
+      ],
+      "questions": [
+        "Quanto avete chiesto a notte?",
+        "Che regole della casa avete scritto?",
+        "Cosa avete raccontato agli ospiti di Gina e Rino?",
+        "Come pensavate di farli uscire?",
+        "Quale stanza avete chiuso a chiave, e perché quella?",
+        "Cosa avete comprato per far sembrare la casa più bella?"
+      ],
+      "followUps": [
+        "Cosa ha cucinato il padre danese?",
+        "Che voto vi hanno dato gli ospiti?",
+        "Chi dei due ha trattenuto i padroni di casa con il dolce?",
+        "Come avete chiamato la poltrona di Rino nell'annuncio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cestino di benvenuto",
+          "text": "Un cestino sul bancone contiene le palline da golf di Rino, legate col nastro e con l'etichetta 'prodotti locali'.",
+          "ask": "Cos'altro di Rino c'era nel cestino?"
+        },
+        {
+          "tag": "Telefonata al ristorante",
+          "text": "Un cameriere dice che una voce giovane ha ordinato per Gina e Rino tre portate in più, 'da consumare con calma'.",
+          "ask": "Cosa gli avete ordinato?"
+        },
+        {
+          "tag": "Recensione dell'ospite",
+          "text": "Cinque stelle: 'Casa deliziosa. La coppietta di anziani arrivata di sera aggiunge autenticità.'",
+          "ask": "Cosa ha fatto Gina che è piaciuto agli ospiti?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Gina vuole continuare ad affittare. Ha alzato il prezzo e vi ha ridotti al dieci per cento.",
+          "ask": "Che regola nuova ha aggiunto Gina?"
+        },
+        {
+          "text": "La famiglia è rimasta. Il più piccolo è iscritto alla scuola del paese.",
+          "ask": "Dove dormono adesso Gina e Rino?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-016",
+      "title": "Nove portate",
+      "charge": "Avete intrufolato un pollo allo spiedo in un menù degustazione da nove portate.",
+      "brief": "Alla quarta portata, che il menù descriveva come 'un pisello solo, ricordato', il personale del Verziere ha sentito odore di limone e pepe salire da sotto il tavolo.",
+      "place": "Ristorante Il Verziere, tavolo alla finestra",
+      "time": "Sera dell'anniversario, ore 20:58",
+      "known": [
+        "La cena costava 180 euro ed era un regalo.",
+        "Uno di voi portava una borsetta insolitamente grande e calda.",
+        "Un osso di coscia è stato trovato piegato dentro un tovagliolo di lino."
+      ],
+      "questions": [
+        "Dove avete comprato il pollo?",
+        "Chi teneva la borsa sotto la sedia?",
+        "Chi ha avuto il primo pezzo, e quale pezzo?",
+        "Cosa avete detto al cameriere dell'odore?",
+        "Chi vi ha pagato la cena?",
+        "Dopo quale portata avete deciso di tirar fuori il pollo?"
+      ],
+      "followUps": [
+        "Su cosa vi siete puliti le mani?",
+        "Quale altro tavolo ne ha chiesto un po'?",
+        "Che contorno avevate portato, se avevate portato qualcosa?",
+        "Cosa ha detto lo chef quando è uscito?"
+      ],
+      "evidence": [
+        {
+          "tag": "Nota del guardaroba",
+          "text": "La ragazza del guardaroba ha registrato il vostro cappotto come 'unto, pesante, ottimo odore' e ha trovato due forchette di casa nella fodera.",
+          "ask": "Perché avevate portato le vostre forchette?"
+        },
+        {
+          "tag": "Schizzo dello chef",
+          "text": "Lo chef ha disegnato una portata nuova ispirandosi a quello che ha visto sotto il vostro tavolo. C'è anche la campana di plastica.",
+          "ask": "Come la sta chiamando?"
+        },
+        {
+          "tag": "Messaggio di ringraziamento",
+          "text": "Avete scritto a chi vi ha offerto la cena: 'Che abbondanza. Non ce la facevamo più.' Inviato alle 20:12, prima della prima portata.",
+          "ask": "Quale piatto gli avete detto che era il migliore?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un critico gastronomico era al tavolo accanto e vuole sapere chi fa quel pollo.",
+          "ask": "Cosa gli dite, e cosa gli date da assaggiare?"
+        },
+        {
+          "text": "Chi vi ha offerto la cena vuole portarvi di nuovo, con lui, venerdì prossimo.",
+          "ask": "Cosa vi intrufolate stavolta?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-017",
+      "title": "Parlate con noi",
+      "charge": "Avete aperto un podcast sulle relazioni, e sei coppie che vi ascoltavano si sono lasciate.",
+      "brief": "Registrate «Noi, che parliamo» dentro un armadio foderato di teli da mare. Avete novecento ascoltatori. Sei ex coppie vi hanno scritto per lamentarsi, da dodici indirizzi diversi.",
+      "place": "L'armadio del corridoio, come studio",
+      "time": "Giovedì, alle 21 in punto, più o meno",
+      "known": [
+        "L'episodio 12 si intitola 'Se ti amava, lo sapeva'.",
+        "Un episodio finisce a metà frase, con il rumore della porta dell'armadio.",
+        "Il vostro sponsor è un negozio di materassi che ora vende anche letti singoli."
+      ],
+      "questions": [
+        "Qual è la frase di apertura di ogni episodio?",
+        "Qual è la vostra regola più famosa per le coppie?",
+        "Cosa è successo subito prima che sbattesse la porta dell'armadio?",
+        "Come chiamate chi vi ascolta?",
+        "Che soprannome ha usato uno di voi in onda, che l'altro odia?",
+        "Quanti asciugamani da mare ci sono sulle pareti?"
+      ],
+      "followUps": [
+        "Il problema di quale amico avete usato senza cambiare il nome?",
+        "Quante stelle ha la vostra recensione peggiore?",
+        "Quale effetto sonoro usate troppo?",
+        "Quale episodio avete cancellato, e cosa c'era dentro?"
+      ],
+      "evidence": [
+        {
+          "tag": "Audio grezzo",
+          "text": "Un file non montato contiene uno di voi che sussurra: 'Dì che ti piace mia madre o questa non la mando.'",
+          "ask": "Cosa è stato tagliato dopo?"
+        },
+        {
+          "tag": "Posta degli ascoltatori",
+          "text": "Un uomo di nome Corrado scrive che la vostra 'ora settimanale dei rancori' ha fatto finire il suo fidanzamento. Ha allegato la scatola dell'anello.",
+          "ask": "Cosa avete detto a Corrado di fare?"
+        },
+        {
+          "tag": "Ordine del merchandising",
+          "text": "Sono arrivate duecento tazze con scritto 'Noi, che parliamo', con la faccia di uno di voi graffiata su ognuna.",
+          "ask": "Quale faccia, e chi l'ha graffiata?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Una piattaforma offre 80.000 euro se restate insieme per altre due stagioni. Vuole una dichiarazione giurata.",
+          "ask": "Su cosa giurate di smettere, ciascuno?"
+        },
+        {
+          "text": "Le sei coppie hanno aperto un podcast su di voi. È uscito il primo episodio.",
+          "ask": "Come si chiama il loro programma?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-018",
+      "title": "Effetto facciata",
+      "charge": "Avete sabotato la trasmissione di restyling dei vicini perché la vostra casa sembrasse migliore.",
+      "brief": "La troupe di 'Da cortile a reggia' è arrivata a scoprire il nuovo giardino dei Bertoldi. Ci ha trovato quarantaquattro fenicotteri di plastica e un water con dentro le petunie.",
+      "place": "Via dei Meli, civici 22 e 24",
+      "time": "Giorno della sorpresa, ore 4:50",
+      "known": [
+        "Il vostro prato è stato tagliato a strisce diagonali la sera prima.",
+        "Al conduttore sono state date indicazioni sbagliate, ed è finito sul vostro portico con la telecamera.",
+        "Del terriccio nuovo è stato trovato nella vostra vasca da bagno."
+      ],
+      "questions": [
+        "Cosa avete aggiunto al loro giardino per primo?",
+        "Da dove è saltato fuori il water?",
+        "Cosa avete detto al conduttore sul vostro portico?",
+        "A che ora avete messo la sveglia?",
+        "Chi faceva da palo, e da quale finestra?",
+        "Cosa vi hanno fatto i Bertoldi, per far partire tutto?"
+      ],
+      "followUps": [
+        "Come avete portato a casa quarantaquattro fenicotteri senza farvi vedere?",
+        "Come vi chiamavate con i walkie-talkie?",
+        "Chi dei due è finito nello stagno delle carpe?",
+        "Cosa avete offerto al giardiniere per guardare dall'altra parte?"
+      ],
+      "evidence": [
+        {
+          "tag": "Gnomo con telecamera",
+          "text": "Uno gnomo da giardino con una telecamera nascosta ha ripreso due figure in accappatoio, una che mangiava cereali mentre scavava.",
+          "ask": "Chi ha portato i cereali?"
+        },
+        {
+          "tag": "Risposta all'annuncio",
+          "text": "Un 'water gratis, ritiro stanotte' ha ricevuto risposta da un indirizzo email che contiene la vostra data di matrimonio.",
+          "ask": "Cosa avete detto al venditore che ci facevate?"
+        },
+        {
+          "tag": "Anteprima della puntata",
+          "text": "Il trailer mostra uno di voi in lacrime davanti alla telecamera: 'Povere persone. Chi lo farebbe mai?'",
+          "ask": "Di chi sono le lacrime, e come le avete prodotte?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Al pubblico piace il giardino con i fenicotteri. La rete vuole sapere chi è il designer.",
+          "ask": "Come si chiama il vostro studio?"
+        },
+        {
+          "text": "I Bertoldi hanno chiesto di rifare casa vostra per la seconda stagione. Avete firmato qualcosa sul portico.",
+          "ask": "Cosa hanno il permesso di cambiare?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-019",
+      "title": "L'ultima coppia rimasta",
+      "charge": "Avete vinto un concorso di ballo per coppie, e nessuno può dimostrare che avete fatto male a qualcuno.",
+      "brief": "Quattordici coppie si sono iscritte al Ballo della Raccolta. Dodici si sono ritirate con piccole distorsioni entro un brano. Nessun giudice ha visto contatto. Avete preso un 6 e una coppa.",
+      "place": "Sala civica Ontano, la metà cerata",
+      "time": "Sabato, durante la seconda rumba",
+      "known": [
+        "Un sacchetto di lenticchie secche è stato trovato vicino al tavolo delle bibite, aperto.",
+        "Uno di voi si è presentato con le scarpe da tip tap a un ballo da sala.",
+        "La vostra coreografia comprendeva una figura che il programma chiama 'gomito largo'."
+      ],
+      "questions": [
+        "Come si chiamava il vostro numero?",
+        "Di che colore era la cosa che indossava chi guidava?",
+        "Chi è caduto per primo?",
+        "Come sono finite le lenticchie sul pavimento?",
+        "Dove avete imparato il gomito largo?",
+        "Cosa avete detto ai campioni in carica prima della musica?"
+      ],
+      "followUps": [
+        "Cosa hanno scritto i giudici sul vostro cartellino?",
+        "Chi dei due si è esercitato con una lampada da terra?",
+        "Su che canzone ballavate quando è caduta la terza coppia?",
+        "Dov'è la coppa, e cosa c'è dentro?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fattura della lezione",
+          "text": "Avete preso una sola lezione. L'insegnante ha scritto 'per favore non tornate' e ha sottolineato il vostro cognome in comune.",
+          "ask": "Cosa è successo durante la lezione?"
+        },
+        {
+          "tag": "Borsa del ghiaccio",
+          "text": "I campioni in carica, i Pattarin, vi hanno spedito un impacco di ghiaccio ormai sciolto. Sul biglietto c'è scritto: «Ci vediamo alle regionali.»",
+          "ask": "Cosa avete scritto in risposta?"
+        },
+        {
+          "tag": "Video del nipote",
+          "text": "Un video del nipote mostra uno di voi che dice 'adesso' con le labbra, subito prima di una giravolta secca.",
+          "ask": "Cosa voleva dire 'adesso'?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Alla fase regionale c'è un giudice di pedana che guarda solo i vostri piedi.",
+          "ask": "Qual è la vostra nuova strategia?"
+        },
+        {
+          "text": "Tutte e dodici le coppie infortunate sono alla vostra porta con una torta e delle domande.",
+          "ask": "Cosa c'è scritto sulla torta?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-020",
+      "title": "Amici a noleggio",
+      "charge": "Avete assunto degli attori per fare i vostri amici alla festa di inaugurazione di casa.",
+      "brief": "Vostra madre ha conosciuto sei amici stretti con ricordi comuni molto dettagliati. Tutti e sei sono della stessa compagnia teatrale. Uno non ha mai smesso di parlare in romanesco.",
+      "place": "La vostra casa nuova, isola della cucina",
+      "time": "Sabato, dalle 18 alle 21 da contratto",
+      "known": [
+        "Una tariffa di 22 euro all'ora più da mangiare era scritta dietro una scatola da trasloco.",
+        "Due degli amici hanno litigato rumorosamente, e non era nel copione.",
+        "Alle 21 in punto tutti e sei si sono messi il cappotto a metà frase."
+      ],
+      "questions": [
+        "Come si chiamava chi parlava in romanesco?",
+        "Dove vi sareste 'conosciuti', secondo il copione?",
+        "Quale amica doveva essere la testimone, o il testimone?",
+        "Qual era la battuta interna che avete scritto?",
+        "Cosa ha chiesto vostra madre a cui nessuno ha saputo rispondere?",
+        "Come li avete pagati?"
+      ],
+      "followUps": [
+        "Con quale cugino vostra madre ha provato a combinare un appuntamento?",
+        "Con cosa uno degli amici ha detto di essere sopravvissuto insieme a voi?",
+        "Cosa avete tagliato dal copione per il budget?",
+        "Chi è arrivato di corsa, e quanto vi è costato?"
+      ],
+      "evidence": [
+        {
+          "tag": "Raccoglitore del copione",
+          "text": "Un raccoglitore con la linguetta 'ricordi del brunch' ha una nota in rosso: 'Adesso Teo è allergico ai crostacei. Prendete nota.'",
+          "ask": "Cosa è successo quando sono arrivati i gamberi?"
+        },
+        {
+          "tag": "Programma del teatro",
+          "text": "Vostra madre ha comprato due posti in prima fila per uno spettacolo locale. Il protagonista è il vostro 'amico chirurgo'.",
+          "ask": "Come spiegherete che ha smesso di operare?"
+        },
+        {
+          "tag": "Libro degli ospiti",
+          "text": "Un amico ha firmato: 'Soggiorno ottimo. Se a Pasqua vi serve un nonno, io ho mestiere.'",
+          "ask": "Per cosa vi servirà la prossima volta?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Vostra madre ha invitato tutti e sei a Natale e ha comprato le calze con i nomi dei personaggi.",
+          "ask": "Quali nomi ha fatto ricamare la mamma sulle sei calze?"
+        },
+        {
+          "text": "Gli attori hanno alzato la tariffa e dicono che adesso sanno molte cose di voi.",
+          "ask": "Cosa sanno, esattamente?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-021",
+      "title": "Il banco dei resi",
+      "charge": "Avete riportato in negozio il regalo d'anniversario l'uno dell'altra, e vi siete trovati in fila al banco dei resi.",
+      "brief": "Alle 9:05 del mattino dopo il quinto anniversario, uno di voi era in fila dietro l'altro in un grande magazzino. Ciascuno teneva una scatola e una storia di ringraziamento molto fresca.",
+      "place": "Grandi Magazzini Fontana, cassa 3",
+      "time": "Il giorno dopo, ore 9:05",
+      "known": [
+        "La sera prima tutti e due i regali sono stati definiti 'perfetti' in un video.",
+        "Una scatola era stata reincartata come regalo 'per mia madre'.",
+        "La commessa Rina lavora lì da diciannove anni e ha chiamato un responsabile."
+      ],
+      "questions": [
+        "Cosa avete regalato, ciascuno?",
+        "Cosa avete detto aprendo il regalo?",
+        "Chi è entrato in fila per primo?",
+        "Che scusa avete dato per essere in negozio?",
+        "Cosa pensavate di comprare con il rimborso?",
+        "Dove avete cenato la sera prima?"
+      ],
+      "followUps": [
+        "Cosa c'era scritto sul biglietto?",
+        "Cosa ha detto Rina al responsabile?",
+        "Quale regalo costava di più, e di quanto?",
+        "Chi ha visto l'altro per primo, e dove ha provato a nascondersi?"
+      ],
+      "evidence": [
+        {
+          "tag": "Audio del banco",
+          "text": "Il microfono al banco dei resi registra uno di voi che dice: «Sto restituendo un altro regalo uguale a questo.»",
+          "ask": "Cosa ha risposto l'altro?"
+        },
+        {
+          "tag": "Estratto conto",
+          "text": "Tutti e due i regali sono stati pagati con la carta cointestata, a nove minuti di distanza, alla stessa cassa.",
+          "ask": "Come avete fatto a non incrociarvi quando avete comprato i regali?"
+        },
+        {
+          "tag": "Video dell'anniversario",
+          "text": "Il video mostra uno di voi che indossa il regalo al contrario e dice che 'in Europa si porta così'.",
+          "ask": "A cosa doveva servire quel regalo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il negozio fa solo cambi. Dovete uscire con un oggetto solo, di valore uguale.",
+          "ask": "Con cosa siete usciti tutti e due?"
+        },
+        {
+          "text": "Stasera arrivano le famiglie a vedere i regali per cui hanno contribuito.",
+          "ask": "Cosa gli mostrerete?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    }
+  ]
+}

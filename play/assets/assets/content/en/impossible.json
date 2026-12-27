@@ -1,0 +1,1185 @@
+{
+ "schema": 1,
+ "version": 1,
+ "lang": "en",
+ "category": "impossible",
+ "pack": "impossible",
+ "cases": [
+  {
+   "id": "impossible-001",
+   "title": "Missing Tuesday",
+   "charge": "You stole Tuesday, and the whole country went from Monday to Wednesday.",
+   "brief": "Calendars show a gap. Trash pickup is in dispute. Forty thousand dentist appointments did not occur. You were seen Monday night with a large, soft suitcase.",
+   "place": "Nationwide, but mainly your garage",
+   "time": "Monday, 11:59 p.m.",
+   "known": [
+    "One of you had a dentist appointment that Tuesday.",
+    "Your garage is now warm and smells of coffee.",
+    "A man named Stu says it was his birthday."
+   ],
+   "questions": [
+    "Where is Tuesday now?",
+    "What kind of suitcase did you zip it into?",
+    "What did it weigh?",
+    "Who had the appointment you were dodging?",
+    "What did you do with Stu's birthday?",
+    "What did Tuesday sound like when you closed the lid?"
+   ],
+   "followUps": [
+    "What color was it?",
+    "Which hour fell out on the way?",
+    "What did you feed it?",
+    "What did you tell the trash collectors?"
+   ],
+   "evidence": [
+    {
+     "tag": "Desk calendar",
+     "text": "A page labeled TUESDAY, torn off and folded into a small hat, found on a lamp.",
+     "ask": "Who wore the hat?"
+    },
+    {
+     "tag": "Stu's voicemail",
+     "text": "Stu says he will forgive you if he gets Tuesday back with the cake still in it.",
+     "ask": "What happened to the cake?"
+    },
+    {
+     "tag": "Windshield fine",
+     "text": "A fine written for a car parked from Monday to Wednesday without a permit.",
+     "ask": "Why didn't you move the car?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Congress has offered to buy Tuesday back with a second Saturday.",
+     "ask": "What terms do you demand?"
+    },
+    {
+     "text": "Tuesday escaped and is now happening in your neighbor's living room only.",
+     "ask": "What is your neighbor doing in it?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "family"
+  },
+  {
+   "id": "impossible-002",
+   "title": "Two Places at Once",
+   "charge": "You robbed the same bank at the same minute in two different cities.",
+   "brief": "Cameras in Tacoma and Tampa show two identical pairs, each in your clothes, at 2:11 p.m. In both cities you asked for the same thing and got it.",
+   "place": "Union Trust, Tacoma and Tampa",
+   "time": "Thursday, 2:11 p.m. both places",
+   "known": [
+    "Tacoma's pair said 'please' more often.",
+    "Both pairs left the lollipops in the bowl untouched.",
+    "You have a single library receipt for that day."
+   ],
+   "questions": [
+    "Which city were you in?",
+    "What did you ask the teller for?",
+    "What was written on your note?",
+    "Who drove, and what kind of car?",
+    "What did you do in the minute after?",
+    "What did you have for breakfast that morning?"
+   ],
+   "followUps": [
+    "What did your other selves do better?",
+    "Who did you phone that afternoon?",
+    "What was in the bag besides money?",
+    "What did the teller in Tampa call you?"
+   ],
+   "evidence": [
+    {
+     "tag": "Teller sketch",
+     "text": "Two police sketches drawn 3,000 miles apart, each with the same coffee stain on your shirt.",
+     "ask": "How did you get that stain?"
+    },
+    {
+     "tag": "Airline stub",
+     "text": "No flight of yours appears, but a bus ticket to nowhere was bought at 2:10 p.m.",
+     "ask": "Where were you headed?"
+    },
+    {
+     "tag": "Deposit slip",
+     "text": "A slip reading 'for Mom' left at both counters in your handwriting.",
+     "ask": "What did Mom need?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A third bank in Toledo now reports you too. You were, by all evidence, very polite.",
+     "ask": "Which of you was in Toledo?"
+    },
+    {
+     "text": "The other pair has been arrested and says you are the copies.",
+     "ask": "How do you prove you are the originals?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "impossible-003",
+   "title": "Required Reading",
+   "charge": "You taught a shark to read, and he has now reviewed your file.",
+   "brief": "The shark at Coral Bay Aquarium finished a paperback Tuesday and asked for another. He has since annotated your charge sheet and disagrees with it in two places.",
+   "place": "Coral Bay Aquarium, tank 4",
+   "time": "Nightly lessons since June",
+   "known": [
+    "The shark prefers large print.",
+    "Tank glass is covered in dry erase marker.",
+    "One of you wears a wetsuit with a library badge."
+   ],
+   "questions": [
+    "What was the first word he learned?",
+    "What is the shark's name?",
+    "What book did you use?",
+    "How does he turn pages?",
+    "What do you reward him with?",
+    "Which of you does the voices?"
+   ],
+   "followUps": [
+    "What did he correct you on?",
+    "What did he say about your partner?",
+    "Which word does he refuse to say?",
+    "Where do you keep his library card?"
+   ],
+   "evidence": [
+    {
+     "tag": "Margin notes",
+     "text": "A soggy mystery novel with 'the butler is innocent, obviously' underlined twice.",
+     "ask": "Who does the shark suspect?"
+    },
+    {
+     "tag": "Flash cards",
+     "text": "Forty waterproof flash cards, one of which shows a picture of you and reads SNACK.",
+     "ask": "Why does it say snack?"
+    },
+    {
+     "tag": "Child's report",
+     "text": "A child writes that the shark held up a sign reading 'PLEASE MORE VOWELS.'",
+     "ask": "What did you do to get him more vowels?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The shark has written his own account of events. It does not match yours.",
+     "ask": "What do you think he left out?"
+    },
+    {
+     "text": "A publisher has offered the shark a memoir deal and he needs an agent.",
+     "ask": "What do you charge as his agent?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "family"
+  },
+  {
+   "id": "impossible-004",
+   "title": "Some Assembly Required",
+   "charge": "You sold Nebraska, and the buyer would like to know where to pick it up.",
+   "brief": "A Ms. Ingrid Vos of the Netherlands has wired payment for one state, as is. Her moving company is booked for Friday. Nebraska has not been consulted.",
+   "place": "A booth at the Lincoln truck expo",
+   "time": "Saturday, 2:40 p.m.",
+   "known": [
+    "The listing said 'gently used, mostly flat.'",
+    "You included Omaha for free.",
+    "The receipt is written on a cornfield map."
+   ],
+   "questions": [
+    "What price did you agree on?",
+    "What did you promise comes with it?",
+    "How did you describe the weather?",
+    "What will you ship it in?",
+    "What did Ms. Vos ask to see first?",
+    "What did you buy with the deposit?"
+   ],
+   "followUps": [
+    "Which town did you keep for yourselves?",
+    "What did you say about the cows?",
+    "What did you tell the governor's office?",
+    "What is the return policy?"
+   ],
+   "evidence": [
+    {
+     "tag": "Packing list",
+     "text": "An itemized list ending 'one windmill, some mud, two very nice grain elevators.'",
+     "ask": "What did you leave off the list?"
+    },
+    {
+     "tag": "Dutch postcard",
+     "text": "Ms. Vos writes she has cleared space in her garage and measured twice.",
+     "ask": "How will it fit in the garage?"
+    },
+    {
+     "tag": "Highway sample",
+     "text": "A shoebox of soil labeled 'SAMPLE, DO NOT SHAKE' handed to the buyer's courier.",
+     "ask": "Where did you dig it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Before pickup, Iowa has offered you twice what Ms. Vos paid. Ms. Vos has already hired the movers.",
+     "ask": "What did you offer Ms. Vos to cancel the sale?"
+    },
+    {
+     "text": "Ms. Vos has arrived and would like to take home one corner today.",
+     "ask": "Which corner do you give her?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "impossible-005",
+   "title": "Wrong Dog, Right Year",
+   "charge": "You went back to 1987 and came home with the wrong dog.",
+   "brief": "You left with a beagle named Biscuit and returned with a shaggy dog in a neon bandana who answers only to 'Rocco.' Somewhere in 1987, a family is upset.",
+   "place": "Your driveway and, briefly, 1987",
+   "time": "Tonight, 9:05 p.m.",
+   "known": [
+    "The dog carries a floppy disk in his collar.",
+    "You still have a quarter dated 1987.",
+    "Biscuit did not come back."
+   ],
+   "questions": [
+    "What did you travel in?",
+    "Who did you meet first back there?",
+    "What did you eat in 1987?",
+    "Where did you lose Biscuit?",
+    "What did you warn someone about?",
+    "What song was on when you left?"
+   ],
+   "followUps": [
+    "What is on the floppy disk?",
+    "Who in 1987 asked about your shoes?",
+    "Which of you grabbed the wrong leash?",
+    "What did you accidentally leave behind?"
+   ],
+   "evidence": [
+    {
+     "tag": "Photo booth strip",
+     "text": "A mall strip from 1987 shows you with teased hair and a dog who is definitely not Biscuit.",
+     "ask": "Who did your hair?"
+    },
+    {
+     "tag": "Video store slip",
+     "text": "A video store slip for one tape, 'due back June 1987,' under your partner's name.",
+     "ask": "What did you rent?"
+    },
+    {
+     "tag": "Old letter",
+     "text": "A letter mailed in 1987 and delivered today: 'Keep Rocco. We have Biscuit. He is fine.'",
+     "ask": "Who wrote the letter?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "An elderly woman is at your door with a photo of a young Rocco.",
+     "ask": "What do you tell her?"
+    },
+    {
+     "text": "Your own grandparents remember a strange couple with a beagle in 1987.",
+     "ask": "What did you say to them back then?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "family"
+  },
+  {
+   "id": "impossible-006",
+   "title": "Nine Weightless Minutes",
+   "charge": "You turned off gravity in Cleveland for nine minutes.",
+   "brief": "At 3:04 p.m. every unsecured person, car and casserole rose about eight feet. At 3:13 it all came back down. The utility company traced it to your basement.",
+   "place": "Cleveland, mostly your basement",
+   "time": "Sunday, 3:04 to 3:13 p.m.",
+   "known": [
+    "Your breaker box has a switch labeled DOWN.",
+    "A wedding on Elm Street was finished in midair.",
+    "Somebody's aunt is still on the roof of a library."
+   ],
+   "questions": [
+    "Who flipped the switch?",
+    "What were you trying to turn off?",
+    "What did you hold on to?",
+    "What floated past your window?",
+    "What did you do for those nine minutes?",
+    "Who phoned you during it?"
+   ],
+   "followUps": [
+    "What landed in your yard?",
+    "What did you eat in midair?",
+    "How did you get the switch back on?",
+    "What did you find on the ceiling afterward?"
+   ],
+   "evidence": [
+    {
+     "tag": "Ceiling footprints",
+     "text": "Two sets of muddy footprints crossing your kitchen ceiling to the fridge.",
+     "ask": "What did you get from the fridge?"
+    },
+    {
+     "tag": "Utility notice",
+     "text": "A bill for 'gravity restoration,' 48 dollars, with a note: 'DO NOT TOUCH THE DOWN SWITCH.'",
+     "ask": "Did anyone warn you before today?"
+    },
+    {
+     "tag": "Goldfish bowl",
+     "text": "A goldfish in a saucepan, along with a very wet hallway rug.",
+     "ask": "Who caught the fish, and how?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Cleveland's marathon runners want another nine minutes for the race.",
+     "ask": "What do you charge and what is the catch?"
+    },
+    {
+     "text": "One man did not come down and is waving from 2,000 feet.",
+     "ask": "How do you bring him down?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "family"
+  },
+  {
+   "id": "impossible-007",
+   "title": "Take a Load Off",
+   "charge": "You got a colossal bronze statue in the harbor to sit down.",
+   "brief": "The Lady of Good Harbor stood 180 feet tall for a century. At dawn she was found seated on the customs house with her feet in the bay. She appears rested.",
+   "place": "Port Ellis harbor",
+   "time": "Overnight, ending 6:05 a.m.",
+   "known": [
+    "A rowboat with two oars was tied to her ankle.",
+    "A foot massager the size of a bus was delivered.",
+    "A rumor says she sighed."
+   ],
+   "questions": [
+    "What did you say to make her sit?",
+    "What did you bring her?",
+    "How did you climb up to her ear?",
+    "What did she say first?",
+    "Which building did she almost crush?",
+    "What did you do with her torch?"
+   ],
+   "followUps": [
+    "How long has her back hurt, as she told you?",
+    "What did she ask you about the city?",
+    "What did you hum?",
+    "Who saw you from the ferry?"
+   ],
+   "evidence": [
+    {
+     "tag": "Lotion invoice",
+     "text": "Forty gallons of foot lotion billed to your names, signed for at the pier at 2 a.m.",
+     "ask": "Who did the rubbing, and where?"
+    },
+    {
+     "tag": "Ferry log",
+     "text": "The captain says a voice from above asked 'is it all right if I take five?'",
+     "ask": "What did you answer?"
+    },
+    {
+     "tag": "Giant slipper",
+     "text": "A slipper made of mattresses and duct tape, recovered floating by the lighthouse.",
+     "ask": "Whose mattresses were they?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The statue says she will stand only if the mayor apologizes. She is specific about what for.",
+     "ask": "What must he apologize for?"
+    },
+    {
+     "text": "She has asked you to take her place for an hour while she walks.",
+     "ask": "What do you hold, and how do you pose?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "family"
+  },
+  {
+   "id": "impossible-008",
+   "title": "Without a Cue",
+   "charge": "You stole the letter Q, and the alphabet has filed a report.",
+   "brief": "Keyboards have a blank key. A town in Ohio is now called Uincy. The alphabet, represented by the letter P, stated that it has always been close to Q.",
+   "place": "A printing museum, after hours",
+   "time": "Wednesday, 1:26 a.m.",
+   "known": [
+    "Your game night had ended in a dispute about the word 'qi.'",
+    "A wooden block was pried from the museum case.",
+    "Every queen is currently an ueen."
+   ],
+   "questions": [
+    "Where is the Q right now?",
+    "What did you carry it in?",
+    "What did you claim 'qi' meant during the game?",
+    "Who kept watch?",
+    "What did you put in its place?",
+    "What did P say to you?"
+   ],
+   "followUps": [
+    "What did you almost take instead?",
+    "What happens to the Q's little tail when it sits?",
+    "What word do you miss most?",
+    "Who did you tell first?"
+   ],
+   "evidence": [
+    {
+     "tag": "Score sheet",
+     "text": "A game score sheet with 'ZERO' written next to your partner's name in red.",
+     "ask": "What happened after that?"
+    },
+    {
+     "tag": "Fridge magnet",
+     "text": "Every letter is on your fridge except Q, which left a clean square.",
+     "ask": "Why keep the others?"
+    },
+    {
+     "tag": "Ransom scroll",
+     "text": "A note with cut-out letters demands 'a fair game and an apology to U.'",
+     "ask": "What did you do to the U?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The alphabet will drop charges if you return Q and take X instead.",
+     "ask": "Do you agree, and why is X worth it?"
+    },
+    {
+     "text": "Q has asked to stay with you. It says it was never appreciated.",
+     "ask": "Where does it live now?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "family"
+  },
+  {
+   "id": "impossible-009",
+   "title": "All You Can Eat",
+   "charge": "You ate a bridge, the whole thing, in one sitting.",
+   "brief": "The Route 16 bridge was 340 feet long on Saturday evening. By Sunday morning the river had no bridge, one napkin and two people very slowly walking home.",
+   "place": "Route 16 over Coldwater River",
+   "time": "Saturday night, one sitting",
+   "known": [
+    "Orange barrels were set out as appetizers.",
+    "You ordered a delivery of hot sauce by the case.",
+    "The county engineer found tooth marks on a support."
+   ],
+   "questions": [
+    "Which end did each of you start from?",
+    "Which part tasted best, and what did it taste like?",
+    "What did you drink with it?",
+    "Which of you ate more?",
+    "What did you save for later?",
+    "What did you tell the man with the horse trailer who was waiting to cross?"
+   ],
+   "followUps": [
+    "What gave you indigestion?",
+    "What utensils did you use?",
+    "What was on the napkin?",
+    "What did you order for dessert?"
+   ],
+   "evidence": [
+    {
+     "tag": "Gravel bib",
+     "text": "Two lobster bibs, one covered in asphalt, one folded neatly and clean.",
+     "ask": "Why is one of them clean?"
+    },
+    {
+     "tag": "Antacid carton",
+     "text": "Sixty rolls of antacid purchased at the gas station before dawn.",
+     "ask": "Who took the most, and what was the cashier told?"
+    },
+    {
+     "tag": "Recipe card",
+     "text": "'Salt the railing. Let the rivets rest.' Written in a grandmother's hand.",
+     "ask": "Whose grandmother wrote it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The county wants the bridge back in working order by Friday.",
+     "ask": "How do you give it back?"
+    },
+    {
+     "text": "A restaurant critic has reviewed your meal and suggests the tunnel next.",
+     "ask": "What is your response?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "impossible-010",
+   "title": "Graveyard Shift",
+   "charge": "You swapped day and night over Denver.",
+   "brief": "Since Monday the sun rises over Denver at dinner and sets at breakfast. Roosters are filing complaints. A bakery has adapted. You two were seen on a rooftop with a crank.",
+   "place": "Rooftop, 16th Street, Denver",
+   "time": "Monday, noon, which was dark",
+   "known": [
+    "One of you works nights and had complained about it.",
+    "A crank the size of a canoe was bolted to the roof.",
+    "A lawn sprinkler now runs backward."
+   ],
+   "questions": [
+    "Which of you turned the crank?",
+    "How many turns did it take?",
+    "Whose bedroom window started all this, and what was wrong with it?",
+    "Which meal did you cook the first morning it was dark?",
+    "What did the baker on the corner give you for this?",
+    "Where is the crank handle now?"
+   ],
+   "followUps": [
+    "What happened to the moon during the swap?",
+    "Who woke up angry at you?",
+    "What did you use as grease?",
+    "What did the rooster do to your partner?"
+   ],
+   "evidence": [
+    {
+     "tag": "Drugstore slip",
+     "text": "A receipt for two tubes of sunscreen at 2 a.m. and one flashlight at noon.",
+     "ask": "What were you trying to find at noon with a flashlight?"
+    },
+    {
+     "tag": "Owl feather",
+     "text": "An owl on your porch is wearing a sleep mask and leaving small pebbles.",
+     "ask": "What does the owl want?"
+    },
+    {
+     "tag": "Weather footage",
+     "text": "The evening forecast shows two figures in pajamas waving at the helicopter.",
+     "ask": "Why pajamas?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Night shift workers have voted to keep it and want Boulder done next.",
+     "ask": "How do you move the crank to Boulder?"
+    },
+    {
+     "text": "The crank is stuck halfway. It is now permanent dusk.",
+     "ask": "What do you hit it with?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "family"
+  },
+  {
+   "id": "impossible-011",
+   "title": "Which One Is You",
+   "charge": "You made a copy of one of you and lost track of which is which.",
+   "brief": "A home copier with a generous paper tray produced a second person, identical to one of you. You have since had one of them sign a lease and the other do the dishes.",
+   "place": "Your spare room",
+   "time": "Saturday, 4:44 p.m.",
+   "known": [
+    "One of them has slightly lighter toner.",
+    "Both know your shared streaming password.",
+    "The dishes have been done to a very high standard."
+   ],
+   "questions": [
+    "Which one of you was copied?",
+    "What setting was the copier on?",
+    "What did the new one say first?",
+    "What test did you use to tell them apart?",
+    "What did you name the other one?",
+    "Where does the other one sleep?"
+   ],
+   "followUps": [
+    "What did the copy do better than the original?",
+    "What secret did you ask to check?",
+    "Who got custody of the car?",
+    "What got printed wrong?"
+   ],
+   "evidence": [
+    {
+     "tag": "Paper jam",
+     "text": "A crumpled page showing a left ear, stuck in the output tray.",
+     "ask": "Whose ear is missing, and did you fix it?"
+    },
+    {
+     "tag": "Three-person selfie",
+     "text": "A selfie of three people, two of whom are giving the same thumbs up.",
+     "ask": "Which one took the picture?"
+    },
+    {
+     "tag": "Sticky label",
+     "text": "A label reading 'ORIGINAL' found on the fridge, peeled off and stuck back twice.",
+     "ask": "Who moved the label?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Your partner's mother can tell the difference at once and prefers the other one.",
+     "ask": "How did she know?"
+    },
+    {
+     "text": "The copy says it made a copy too.",
+     "ask": "Where is the third one, and what is it doing?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "impossible-012",
+   "title": "Low Battery",
+   "charge": "You broke the internet by unplugging it to charge a phone.",
+   "brief": "Behind a car wash, a yellow cord marked 'INTERNET' lay on the floor beneath a plugged-in phone charger. The world has been buffering since.",
+   "place": "Utility closet, Suds King Car Wash",
+   "time": "Thursday, 8:17 p.m.",
+   "known": [
+    "The phone reached 34 percent.",
+    "A handwritten note on the plug said 'do not.'",
+    "Librarians have been asked questions all day."
+   ],
+   "questions": [
+    "Whose phone was it?",
+    "What percent was the battery at the start?",
+    "What was taped around the big yellow plug?",
+    "Who was the phone waiting on a call from?",
+    "Who did you see on the way out?",
+    "How many tries did it take to plug it back in, and whose idea was blowing on it?"
+   ],
+   "followUps": [
+    "What did you miss most during it?",
+    "What did the car wash manager say?",
+    "What did you try to search for?",
+    "How did you read the note afterward?"
+   ],
+   "evidence": [
+    {
+     "tag": "Charging cable",
+     "text": "A frayed pink cable with a charm shaped like a taco still hanging from the wall.",
+     "ask": "Whose charm is it?"
+    },
+    {
+     "tag": "Blank memes",
+     "text": "A printed photo album of cat pictures you made by hand, with captions, during the outage.",
+     "ask": "What did your best caption say?"
+    },
+    {
+     "tag": "Car wash receipt",
+     "text": "A 'Deluxe Wax' purchased to get into the back room, at 8:02 p.m.",
+     "ask": "What did you tell the cashier the wax was for?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The internet is back but it only shows your old vacation photos.",
+     "ask": "Which photo is on every screen?"
+    },
+    {
+     "text": "A man from a university says you are the only two who know where the plug is.",
+     "ask": "How do you negotiate?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "impossible-013",
+   "title": "Irreconcilable Magma",
+   "charge": "You married a volcano and now want an annulment.",
+   "brief": "Records show a ceremony on the slope of Mount Cinder in April. One of you said 'I do.' The volcano rumbled. You have since moved to separate addresses.",
+   "place": "Lava viewing deck, Island Park",
+   "time": "April 12, sunset",
+   "known": [
+    "The wedding ring was thrown in and not returned.",
+    "The volcano has sent ash to your work address.",
+    "A lava rock sits on your nightstand."
+   ],
+   "questions": [
+    "Which of you married the volcano?",
+    "Who officiated?",
+    "What did you exchange as vows?",
+    "What was your first fight about?",
+    "Who gets the house?",
+    "What did you say the volcano smelled like?"
+   ],
+   "followUps": [
+    "What did the volcano's family think?",
+    "What did you name the honeymoon?",
+    "What made you realize it was over?",
+    "What does the volcano owe you?"
+   ],
+   "evidence": [
+    {
+     "tag": "Ash letter",
+     "text": "A letter written in soot reading 'I have been dormant for you. Come home.'",
+     "ask": "Do you write back, and what do you say?"
+    },
+    {
+     "tag": "Fire extinguisher",
+     "text": "A receipt for four extinguishers and a heatproof card with a heart on it.",
+     "ask": "Why four extinguishers?"
+    },
+    {
+     "tag": "Wedding toast",
+     "text": "A guest's toast notes card: 'To the couple, may you never cool off.'",
+     "ask": "Who gave the toast, and what happened next?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The volcano has started dating a glacier and wants you to meet.",
+     "ask": "How does the dinner go?"
+    },
+    {
+     "text": "The volcano is willing to sign, if you return the bouquet.",
+     "ask": "Where is the bouquet?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "impossible-014",
+   "title": "Her Royal Highness",
+   "charge": "You ended a war with the bees by treaty, and one of you signed as Queen.",
+   "brief": "Hostilities that began with a lawn mower in May ended Sunday under a picnic table. The document has a hexagonal seal and a clause giving the bees your porch.",
+   "place": "Picnic table, back yard",
+   "time": "Sunday, 6 a.m.",
+   "known": [
+    "One of you wore a yellow and black bathrobe.",
+    "Honey was offered as a gesture of good faith.",
+    "A wasp asked to be included and was refused."
+   ],
+   "questions": [
+    "Which of you signed as Queen?",
+    "What did the other one hold?",
+    "What did the bees demand first?",
+    "What did you give up besides the porch?",
+    "Who translated?",
+    "Who got stung during talks?"
+   ],
+   "followUps": [
+    "What did you sign with?",
+    "What started the war, exactly?",
+    "What do you owe the bees on Fridays?",
+    "How did you turn the wasp down?"
+   ],
+   "evidence": [
+    {
+     "tag": "Paper crown",
+     "text": "A crown made from a cereal box and yellow tape, sticky on the inside.",
+     "ask": "Who made the crown?"
+    },
+    {
+     "tag": "Treaty draft",
+     "text": "Article 4 has 'NO MOWING ON WEDNESDAYS' added in a different handwriting.",
+     "ask": "Who added Article 4?"
+    },
+    {
+     "tag": "Smoker can",
+     "text": "A beekeeper's smoker, rented the day before peace talks, never returned.",
+     "ask": "What were you planning to do with it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The bees have declared your signature Queen the real Queen and are on their way.",
+     "ask": "What do you do with 40,000 subjects?"
+    },
+    {
+     "text": "The wasps have filed a counterclaim. They say your partner promised them the shed.",
+     "ask": "What did your partner promise?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "family"
+  },
+  {
+   "id": "impossible-015",
+   "title": "Two-Hour Maximum",
+   "charge": "You parked an ocean liner in a two-hour zone.",
+   "brief": "A 900 foot cruise ship is parked beside the meter on Chestnut Street, 40 miles from the sea. There is one ticket under the anchor. Passengers are still aboard.",
+   "place": "Chestnut Street, downtown",
+   "time": "Tuesday, 9:10 a.m. onward",
+   "known": [
+    "You fed the meter with two quarters.",
+    "The buffet on board is still open.",
+    "Your vehicle registration lists 'sedan.'"
+   ],
+   "questions": [
+    "How did you get it downtown?",
+    "Where did you say you were going?",
+    "Who steered?",
+    "What did you tell the passengers?",
+    "What did you do when the meter ran out?",
+    "What did you buy while you were parked?"
+   ],
+   "followUps": [
+    "What did you scrape on the way in?",
+    "Who has the captain's hat?",
+    "What did the mayor want from you?",
+    "How far down the block does it reach?"
+   ],
+   "evidence": [
+    {
+     "tag": "Parking ticket",
+     "text": "A ticket for 75 dollars with a note from the officer: 'Please move your vessel.'",
+     "ask": "What did you say to the officer?"
+    },
+    {
+     "tag": "Shuffleboard disc",
+     "text": "A shuffleboard disc recovered through the window of a shoe store.",
+     "ask": "Who was playing, and who scored?"
+    },
+    {
+     "tag": "Passenger survey",
+     "text": "A guest rates Chestnut Street four stars and asks when you sail to Bermuda.",
+     "ask": "What did you promise about Bermuda?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A tow truck driver has arrived and is measuring the ship with great confidence.",
+     "ask": "How do you stop him?"
+    },
+    {
+     "text": "Passengers have voted to stay and elect one of you as harbor master.",
+     "ask": "Which one, and what is your first rule?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "family"
+  },
+  {
+   "id": "impossible-016",
+   "title": "Going Up",
+   "charge": "You kept an elephant in a hotel elevator for three weeks.",
+   "brief": "Guests of the Grand Marlow report that elevator 2 stops only on floor six and smells of peanuts. The elephant inside is named Bernadette and wears a robe.",
+   "place": "Grand Marlow Hotel, elevator 2",
+   "time": "Three weeks, floor six only",
+   "known": [
+    "The hotel billed room 612 for 900 pounds of hay.",
+    "Bernadette presses only the button for six.",
+    "A bellhop has been on the payroll of your silence."
+   ],
+   "questions": [
+    "How did you get her into the elevator?",
+    "Why does it stop on six?",
+    "What do you feed her?",
+    "What do you tell guests who get in?",
+    "Where does she shower?",
+    "What did you pay the bellhop?"
+   ],
+   "followUps": [
+    "What music does she like in there?",
+    "Which guest did she take a hat from?",
+    "What did the manager see on camera?",
+    "What did you name the floor?"
+   ],
+   "evidence": [
+    {
+     "tag": "Bathrobe",
+     "text": "A robe sewn from four hotel robes, with 'B' embroidered on the chest.",
+     "ask": "Who did the sewing?"
+    },
+    {
+     "tag": "Trunk print",
+     "text": "A long smear across the floor six button and the menu of the room service cart.",
+     "ask": "What did she order?"
+    },
+    {
+     "tag": "Guest complaint",
+     "text": "Room 603 writes that someone trumpeted the lullaby back to her all night.",
+     "ask": "Who sang first?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Bernadette has finally pressed Lobby. The wedding party is waiting there.",
+     "ask": "What happens when the doors open?"
+    },
+    {
+     "text": "The circus says she was never theirs, and they have a note with your names on it.",
+     "ask": "What does the note say?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "family"
+  },
+  {
+   "id": "impossible-017",
+   "title": "All In",
+   "charge": "You lost the Grand Canyon in a card game.",
+   "brief": "A retired orthodontist named Dr. Pim now holds the deed to 277 miles of gorge. He won it on a pair of fours. Park rangers are asking when you intend to get it back.",
+   "place": "A kitchen table in Flagstaff",
+   "time": "Friday, 11:30 p.m.",
+   "known": [
+    "You also lost a lawn chair and a mule.",
+    "The deed was written on a paper placemat.",
+    "One of you bet it while the other was in the bathroom."
+   ],
+   "questions": [
+    "Who bet the canyon?",
+    "What game were you playing?",
+    "What hand were you holding?",
+    "Who was in the bathroom, and for how long?",
+    "What did Dr. Pim say as he collected?",
+    "Where did you get the deed in the first place?"
+   ],
+   "followUps": [
+    "What did you have in the pot before the canyon?",
+    "What did Dr. Pim serve as a snack?",
+    "What is the mule's name?",
+    "What did you shout?"
+   ],
+   "evidence": [
+    {
+     "tag": "Playing card",
+     "text": "The ace of spades, slightly bent, found taped to the underside of Dr. Pim's table.",
+     "ask": "Who taped it there?"
+    },
+    {
+     "tag": "Placemat deed",
+     "text": "A placemat with a ketchup stain over the words 'subject to a rematch.'",
+     "ask": "Who added the rematch clause?"
+    },
+    {
+     "tag": "Ranger memo",
+     "text": "A ranger reports a sign at the South Rim reading 'PIM PARK. NO YELLING.'",
+     "ask": "What did you help him put up?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Dr. Pim will play again, if you stake something just as big.",
+     "ask": "What do you put on the table?"
+    },
+    {
+     "text": "Dr. Pim has lost the canyon to his sister at a game of checkers.",
+     "ask": "What is your plan with the sister?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "impossible-018",
+   "title": "Employee of the Millennium",
+   "charge": "You woke up a mummy and got him a job in sales.",
+   "brief": "A 3,000 year old man named Ankhet was unrolled, lightly, in the museum basement. He is now top of the board at a regional mattress dealer and has a company car.",
+   "place": "Drowse County Mattress Outlet",
+   "time": "Hired March 3",
+   "known": [
+    "His resume lists 'pharaoh's court, 40 years.'",
+    "You serve as both of his references.",
+    "He sells mattresses by lying on them and not moving."
+   ],
+   "questions": [
+    "How did you wake him?",
+    "What did he ask for first?",
+    "What did you dress him in for the interview?",
+    "What is his sales pitch?",
+    "What name is on his business card?",
+    "What did you take a cut of?"
+   ],
+   "followUps": [
+    "What offended him most about the modern world?",
+    "Which coworker does he dislike?",
+    "What did he bring to lunch?",
+    "What curse has he mentioned?"
+   ],
+   "evidence": [
+    {
+     "tag": "Trophy mattress",
+     "text": "A queen mattress with a plaque 'Salesman of the Quarter' and a linen strip stuck to it.",
+     "ask": "Whose linen is that?"
+    },
+    {
+     "tag": "Cheat sheet",
+     "text": "A sheet in your handwriting: 'Smile. No plagues. Never mention tomb.'",
+     "ask": "Which rule did he break?"
+    },
+    {
+     "tag": "Company paycheck",
+     "text": "A paycheck made out to 'A. Khet' with a deduction for 'bandages, ongoing.'",
+     "ask": "Who does his laundry?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Ankhet has been promoted to regional manager. He now supervises you both.",
+     "ask": "What is your first performance review about?"
+    },
+    {
+     "text": "The museum wants him back and a court date is set.",
+     "ask": "What is your argument for keeping him?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "impossible-019",
+   "title": "Flat Out",
+   "charge": "You stole the horizon, and ships have been told to wait.",
+   "brief": "From the pier at Sandy Cove the sea now goes straight up into the sky with no line in between. Sailors are confused. A long blue roll was seen leaving on a bicycle.",
+   "place": "Sandy Cove pier",
+   "time": "Sunday, 6:30 a.m.",
+   "known": [
+    "You had argued about where the sea ends.",
+    "A tape measure was left on the pier.",
+    "A sunset has been scheduled with nowhere to go."
+   ],
+   "questions": [
+    "How did you unhook it?",
+    "What did you roll it up around?",
+    "Where is it stored?",
+    "How long is it?",
+    "Who rode the bicycle?",
+    "What did you say to the lighthouse keeper?"
+   ],
+   "followUps": [
+    "Which side of it was warmer?",
+    "What did the seagulls do?",
+    "Where did you cut it?",
+    "What did you hang it on at home?"
+   ],
+   "evidence": [
+    {
+     "tag": "Carpet tube",
+     "text": "A sixteen foot cardboard tube with blue lint and a note: 'keep level.'",
+     "ask": "Who told you to keep it level?"
+    },
+    {
+     "tag": "Carpenter's level",
+     "text": "A level borrowed from a neighbor, returned with salt and a small fish in it.",
+     "ask": "What did you tell the neighbor?"
+    },
+    {
+     "tag": "Captain's radio",
+     "text": "A captain says someone radioed him: 'Hold position, we are almost done.'",
+     "ask": "What was the voice doing?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The navy will accept a replacement horizon if it is handed over by dark.",
+     "ask": "What will you use for it?"
+    },
+    {
+     "text": "A cruise company wants to rent the old one for the deck of their ship.",
+     "ask": "What is your price per hour?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "family"
+  },
+  {
+   "id": "impossible-020",
+   "title": "One Small Prop",
+   "charge": "You faked a moon landing on the actual moon.",
+   "brief": "Analysts confirm you were on the moon. They also confirm the flag was a beach towel, the footprints were stamped by hand and your astronaut suits were salad bowls.",
+   "place": "Sea of Tranquility, more or less",
+   "time": "Saturday, lunar afternoon",
+   "known": [
+    "The set was lit by one desk lamp.",
+    "You brought a cooler with two sandwiches.",
+    "A dramatic speech was read off an index card."
+   ],
+   "questions": [
+    "How did you get to the moon?",
+    "What was on the flag?",
+    "What did the speech say?",
+    "Who held the camera?",
+    "What was on each of the sandwiches you packed?",
+    "What did you do when the lamp went out?"
+   ],
+   "followUps": [
+    "What did you fake, when the real thing was there?",
+    "What did you leave behind?",
+    "Who did the bouncing?",
+    "What did you bring back as a souvenir?"
+   ],
+   "evidence": [
+    {
+     "tag": "Storyboard",
+     "text": "A napkin drawing of six shots, with shot four titled 'PRETEND CRATER' beside a real crater.",
+     "ask": "Why did you need a pretend crater?"
+    },
+    {
+     "tag": "Flip flop print",
+     "text": "One sandal print in the dust, size 7, facing the wrong way.",
+     "ask": "Who lost a flip flop?"
+    },
+    {
+     "tag": "Phone bill",
+     "text": "A 4 minute call to your mom from the moon. She says it sounded like a garage.",
+     "ask": "What did you tell your mom?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A space agency wants your footage and is willing to say it is genuine.",
+     "ask": "What edits do you insist on?"
+    },
+    {
+     "text": "An actual astronaut has spotted your sandwich crusts and is coming to talk.",
+     "ask": "What do you tell the astronaut?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "family"
+  },
+  {
+   "id": "impossible-021",
+   "title": "Store Credit",
+   "charge": "You returned the ocean to a store without a receipt and got store credit.",
+   "brief": "At Marlow's Home Goods you rolled up to the returns counter with the Atlantic in 40,000 aquarium buckets. The clerk consulted a manager. You left with a gift card.",
+   "place": "Marlow's Home Goods, returns desk",
+   "time": "Friday, 4:50 p.m.",
+   "known": [
+    "You said it was a gift that did not fit.",
+    "A whale is still in the parking lot.",
+    "The card is for 34 dollars and 12 cents."
+   ],
+   "questions": [
+    "Why did you want to return it?",
+    "Who gave it to you, according to you?",
+    "What did you stack the buckets on to reach the counter?",
+    "What did the manager say?",
+    "What did you buy with the credit?",
+    "What did you keep back for yourselves?"
+   ],
+   "followUps": [
+    "What was wrong with it?",
+    "What came out of the buckets on the counter?",
+    "What did you do about the whale?",
+    "Which of you argued the price?"
+   ],
+   "evidence": [
+    {
+     "tag": "Wet price tag",
+     "text": "A tag reading '40% off, AS IS' was stuck to a sea star.",
+     "ask": "Who put the tag on the sea star?"
+    },
+    {
+     "tag": "Store camera",
+     "text": "You are seen arguing with a manager while holding a large crab by its sides.",
+     "ask": "What did you say the crab was for?"
+    },
+    {
+     "tag": "Mop bucket bill",
+     "text": "Marlow's charges you for 60 mops, 12 towels and one employee's dry socks.",
+     "ask": "Who owes the employee socks?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Florida would like its beach back and has found the receipt you lost.",
+     "ask": "What is written on the receipt?"
+    },
+    {
+     "text": "Marlow's has resold the ocean to a man in Arizona. He wants delivery from you.",
+     "ask": "What do you charge for delivery?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "family"
+  }
+ ]
+}

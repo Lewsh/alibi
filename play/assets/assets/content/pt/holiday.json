@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "pt",
+  "category": "holiday",
+  "pack": "holiday",
+  "cases": [
+    {
+      "id": "holiday-001",
+      "title": "Rumo ao Paraguai",
+      "charge": "Vocês soltaram o maior balão do desfile de Natal.",
+      "brief": "O Sargento Paçoca, um cachorro de desenho com dezoito metros, deixou a Avenida Central com dezesseis puxadores olhando para vocês. Foi visto por último rumo ao Paraguai.",
+      "place": "Avenida Central, em frente ao banco",
+      "time": "Desfile de Natal, 10h12",
+      "known": [
+        "Vocês se inscreveram como puxadores onze minutos antes do desfile.",
+        "Um de vocês segurava um pão com linguiça com as duas mãos.",
+        "A segunda corda foi achada amarrada em nada, num laço muito caprichado."
+      ],
+      "questions": [
+        "Que cordas cada um de vocês segurava?",
+        "O que vocês disseram enquanto ele subia?",
+        "O que havia no pão?",
+        "Quem deu o laço?",
+        "Aonde vocês foram logo depois?",
+        "O que vocês disseram ao maestro da banda?"
+      ],
+      "followUps": [
+        "Que parte do cachorro passou por último sobre a cabeça de vocês?",
+        "De que os outros puxadores chamaram vocês?",
+        "O que vocês tinham nas mãos naquela manhã?",
+        "Quem tentou pegar a corda usando uma cadeira de praia?"
+      ],
+      "evidence": [
+        {
+          "tag": "Relato de piloto",
+          "text": "O piloto de um avião agrícola relata um cachorro enorme a 1.200 metros com algo preso numa pata. Acha que é um casaco.",
+          "ask": "De quem é o casaco, e o que há nos bolsos?"
+        },
+        {
+          "tag": "Programa do desfile",
+          "text": "A página seis do programa de vocês tem um desenho do vento, várias setas e a palavra “Talvez”.",
+          "ask": "O que vocês calculavam na página seis?"
+        },
+        {
+          "tag": "Postal de resgate",
+          "text": "O prefeito recebeu um postal: “Ele está feliz agora.” O selo foi lambido por um de vocês.",
+          "ask": "O que aparece na frente do postal?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O Paraguai está com o balão e não devolve sem uma carta formal.",
+          "ask": "O que a carta de vocês oferece em troca?"
+        },
+        {
+          "text": "A comissão do desfile precisa de um substituto até sábado e deu a vocês R$ 200.",
+          "ask": "O que vocês estão construindo?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-002",
+      "title": "Dois Papais Noéis",
+      "charge": "Vocês substituíram o Papai Noel do shopping e revezaram a cadeira em turnos.",
+      "brief": "Na segunda o Papai Noel era alto, na terça era baixo. Um prometia pôneis. O outro perguntava às crianças se já tinham pensado em meias. Os pais compararam as fotos.",
+      "place": "Shopping Norte, no coreto de neve",
+      "time": "De 14 a 19 de dezembro",
+      "known": [
+        "O Noel verdadeiro foi achado no cinema com um bilhete: “tire a semana”.",
+        "Há uma roupa vermelha só, com alfinetes em dois lugares diferentes.",
+        "A duende Priscila diz que vocês se revezam atrás da barraca de pão de queijo."
+      ],
+      "questions": [
+        "Quem pegava o turno da manhã?",
+        "Quanto vocês pagaram para o Noel verdadeiro sumir?",
+        "Qual foi o pedido mais estranho de uma criança?",
+        "O que vocês usaram de barriga?",
+        "O que vocês disseram à duende Priscila?",
+        "Onde o Noel de folga trocava de roupa?"
+      ],
+      "followUps": [
+        "Que Noel tinha sotaque, e qual era?",
+        "O que você prometeu a uma criança e agora tem de entregar?",
+        "O que aconteceu com a barba na quarta?",
+        "Que nome cada um deu às renas quando esqueceu?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carta de criança",
+          "text": "Davi, seis anos: “Querido Noel Baixinho, você falou terça. Já é sexta. Cadê a tartaruga.”",
+          "ask": "Qual é o plano de vocês para a tartaruga?"
+        },
+        {
+          "tag": "Lavanderia",
+          "text": "Uma roupa vermelha, urgente. Manchas: bengala doce, refrigerante de laranja e “bebê, diversos”.",
+          "ask": "Quem teve o incidente do refrigerante?"
+        },
+        {
+          "tag": "Foto da família",
+          "text": "Um retrato de R$ 39 mostra o Noel no meio de um bocejo, com o tíquete do seu carro grudado na luva.",
+          "ask": "Que Noel usava a luva com o tíquete?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O shopping recontratou o Noel verdadeiro e quer um de vocês como substituto oficial.",
+          "ask": "Qual de vocês fica com a vaga, e por quê?"
+        },
+        {
+          "text": "Quarenta e duas crianças ouviram a mesma promessa, e os pais fizeram uma lista.",
+          "ask": "O que vocês prometeram a todas?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-003",
+      "title": "Garagem à Passarinho",
+      "charge": "Vocês fritaram um peru e, por um breve período, a garagem do vizinho.",
+      "brief": "Os bombeiros chegaram e encontraram uma ave de dez quilos em perfeito estado. A garagem da família Moreira teve menos sorte. A canoa deles também.",
+      "place": "A garagem dos Moreira, não a sua",
+      "time": "24 de dezembro, 13h47",
+      "known": [
+        "O peru chegou numa assadeira com um cartão no nome da família errada.",
+        "O manual da fritadeira foi achado fechado dentro da caixa de correio.",
+        "Um de vocês usava óculos de natação."
+      ],
+      "questions": [
+        "Por que vocês estavam na garagem dos Moreira e não na de vocês?",
+        "Quem baixou o peru no óleo?",
+        "Em que vocês carregaram o peru pela calçada?",
+        "Quem chamou os bombeiros, e o que disse?",
+        "O que vocês disseram ao Seu Moreira?",
+        "Vocês comeram o peru mesmo assim, e quem ficou com a coxa?"
+      ],
+      "followUps": [
+        "De que coisa da garagem ele vai sentir mais falta?",
+        "Quem estava ao telefone na hora?",
+        "Qual de vocês tirou foto em vez de ajudar?",
+        "O que o capitão dos bombeiros pediu antes de ir embora?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cupom de ferragens",
+          "text": "O cupom lista uma mesa dobrável e fita azul. O caixa anotou: “Não emprestar a mesa da vitrine de novo.”",
+          "ask": "O que aconteceu com a mesa da loja?"
+        },
+        {
+          "tag": "Receita impressa",
+          "text": "O primo Rodinei circulou o modo de servir e anotou: “Usem minha travessa. Digam que fui eu que dei.”",
+          "ask": "O que mais o primo Rodinei disse?"
+        },
+        {
+          "tag": "Cisne derretido",
+          "text": "O cisne de pneu pintado à mão da Dona Moreira virou uma poça com um bico, virado para a casa de vocês.",
+          "ask": "O que vocês ofereceram para pôr no lugar?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Dona Moreira diz que queria se livrar daquela garagem há anos. Quer que vocês julguem as plantas.",
+          "ask": "O que ela quer no lugar da garagem?"
+        },
+        {
+          "text": "O peru ganhou uma votação de sabor da rua, ali mesmo no gramado.",
+          "ask": "Qual é o tempero secreto?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-004",
+      "title": "O Ovo Número 500",
+      "charge": "Vocês esconderam quinhentos ovos de Páscoa e perderam o mapa.",
+      "brief": "A caça aos ovos da Paróquia São Bento recuperou 212 em abril. Estamos em julho. Continuam aparecendo ovos em hinários, num câmbio de carro e na bota de um diácono.",
+      "place": "Paróquia São Bento e arredores",
+      "time": "Achados todo dia desde 9 de abril",
+      "known": [
+        "Alguns ovos eram de plástico e outros definitivamente não.",
+        "O mapa foi visto pela última vez com café derramado.",
+        "Um de vocês disse às crianças que havia um ovo dourado valendo R$ 50."
+      ],
+      "questions": [
+        "Onde vocês esconderam o ovo dourado?",
+        "Como era o mapa, e em que foi desenhado?",
+        "Quantos ovos eram de verdade?",
+        "Qual foi o melhor esconderijo que vocês usaram?",
+        "Quem perdeu o mapa, e onde vocês estavam?",
+        "O que vocês puseram dentro dos de plástico?"
+      ],
+      "followUps": [
+        "Que ponto de referência vocês marcaram errado?",
+        "Qual de vocês entrou onde não podia, e onde?",
+        "O que vocês disseram ao padre em abril?",
+        "O que vocês comeram enquanto escondiam?"
+      ],
+      "evidence": [
+        {
+          "tag": "Relato de cheiro",
+          "text": "Funcionários relatam um odor forte no órgão nos dias quentes. A organista está levando para o lado pessoal.",
+          "ask": "O que há dentro do órgão, e quem pôs?"
+        },
+        {
+          "tag": "Pedaço do mapa",
+          "text": "Um canto rasgado mostra um X, as palavras “atrás do Gilberto” e o desenho de uma escada.",
+          "ask": "Quem é Gilberto?"
+        },
+        {
+          "tag": "Conta da oficina",
+          "text": "Um fiel pagou R$ 340 para tirar nove ovos de uma Kombi que ficou trancada o outono inteiro.",
+          "ask": "Como nove ovos entraram numa Kombi trancada?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Uma menina de nove anos diz que está com o ovo dourado e só abre se receber R$ 200.",
+          "ask": "O que há de verdade dentro do ovo dourado?"
+        },
+        {
+          "text": "Um sabiá está chocando há seis semanas um dos ovos de plástico de vocês.",
+          "ask": "De que cor é o ovo, e o que vai nascer?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-005",
+      "title": "Receita Federal do Doce",
+      "charge": "Vocês cobraram 30% de imposto sobre os doces no Halloween, com recibo.",
+      "brief": "As crianças do condomínio passaram por uma mesinha com dois fiscais de gravata. A tributação era por peso. Várias entraram com recurso.",
+      "place": "Esquina das alamedas 3 e 5",
+      "time": "31 de outubro, das 17h45 às 20h30",
+      "known": [
+        "Sobre a mesa havia uma balança de cozinha e um carimbo.",
+        "Uma criança fantasiada de cachorro-quente caiu na malha fina duas vezes.",
+        "Chocolate em barra grande tinha alíquota especial."
+      ],
+      "questions": [
+        "Como se chamava o órgão de vocês?",
+        "O que dizia o carimbo?",
+        "Que doce era isento?",
+        "Para onde foram os doces arrecadados naquela noite?",
+        "O que vocês disseram ao primeiro pai que reclamou?",
+        "Quem fazia a pesagem?"
+      ],
+      "followUps": [
+        "Qual era a multa por declaração atrasada?",
+        "Que fantasia tinha desconto?",
+        "Quem foi o melhor contribuinte?",
+        "O que vocês guardavam na latinha trancada?"
+      ],
+      "evidence": [
+        {
+          "tag": "Recibo carbonado",
+          "text": "Um recibo em nome de “Bruxinha, aprox. 7 anos”: “um pirulito, apreendido, em análise”.",
+          "ask": "O que havia de errado com o pirulito?"
+        },
+        {
+          "tag": "Recurso",
+          "text": "Uma carta em giz de cera de um menino chamado Theo alega que paçoca não deveria contar como renda.",
+          "ask": "Como vocês julgaram a paçoca?"
+        },
+        {
+          "tag": "Cartão de dentista",
+          "text": "Um dentista do condomínio deixou o cartão na mesa, escrito atrás: “Vamos falar em parceria.”",
+          "ask": "Que acordo vocês fizeram com o dentista?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "As crianças fundaram um sindicato, liderado pelo cachorro-quente, e retêm todo doce até haver reunião.",
+          "ask": "Qual é a primeira proposta de vocês?"
+        },
+        {
+          "text": "O secretário da Fazenda quer saber por que criança faz fila para pagar imposto e adulto nem abre boleto.",
+          "ask": "Qual é o único método de cobrança de vocês?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-006",
+      "title": "Parou no Três",
+      "charge": "Vocês pararam a contagem do réveillon no três porque não estavam prontos.",
+      "brief": "Quatrocentas pessoas no Clube do Lago contaram até três e ficaram ali por 26 minutos enquanto um de vocês resolvia um assunto.",
+      "place": "Clube do Lago, junto ao relógio",
+      "time": "31 de dezembro, 23h59, parado",
+      "known": [
+        "O plugue do relógio foi achado no bolso do casaco de um de vocês.",
+        "Um homem com uma aliança já estava de joelho no chão.",
+        "O DJ diz que vocês prometeram que seriam só dois minutos."
+      ],
+      "questions": [
+        "Para o que vocês não estavam prontos?",
+        "Quem puxou o plugue?",
+        "O que vocês disseram no microfone?",
+        "Quem vocês iam beijar à meia-noite, em tese?",
+        "O que o povo segurava quando vocês pararam tudo?",
+        "De que número vocês recomeçaram?"
+      ],
+      "followUps": [
+        "O que um de vocês tinha perdido e estava procurando?",
+        "O que o homem de joelho disse a vocês?",
+        "O que vocês deram ao DJ pela paciência?",
+        "Qual de vocês finalmente disse “vai”, e por que naquela hora?"
+      ],
+      "evidence": [
+        {
+          "tag": "Câmera da chapelaria",
+          "text": "A gravação mostra um de vocês, às 23h58, correndo para a chapelaria com um sapato na mão.",
+          "ask": "Onde estava o outro sapato?"
+        },
+        {
+          "tag": "Conta do bar",
+          "text": "O bar cobrou da mesa de vocês dezenove taças de espumante que perderam o gás na espera.",
+          "ask": "O que vocês disseram ao barman sobre a conta?"
+        },
+        {
+          "tag": "Lembrete",
+          "text": "No celular, às 23h59: “O NEGÓCIO. Nós dois. Não deixe eles contarem.”",
+          "ask": "Qual era o negócio?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O homem da aliança diz que só pede em casamento numa meia-noite de verdade e agendou vocês.",
+          "ask": "O que vocês prometeram a ele para o ano que vem?"
+        },
+        {
+          "text": "Metade do salão insiste que ainda é o ano passado e se recusa a pagar o IPVA.",
+          "ask": "O que vocês vão dizer para consertar o ano?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-007",
+      "title": "Quatro Segundos de Glória",
+      "charge": "Vocês soltaram o show de fogos inteiro da festa do padroeiro em quatro segundos.",
+      "brief": "A queima de fogos estava prevista para 22 minutos. Durou quatro segundos. Testemunhas descrevem um clarão enorme e um homem gritando alguma coisa sobre o orçamento.",
+      "place": "Lago da Matriz, na balsa dos fogos",
+      "time": "29 de junho, 18h14",
+      "known": [
+        "Vocês remaram até a balsa num dinossauro inflável.",
+        "Ainda estava dia claro.",
+        "Um de vocês foi achado com um cronômetro lacrado num saquinho plástico."
+      ],
+      "questions": [
+        "O que vocês faziam na balsa?",
+        "O que vocês deviam dizer quando o relógio da igreja batesse a hora?",
+        "Quem remava?",
+        "Para que lado vocês pularam?",
+        "O que o fogueteiro gritou para vocês?",
+        "De que cor foi o maior?"
+      ],
+      "followUps": [
+        "O que vocês levaram para comer lá no meio?",
+        "Como o dinossauro ficou depois?",
+        "Que tempo vocês tinham marcado no cronômetro?",
+        "O que vocês mandaram o público fazer no resto do show?"
+      ],
+      "evidence": [
+        {
+          "tag": "Meia molhada",
+          "text": "Uma meia esportiva com etiqueta de nome foi recolhida do lago, cheirando a estrelinha.",
+          "ask": "Que nome está na meia?"
+        },
+        {
+          "tag": "Abaixo-assinado",
+          "text": "Quarenta moradores de cadeira de praia reclamam que mal tinham aberto a maionese.",
+          "ask": "Como vocês pediram desculpa ao pessoal das cadeiras?"
+        },
+        {
+          "tag": "Espetinho",
+          "text": "Um espeto com um marshmallow em cada ponta foi achado ao lado da cadeira vazia do locutor.",
+          "ask": "Quem deveria estar na cadeira do locutor?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Uma empresa de satélite quer a foto do clarão no calendário da cidade. Precisa de legenda até meio-dia.",
+          "ask": "Que legenda vocês mandaram?"
+        },
+        {
+          "text": "O prefeito ia pedir alguém em casamento na hora do “grande final”, que ainda não foi anunciado.",
+          "ask": "O que vocês disseram para o prefeito fazer?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-008",
+      "title": "Osso Duro",
+      "charge": "Vocês levaram o esqueleto de três metros do vizinho e o fantasiam em todo feriado desde então.",
+      "brief": "O esqueleto do Seu Abílio sumiu do jardim em 2 de novembro. Já reapareceu de cupido, de caipira e de contador, sempre virado para a janela da cozinha dele.",
+      "place": "Vários jardins da Rua das Tílias",
+      "time": "De 2 de novembro até hoje",
+      "known": [
+        "Seu Abílio recebe uma foto do esqueleto toda sexta-feira.",
+        "Alguém comprou um roupão tamanho XXXXXG numa loja de fábrica.",
+        "A porta da garagem de vocês já não fecha até embaixo."
+      ],
+      "questions": [
+        "Que nome vocês deram a ele?",
+        "Como vocês tiraram o esqueleto do jardim?",
+        "O que ele está vestindo agora?",
+        "Onde ele dorme?",
+        "Que fantasia de feriado deu mais trabalho?",
+        "O que vocês fizeram com a cabeça quando ele não coube?"
+      ],
+      "followUps": [
+        "Com o que vocês fizeram o chapéu de palha dele?",
+        "Qual de vocês conversa com ele, e sobre o quê?",
+        "O que um policial achou que ele era?",
+        "O que está planejado para o Dia da Bandeira?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foto do pedágio",
+          "text": "Uma câmera flagrou a picape de vocês às 3h com um passageiro muito alto, de cinto corretamente afivelado.",
+          "ask": "Aonde os três estavam indo?"
+        },
+        {
+          "tag": "Cartão fidelidade",
+          "text": "O cartão da loja de tecidos já dá direito a um brinde depois de oito metros de feltro rosa.",
+          "ask": "Que brinde vocês escolheram?"
+        },
+        {
+          "tag": "Cartão de amor",
+          "text": "Seu Abílio achou na porta um cartão romântico assinado com o desenho de uma mão enorme.",
+          "ask": "O que dizia o cartão?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Seu Abílio comprou um segundo esqueleto, e ele está olhando para a janela de vocês.",
+          "ask": "O que o esqueleto dele fez primeiro?"
+        },
+        {
+          "text": "A prefeitura quer que o esqueleto de vocês abra o desfile de 7 de Setembro.",
+          "ask": "Como ele vai descer a avenida?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-009",
+      "title": "Cupido do CEP",
+      "charge": "Vocês embaralharam todas as entregas de flores de um bairro no Dia dos Namorados.",
+      "brief": "Chegaram 230 buquês com os cartões trocados. Desde 12 de junho, registraram-se nove términos, três casamentos e um ortodontista muito confuso.",
+      "place": "Floricultura Pétala, nos fundos",
+      "time": "12 de junho, das 6h às 7h",
+      "known": [
+        "Vocês se ofereceram para ajudar a carregar as vans.",
+        "Cada envelope foi aberto no vapor de um ferro de passar.",
+        "Um buquê, o maior, foi para um ex de vocês."
+      ],
+      "questions": [
+        "Quem deixou vocês entrarem nos fundos da floricultura?",
+        "Quem derrubou a caixa de cartões?",
+        "O que dizia o cartão do maior buquê?",
+        "Que flores vocês levaram para casa?",
+        "O que vocês disseram ao entregador?",
+        "Como vocês decidiram que cartão ia para onde?"
+      ],
+      "followUps": [
+        "Quem ia receber a orquídea e recebeu cravos?",
+        "O que vocês escreveram quando um cartão sumiu?",
+        "No casamento de quem vocês agora vão?",
+        "O que o ex mandou naquela noite?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cartão do ortodontista",
+          "text": "O doutor Peçanha recebeu “Nunca parei de pensar nas suas mãos”. Ele desmarcou os pacientes.",
+          "ask": "Para quem era aquele cartão de verdade?"
+        },
+        {
+          "tag": "Rota de entrega",
+          "text": "A prancheta do motorista tem dois endereços circulados e as iniciais de vocês com um coraçãozinho.",
+          "ask": "Que dois endereços vocês trocaram de propósito?"
+        },
+        {
+          "tag": "Convite",
+          "text": "Um casal que se conheceu pelo erro de vocês convida os dois a contar no casamento como foi.",
+          "ask": "Como vocês vão contar aos convidados?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A floricultura recebeu 600 pedidos novos de solteiros que querem ser embaralhados.",
+          "ask": "Como se chama o sistema de vocês?"
+        },
+        {
+          "text": "Um dos casais quer reatar até sexta, e só vocês conhecem o cartão original.",
+          "ask": "O que dizia o cartão original?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-010",
+      "title": "Fim de Semana com Clodoaldo",
+      "charge": "Vocês alugaram o camelo do presépio vivo para o fim de semana.",
+      "brief": "Clodoaldo, o camelo da paróquia, deveria voltar antes da encenação das 19h. Foi visto num lava-jato, numa agência bancária e num salão unissex.",
+      "place": "Paróquia da Graça, pátio lateral",
+      "time": "De sexta, 16h, à madrugada de segunda",
+      "known": [
+        "Um rei mago diz que ganhou R$ 60 e a ordem de não perguntar.",
+        "Clodoaldo voltou com um corte mais curto e bem mais arrumado.",
+        "O prédio de vocês proíbe animais e tem uma pegada nova."
+      ],
+      "questions": [
+        "Para que vocês precisavam de um camelo?",
+        "Qual de vocês montou nele, e por quantas quadras?",
+        "Onde o Clodoaldo passou a noite de sábado?",
+        "O que vocês deram para ele comer?",
+        "Em que ele cuspiu?",
+        "O que vocês disseram no caixa do banco?"
+      ],
+      "followUps": [
+        "O que vocês penduraram na sela?",
+        "Quem segurou a corda no lava-jato?",
+        "O que o síndico viu?",
+        "Que nome vocês deram ao corte novo dele?"
+      ],
+      "evidence": [
+        {
+          "tag": "Comprovante",
+          "text": "No banco deram um pirulito e uma cenoura. O envelope de depósito está assinado com a marca de um focinho.",
+          "ask": "O que vocês estavam depositando?"
+        },
+        {
+          "tag": "Ata do presépio",
+          "text": "Na sexta, o presépio usou o dogue alemão de um vizinho sob um cobertor marrom. A crítica foi dura.",
+          "ask": "De quem foi a ideia do dogue alemão?"
+        },
+        {
+          "tag": "Conta do tratador",
+          "text": "O tratador cobrou um limpador de para-brisa comido, uma cerca viva e “desgaste emocional”.",
+          "ask": "Que cerca viva foi, e de quem?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Clodoaldo se recusa a voltar e só anda quando vê o carro de vocês.",
+          "ask": "Como vai ser a semana de vocês?"
+        },
+        {
+          "text": "Uma noiva viu vocês e quer contratar a dupla e o Clodoaldo para sábado por R$ 2.500.",
+          "ask": "O que vocês prometeram que ele faz?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-011",
+      "title": "O Suéter do Apagão",
+      "charge": "Vocês ganharam o concurso de suéter de Natal com um suéter que derrubou a rede elétrica.",
+      "brief": "Às 20h09 um de vocês ligou um suéter na tomada durante a festa de fim de ano. Seis bairros apagaram. O júri anunciou o vencedor à luz de velas.",
+      "place": "Salão comunitário, na única tomada",
+      "time": "17 de dezembro, 20h09",
+      "known": [
+        "O suéter tinha 2.000 luzinhas, um forninho elétrico e um trenzinho que anda.",
+        "O fio só alcançou a tomada com o participante em cima do banco do jurado.",
+        "O primeiro prêmio era uma lanterna."
+      ],
+      "questions": [
+        "Quem vestiu o suéter?",
+        "Por que havia um forninho nele?",
+        "Quanto tempo levou para montar?",
+        "Que música o suéter tocou quando foi ligado?",
+        "Quem pôs na tomada?",
+        "Qual foi a última coisa que alguém viu antes do escuro?"
+      ],
+      "followUps": [
+        "O que vocês assaram no suéter?",
+        "Os enfeites de que vizinho vocês pegaram emprestados?",
+        "Do que o eletricista da companhia chamou aquilo?",
+        "Que suéter ficou em segundo, e como a pessoa reagiu?"
+      ],
+      "evidence": [
+        {
+          "tag": "Esquema elétrico",
+          "text": "Um desenho achado na cozinha chama uma manga de “GERAL” e a outra de “não encostar nas duas”.",
+          "ask": "Em que manga você encostou?"
+        },
+        {
+          "tag": "Conta de luz",
+          "text": "A companhia cobrou R$ 1.400 e anexou a foto de um transformador com uma rena pequenininha em cima.",
+          "ask": "Como a rena foi parar lá?"
+        },
+        {
+          "tag": "Bilhete da vó",
+          "text": "Um cartão na letra da avó de vocês: “Eu fiz o suéter. Os fios foram ideia deles.”",
+          "ask": "O que a vó tricotou no suéter?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O prefeito quer o suéter acendendo a árvore da cidade no sábado, com alguém dentro.",
+          "ask": "Qual de vocês vai vestir, e por quê?"
+        },
+        {
+          "text": "O trenzinho ainda anda. Uma vizinha diz que ele saiu do suéter e está no porão dela.",
+          "ask": "O que o trenzinho levava quando partiu?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-012",
+      "title": "Boa Demais para Vistoriar",
+      "charge": "Vocês montaram uma casa mal-assombrada tão boa que o vistoriador não saiu até hoje.",
+      "brief": "O sargento Quirino, dos bombeiros, entrou na atração da garagem de vocês às 19h de 28 de outubro, com a prancheta. O carro segue na porta. A prancheta saiu por uma fresta.",
+      "place": "A garagem de vocês, agora sobrado",
+      "time": "Desde 28 de outubro, 19h",
+      "known": [
+        "A estrutura é quase toda de caixas de mudança e uma esteira de correr.",
+        "Ouvem-se risadas abafadas lá dentro toda noite, na hora da janta.",
+        "A esposa dele foi informada de que ele está “indo muito bem”."
+      ],
+      "questions": [
+        "O que há na primeira sala?",
+        "O que mais assusta o sargento?",
+        "O que vocês dão para ele comer, e como a comida entra?",
+        "Quem faz o fantasma?",
+        "Onde fica a saída, exatamente?",
+        "Quanto vocês cobraram de ingresso dele?"
+      ],
+      "followUps": [
+        "Para que serve a esteira?",
+        "Qual de vocês viu o rosto dele por último, e onde?",
+        "O que ele anotou na prancheta?",
+        "O que vocês disseram à esposa dele?"
+      ],
+      "evidence": [
+        {
+          "tag": "Babá eletrônica",
+          "text": "O aparelho na cozinha de vocês chia com um homem dizendo: “Tá, tá, só mais uma, faz o palhaço.”",
+          "ask": "O que o palhaço faz?"
+        },
+        {
+          "tag": "Lista de compras",
+          "text": "Da semana: fumaça cênica, quarenta morcegos de borracha, dois jantares do Quirino, os óculos de leitura dele.",
+          "ask": "O que o Quirino gosta de jantar?"
+        },
+        {
+          "tag": "Selo de vistoria",
+          "text": "Um selo de aprovado, datado de 4 de novembro, foi passado sob a porta do vizinho, em letra tremida.",
+          "ask": "O que vocês deram a ele em troca?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Um segundo vistoriador entrou para achar o primeiro. Já foi promovido a vampiro.",
+          "ask": "Que fantasia vocês deram a ele?"
+        },
+        {
+          "text": "Quirino pediu emprego a vocês e informou a casa como endereço de correspondência.",
+          "ask": "Qual é o cargo dele?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-013",
+      "title": "Primeiro da Fila",
+      "charge": "Vocês guardaram o primeiro lugar da fila da Black Friday e venderam para 41 pessoas.",
+      "brief": "Quarenta e um clientes acreditavam ter comprado o único primeiro lugar da TV Mania. Quando as portas abriram às 5h, todos tentaram usar.",
+      "place": "TV Mania, porta da frente",
+      "time": "Sexta-feira, 4h58",
+      "known": [
+        "Vocês tinham cadeira de praia, isopor e um talão de rifa numerado.",
+        "Os preços iam de R$ 20 até um remo de canoa seminovo.",
+        "Uma equipe de TV entrevistou um de vocês com outro nome."
+      ],
+      "questions": [
+        "A que horas vocês armaram a cadeira?",
+        "Qual foi o maior preço que conseguiram?",
+        "O que vocês diziam que tornava o lugar especial?",
+        "Aonde vocês foram quando as portas abriram?",
+        "Que nome você deu à equipe de TV?",
+        "O que vocês vestiam para aguentar o frio?"
+      ],
+      "followUps": [
+        "De que comprador vocês mais gostaram?",
+        "Quem pagou com o remo?",
+        "Qual de vocês preencheu o talão duas vezes?",
+        "O que vocês compraram lá dentro com o dinheiro?"
+      ],
+      "evidence": [
+        {
+          "tag": "Canhotos",
+          "text": "Os 41 canhotos achados no forro de um casaco têm todos o número 1, em cores diferentes.",
+          "ask": "O que cada cor dava a mais?"
+        },
+        {
+          "tag": "Isopor",
+          "text": "No isopor há uma térmica, vales que enchem três carteiras e o porta-retrato do cachorro de um cliente.",
+          "ask": "Por que vocês estão com a foto do cachorro?"
+        },
+        {
+          "tag": "Cheque do senhor",
+          "text": "Um homem de 84 anos pagou com cheque assinado e as palavras “pela TV azul, conforme combinado”.",
+          "ask": "O que exatamente foi combinado?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Os 41 compradores formaram fila na porta da casa de vocês.",
+          "ask": "Quem vocês deixam entrar primeiro, e por quê?"
+        },
+        {
+          "text": "A TV Mania quer contratar vocês para organizar a fila. Exige apito de juiz e um plano.",
+          "ask": "Qual é a regra número um da fila?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-014",
+      "title": "Dois Invernos",
+      "charge": "Vocês trocaram a capivara que prevê o inverno, e já foram dois invernos.",
+      "brief": "Em 1º de junho, Chico, a capivara oficial da festa, saiu da toca mais magra e viu a própria sombra duas vezes. Estamos em dezembro. Geou hoje de manhã.",
+      "place": "Praça de São Joaquim da Geada",
+      "time": "1º de junho, 7h25",
+      "known": [
+        "Uma caixa de transporte foi vista no banco de trás do carro em 31 de maio.",
+        "A capivara nova atende por outro nome.",
+        "O prefeito de cartola diz que um de vocês pediu para segurar a cartola."
+      ],
+      "questions": [
+        "Onde vocês arrumaram a substituta?",
+        "Onde está o Chico verdadeiro agora?",
+        "Como vocês distraíram o homem da cartola?",
+        "A que horas vocês fizeram a troca?",
+        "O que vocês deram para a nova comer?",
+        "De que vocês chamam a substituta?"
+      ],
+      "followUps": [
+        "O que o Chico mordeu primeiro?",
+        "Qual de vocês se disfarçou, e de quê?",
+        "Como vocês sabiam que a nova não ia disparar?",
+        "O que o Chico anda assistindo na TV de vocês?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cobertor novo",
+          "text": "Um cobertor apareceu na porta de vocês com o bilhete de um vizinho: “Vocês sabem o que fizeram.”",
+          "ask": "Como o vizinho sabe?"
+        },
+        {
+          "tag": "Ficha do veterinário",
+          "text": "A clínica registra a consulta de “Chico Silva” por um leve excesso de melancia.",
+          "ask": "Silva é o sobrenome de quem, e quem deu a melancia?"
+        },
+        {
+          "tag": "Foto de paparazzo",
+          "text": "Uma foto mostra duas pessoas de roupão deixando uma capivara roliça passear num robô aspirador.",
+          "ask": "De quem foi a ideia do aspirador?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Chico não sai do sofá de vocês e começou a prever o tempo dentro de casa.",
+          "ask": "Como ele avisa que vai chover?"
+        },
+        {
+          "text": "As pousadas querem um terceiro inverno e oferecem R$ 500 a vocês.",
+          "ask": "O que vocês fazem com a capivara?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-015",
+      "title": "O Rio Errado",
+      "charge": "Vocês pintaram o rio errado de verde para a Copa, e ele ficava na Argentina.",
+      "brief": "Uma cidadezinha de Misiones acordou com o rio verde-bandeira e dois brasileiros segurando tambores vazios. Os patos só ficaram verdes nas fotos tiradas da ponte.",
+      "place": "Puente Durazno, Argentina",
+      "time": "12 de junho, 6h30",
+      "known": [
+        "O GPS de vocês estava marcando “Rua do Rio”.",
+        "A aduana registrou a carga como “artigos de festa, líquidos”.",
+        "Uma mulher de canoa diz que um de vocês perguntou se ali ainda era o Paraná."
+      ],
+      "questions": [
+        "Quantos tambores vocês despejaram?",
+        "O que vocês disseram ao agente da fronteira?",
+        "Quem dirigia na travessia?",
+        "Qual foi a primeira coisa que vocês viram ficar verde?",
+        "O que vocês disseram à mulher da canoa?",
+        "Qual era a marca da tinta, pelo que vocês leram?"
+      ],
+      "followUps": [
+        "O que vocês pararam para comprar no caminho?",
+        "Qual de vocês dormiu na hora da fronteira?",
+        "O que a cidade ofereceu a vocês de café da manhã?",
+        "O que mais foi pintado além do rio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Mapa de posto",
+          "text": "Um mapa de papel com um rio circulado três vezes e “confia” escrito ao lado, numa letra só.",
+          "ask": "Quem escreveu “confia”?"
+        },
+        {
+          "tag": "Bota verde",
+          "text": "Uma bota verde, no número de um de vocês, foi achada na ponte, ainda grudenta.",
+          "ask": "Como a bota saiu do pé?"
+        },
+        {
+          "tag": "Boletim local",
+          "text": "A cidade agora anuncia a Festa do Rio Verde, fundada por “dois vizinhos visionários do norte”.",
+          "ask": "Em que vocês disseram ser visionários?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O rio amanheceu azul e a cidade exige o verde de volta até o fim de semana.",
+          "ask": "Que cor vocês mandaram pôr nos cartazes da festa?"
+        },
+        {
+          "text": "A Argentina oferece a vocês um título honorário e quer que escolham qual.",
+          "ask": "Que título vocês escolheram?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-016",
+      "title": "O Melhor Cartão",
+      "charge": "Vocês tiraram a foto de Natal, em estúdio, com a família de outras pessoas.",
+      "brief": "Os Albuquerque marcaram retrato para as 14h e se atrasaram. Vocês estavam de xadrez combinando. O cartão foi para 140 parentes deles e é o melhor até hoje.",
+      "place": "Estúdio Clic, cenário de fazenda",
+      "time": "2 de dezembro, 14h",
+      "known": [
+        "O fotógrafo ouviu que um de vocês é “o filho do meio, já crescido”.",
+        "A avó Albuquerque pôs a foto num quadro.",
+        "As blusas de vocês ainda tinham a etiqueta por dentro."
+      ],
+      "questions": [
+        "O que vocês tinham ido fazer no estúdio?",
+        "Onde cada um ficou, em pé ou sentado?",
+        "O que vocês disseram para todo mundo sorrir?",
+        "Que nome vocês deram ao fotógrafo?",
+        "O que vocês seguravam na foto?",
+        "De que cor era o xadrez?"
+      ],
+      "followUps": [
+        "Que Albuquerque você pôs no colo?",
+        "O que os Albuquerque de verdade fizeram ao chegar?",
+        "Quem pagou o estúdio?",
+        "Qual de vocês já recebeu um cartão deles depois disso?"
+      ],
+      "evidence": [
+        {
+          "tag": "Folha de provas",
+          "text": "A foto 14 mostra um de vocês beijando na boca o cachorro dos Albuquerque. Quase foi a escolhida.",
+          "ask": "De quem foi a ideia da foto 14?"
+        },
+        {
+          "tag": "Envelope",
+          "text": "Tia Marlene mandou R$ 100 pelo correio: “Que bom que você está melhor. Você sabe.”",
+          "ask": "Melhor de quê?"
+        },
+        {
+          "tag": "Grupo da família",
+          "text": "Um primo Albuquerque pôs vocês no grupo “Tarefas da Ceia”. A de vocês são as rabanadas.",
+          "ask": "Como vocês estão resolvendo as rabanadas?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Os Albuquerque querem vocês na foto de Páscoa e já compraram as camisas em tom pastel.",
+          "ask": "Que parente você vai ser até a Páscoa?"
+        },
+        {
+          "text": "O filho do meio de verdade voltou do Japão e quer saber por que vocês estão no lugar bom.",
+          "ask": "O que vocês disseram ao filho do meio?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-017",
+      "title": "O Segredo da Vovó",
+      "charge": "Vocês inscreveram um bolo de posto na exposição como receita da vovó, e ele ganhou.",
+      "brief": "Os jurados elogiaram a “massa honesta”. Vieram a fita azul e um contrato de livro. A vovó não faz bolo e foi convidada a dar um curso.",
+      "place": "Expo Rural, pavilhão de culinária",
+      "time": "Sábado, julgamento às 11h20",
+      "known": [
+        "Uma etiqueta de R$ 14,99 foi achada na manga de um de vocês.",
+        "A ficha diz “Receita trazida da terrinha”.",
+        "O bolo veio na forma original, com um pouco de goiabada posta com o dedo."
+      ],
+      "questions": [
+        "Que posto foi, e em que bomba vocês pararam?",
+        "O bolo era de quê?",
+        "Que terrinha vocês disseram?",
+        "Quem pôs a goiabada com o dedo?",
+        "Qual vocês disseram aos jurados ser o ingrediente secreto?",
+        "O que vocês fizeram com o cupom?"
+      ],
+      "followUps": [
+        "O que a vovó disse quando viu a fita pela primeira vez?",
+        "Qual de vocês vestiu o avental?",
+        "O que vocês compraram no posto além do bolo?",
+        "Que nome vocês deram à receita?"
+      ],
+      "evidence": [
+        {
+          "tag": "Rascunho do livro",
+          "text": "A página um diz: “Primeiro, vá até a esquina da Rua 8.” A editora circulou com um ponto de interrogação.",
+          "ask": "Como vocês vão reescrever a página um?"
+        },
+        {
+          "tag": "Queixa do caixa",
+          "text": "A moça do caixa, Débora, reconheceu a foto da fita e “gostaria da parte dela ou de uma menção”.",
+          "ask": "O que vocês deram à Débora?"
+        },
+        {
+          "tag": "Áudio da vovó",
+          "text": "A vovó, aos berros: “Eu não sei que terrinha. Me liga antes da televisão chegar.”",
+          "ask": "O que vocês ensinaram a vovó a dizer?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A TV Regional quer a vovó fazendo o bolo ao vivo na sexta, do zero.",
+          "ask": "Como o bolo pronto entra no forno?"
+        },
+        {
+          "text": "O posto parou de vender o bolo, e a editora quer uma amostra.",
+          "ask": "Quem vai assar a amostra, e como?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-018",
+      "title": "Limite de Dez Reais",
+      "charge": "Vocês transformaram o amigo secreto da firma num esquema de lavagem de dinheiro.",
+      "brief": "O limite do presente era R$ 10. Desde 1º de dezembro, R$ 48.000 passaram por 43 sacolinhas. O Valdeci, da expedição, agora vem trabalhar de lancha.",
+      "place": "Escritório Harker, cantinho do café",
+      "time": "De 1º a 23 de dezembro",
+      "known": [
+        "Toda sacolinha tinha o mesmo papel de seda verde.",
+        "A chefia recebeu onze velas idênticas.",
+        "O sorteio dos nomes saiu do bolso do casaco de vocês."
+      ],
+      "questions": [
+        "Quem você mesmo tirou no amigo secreto?",
+        "O que ia escondido nas sacolinhas?",
+        "Que código vocês escreviam nas etiquetas?",
+        "Onde vocês guardavam a lista verdadeira?",
+        "Por que o Valdeci recebeu tanto?",
+        "O que vocês disseram ao RH na festa?"
+      ],
+      "followUps": [
+        "Que aroma de vela queria dizer “parem”?",
+        "Que colega está fora do esquema e vive perguntando?",
+        "O que vocês compraram para vocês?",
+        "Quem conta o dinheiro, e onde?"
+      ],
+      "evidence": [
+        {
+          "tag": "Nota do presente",
+          "text": "Na nota de uma caneca de R$ 9,99 está escrito a lápis: “mais o de sempre, embaixo da espuma”.",
+          "ask": "O que é o de sempre?"
+        },
+        {
+          "tag": "Planilha impressa",
+          "text": "Uma folha chamada “Espírito Natalino” tem as colunas Bonzinhos, Malcriados e Cayman.",
+          "ask": "Quem está na coluna Cayman?"
+        },
+        {
+          "tag": "Panetone",
+          "text": "Um panetone na geladeira da copa pesa quatro quilos e chacoalha.",
+          "ask": "O que há dentro do panetone?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O auditor da Receita Federal tirou um de vocês e quer presente até sexta, de até dez reais.",
+          "ask": "O que vocês vão dar ao auditor?"
+        },
+        {
+          "text": "A chefia acendeu a décima primeira vela e achou uma coisa que pretende guardar.",
+          "ask": "O que a chefia achou?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-019",
+      "title": "Mesa para Dois",
+      "charge": "Vocês reservaram uma mesa para dois no Dia das Mães e chegaram com dezenove mães.",
+      "brief": "O Panela de Barro tinha uma mesa de dois ao lado do banheiro. Vocês entraram com dezenove senhoras de flor no peito, algumas sem terem visto vocês antes do café.",
+      "place": "Restaurante Panela de Barro",
+      "time": "Dia das Mães, 11h30",
+      "known": [
+        "Uma van foi alugada no nome de um de vocês.",
+        "Cada mãe ouviu uma versão diferente sobre qual de vocês é filho dela.",
+        "O balcão de tapioca fechou às 11h52."
+      ],
+      "questions": [
+        "Quantas das mães são de vocês?",
+        "Onde vocês buscaram as outras?",
+        "O que vocês prometeram que estava incluído?",
+        "Quem ficou com a única cadeira da janela?",
+        "O que vocês disseram à recepcionista?",
+        "O que vocês deram de presente a cada mãe?"
+      ],
+      "followUps": [
+        "Que mãe começou a confusão na mesa de sobremesa?",
+        "O que a sua mãe de verdade disse no estacionamento?",
+        "Qual de vocês chama qual senhora de mãe?",
+        "Quem pagou, e como foi dividido?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cartela de bingo",
+          "text": "Na van, uma cartela mostra a mãe de alguém ganhando o bingo com o prêmio anotado: “o filho”.",
+          "ask": "Quem ela ganhou, e o que isso quer dizer?"
+        },
+        {
+          "tag": "Pedido de flores",
+          "text": "Dezenove arranjos iguais foram entregues, cada um com a fita “Melhor do Mundo (Provisória)”.",
+          "ask": "Quem escreveu “Provisória”?"
+        },
+        {
+          "tag": "Ímã na geladeira",
+          "text": "Uma mãe pôs o telefone de vocês na geladeira, em “Ligar toda semana”. Ela já começou.",
+          "ask": "Sobre o que vocês conversam quando ela liga?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Seis mães querem repetir no Dia dos Pais, vestidas de pai.",
+          "ask": "Quem vai levar os pais para almoçar?"
+        },
+        {
+          "text": "A sua mãe de verdade virou líder das outras dezoito e criou regras.",
+          "ask": "Qual é a primeira regra dela?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-020",
+      "title": "Operação Porto de Galinhas",
+      "charge": "Vocês enfeitaram a casa errada para o Natal enquanto os donos estavam na praia.",
+      "brief": "Os Guimarães voltaram e acharam 30.000 luzinhas, um trenó aceso no telhado e um presépio inflável de três metros. O vizinho, que contratou vocês, ficou sem nada.",
+      "place": "Casa 418, devia ser a 481",
+      "time": "6 de dezembro, nove horas seguidas",
+      "known": [
+        "Vocês deixaram um cartão com o nome da própria empresa escrito errado.",
+        "Os Guimarães não são de comemorar muito o Natal, ou nada.",
+        "Vocês acharam a chave reserva debaixo de um sapo de cerâmica."
+      ],
+      "questions": [
+        "Que nome de empresa estava no cartão?",
+        "Quem leu o número da casa?",
+        "O que vocês usaram para o trenó não escorregar do telhado?",
+        "Onde vocês fizeram o intervalo do almoço?",
+        "O que vocês fizeram dentro da casa?",
+        "Quanto vocês cobraram do cliente certo?"
+      ],
+      "followUps": [
+        "O que o timer dos Guimarães fez à meia-noite?",
+        "O que vocês derrubaram da escada, e onde caiu?",
+        "Que música o enfeite toca?",
+        "O que vocês pegaram emprestado da geladeira deles?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cartão da praia",
+          "text": "Um postal na geladeira dos Guimarães agora diz, na sua letra: “Aproveitem. Regamos o flamingo.”",
+          "ask": "Por que você escreveu no postal deles?"
+        },
+        {
+          "tag": "Relógio de luz",
+          "text": "O medidor girou tanto que a companhia mandou um funcionário procurar uma estufa.",
+          "ask": "O que vocês disseram ao homem da companhia?"
+        },
+        {
+          "tag": "Mensagem do cliente",
+          "text": "O cliente certo escreveu às 17h: “Vocês já chegaram? Vejo luzes no vizinho e estou morrendo de inveja.”",
+          "ask": "O que vocês responderam?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Os Guimarães amaram e querem a decoração o ano todo, com versão de inverno.",
+          "ask": "O que vai no telhado em julho?"
+        },
+        {
+          "text": "Os Guimarães querem tudo fora até o pôr do sol. Vocês mandaram o manual de desmontagem para Porto de Galinhas.",
+          "ask": "O que sai primeiro, e para onde vai?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-021",
+      "title": "Ceia no Bronze",
+      "charge": "Vocês levaram a ceia de trinta para um salão de bronzeamento e serviram o peru da máquina.",
+      "brief": "Um temporal cortou a luz depois que o peru saiu do forno. À meia-noite, trinta parentes cearam num salão de galeria, com a ave sob a tampa da cama de bronzear.",
+      "place": "Salão Bronze Total, cabine 3",
+      "time": "24 de dezembro, das 18h05 à 0h",
+      "known": [
+        "A chave do salão, de alguém que trabalha com vocês, foi usada às 18h40.",
+        "A farofa cheira levemente a coco.",
+        "Seu tio está de oclinhos de proteção em todas as fotos."
+      ],
+      "questions": [
+        "Em cima de que vocês puseram a travessa do peru dentro da máquina?",
+        "O que vocês fizeram no único forno?",
+        "Quem estava com a chave, e como vocês conseguiram?",
+        "O que vocês usaram de mesa?",
+        "O que a vovó disse sobre o gosto?",
+        "Que prato não deu certo?"
+      ],
+      "followUps": [
+        "Em que vocês embrulharam o peru?",
+        "Quem dormiu na cabine 1?",
+        "O que vocês deixaram para quem é dono do salão?",
+        "Qual de vocês cortou o peru no salão?"
+      ],
+      "evidence": [
+        {
+          "tag": "Termômetro de carne",
+          "text": "Um termômetro foi achado no cesto de amostras de creme, ainda marcando 74 graus.",
+          "ask": "Quem mediu a temperatura, e onde você enfiou isso?"
+        },
+        {
+          "tag": "Receita de família",
+          "text": "Uma ficha nova, “Peru Bronzeado da Tia Dorinha”, já circula entre os parentes.",
+          "ask": "Por que é da tia Dorinha?"
+        },
+        {
+          "tag": "Conta do salão",
+          "text": "O salão cobrou 342 minutos de máquina, no plano ilimitado, mais uma farofa.",
+          "ask": "Como a farofa foi parar no teto?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O salão quer vender ceias no ano que vem. O folheto tem espaço para uma foto e um preço.",
+          "ask": "Que prato vocês escolheram para a foto do folheto?"
+        },
+        {
+          "text": "Só faltou luz na casa de vocês. O vizinho do lado ofereceu a cozinha às 18h.",
+          "ask": "Por que vocês recusaram o vizinho?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    }
+  ]
+}

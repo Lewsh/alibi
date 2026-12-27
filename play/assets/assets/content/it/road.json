@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "it",
+  "category": "road",
+  "pack": "road",
+  "cases": [
+    {
+      "id": "road-001",
+      "title": "Gira ancora",
+      "charge": "Avete portato via la griglia a rulli di un distributore con i würstel ancora in cottura.",
+      "brief": "Il benzinaio di un distributore aperto tutta la notte, sulla statale fuori Pescara, si è voltato e ha trovato un quadrato vuoto sul bancone. Una Panda se n'è andata con un cavo arancione che strisciava dietro.",
+      "place": "Distributore La Sosta, uscita 14",
+      "time": "Domenica, ore 2:17",
+      "known": [
+        "Sulla griglia c'erano sette würstel e un rustico.",
+        "Al benzinaio sono stati offerti venti euro e una cassetta.",
+        "Lì, dieci minuti prima, è stato comprato un inverter per l'auto."
+      ],
+      "questions": [
+        "Dove avete sistemato la griglia in macchina?",
+        "Che cos'altro avete staccato dalla corrente per farlo andare?",
+        "Chi dei due l'ha portato fuori?",
+        "Cosa avete detto al benzinaio mentre uscivate?",
+        "Chi si è mangiato il rustico?",
+        "Dov'è la griglia adesso?"
+      ],
+      "followUps": [
+        "Quali salse vi siete portati via?",
+        "Cos'ha bruciato la griglia?",
+        "Quanto ha strisciato il cavo prima che ve ne accorgeste?",
+        "Che nome avete dato alla griglia durante il viaggio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tappetino unto",
+          "text": "Il tappetino del lato guida, con sette strisce di unto, è stato trovato a prendere aria sulla ringhiera di un motel.",
+          "ask": "Cosa è successo alla curva?"
+        },
+        {
+          "tag": "Diario del camionista",
+          "text": "Un camionista segnala una 'trattoria viaggiante' che vende würstel dal finestrino in un'area panoramica.",
+          "ask": "Quanto gli avete chiesto?"
+        },
+        {
+          "tag": "Cassetta",
+          "text": "La traccia uno è etichettata 'Per Bruno, scusa per la macchina'.",
+          "ask": "Chi è Bruno per voi, e che cos'è la traccia due?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Al distributore c'è una griglia nuova. Bruno dice che potete tenervi la vecchia se gli fate vedere come la usate.",
+          "ask": "Cosa gli insegnate?"
+        },
+        {
+          "text": "Un ispettore sanitario regionale ha trovato la vostra macchina e vuole vedere la licenza alimentare.",
+          "ask": "Cosa mostrate all'ispettore?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-002",
+      "title": "Nodi sciolti",
+      "charge": "Avete srotolato il gomitolo più grande del mondo per cercarne il capo.",
+      "brief": "L'attrazione di Ronco, in provincia di Teramo, lunedì mattina pesava quattro tonnellate. Al tramonto la lana copriva due furgoni e la finestrella della gelateria.",
+      "place": "Ronco, piazzale del paese",
+      "time": "Lunedì, dalle 7 al tramonto",
+      "known": [
+        "Uno di voi è stato trovato addormentato in mezzo a un anello di lana.",
+        "Il capo non è mai stato trovato.",
+        "L'unico circolo di uncinetto del paese non vi rivolge più la parola."
+      ],
+      "questions": [
+        "Chi ha tirato il primo filo?",
+        "Di che colore era la lana nel mezzo?",
+        "Cos'avete trovato dentro il gomitolo?",
+        "Con cosa l'avete riavvolto?",
+        "Quanto avete lavorato prima che l'altro mollasse?",
+        "Cosa avete detto alla signora con i ferri?"
+      ],
+      "followUps": [
+        "Quale palazzo è stato avvolto per primo?",
+        "Chi dei due si è impigliato, e dove?",
+        "Quanto avete lasciato nella cassetta delle offerte?",
+        "Cosa avete fatto quando si è alzato il vento?"
+      ],
+      "evidence": [
+        {
+          "tag": "Capsula del tempo",
+          "text": "Una scatola di latta del 1968, trovata nel cuore del gomitolo, contiene un biglietto: 'Chiunque tu sia, vergognati.'",
+          "ask": "Cos'altro c'era nella scatola?"
+        },
+        {
+          "tag": "Forbici spuntate",
+          "text": "Un paio di forbici con i segni dei denti sul manico, trovate vicino al confine del comune.",
+          "ask": "Chi ha morso le forbici e cosa ci avete tagliato?"
+        },
+        {
+          "tag": "Collare del gatto",
+          "text": "Il GPS del collare del gatto di un vicino dice che quel pomeriggio ha fatto sei chilometri, a spirale.",
+          "ask": "Cosa avete fatto del gatto?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il paese ha votato per fare con quella lana la sciarpa più lunga del mondo. Ha scelto voi per farla.",
+          "ask": "Chi la indosserà?"
+        },
+        {
+          "text": "Un paese rivale ha offerto contanti per la lana, consegna entro venerdì.",
+          "ask": "Come gliela portate?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-003",
+      "title": "Terzo passeggero",
+      "charge": "Avete lasciato la vostra amica a un'area di servizio e non ve ne siete accorti per tre regioni.",
+      "brief": "La vostra amica Sara è scesa per usare il distributore automatico. È risalito un tipo con la barba e la sua felpa. Da Bologna a Perugia avete parlato con lui della sua vita privata.",
+      "place": "Area di servizio Pian del Bosco, A1",
+      "time": "Venerdì, dalle 1:30 alle 10",
+      "known": [
+        "L'uomo dice di chiamarsi Gustavo e che anche lui aspettava un passaggio.",
+        "Avete comprato 'a Sara' una colazione che lei dice di odiare.",
+        "La vera Sara ha il 31 per cento di batteria e una memoria lunga."
+      ],
+      "questions": [
+        "Chi guidava quando Sara è scesa?",
+        "Cosa avete creduto che dicesse quando è risalita?",
+        "Di cosa avete parlato più a lungo?",
+        "Cosa le avete ordinato per colazione?",
+        "In quale città ve ne siete accorti?",
+        "Cosa avete fatto di Gustavo?"
+      ],
+      "followUps": [
+        "Quale segreto di Sara avete raccontato a Gustavo?",
+        "Che consiglio vi ha dato Gustavo?",
+        "Qual è stato l'ultimo messaggio di Sara?",
+        "Cosa le avete comprato come scusa, e in quale negozio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Braccialetto dell'amicizia",
+          "text": "Gustavo ora porta un braccialetto intrecciato uguale ad altri due, uno dei quali è allo specchietto.",
+          "ask": "Chi di voi ha detto a Gustavo di sedersi al posto di Sara?"
+        },
+        {
+          "tag": "Scritta all'area di sosta",
+          "text": "Un camionista ha visto una donna scrivere sul cestino dell'area di servizio: «SANNO COME MI CHIAMO. HANNO SCELTO LUI.»",
+          "ask": "Cosa avete detto a Sara che pensavate fosse successo?"
+        },
+        {
+          "tag": "Video del cruscotto",
+          "text": "Un video mostra tutti e tre che cantate in coro una ballata al sorgere del sole.",
+          "ask": "Chi ha fatto la voce acuta?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Sara è arrivata prima di voi a Perugia, sulla macchina del fratello di Gustavo. Sono fidanzati.",
+          "ask": "Cosa direte nel brindisi?"
+        },
+        {
+          "text": "Gustavo dice che non scende. Sostiene di far parte del gruppo e ha già diviso per tre le spese della benzina.",
+          "ask": "A cosa acconsentite?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-004",
+      "title": "Miglior carro",
+      "charge": "Vi siete infilati per sbaglio in una parata di paese e avete vinto il premio per il miglior carro.",
+      "brief": "Alla Festa dell'Uva di San Martino, una Panda del 2011 con un materasso sul tetto si è infilata nella sfilata tra il camion dei pompieri e il suonatore di tuba. Ha vinto il primo premio.",
+      "place": "Corso Umberto, San Martino, in provincia di Asti",
+      "time": "Sabato, ore 10:12",
+      "known": [
+        "Uno di voi è uscito dal tettuccio e ha salutato.",
+        "Una bambina vi ha consegnato un mazzo di spighe.",
+        "Il sindaco crede che il vostro tema fosse 'Il riposo'."
+      ],
+      "questions": [
+        "Qual era il tema del vostro carro, quando l'avete spiegato?",
+        "Cosa avete lanciato alla gente?",
+        "Chi salutava e chi guidava?",
+        "Che premio avete ricevuto?",
+        "Dov'è diretto il materasso?",
+        "Cosa avete detto nel discorso di ringraziamento?"
+      ],
+      "followUps": [
+        "Cosa vi ha detto il suonatore di tuba?",
+        "Cosa c'era sul cruscotto davanti al tavolo dei giudici?",
+        "Per quale via avete provato a scappare?",
+        "Chi ha baciato un bambino?"
+      ],
+      "evidence": [
+        {
+          "tag": "Targa del premio",
+          "text": "Una targa di noce incisa con 'MIGLIOR CARRO: I SOGNATORI' e il numero della vostra targa.",
+          "ask": "Chi ha avuto l'idea de 'I Sognatori'?"
+        },
+        {
+          "tag": "Sacco del bucato",
+          "text": "Sessanta paia di calzini arrotolati, quasi tutti spaiati, visti l'ultima volta volare verso il pubblico.",
+          "ask": "Di chi erano i calzini nel sacco?"
+        },
+        {
+          "tag": "Radio locale",
+          "text": "Lo speaker ha letto la vostra intervista: 'Ci lavoriamo da febbraio.'",
+          "ask": "Cosa avete detto di aver iniziato a febbraio?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "San Martino obbliga i vincitori a costruire il carro dell'anno prossimo e vi ha dato un budget di 300 euro.",
+          "ask": "Cosa costruite?"
+        },
+        {
+          "text": "Il gruppo delle ricamatrici è arrivato secondo e ha contestato le etichette del vostro materasso.",
+          "ask": "Come dimostrate che è fatto a mano?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-005",
+      "title": "Passeggera di plastica",
+      "charge": "Avete fatto novecento chilometri in corsia preferenziale con un manichino di un grande magazzino.",
+      "brief": "Le telecamere della statale da Rimini a Bari mostrano la stessa passeggera, immobile. Ora è comparsa con occhiali da sole, un cuscino da viaggio e una tessera fedeltà.",
+      "place": "Statale 16, corsia preferenziale",
+      "time": "Da mercoledì a venerdì",
+      "known": [
+        "Il manichino ha una tessera fedeltà con nove timbri.",
+        "Al drive-through avete chiesto tre menù.",
+        "Un agente le ha augurato buona giornata."
+      ],
+      "questions": [
+        "Che nome le avete dato?",
+        "Dove l'avete presa?",
+        "Cosa indossava quando avete superato il confine regionale?",
+        "Cosa avete fatto quando l'agente si è avvicinato?",
+        "Chi le faceva la voce?",
+        "Dove dorme, in motel?"
+      ],
+      "followUps": [
+        "Cosa ha ordinato al drive-through?",
+        "Chi dei due era geloso, e perché?",
+        "Cosa ha perso per strada?",
+        "Che lavoro avete detto che faceva?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lettera d'addio",
+          "text": "Una lettera al grande magazzino, firmata col rossetto: 'Non torno più.'",
+          "ask": "Chi l'ha scritta, e di chi era il rossetto?"
+        },
+        {
+          "tag": "Crema solare",
+          "text": "Un flacone vuoto di protezione 50 e un'impronta di mano su una spalla di plastica.",
+          "ask": "Perché le serviva la crema solare?"
+        },
+        {
+          "tag": "Scatola dei gioielli",
+          "text": "Una collanina dell'amicizia a due metà: una sulla passeggera, l'altra manca.",
+          "ask": "Chi dei due ha l'altra metà?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Una banca ha emesso una carta di credito a nome della vostra passeggera, con il nome che le avete dato.",
+          "ask": "Qual è il suo primo acquisto?"
+        },
+        {
+          "text": "Una recluta della stradale vuole chiedere un appuntamento alla vostra passeggera.",
+          "ask": "Cosa le raccontate di lei?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-006",
+      "title": "Cambio in meglio",
+      "charge": "Avete riconsegnato all'autonoleggio un'auto migliore di quella che vi aveva dato.",
+      "brief": "Avevate firmato per una utilitaria grigia con il portabicchieri crepato. Avete riconsegnato una berlina color crema con sedili riscaldati e un ombrello personalizzato. L'impiegato vi ha pure fatto lo sconto.",
+      "place": "Autonoleggio Orizzonte, piazzale 2",
+      "time": "Lunedì, ore 6:30",
+      "known": [
+        "La targa della nuova auto dice PAPÀGOLF.",
+        "Il contachilometri segnava meno di quando l'avevate presa.",
+        "Sorridevate in un modo che l'impiegato ha notato."
+      ],
+      "questions": [
+        "Dov'avete lasciato l'auto originale?",
+        "Chi ha avuto le chiavi della nuova?",
+        "Cosa c'era nel portabagagli?",
+        "Quale stazione radio era in memoria sul primo tasto?",
+        "Cosa avete detto all'impiegato del colore?",
+        "Che odore aveva l'auto?"
+      ],
+      "followUps": [
+        "Cosa c'era nel vano portaoggetti?",
+        "Quale pulsante non avete mai capito?",
+        "Chi è PAPÀGOLF, per quanto ne sapete?",
+        "Chi dei due si è accorto prima dello scambio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Biglietto del parcheggio",
+          "text": "Un tagliando del parcheggio di un circolo privato, datato sabato sera. A penna c'è scritto: «Due ospiti, uno in ciabatte».",
+          "ask": "Cosa ci facevate al circolo?"
+        },
+        {
+          "tag": "Guanto da golf",
+          "text": "Un guanto per mancini trovato nella vostra borsa da viaggio, con un numero di telefono scritto sul palmo.",
+          "ask": "Di chi è il numero, e avete chiamato?"
+        },
+        {
+          "tag": "Pratica del noleggio",
+          "text": "Alla voce 'danni' l'impiegato ha scritto 'nessuno. Anzi, meno.'",
+          "ask": "Cos'avete sistemato mentre l'avevate?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "PAPÀGOLF ha la vostra utilitaria e dice che gli piace. Sua moglie non è d'accordo.",
+          "ask": "Cosa dite a sua moglie?"
+        },
+        {
+          "text": "La settimana prossima l'autonoleggio vuole darvi un'altra auto per vedere con cosa tornate.",
+          "ask": "Cosa puntate a restituire?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-007",
+      "title": "Resto esatto",
+      "charge": "Avete aperto un vostro casello sulla strada provinciale, e davate il resto giusto.",
+      "brief": "Un capanno da giardino è comparso di traverso su una corsia della provinciale 12, con una scopa al posto della sbarra. Ha incassato 1.190 euro. Gli automobilisti dicono che il personale è cortese.",
+      "place": "Provinciale 12, chilometro 6",
+      "time": "Fine settimana del Primo Maggio",
+      "known": [
+        "Il pedaggio era di tre euro per le auto e una torta per i camion.",
+        "Indossavate gilet catarifrangenti uguali.",
+        "Uno scuolabus è passato gratis."
+      ],
+      "questions": [
+        "Cosa c'era scritto sul cartello del casello?",
+        "Come alzavate la sbarra?",
+        "Cosa c'era nella cassetta del resto?",
+        "Cosa avete fatto delle torte?",
+        "Chi aveva il turno di notte?",
+        "A cosa dicevate che servissero i soldi?"
+      ],
+      "followUps": [
+        "Chi si è rifiutato di pagare, e cosa avete fatto?",
+        "Cosa stampavate sugli scontrini?",
+        "Chi dei due faceva il capoturno?",
+        "Cosa avete fatto quando si è fermato il carabiniere?"
+      ],
+      "evidence": [
+        {
+          "tag": "Timbro d'inchiostro",
+          "text": "Un timbro fatto in casa intagliato in una patata dice UFFICIALE, al contrario.",
+          "ask": "Cosa avete timbrato prima di accorgervene?"
+        },
+        {
+          "tag": "Nota del pendolare",
+          "text": "Un cliente fisso scrive: 'Grazie per esservi informati su mia madre. Sta meglio.'",
+          "ask": "Cos'ha la madre del pendolare?"
+        },
+        {
+          "tag": "Termos",
+          "text": "Un termos ammaccato con dentro una zuppa fredda e tre rotoli di monete da un euro.",
+          "ask": "Chi preparava il pranzo, e cos'altro c'era?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il consigliere provinciale vi ha offerto un impiego, a uno stipendio più basso di quello che guadagnavate.",
+          "ask": "Quanto chiedete di stipendio?"
+        },
+        {
+          "text": "Un secondo casello ha aperto due chilometri più avanti, e ha la stufetta.",
+          "ask": "Come affrontate la concorrenza?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-008",
+      "title": "Ondata di gelo",
+      "charge": "Avete svuotato tutti i distributori di ghiaccio dei motel tra Fano e Bari.",
+      "brief": "Lungo 520 chilometri, diciannove motel hanno segnalato di aver trovato il distributore del ghiaccio vuoto la stessa notte. Il portiere di Fano ha visto due persone con una piscinetta gonfiabile.",
+      "place": "Autostrada A14, diciannove motel",
+      "time": "Notte del 9 agosto",
+      "known": [
+        "Il retrotreno della vostra auto viaggiava sei dita più basso.",
+        "Non avete prenotato nessuna stanza.",
+        "Un uomo in un bar dice che qualcosa, sul sedile di dietro, ha picchiato sul finestrino."
+      ],
+      "questions": [
+        "Cosa c'era nella piscinetta?",
+        "Chi dei due portava i secchi e chi teneva d'occhio la reception?",
+        "Quale motel vi ha dato più problemi?",
+        "Cosa avete detto al responsabile di Fano?",
+        "A che nome rispondeva la cosa nella piscinetta?",
+        "Cosa avete fatto dell'acqua?"
+      ],
+      "followUps": [
+        "Cosa c'era stampato sull'asciugamano da mare?",
+        "Cosa avete detto quando la cosa nella piscinetta si è mossa?",
+        "Cosa avete comprato alle quattro di notte?",
+        "A chi si è congelato un dito e quale dito era?"
+      ],
+      "evidence": [
+        {
+          "tag": "Licenza di pesca",
+          "text": "Una licenza giornaliera comprata a Fano, con alla voce 'specie' scritto 'una grossa'.",
+          "ask": "Quante auto in fila ci vogliono per arrivare alla lunghezza della bestia?"
+        },
+        {
+          "tag": "Mappa bagnata",
+          "text": "Una cartina stradale con i motel cerchiati e una nota: 'SI SCIOGLIE PIÙ IN FRETTA. VAI.'",
+          "ask": "Cosa è successo quando siete arrivati all'ultimo?"
+        },
+        {
+          "tag": "Buste di piselli surgelati",
+          "text": "Nove buste di piselli surgelati e un termometro comprati in un'area di servizio.",
+          "ask": "Di chi stavate misurando la temperatura?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un venditore di granite all'ultimo casello dice che vi ha visti portar via il suo ghiaccio. Ora vuole essere risarcito.",
+          "ask": "Cosa gli offrite?"
+        },
+        {
+          "text": "La catena di motel ha mandato un conto per quattro tonnellate di ghiaccio e chiede di sentire il motivo.",
+          "ask": "Che motivo date per iscritto?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "road-009",
+      "title": "I nonni di qualcun altro",
+      "charge": "Siete ripartiti con il camper sbagliato, con i nonni di qualcun altro che dormivano dietro.",
+      "brief": "Due camper quasi identici erano parcheggiati al lago di Bolsena. Avete preso quello con dentro Ugo e Bruna. Ugo si è svegliato in Umbria e vi ha chiesto se eravate i nipoti nuovi.",
+      "place": "Camping Lago di Bolsena, settore C",
+      "time": "Sabato, ore 5:45",
+      "known": [
+        "Il vostro camper è rimasto aperto, con dentro un sacco a pelo.",
+        "Da allora Bruna ha insegnato a uno di voi a fare l'uncinetto.",
+        "La sola denuncia è di una nipote."
+      ],
+      "questions": [
+        "Quando avete scoperto che erano a bordo?",
+        "Chi avete detto a Ugo di essere?",
+        "Dove li avete portati?",
+        "Cosa ha cucinato Bruna?",
+        "Cosa vi ha lasciato fare Ugo che non avrebbe dovuto?",
+        "Chi avete chiamato per primo?"
+      ],
+      "followUps": [
+        "Come si chiama il cane?",
+        "Chi dei due è piaciuto di più a Bruna?",
+        "Cosa ha messo Ugo alla radio?",
+        "Cosa avete promesso alla nipote?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lavoro all'uncinetto",
+          "text": "Una copertina arancione a metà, con le vostre iniziali in un angolo, molto storte.",
+          "ask": "Per chi era?"
+        },
+        {
+          "tag": "Portapillole",
+          "text": "Un portapillole settimanale con una nota scritta a mano: 'Ragazzi, a mezzogiorno la prendo blu.'",
+          "ask": "Cos'è successo il giorno che vi siete dimenticati della pillola?"
+        },
+        {
+          "tag": "Tazze del negozio",
+          "text": "Tre tazze di un parco dei dinosauri lungo la strada, con scritto UGO, BRUNA e NIPOTE ONORARIO.",
+          "ask": "Chi dei due non ha avuto la tazza?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ugo e Bruna si rifiutano di tornare a casa. Vogliono vedere il mare.",
+          "ask": "Come lo dite alla nipote?"
+        },
+        {
+          "text": "Ugo vi ha messi entrambi nel testamento, al posto di un nipote di nome Taddeo.",
+          "ask": "Cosa avete fatto voi che Taddeo non ha fatto?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-010",
+      "title": "Ora siamo in programma",
+      "charge": "Vi siete spacciati per fantasmi durante una visita al borgo abbandonato e ora fate parte del giro.",
+      "brief": "Undici turisti hanno incontrato due figure in costume davanti al vecchio ufficio delle imposte di Rocca Vecchia. Le figure hanno raccontato per filo e per segno come sono morte. Le visite ora partono alle 14 e alle 16.",
+      "place": "Borgo storico di Rocca Vecchia",
+      "time": "Ogni giorno dal 22 maggio",
+      "known": [
+        "I costumi sono una tenda di pizzo e un accappatoio preso in prestito.",
+        "Il negozio di souvenir vende una tazza con i vostri nomi da fantasma.",
+        "Una turista in pensione, ex maestra, viene ogni settimana a farvi domande."
+      ],
+      "questions": [
+        "Quali sono i vostri nomi da fantasma?",
+        "In che anno siete morti?",
+        "Come siete morti, ciascuno dei due?",
+        "Chi doveva soldi a chi, a quei tempi?",
+        "Dove mangiate tra uno spettacolo e l'altro?",
+        "Cosa fate quando vi squilla il telefono durante la scena?"
+      ],
+      "followUps": [
+        "Cosa infestavate, di preciso?",
+        "Cosa pensa l'ex maestra che abbiate sbagliato?",
+        "Chi riceve più mance?",
+        "Cosa aveva lasciato in sospeso il vostro fantasma?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cappello delle mance",
+          "text": "Un cappello di feltro con 83 euro, una fiche da poker e un biglietto: 'Per il vostro eterno riposo.'",
+          "ask": "Cosa ci avete comprato?"
+        },
+        {
+          "tag": "Archivio del comune",
+          "text": "Lo storico locale dice che nessuno con i vostri nomi da fantasma è mai vissuto lì, né altrove.",
+          "ask": "Come spiegate che nei registri non ci sia traccia di voi?"
+        },
+        {
+          "tag": "Cartellino presenza",
+          "text": "Un cartellino timbrato ogni giorno alla voce 'Defunti', con una nota sugli straordinari.",
+          "ask": "Chi ha negoziato gli straordinari?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Domani arriva una trasmissione di paranormale con i sensori termici.",
+          "ask": "Come fate a risultare freddi sui sensori?"
+        },
+        {
+          "text": "Un terzo fantasma si è presentato alle quattro e nessuno l'ha assunto.",
+          "ask": "Cosa gli dite dietro le quinte?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-011",
+      "title": "Quaranta passi",
+      "charge": "Avete spostato il cartello del confine di quaranta metri, e la regione lo rivuole indietro.",
+      "brief": "Il cartello BENVENUTI IN TOSCANA ora sta in Emilia, dall'altra parte di un distributore. Il proprietario ha iniziato a ricevere biglietti della lotteria di un'altra regione.",
+      "place": "Strada al confine tra Toscana ed Emilia-Romagna",
+      "time": "Giovedì, ore 3",
+      "known": [
+        "I buchi sono stati scavati con un mestolo e un piede di porco.",
+        "La cassetta della posta di un pensionato ha cambiato regione. Lui ha già chiesto dove deve andare a votare.",
+        "Il cartello è stato lucidato prima di rimetterlo."
+      ],
+      "questions": [
+        "In che direzione l'avete spostato?",
+        "Chi teneva il cartello e chi scavava?",
+        "Con cosa l'avete trasportato?",
+        "Di chi era la scommessa al bar, e qual era la posta?",
+        "Che numeri ha giocato quella mattina il proprietario del distributore?",
+        "Cosa avete detto quando sono arrivati i fari?"
+      ],
+      "followUps": [
+        "Come avete riempito i buchi vecchi?",
+        "Cosa vi ha dato il proprietario del distributore?",
+        "Cosa ha rotto il mestolo?",
+        "Per quale regione fate il tifo, adesso?"
+      ],
+      "evidence": [
+        {
+          "tag": "Picchetti del geometra",
+          "text": "Picchetti con la bandierina rosa disposti a cuore vicino alle pompe.",
+          "ask": "Per chi era il cuore?"
+        },
+        {
+          "tag": "Richiesta della regione",
+          "text": "L'assessorato alle strade chiede indietro il cartello 'e tutti i quaranta metri'.",
+          "ask": "Come pensate di restituire i metri?"
+        },
+        {
+          "tag": "Stivali infangati",
+          "text": "Due paia di stivali sul balcone del motel, pieni di fango di due regioni diverse.",
+          "ask": "Di chi sono gli stivali più grandi, e perché conta?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'Emilia si rifiuta di riprendersi la terra e vuole nominarvi governatori onorari.",
+          "ask": "Qual è la vostra prima legge?"
+        },
+        {
+          "text": "Ieri una coppia si è sposata proprio sulla linea e ora non sa in che regione l'ha fatto.",
+          "ask": "Cosa dite alla coppia?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-012",
+      "title": "Scambio equo",
+      "charge": "Avete scambiato l'auto con una canoa in mezzo al deserto.",
+      "brief": "Un uomo di nome Zeno, a una bancarella sul ciglio della strada, ora guida la vostra berlina. Voi siete stati trovati a piedi sulla statale 95 con una canoa verde in spalla, a 160 chilometri dall'acqua.",
+      "place": "Statale 95, vicino alla bancarella di Zeno",
+      "time": "Martedì, ore 13, 38 gradi",
+      "known": [
+        "Mancavano due rate e l'auto era vostra.",
+        "Avete avuto anche una pagaia e un barattolo di sottaceti.",
+        "Zeno dice che sembravate entusiasti."
+      ],
+      "questions": [
+        "Chi ha stretto la mano a Zeno?",
+        "Qual era la proposta per la canoa?",
+        "Dov'avete messo la pagaia mentre portavate la canoa?",
+        "Chi portava la prua della canoa?",
+        "Dove stavate andando, con quella?",
+        "Cosa avete lasciato nel vano portaoggetti?"
+      ],
+      "followUps": [
+        "Chi ha pianto per primo, e dove?",
+        "Che nome avete dato alla canoa?",
+        "Che sapore avevano i sottaceti?",
+        "Cosa avete provato prima di incamminarvi?"
+      ],
+      "evidence": [
+        {
+          "tag": "Atto di vendita",
+          "text": "Scritto su un sacchetto: 'Una berlina per una barca. Senza ripensamenti.' Due firme.",
+          "ask": "Chi ha aggiunto 'senza ripensamenti'?"
+        },
+        {
+          "tag": "Scottatura",
+          "text": "Un ambulatorio segnala due strisce chiare rettangolari identiche sulle teste di entrambi.",
+          "ask": "Cosa avete detto all'infermiera che stavate facendo?"
+        },
+        {
+          "tag": "Cartolina",
+          "text": "Una cartolina a tua madre dalla canoa: 'La navigazione va bene. Mandate crema solare.'",
+          "ask": "Chi l'ha spedita, e da dove?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Per questo pomeriggio è stato diramato un allarme piena sulla statale 95.",
+          "ask": "Qual è il vostro piano per la canoa?"
+        },
+        {
+          "text": "Zeno è disposto a ridarvi l'auto in cambio della canoa, ma vuole anche cinquanta euro.",
+          "ask": "Qual è la vostra controproposta?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-013",
+      "title": "Piccolo botto",
+      "charge": "Avete attraversato il confine regionale con una cassa di fuochi d'artificio travestita da neonato.",
+      "brief": "Al posto di blocco fuori Cattolica un agente ha dato un'occhiata al seggiolino e ha detto che il bimbo aveva la testa molto quadrata. Avete confermato. Vi ha fatto passare.",
+      "place": "Posto di blocco di Cattolica",
+      "time": "1 luglio, ore 18",
+      "known": [
+        "Il neonato indossava un cappellino con la visiera e una sola scarpina.",
+        "Una miccia era infilata nel ciuccio.",
+        "Avete chiesto all'agente di abbassare la voce."
+      ],
+      "questions": [
+        "Come si chiama il neonato?",
+        "Quante settimane aveva, secondo voi?",
+        "Chi stava dietro con lui?",
+        "Cosa gli canticchiavate per calmarlo?",
+        "Dove avete comprato il cassone?",
+        "Cosa avete detto della testa quadrata?"
+      ],
+      "followUps": [
+        "Di che marca era il pannolino?",
+        "Cosa ha offerto l'agente al neonato?",
+        "Dove l'avete cambiato?",
+        "A chi assomiglia il neonato?"
+      ],
+      "evidence": [
+        {
+          "tag": "Borsone del neonato",
+          "text": "Il borsone contiene quattro stelline, un accendino dentro un guantino e una bottiglia di gassosa.",
+          "ask": "Chi ha preparato il borsone?"
+        },
+        {
+          "tag": "Partecipazione",
+          "text": "Cartoncini stampati annunciano 'Il nostro piccolo botto: kg 6,4'.",
+          "ask": "A chi li avete spediti?"
+        },
+        {
+          "tag": "Telecamera di servizio",
+          "text": "Vi si vede dondolare il cassone in un'area di sosta mentre uno sconosciuto gli fa le vocine.",
+          "ask": "Cosa avete detto allo sconosciuto sulla consegna?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Tua madre ha visto la partecipazione e sta arrivando per conoscere il nipote.",
+          "ask": "Cosa le mostrate?"
+        },
+        {
+          "text": "L'agente è nello stesso campeggio e vuole tenere il neonato durante i fuochi.",
+          "ask": "Come cavatevela?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "road-014",
+      "title": "Testimoni esperti",
+      "charge": "Avete falsificato una foto dello Yeti e siete stati assunti come esperti per lo speciale televisivo.",
+      "brief": "Una foto mossa di una grande figura in un'area di servizio è arrivata a una rete televisiva. Ora vi accreditano come 'ricercatori sul campo' e vi hanno pagato due puntate.",
+      "place": "Motel Pineta dei Cieli, e il set",
+      "time": "Riprese il mercoledì fino a marzo",
+      "known": [
+        "La figura nella foto porta un orologio da polso.",
+        "Sui vostri biglietti da visita la parola «Yeti» compare scritta in due modi diversi.",
+        "Un produttore continua a chiedervi la copia dell'impronta."
+      ],
+      "questions": [
+        "Chi c'era nel costume?",
+        "Di cosa era fatto il costume?",
+        "Come si chiama la vostra associazione di ricerca?",
+        "Cosa avete detto che mangia lo Yeti?",
+        "Che verso fate per le telecamere?",
+        "Da dove è stata scattata la foto?"
+      ],
+      "followUps": [
+        "Come avete fatto il calco dell'impronta?",
+        "Cosa segnava l'orologio, e perché era al polso?",
+        "Qual è il vostro incontro più spaventoso, come lo raccontate in onda?",
+        "In cosa avete detto di esservi laureati?"
+      ],
+      "evidence": [
+        {
+          "tag": "Registro del costumista",
+          "text": "Una tuta da gorilla e un paio di piedoni di gomma numero 46, noleggiati per un giorno, mai restituiti.",
+          "ask": "Dove sono finiti i piedoni?"
+        },
+        {
+          "tag": "Fuori onda",
+          "text": "Un filmato in cui uno di voi sussurra 'dì solo che l'abbiamo visto' prima di una risposta seria.",
+          "ask": "Cosa avete detto di quell'incontro?"
+        },
+        {
+          "tag": "Posta dei fan",
+          "text": "Un uomo di Cattolica dice che il vostro verso dello Yeti è identico alla suoneria che usava sua moglie prima di sparire.",
+          "ask": "Come gli rispondete?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il produttore vuole una ricerca notturna in diretta venerdì e ha un drone termico.",
+          "ask": "Cosa farete trovare al drone?"
+        },
+        {
+          "text": "Una seconda figura, più grande, compare nella vostra stessa foto, dietro il vostro Yeti.",
+          "ask": "Cosa dite in telecamera al riguardo?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-015",
+      "title": "Aiuto a un agente",
+      "charge": "Avete chiuso un carabiniere dentro la sua auto, mentre lo stavate aiutando.",
+      "brief": "L'appuntato Rossini si era fermato per aiutarvi con la gomma bucata. Dieci minuti dopo era sul sedile di dietro, le chiavi nel quadro e voi gli offrivate dei cracker.",
+      "place": "Statale 14, banchina, Veneto",
+      "time": "Domenica, ore 16:05",
+      "known": [
+        "L'autoradio era ancora sintonizzata su un'emittente musicale.",
+        "Il finestrino è aperto di un dito.",
+        "Uno di voi porta il cappello dell'appuntato."
+      ],
+      "questions": [
+        "A cosa stavate lavorando quando si è chiusa la porta?",
+        "Chi ha spinto la porta?",
+        "Cosa ha detto l'appuntato attraverso il finestrino?",
+        "Cosa gli avete passato dallo spiraglio?",
+        "Come l'avete fatto uscire, alla fine?",
+        "Quanto è rimasto là dentro?"
+      ],
+      "followUps": [
+        "Cosa avete detto alla sua radio?",
+        "Perché portate il cappello?",
+        "Cosa vi ha chiesto l'appuntato di non raccontare mai?",
+        "Quale attrezzo avete provato prima sulla serratura?"
+      ],
+      "evidence": [
+        {
+          "tag": "Gruccia di ferro",
+          "text": "Una gruccia di ferro piegata a forma di cigno, recuperata dalla ghiaia.",
+          "ask": "Perché assomiglia a un cigno?"
+        },
+        {
+          "tag": "Registro della centrale",
+          "text": "Una voce che si identifica come 'Appuntato Aiutante' ha segnalato 'tutto bene, quasi tutto' alle 16:19.",
+          "ask": "Cos'altro ha segnalato l'Appuntato Aiutante?"
+        },
+        {
+          "tag": "Bustina di cracker",
+          "text": "Una bustina di cracker è rimasta incastrata a metà nel finestrino. Sul cappello dell'appuntato ci sono delle briciole.",
+          "ask": "Chi gli dava da mangiare e chi faceva il palo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Tra cinque minuti arriva il brigadiere dell'appuntato. Rossini vuole una versione che non sia la sua.",
+          "ask": "Su quale versione concordate tutti e tre?"
+        },
+        {
+          "text": "Avete anche alzato il cofano e tirato fuori un pezzo del motore.",
+          "ask": "Cosa pensavate di star sistemando?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-016",
+      "title": "Safari in scooter",
+      "charge": "Siete entrati in un parco safari con il carrello elettrico di un supermercato.",
+      "brief": "Un carrello rosso con il motore, un cestino e due passeggeri è entrato dal cancello 1. Ha attraversato la zona dei babbuini a otto chilometri orari.",
+      "place": "Parco Safari Valle Selvaggia, Puglia",
+      "time": "Domenica, ore 11:30",
+      "known": [
+        "Una giraffa ha il clacson del carrello.",
+        "Un babbuino ha viaggiato nel cestino per quasi tutto il tratto delle zebre.",
+        "Il carrello appartiene a un supermercato che lo crede in riparazione."
+      ],
+      "questions": [
+        "Di chi era il carrello?",
+        "Chi stava a sedere e chi in piedi?",
+        "Quale animale vi ha rallentato di più?",
+        "Che nome avete dato al babbuino?",
+        "Dove si è scaricata la batteria?",
+        "Cosa ha detto il guardiano dall'altoparlante?"
+      ],
+      "followUps": [
+        "Cosa vi ha preso lo struzzo?",
+        "Cosa avete dato da mangiare al bisonte?",
+        "Come ha fatto la giraffa ad avere il clacson?",
+        "Cosa avete detto al proprietario, dopo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Biglietto del cancello",
+          "text": "Un biglietto con scritto 'veicolo: golf cart grande', due impronte di pollice e una sbavatura di burro d'arachidi.",
+          "ask": "Cosa avete detto alla ragazza del cancello?"
+        },
+        {
+          "tag": "Video di un visitatore",
+          "text": "Una famiglia in monovolume ha ripreso uno di voi che fa a braccio di ferro con un emù per un cappello.",
+          "ask": "Chi ha vinto il cappello?"
+        },
+        {
+          "tag": "Souvenir di pezza",
+          "text": "Un babbuino di pezza comprato con la carta di credito del proprietario del carrello.",
+          "ask": "A chi l'avete regalato?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il parco segnala che il babbuino non è nel parco. Alla vostra auto manca una barretta di cereali.",
+          "ask": "Dov'è il babbuino adesso?"
+        },
+        {
+          "text": "Il proprietario del carrello ha visto il video e vuole rifarlo, in squadra.",
+          "ask": "Che ruolo date al proprietario?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-017",
+      "title": "Ricalcolo",
+      "charge": "Avete messo le vostre voci nei navigatori di tutte le auto di un autonoleggio.",
+      "brief": "Trecento auto a noleggio dell'aeroporto ora danno indicazioni con due voci sconosciute. Gli automobilisti dicono di sentirsi dire di girare a sinistra, chiedere scusa e chiamare la mamma.",
+      "place": "Autonoleggio Pista, parcheggio aeroporto",
+      "time": "Scoperte lunedì, ancora in corso",
+      "known": [
+        "Le voci litigano sul percorso per quaranta secondi.",
+        "All'arrivo ora c'è una canzoncina di benvenuto.",
+        "Un automobilista ha scritto per ringraziare."
+      ],
+      "questions": [
+        "Come siete entrati nelle auto?",
+        "Cosa avete detto per 'ricalcolo'?",
+        "Cosa dite quando un automobilista sbaglia la svolta?",
+        "Quale voce parte sulle auto francesi?",
+        "Che canzone parte all'arrivo?",
+        "Qual era la vostra cabina di registrazione?"
+      ],
+      "followUps": [
+        "Cosa avete detto sull'area di servizio più vicina?",
+        "Quale litigio è finito nella registrazione definitiva?",
+        "Che nome avete dato alla voce?",
+        "Cosa avete detto sull'autostrada a pedaggio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Chiavetta audio",
+          "text": "Una pennetta etichettata 'DEFINITIVA DEFINITIVA (niente urla)' con dentro quaranta minuti di urla.",
+          "ask": "Cosa ha scatenato le urla?"
+        },
+        {
+          "tag": "Reclamo di un cliente",
+          "text": "Un uomo dice che l'auto gli ha detto di 'accostare e pensare a cosa ha detto a Linda'.",
+          "ask": "Cosa sapevate di Linda?"
+        },
+        {
+          "tag": "Coperta dell'armadio",
+          "text": "Una coperta fissata sulla porta di un armadio, che sa di cibo da asporto e di caramelle alla menta.",
+          "ask": "Di chi era l'armadio, e chi ci mangiava dentro?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'ufficio commerciale dell'autonoleggio vuole vendere le vostre voci a un cantiere navale.",
+          "ask": "Come direste 'iceberg a prua'?"
+        },
+        {
+          "text": "Un automobilista dice che la voce gli ha detto di fare la proposta, e l'ha fatta. Lei ha detto sì.",
+          "ask": "Cosa diceva esattamente la voce?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-018",
+      "title": "Chiama subito",
+      "charge": "Avete messo le vostre facce sul cartellone di un avvocato specializzato in incidenti.",
+      "brief": "Il cartellone dell'avvocato Rizzi sulla statale 80 ora mostra voi due che indicate il traffico. Le chiamate al suo studio sono aumentate del quaranta per cento. Rizzi non sa bene cosa farsene.",
+      "place": "Cartellone sulla statale 80, chilometro 44",
+      "time": "Tra il 1 e il 2 aprile",
+      "known": [
+        "La nuova foto è stata scattata in un bagno.",
+        "Uno di voi indossa le bretelle tipiche di Rizzi.",
+        "Il numero di telefono è rimasto uguale, lo slogan no."
+      ],
+      "questions": [
+        "Qual è il nuovo slogan?",
+        "Dove avete preso le bretelle?",
+        "Come siete saliti fino al cartellone?",
+        "Chi indica con quale mano?",
+        "Cosa avete usato come pennello o colla?",
+        "Cosa avete detto alla segretaria di Rizzi?"
+      ],
+      "followUps": [
+        "Chi aveva paura dell'altezza?",
+        "Dove è stata scattata la foto in bagno?",
+        "Chi ha chiamato chiedendo di parlare proprio con uno di voi?",
+        "Quanto facevate pagare un autografo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Colla da tappezziere",
+          "text": "Un secchio di colla da parati con due impronte di mano e la crosta di un panino appiccicata al bordo.",
+          "ask": "Chi mangiava sulla scala?"
+        },
+        {
+          "tag": "Lettera di un cliente",
+          "text": "Una donna scrive che le vostre facce 'sembravano capire davvero una caduta in un parcheggio'.",
+          "ask": "Cosa le avete detto al telefono?"
+        },
+        {
+          "tag": "Prova di stampa",
+          "text": "Una prova con un foglietto: 'Fatemela più piccola la fronte. No, più grande. Onestà.'",
+          "ask": "Chi voleva cambiare la fronte, e in che senso?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Rizzi vuole tenervi come volti dello studio, se sapete descrivere un infortunio davanti alla telecamera.",
+          "ask": "Cosa vi è successo?"
+        },
+        {
+          "text": "Un avvocato rivale ha pagato qualcuno per aggiungere un baffo al vostro cartellone.",
+          "ask": "Cosa fate in risposta?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-019",
+      "title": "Tagliate le gambe",
+      "charge": "Avete costruito la sedia più grande del mondo segando di nascosto le gambe di quella attuale.",
+      "brief": "La sedia gigante di un negozio di mobili è ora più bassa di trentacinque centimetri. La vostra, montata dietro un distributore dall'altra parte della città, ha quattro prolunghe nuove. Venerdì arriva una signora del libro dei record.",
+      "place": "Mobili Dutton, statale 30",
+      "time": "Cinque notti di settembre",
+      "known": [
+        "Nel vostro portabagagli è stata trovata segatura.",
+        "La vostra sedia scricchiola quando il vento viene da ovest.",
+        "Il titolare di Dutton pensa che il terreno si stia abbassando."
+      ],
+      "questions": [
+        "Che tipo di sega avete usato?",
+        "Quanto toglievate a notte?",
+        "Con cosa avete attaccato i pezzi?",
+        "Dove nascondevate i pezzi di giorno?",
+        "Quale parola scientifica avete usato per spiegare l'abbassamento a Dutton?",
+        "Chi si è seduto per primo sulla vostra sedia, e cosa mangiava lassù?"
+      ],
+      "followUps": [
+        "Di che colore avete verniciato il sedile?",
+        "Cosa avete trovato inciso su una gamba?",
+        "Quale gamba è quella storta?",
+        "Che nome avete dato alla vostra sedia?"
+      ],
+      "evidence": [
+        {
+          "tag": "Metro a nastro",
+          "text": "Un metro da trenta metri con un segno a matita: 'TRENTACINQUE CENTIMETRI, non ditelo alla mamma.'",
+          "ask": "Perché la mamma non deve saperlo?"
+        },
+        {
+          "tag": "Nota del pronto soccorso",
+          "text": "Un passaggio in pronto soccorso per una scheggia 'lunga come una bacchetta' in un pollice.",
+          "ask": "Di chi era il pollice, e come è successo?"
+        },
+        {
+          "tag": "Selfie sul tetto",
+          "text": "Tutti e due sulla vostra sedia al tramonto, con uno striscione: 'L'ABBIAMO FATTO DA SOLI.'",
+          "ask": "Cos'altro c'era lassù con voi?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Dutton ha iniziato a segare la vostra sedia per rappresaglia. Ne ha già tolto cinque centimetri.",
+          "ask": "Qual è la vostra difesa?"
+        },
+        {
+          "text": "Il giudice del record dice che la sedia vale solo se qualcuno ci mangia un pasto completo.",
+          "ask": "Qual è il menù e come lo servite?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-020",
+      "title": "Gasolio e devozione",
+      "charge": "Avete celebrato undici matrimoni in un'area di servizio senza nessuna licenza.",
+      "brief": "All'area di servizio Il Grande Tir le coppie facevano la fila accanto alle docce. Per ognuna c'erano promesse da scambiarsi, un certificato stampato su uno scontrino e un caffè gratis.",
+      "place": "Area di servizio Il Grande Tir, pompa 3",
+      "time": "Sabato, da mezzogiorno alle 21",
+      "known": [
+        "La veste del celebrante era una tenda da doccia.",
+        "Gli anelli erano dadi di ferramenta.",
+        "Due delle coppie si erano conosciute quella mattina."
+      ],
+      "questions": [
+        "Che titolo vi siete dati?",
+        "Quanto chiedevate per matrimonio?",
+        "Cosa avete usato come altare?",
+        "Cosa avete detto invece di 'potete baciarvi'?",
+        "Quale coppia avete quasi rifiutato?",
+        "Chi suonava la musica, e con cosa?"
+      ],
+      "followUps": [
+        "Cosa avete detto come promesse?",
+        "Chi si è opposto al quinto matrimonio?",
+        "Cosa voleva da voi il direttore?",
+        "Quale coppia è tornata a lamentarsi?"
+      ],
+      "evidence": [
+        {
+          "tag": "Certificato della pompa",
+          "text": "Un certificato con scritto 'Sposati per davvero', un numero di pompa e un codice dell'autolavaggio.",
+          "ask": "A chi è toccato il lavaggio?"
+        },
+        {
+          "tag": "Dado esagonale",
+          "text": "Un anello troppo grande per chiunque, trovato sul cambio di un camion diretto a Trieste.",
+          "ask": "Di chi era l'anello, e dov'è quel camionista?"
+        },
+        {
+          "tag": "Libro degli ospiti",
+          "text": "Un camionista scrive: 'Cerimonia bellissima. La signora ha pianto. E anche il celebrante, forte.'",
+          "ask": "Perché piangeva il celebrante?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Uno sposo ha chiamato per dire che era già sposato, in Sicilia, e vorrebbe un rimborso.",
+          "ask": "Qual è la vostra politica di rimborso?"
+        },
+        {
+          "text": "Lo Stato dice che i vostri matrimoni alla fine sono validi. Ora dovete occuparvi anche dei divorzi.",
+          "ask": "Come si svolge la cerimonia di divorzio?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-021",
+      "title": "Comprata alla buona",
+      "charge": "Eravate solo di passaggio, ma avete vinto la gara di torte con una torta comprata in paese.",
+      "brief": "Il numero 17 ha preso il nastro azzurro alla Sagra di San Michele. La giudice è la donna che l'ha sfornata. Ha la pasticceria all'angolo e se n'è accorta.",
+      "place": "Campo della sagra di San Michele, tenda delle torte",
+      "time": "Sabato, ore 14:30",
+      "known": [
+        "Il bollino del prezzo era sul fondo della teglia.",
+        "Avete rilasciato una lunga intervista sul metodo di vostra nonna.",
+        "Il premio era un anno di torte gratis proprio da quella pasticceria."
+      ],
+      "questions": [
+        "Che tipo di torta era?",
+        "Cosa avete detto che fosse l'ingrediente segreto?",
+        "A che nome l'avete iscritta?",
+        "Cosa avete fatto alla crosta per mascherare?",
+        "Quanto l'avete pagata?",
+        "Dove stavate andando prima della gara?"
+      ],
+      "followUps": [
+        "Come avete chiamato vostra nonna nella storia?",
+        "Cosa c'era sul tavolo dei nastri, oltre ai nastri?",
+        "Chi ha fatto il discorso?",
+        "Cosa vi ha detto la pasticcera vicino alla cassa?"
+      ],
+      "evidence": [
+        {
+          "tag": "Scontrino della pasticceria",
+          "text": "Timbrato alle 9:04, con una seconda voce: 'zucchero a velo, un vasetto.'",
+          "ask": "Perché vi serviva lo zucchero?"
+        },
+        {
+          "tag": "Ricetta scritta a mano",
+          "text": "Un cartoncino con la vostra calligrafia che elenca 'amore' e 'un barattolo di qualcosa'.",
+          "ask": "Cosa c'era nel barattolo?"
+        },
+        {
+          "tag": "Giornale della sagra",
+          "text": "Una frase citata: 'Passiamo da qui ogni anno solo per questo.' Il paese non vi aveva mai visto.",
+          "ask": "Perché avete detto ogni anno?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La pasticceria coprirà il vostro segreto se state al banco una settimana.",
+          "ask": "Come lo incastrate nel vostro viaggio?"
+        },
+        {
+          "text": "Gli organizzatori della fiera regionale vi hanno invitati a rifare la torta da zero, sabato, in diretta. Vi mettono a disposizione un forno elettrico.",
+          "ask": "Qual è il vostro piano per il forno?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    }
+  ]
+}

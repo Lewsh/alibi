@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "fr",
+  "category": "detective",
+  "pack": "detective",
+  "cases": [
+    {
+      "id": "detective-001",
+      "title": "Le Coup du grille-pain",
+      "charge": "Vous avez volé le diamant Delorme pendant une panne que vous avez provoquée avec un grille-pain.",
+      "brief": "À 21 h 02, les invités de Mme Delorme se sont retrouvés dans un noir qui sentait le seigle. La lumière revenue, plus de diamant, et deux serveurs mangeaient des tartines.",
+      "place": "Manoir Delorme, grande salle à manger",
+      "time": "Samedi, 21 h 02",
+      "known": [
+        "Le grille-pain était branché sur une prise étiquetée « JAMAIS ».",
+        "Vous avez été engagés comme serveurs sous les noms de « Firmin » et « L'autre Firmin ».",
+        "Une fourchette a été retrouvée proprement tordue en crochet."
+      ],
+      "questions": [
+        "Qu'avez-vous mis dans le grille-pain ?",
+        "Qui de vous a pris le diamant sur son socle ?",
+        "Où l'avez-vous caché dans le noir ?",
+        "Que faisiez-vous avec la fourchette ?",
+        "Qu'a dit Mme Delorme au retour de la lumière ?",
+        "Qu'avez-vous mis sur les tartines ?"
+      ],
+      "followUps": [
+        "Comment saviez-vous quelle prise était fragile ?",
+        "Quel invité vous a bousculés dans le noir ?",
+        "Comment vous êtes-vous appelés par erreur ?",
+        "Qu'avez-vous laissé sur le socle vide ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Couteau à beurre",
+          "text": "Un couteau à beurre du manoir a refait surface dans votre tiroir à chaussettes, sentant encore la marmelade.",
+          "ask": "Qui tartine de la marmelade, et sur quoi ?"
+        },
+        {
+          "tag": "Minuteur",
+          "text": "Dans votre manteau, un minuteur réglé sur 21 h 02 et un mot : « d'abord compter jusqu'à neuf ».",
+          "ask": "Que se passe-t-il à neuf ?"
+        },
+        {
+          "tag": "Marque-place",
+          "text": "Au dîner, un marque-place a été déplacé pour mettre Firmin près du diamant. C'est votre écriture.",
+          "ask": "Qui avez-vous déplacé, et où a-t-il atterri ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Mme Delorme déclare que le diamant était une copie en toc et que le vrai est dans sa chaussette.",
+          "ask": "Alors qu'avez-vous dans la poche ?"
+        },
+        {
+          "text": "La cuisinière affirme avoir tout vu à la lueur du grille-pain.",
+          "ask": "Qu'avez-vous promis à la cuisinière ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "detective-002",
+      "title": "L'Avocat du majordome",
+      "charge": "Vous avez fait accuser le majordome, et il a pris un très bon avocat.",
+      "brief": "Le majordome, Anselme, a été trouvé près du coffret vide avec un mot : « C'est moi. » Il dit que ce n'est pas son écriture. Il ajoute qu'il n'écrit pas en violet.",
+      "place": "Domaine des Frênes, l'office",
+      "time": "Vendredi, entre le goûter et le dîner",
+      "known": [
+        "Anselme était en vacances à Palavas jusqu'au matin même.",
+        "Une paire de ses gants blancs a été retrouvée dans votre voiture.",
+        "Le mot était écrit au dos d'un menu de plats à emporter."
+      ],
+      "questions": [
+        "De quel nom avez-vous signé le mot ?",
+        "Pourquoi le majordome et pas le jardinier ?",
+        "De quel traiteur vient le menu ?",
+        "Qui a mis les gants dans votre voiture, et pourquoi ?",
+        "Où est le bijou à présent ?",
+        "Qu'avez-vous dit à Anselme dans l'office ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous commandé sur ce menu ?",
+        "Qui de vous s'est entraîné à sa signature ?",
+        "Qu'ignoriez-vous au sujet de ses vacances ?",
+        "Qu'est-ce que son avocat vous a demandé en premier ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Stylo violet",
+          "text": "Un stylo violet offert par une banque, mâchonné au bout, a été trouvé coincé dans la charnière de l'office.",
+          "ask": "Qui mâchonne les stylos, et quand ?"
+        },
+        {
+          "tag": "Carte de Palavas",
+          "text": "Anselme vous a envoyé une carte postale : « Retour vendredi. Ne remettez plus mes gants. »",
+          "ask": "Quand les aviez-vous déjà mis ?"
+        },
+        {
+          "tag": "Lettre d'avocat",
+          "text": "Son avocat propose d'abandonner la plainte contre des excuses, 40 euros et « la recette qu'il a demandée ».",
+          "ask": "De quelle recette s'agit-il ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Anselme accepte de dire que c'est lui, contre paiement, si vous lui fournissez un mobile crédible.",
+          "ask": "Quel est le mobile du majordome ?"
+        },
+        {
+          "text": "Le coffret n'a jamais été fermé à clé, et le bijou est dans le sandwich d'Anselme.",
+          "ask": "Qui a préparé le sandwich ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "detective-003",
+      "title": "Compartiment sept",
+      "charge": "Vous avez disparu d'un compartiment de train verrouillé avec l'argenterie du wagon-restaurant.",
+      "brief": "La porte du compartiment 7 était verrouillée de l'intérieur. La vitre s'ouvre de dix centimètres. Le contrôleur y a trouvé un tas de serviettes et une cuillère à soupe, dressée.",
+      "place": "Intercités de nuit, voiture 3",
+      "time": "Entre Limoges et Brive, 1 h 26",
+      "known": [
+        "Quarante-huit fourchettes manquent.",
+        "Vous êtes montés avec une valise et descendus avec trois.",
+        "Le contrôleur dit que l'un de vous a demandé si le toit était creux."
+      ],
+      "questions": [
+        "Comment êtes-vous sortis ?",
+        "Pourquoi avoir laissé cette unique cuillère ?",
+        "Dans quoi avez-vous emporté l'argenterie ?",
+        "Où avez-vous passé le reste du trajet ?",
+        "Qu'avez-vous commandé au wagon-restaurant ?",
+        "Qui a verrouillé la porte ?"
+      ],
+      "followUps": [
+        "Pour qui vous êtes-vous fait passer quand le contrôleur a frappé ?",
+        "Qui de vous est resté coincé, et où ?",
+        "Qu'a entendu la dame du compartiment 6 ?",
+        "Où est la saucière ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pince à billets",
+          "text": "Une pince de contrôleur a été trouvée dans vos bagages, avec 200 minuscules ronds de papier.",
+          "ask": "Pourquoi fallait-il poinçonner les billets ?"
+        },
+        {
+          "tag": "Casquette",
+          "text": "Une casquette d'agent au badge « Gégé » est dans votre placard. Aucun Gégé ne travaille sur la ligne.",
+          "ask": "Qui était Gégé ?"
+        },
+        {
+          "tag": "Cliquetis signalé",
+          "text": "Un voyageur a vu passer à 1 h 30 une grande silhouette qui tintait doucement, comme un carillon.",
+          "ask": "Que portiez-vous sous votre manteau ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La compagnie signale que l'argenterie venait d'être remplacée par du plastique, disparu lui aussi.",
+          "ask": "Qu'avez-vous fait de la vraie argenterie ?"
+        },
+        {
+          "text": "Aucun billet n'a été vendu pour le compartiment 7. Il est vide depuis des années.",
+          "ask": "Alors quel billet avez-vous utilisé ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "detective-004",
+      "title": "Le Tableau amélioré",
+      "charge": "Vous avez fait un faux tableau si réussi que le musée le préfère.",
+      "brief": "« Vache au crépuscule » est revenue au musée de Chastel avec deux vaches de plus et un petit homme qui salue. La fréquentation a triplé. L'original ne manque à personne.",
+      "place": "Musée de Chastel, aile est",
+      "time": "Échangé à la fermeture, un lundi",
+      "known": [
+        "Des empreintes couleur brun vache ont été relevées dans le ciel.",
+        "Le cadre tenait grâce à l'aimant de votre frigo.",
+        "Le petit homme qui salue a un nez familier."
+      ],
+      "questions": [
+        "À qui est le nez du petit homme ?",
+        "Avec quoi avez-vous peint le ciel ?",
+        "Qu'avez-vous ajouté à part des vaches ?",
+        "Où est l'original à présent ?",
+        "Comment avez-vous sorti l'ancien ?",
+        "Comment avez-vous appelé la deuxième vache ?"
+      ],
+      "followUps": [
+        "À propos de quelle vache vous êtes-vous disputés ?",
+        "Qui a posé pour les vaches ?",
+        "Avec quoi l'avez-vous signé ?",
+        "Qu'est-ce que le gardien vous a tenu ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Atelier peinture",
+          "text": "Vous avez participé à une soirée « Pinceaux et cidre » et été priés de partir avec vos toiles.",
+          "ask": "Qu'avez-vous peint à l'atelier ?"
+        },
+        {
+          "tag": "Ticket de peinture",
+          "text": "Un magasin de bricolage vous a vendu de la peinture de façade « Rouge grange » et « Beige dimanche ».",
+          "ask": "Qu'est-ce qui est en beige dimanche ?"
+        },
+        {
+          "tag": "Avis du critique",
+          "text": "Un critique écrit que le petit homme « désire manifestement quelque chose ». Il pense à un sandwich.",
+          "ask": "À qui l'homme fait-il signe ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le musée veut un pendant pour vendredi et paiera 12 000 euros.",
+          "ask": "Qu'y a-t-il sur le second tableau ?"
+        },
+        {
+          "text": "Un expert affirme que l'original était déjà un faux, avec une vache en trop.",
+          "ask": "Qui vous avait appris que l'original était faux ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "detective-005",
+      "title": "Potage contre diamants",
+      "charge": "Vous avez échangé des mallettes à la gare et laissé quelqu'un avec de la soupe.",
+      "brief": "Quai 4, un homme en feutre a ouvert sa mallette devant deux complices et découvert un thermos de soupe au pistou encore tiède. La sienne, pleine de diamants, est partie avec vous.",
+      "place": "Gare centrale, quai 4",
+      "time": "12 h 17, embarquement voie 9",
+      "known": [
+        "Votre mallette était marron, avec un autocollant d'une ferme pédagogique.",
+        "La soupe portait l'étiquette d'un jour de la semaine.",
+        "Vous avez acheté un seul journal et l'avez tenu à l'envers."
+      ],
+      "questions": [
+        "Pourquoi transportiez-vous de la soupe ?",
+        "Quel jour était écrit dessus ?",
+        "Qui a bousculé l'homme ?",
+        "Quelle phrase de passe deviez-vous entendre ?",
+        "Qu'avez-vous fait des diamants en premier ?",
+        "Qu'avez-vous mangé ce soir-là à la place ?"
+      ],
+      "followUps": [
+        "Qu'y avait-il dans votre mallette à part la soupe ?",
+        "Qui de vous lisait le journal, et quel titre ?",
+        "De quel côté avez-vous couru ?",
+        "De quelle couleur était la cravate de l'homme ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Ticket cordonnier",
+          "text": "Dans votre poche, un ticket de cordonnerie pour vendredi : « talons creux, les deux, urgent ».",
+          "ask": "Qu'y a-t-il dans les talons ?"
+        },
+        {
+          "tag": "Biscuit chinois",
+          "text": "La mallette aux diamants contenait aussi un message : « Vous rencontrerez deux inconnus avec de la soupe. » Souligné.",
+          "ask": "Qui l'a souligné ?"
+        },
+        {
+          "tag": "Bouchon de Mamie",
+          "text": "Le bouchon du thermos porte les initiales de votre grand-mère. Elle a remarqué sa disparition.",
+          "ask": "Qu'avez-vous dit à Mamie pour le bouchon ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'homme dit que c'était la meilleure soupe de sa vie et veut refaire l'échange, contre la recette.",
+          "ask": "Quelle est la recette ?"
+        },
+        {
+          "text": "Les diamants sont en verre et la mallette a un double fond que vous n'avez pas trouvé.",
+          "ask": "Qui a trouvé le double fond après que vous avez rendu la mallette ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "detective-006",
+      "title": "Objection",
+      "charge": "Vous avez assisté déguisés à l'ouverture de votre propre testament, et fait objection.",
+      "brief": "Pendant que le notaire lisait le testament, deux personnes, l'une à fausse barbe, l'autre à voilette de deuil, ont contesté l'attribution d'une débroussailleuse.",
+      "place": "Étude de Maître Pontier et fils",
+      "time": "Mardi, 10 h",
+      "known": [
+        "Aucun de vous n'est décédé.",
+        "La barbe s'est décollée au mot « attendu ».",
+        "La débroussailleuse est léguée à un certain Jérémy."
+      ],
+      "questions": [
+        "De qui était le testament ?",
+        "Qu'avez-vous légué à Jérémy, et pourquoi ?",
+        "Qui devait avoir la débroussailleuse, selon vous ?",
+        "Qui portait la voilette ?",
+        "Sous quels noms avez-vous signé le registre ?",
+        "Quel est le premier legs qui a été lu ?"
+      ],
+      "followUps": [
+        "Qu'étiez-vous pour la personne décédée, selon vous ?",
+        "Quel parent a reconnu votre voix ?",
+        "Qu'avez-vous apporté dans le plat à gratin ?",
+        "Qui de vous a pleuré, et était-ce répété ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Étiquette",
+          "text": "La barbe a encore l'étiquette d'un magasin de père Noël, avec le délai de retour entouré.",
+          "ask": "Qui rapporte la barbe, et quand ?"
+        },
+        {
+          "tag": "Note du notaire",
+          "text": "Note de Maître Pontier : « La dame voilée sait où est le double des clés. Sans doute pas une cousine éloignée. »",
+          "ask": "Où avez-vous dit qu'était la clé ?"
+        },
+        {
+          "tag": "Avis de décès",
+          "text": "Un avis de décès de votre écriture salue « un cassoulet légendaire et un maintien parfait ».",
+          "ask": "Le cassoulet de qui, et qu'y avait-il dedans ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Jérémy arrive avec une camionnette et la copie signée d'un testament plus récent.",
+          "ask": "Qu'avez-vous promis à Jérémy ?"
+        },
+        {
+          "text": "Le notaire précise que les héritiers ne touchent que si la personne reste morte trente jours.",
+          "ask": "Où allez-vous rester morts pendant trente jours ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "detective-007",
+      "title": "Le Dîner sans fin",
+      "charge": "Vous avez pris le chandelier d'une murder party, et le dîner dure toujours.",
+      "brief": "Sans le chandelier, l'hôte ne peut pas révéler l'assassin. Douze convives sont à table depuis vendredi. L'un d'eux demande à être assassiné, juste pour pouvoir partir.",
+      "place": "Auberge des Aubépines, salon privé",
+      "time": "Depuis vendredi, 19 h 45",
+      "known": [
+        "Une bosse en forme de chandelier a été vue dans votre sac à main ou à dos.",
+        "Vous avez laissé vos livrets de personnage retournés sur vos chaises.",
+        "Le chariot des desserts a disparu aussi."
+      ],
+      "questions": [
+        "Quels personnages jouiez-vous ?",
+        "Quand avez-vous pris le chandelier ?",
+        "Où est-il à présent ?",
+        "Qui était l'assassin, selon vous ?",
+        "Qu'avez-vous prétexté en quittant la table ?",
+        "Quel dessert avez-vous emporté ?"
+      ],
+      "followUps": [
+        "Qu'est-ce que le chandelier a cogné dans votre voiture ?",
+        "Qui de vous a pris un accent, et lequel ?",
+        "Avec quoi l'avez-vous allumé chez vous ?",
+        "Qui vous a vus partir ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Coulures de cire",
+          "text": "Une piste de cire rouge part de l'auberge jusqu'à un lavage auto ouvert jour et nuit, puis s'arrête.",
+          "ask": "Qu'étiez-vous en train de laver ?"
+        },
+        {
+          "tag": "Carte personnage",
+          "text": "Une carte dit : « Lady Ashby : vous craignez le chandelier. N'y touchez jamais. » Elle porte une empreinte de pouce.",
+          "ask": "Pourquoi y avez-vous touché ?"
+        },
+        {
+          "tag": "Texto à 3 h",
+          "text": "Un convive vous a écrit à 3 h : « Je sais que c'est vous. Rapportez le fraisier et je me tais. »",
+          "ask": "Où est le fraisier ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'hôte a remplacé le chandelier par une lampe torche et les convives refusent de l'accepter.",
+          "ask": "Qu'allez-vous rapporter, et dans quel état ?"
+        },
+        {
+          "text": "La police est saisie au sujet d'un vrai chandelier du hall de l'auberge, estimé 3 000 euros.",
+          "ask": "Lequel avez-vous pris ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "detective-008",
+      "title": "Casse par ordre alphabétique",
+      "charge": "Vous avez forcé la salle des coffres d'une banque pour y faire du rangement.",
+      "brief": "Lundi à 8 h, la salle des coffres était ouverte, rien ne manquait, les coffrets étaient classés par couleur et une étiqueteuse encore chaude traînait par terre.",
+      "place": "Caisse d'épargne du Lac, les coffres",
+      "time": "Dimanche, de 2 h à 6 h",
+      "known": [
+        "Tous les billets sont désormais tournés dans le même sens.",
+        "Une liste intitulée « Ce qui nous gêne » a été oubliée sur place.",
+        "Le fauteuil du directeur a été avancé de quinze centimètres vers la lumière."
+      ],
+      "questions": [
+        "Quelle couleur avez-vous mise le plus près de la porte blindée ?",
+        "Comment avez-vous ouvert la porte blindée ?",
+        "Quel était le point numéro un de la liste ?",
+        "Qu'avez-vous mangé à la pause ?",
+        "Qui maniait l'étiqueteuse ?",
+        "Qu'avez-vous étiqueté « DIVERS » ?"
+      ],
+      "followUps": [
+        "Quelle dispute avez-vous eue à propos des pièces jaunes ?",
+        "Qui de vous a lavé le sol ?",
+        "Qu'avez-vous jeté ?",
+        "Qu'avez-vous laissé comme suggestion ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bacs en plastique",
+          "text": "Quarante-deux bacs transparents avec couvercles ont été livrés à la banque à 1 h 40 à votre nom.",
+          "ask": "Où avez-vous mis les couvercles en trop ?"
+        },
+        {
+          "tag": "Croquis",
+          "text": "Sur un plan des coffres, une zone est entourée avec la mention « VOILÀ de quoi je parlais ».",
+          "ask": "De quoi s'agissait-il ?"
+        },
+        {
+          "tag": "Empreintes",
+          "text": "Des traces très nettes montrent deux personnes en chaussettes. Une chaussette est trouée au gros orteil.",
+          "ask": "À qui est l'orteil, et pourquoi en chaussettes ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le directeur est ravi et veut vous engager pour les autres agences, après la fermeture.",
+          "ask": "Quel est votre tarif horaire, et votre unique règle ?"
+        },
+        {
+          "text": "Le coffret d'un client contient maintenant la clé d'une seconde salle que personne ne connaissait.",
+          "ask": "D'où venait cette clé ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "detective-009",
+      "title": "Le Covoiturage",
+      "charge": "Vous avez filé le détective qui vous filait, et vous covoiturez désormais à trois.",
+      "brief": "Le détective privé Franck Duval devait vous surveiller. Il a maintenant un double de la clé de votre voiture, ses habitudes au café et la place avant le mardi.",
+      "place": "Nationale 9, direction centre-ville",
+      "time": "En semaine, 7 h 30",
+      "known": [
+        "Le rapport de Duval à son client parle surtout de votre musique.",
+        "Vous lui avez chacun donné un surnom différent.",
+        "Une loupe se trouve désormais dans votre boîte à gants."
+      ],
+      "questions": [
+        "Qu'avez-vous dit en frappant à sa vitre la première fois ?",
+        "Qui a proposé le covoiturage ?",
+        "Que boit Duval au café ?",
+        "De quoi se plaint-il le plus ?",
+        "Qui l'a engagé, d'après lui ?",
+        "Qui monte à l'avant le vendredi ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous trouvé dans son coffre ?",
+        "Qui de vous est son préféré ?",
+        "Qu'avez-vous chanté ensemble ?",
+        "Qu'avez-vous aidé à écrire dans son rapport ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tickets d'essence",
+          "text": "Des tickets partagés en trois portent la mention « F.D. doit 1,40 euro (contesté) ».",
+          "ask": "Sur quoi porte la contestation ?"
+        },
+        {
+          "tag": "Photo de planque",
+          "text": "Une photo prise par Duval vous montre endormis à l'arrière pendant qu'il conduit, un sandwich à la main.",
+          "ask": "À qui était le sandwich ?"
+        },
+        {
+          "tag": "Facture client",
+          "text": "Son client s'est vu facturer « temps de qualité avec les sujets » et « un gâteau d'anniversaire ».",
+          "ask": "C'était l'anniversaire de qui, et qu'y avait-il sur le gâteau ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le client de Duval est quelqu'un de votre famille, Tata Josiane, qui rejoint le covoiturage lundi.",
+          "ask": "Où s'assied Tata Josiane, et quel est son surnom ?"
+        },
+        {
+          "text": "Un second détective file désormais Duval, qui dit que ça ne le dérange pas.",
+          "ask": "Le nouveau aura-t-il une place, et qui décide ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "detective-010",
+      "title": "Remise sur le phare",
+      "charge": "Vous avez hanté un phare pour faire baisser son prix.",
+      "brief": "Le phare de la Pointe aux Mouettes était à 420 000 euros. Après onze nuits de râles et un gilet volant, le vendeur est descendu à 900 euros. Vous avez alors proposé 850.",
+      "place": "Phare de la Pointe, la lanterne",
+      "time": "Onze nuits en octobre",
+      "known": [
+        "Une canne à pêche avec un gilet au bout a été trouvée dans l'escalier.",
+        "L'agent immobilier dit que le fantôme a posé des questions sur la toiture.",
+        "Vos bottes sentent très fort l'appât."
+      ],
+      "questions": [
+        "Comment s'appelait le fantôme ?",
+        "Qui faisait les râles ?",
+        "D'où venait le gilet ?",
+        "Que voulait le fantôme, officiellement ?",
+        "Comment entriez-vous la nuit ?",
+        "Qu'avez-vous mangé là-haut ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous dit dans la corne de brume ?",
+        "Qui de vous a vraiment eu peur, et de quoi ?",
+        "Qu'a fait le chien du vendeur ?",
+        "Combien auriez-vous payé si l'on avait insisté ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Enceinte",
+          "text": "Une enceinte portable dans l'escalier diffuse une piste nommée « Râle 3 (le meilleur) ».",
+          "ask": "Qui a enregistré le Râle 3, et où ?"
+        },
+        {
+          "tag": "Diagnostic",
+          "text": "Votre diagnostiqueur note : « Toiture saine. Fondations saines. Le fantôme demande un second avis. »",
+          "ask": "Qu'a dit le fantôme au diagnostiqueur ?"
+        },
+        {
+          "tag": "Goéland signalé",
+          "text": "On a vu un goéland vêtu d'un minuscule drap blanc, qu'il refuse à présent de rendre.",
+          "ask": "Comment avez-vous mis le drap au goéland ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un second fantôme est apparu et l'agent dit qu'il fait monter le prix.",
+          "ask": "À quoi ressemble le nouveau fantôme, d'après votre complice ?"
+        },
+        {
+          "text": "La tante du vendeur affirme que le vrai fantôme du phare est feu son mari, et qu'il est furieux.",
+          "ask": "Que lui avez-vous dit, au mari ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "detective-011",
+      "title": "La Marionnette a parlé",
+      "charge": "Vous avez passé des bijoux dans une marionnette de ventriloque, et la marionnette a parlé.",
+      "brief": "À la douane, M. Bouton a répondu aux questions pendant quarante minutes sans que vos lèvres bougent. Il a évoqué un collier, un entrepôt et votre propriétaire.",
+      "place": "Douane de Port-Aubin, file 2",
+      "time": "Jeudi, 16 h 40",
+      "known": [
+        "Un rang de perles est tombé du col de la marionnette.",
+        "Vous avez dit que le numéro s'appelle « Deux gars et un gars ».",
+        "Aucun de vous ne sait faire de ventriloquie."
+      ],
+      "questions": [
+        "Quelle voix a M. Bouton ?",
+        "Qui le tenait ?",
+        "Quelle est la meilleure blague du numéro, selon vous ?",
+        "Où avez-vous acheté la marionnette ?",
+        "Dans quelle partie de la marionnette étaient les bijoux ?",
+        "Qu'est-ce que le douanier lui a demandé en premier ?"
+      ],
+      "followUps": [
+        "Qu'a dit M. Bouton sur l'un de vous ?",
+        "Que faisiez-vous semblant de faire pendant qu'il parlait ?",
+        "Qu'avez-vous joué pour prouver que c'était vrai ?",
+        "Que lui avez-vous donné à manger dans l'avion ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Embarquement",
+          "text": "Une carte d'embarquement pour le siège 14C est au nom de « M. B. Bouton », payée plein tarif.",
+          "ask": "Qui était assis à côté de lui ?"
+        },
+        {
+          "tag": "Affichette",
+          "text": "Un foyer de retraités annonce votre numéro samedi, avec ce mot : « Ne PAS le laisser raconter d'histoires. »",
+          "ask": "Quelles histoires ?"
+        },
+        {
+          "tag": "Enregistreur caché",
+          "text": "Dans la tête de la marionnette, un petit enregistreur contient un fichier « réponses, au cas où ».",
+          "ask": "Qu'y a-t-il dans la première réponse ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le douanier a décidé de vous interroger chacun par l'intermédiaire de la marionnette.",
+          "ask": "Que dit M. Bouton sur votre complice ?"
+        },
+        {
+          "text": "M. Bouton est prêt à témoigner contre vous s'il obtient son propre siège à l'audience.",
+          "ask": "Quel marché lui proposez-vous ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "detective-012",
+      "title": "Belle écriture",
+      "charge": "Vous avez envoyé des lettres anonymes à tous les membres du club de jardinage.",
+      "brief": "Les vingt-trois membres du Club horticole de la Roseraie ont reçu une lettre sur papier lavande : « Je sais pour vos tomates. » Sept ont avoué des choses.",
+      "place": "Boîtes aux lettres de la Roseraie",
+      "time": "Postées lundi, 6 h",
+      "known": [
+        "La police n'a jamais vu une aussi belle écriture.",
+        "Chaque enveloppe contenait une violette séchée.",
+        "Il manque la plume bleue à votre nécessaire de calligraphie."
+      ],
+      "questions": [
+        "Que savez-vous sur les tomates ?",
+        "Qui a écrit et qui a léché les timbres ?",
+        "Que disait la lettre à la présidente ?",
+        "Où avez-vous cueilli les violettes ?",
+        "Comment avez-vous signé en bas ?",
+        "Quel membre a tout déclenché ?"
+      ],
+      "followUps": [
+        "Qu'a avoué la septième personne ?",
+        "Qu'avez-vous grignoté à la table d'écriture ?",
+        "Qui de vous a reçu une lettre aussi ?",
+        "Qu'avez-vous renversé sur la quatrième lettre ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carnet de timbres",
+          "text": "Dans votre sac ou portefeuille, un carnet entamé montre une tomate sur chaque timbre.",
+          "ask": "Pourquoi des timbres à tomates ?"
+        },
+        {
+          "tag": "Serviette de bistrot",
+          "text": "Une serviette de bistrot porte un classement des membres intitulé « Le plus à cacher ».",
+          "ask": "Qui est numéro un ?"
+        },
+        {
+          "tag": "Facture d'engrais",
+          "text": "Une pépinière a facturé à la présidente un envoi secret. Votre nom figure à la livraison.",
+          "ask": "Qu'avez-vous porté, et à qui ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le club vous a élus secrétaires et veut le prochain bulletin de la même écriture.",
+          "ask": "Quel est le premier scandale du bulletin ?"
+        },
+        {
+          "text": "Une adhérente dit avoir reçu une seconde lettre, pas de vous, encore mieux écrite.",
+          "ask": "Qui l'a écrite, à votre avis ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "detective-013",
+      "title": "Sept familles au poker",
+      "charge": "Vous avez triché à une grosse partie de poker sur un bateau en jouant au jeu des sept familles.",
+      "brief": "À bord de La Vasière, le pot a atteint 90 000 euros avant qu'on remarque rien. L'un de vous demandait sans cesse le grand-père au pétrolier. Il le donnait toujours.",
+      "place": "La Vasière, salon de jeu",
+      "time": "Samedi, passé minuit",
+      "known": [
+        "Vos manches cachaient un petit éventail et un jeu de cartes pour enfants.",
+        "Un homme en costume blanc a perdu son bateau.",
+        "Votre signal reposait sur une rondelle de citron."
+      ],
+      "questions": [
+        "Quel était le signal avec le citron ?",
+        "Qui de vous était à la table ?",
+        "Que disiez-vous avant de réclamer une famille ?",
+        "Qu'avez-vous gagné en premier ?",
+        "Où cachiez-vous les cartes en trop ?",
+        "Quel nom vous êtes-vous donné à la table ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous payé au croupier ?",
+        "Qu'avez-vous commandé à boire, et combien de fois ?",
+        "Que s'est-il passé quand le pétrolier a dit « Pioche » ?",
+        "Où est la casquette du capitaine ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carte pieuvre",
+          "text": "Une carte d'enfant avec une pieuvre souriante a été trouvée dans le chapeau du pétrolier.",
+          "ask": "Pourquoi lui avoir donné une carte ?"
+        },
+        {
+          "tag": "Acte de cession",
+          "text": "L'acte d'un bateau à aubes le cède à « Deux amis de la pieuvre ».",
+          "ask": "Comment allez-vous rebaptiser le bateau ?"
+        },
+        {
+          "tag": "Matelot témoin",
+          "text": "Un matelot dit vous avoir vus vous entraîner à la tombée du jour avec une canne à pêche en plastique.",
+          "ask": "Qu'attrapiez-vous ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le pétrolier avoue qu'il trichait aussi et jouait au mistigri.",
+          "ask": "Comment vous êtes-vous arrangés avec lui ?"
+        },
+        {
+          "text": "Le bateau a pris le large, vous en êtes légalement responsables et personne ne sait le diriger.",
+          "ask": "Qui est à la barre, et où allez-vous ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "detective-014",
+      "title": "Des espions qui lisent",
+      "charge": "Vous avez volé le carnet de codes d'un club de lecture d'espions à la retraite.",
+      "brief": "Six anciens agents se réunissent le mercredi pour parler romans et remarquent absolument tout. Leur carnet de codes est parti dans un sac en toile en forme de chat.",
+      "place": "Banquette du fond, Café Lulu",
+      "time": "Mercredi, après la tarte",
+      "known": [
+        "Vous vous êtes inscrits la semaine dernière sous le nom « Claude et Claude ».",
+        "Aucun de vous n'a lu le livre au programme.",
+        "Un certain Vassili, 84 ans, vous a suivis chez vous à une allure très lente."
+      ],
+      "questions": [
+        "Quel livre avez-vous dit avoir lu ?",
+        "Qu'avez-vous dit sur sa fin ?",
+        "Qui a pris le carnet de codes ?",
+        "Quel était le mot de passe pour entrer ?",
+        "Quelle tarte avez-vous commandée ?",
+        "Où le carnet est-il caché à présent ?"
+      ],
+      "followUps": [
+        "Quel espion vous a percés à jour en premier ?",
+        "Qu'avez-vous mangé pendant qu'on vous interrogeait ?",
+        "Qui de vous a fait semblant de dormir ?",
+        "Que disait la première page du carnet ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Sac chat",
+          "text": "Un sac en forme de chat pend à votre portemanteau. Dedans, des lunettes de lecture à minuscule caméra.",
+          "ask": "Qu'avez-vous filmé ?"
+        },
+        {
+          "tag": "Message codé",
+          "text": "Un mot sur votre porte, une fois décodé : « Rapportez le livre. Et des chips. »",
+          "ask": "Comment avez-vous réussi à le déchiffrer ?"
+        },
+        {
+          "tag": "Journal d'appels",
+          "text": "L'un de vous a appelé à 2 h du matin un numéro enregistré sous « la Tante ».",
+          "ask": "Qu'avez-vous dit à la Tante ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Les espions déclarent que le carnet est un faux et que le vrai est dans la tarte.",
+          "ask": "Où est passée votre tarte ?"
+        },
+        {
+          "text": "Vassili vous propose d'adhérer pour de bon, à condition de lire enfin quelque chose.",
+          "ask": "Que proposez-vous pour le mois prochain ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "detective-015",
+      "title": "Le Timbre banane",
+      "charge": "Vous avez remplacé le timbre le plus rare du monde par une étiquette de banane.",
+      "brief": "« L'Albatros violet » de 1851, un centime, reposait sous verre au salon philatélique. Depuis 15 h, une étiquette « Mûre et sucrée, nº 4011 » repose à sa place.",
+      "place": "Hôtel des Aulnes, salle du salon",
+      "time": "Samedi, 15 h",
+      "known": [
+        "Une peau de banane a été trouvée dans la corbeille à côté de la vitrine.",
+        "Vous avez demandé à un marchand si un timbre collait beaucoup, à son avis.",
+        "Votre pince à timbres était neuve, avec l'étiquette du prix."
+      ],
+      "questions": [
+        "Comment avez-vous ouvert la vitrine ?",
+        "Qui tenait la pince ?",
+        "D'où venait l'étiquette ?",
+        "Qu'est devenue la banane ?",
+        "Où est le timbre en ce moment ?",
+        "Qu'avez-vous dit au conservateur ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous léché par erreur ?",
+        "Qui de vous a mangé la banane ?",
+        "Qu'avez-vous dit collectionner ?",
+        "Avec combien d'autres étiquettes vous étiez-vous entraînés ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lettre oblitérée",
+          "text": "Peu après, votre propriétaire a reçu son loyer dans une enveloppe ornée d'un timbre à oiseau violet.",
+          "ask": "Qui a posté le loyer ?"
+        },
+        {
+          "tag": "Loupe",
+          "text": "Une loupe maculée de banane a été oubliée au stand de limonade, près de la sortie.",
+          "ask": "Que regardiez-vous de si près ?"
+        },
+        {
+          "tag": "Carte de visite",
+          "text": "Dans votre poche, la carte d'un collectionneur avec au dos « 40 000 euros, zéro question, mardi ».",
+          "ask": "Qu'avez-vous répondu ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le conservateur préfère l'étiquette et demande qui en est l'auteur.",
+          "ask": "À qui l'attribuez-vous ?"
+        },
+        {
+          "text": "Les experts datent à présent l'étiquette de banane de 1962 : elle vaut plus que le timbre.",
+          "ask": "Comment comptez-vous récupérer l'étiquette ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "detective-016",
+      "title": "Sabotage à la citrouille",
+      "charge": "Vous avez saboté la citrouille championne du canton la veille de la pesée.",
+      "brief": "« La Grosse Josette », citrouille de Gérard Dumont, pesait 640 kilos vendredi et 275 samedi. Une porte avait été découpée à l'arrière. À l'intérieur, une chaise.",
+      "place": "Grange de Gérard Dumont",
+      "time": "Vendredi, de 23 h à 3 h",
+      "known": [
+        "Vous aviez inscrit votre propre citrouille, de la taille d'une boîte aux lettres.",
+        "Une louche de cuisine était plantée dans la terre battue de la grange.",
+        "Vous avez encore des pépins dans les cheveux."
+      ],
+      "questions": [
+        "Avec quoi avez-vous découpé la porte ?",
+        "Où avez-vous mis tout l'intérieur ?",
+        "Qui s'est assis sur la chaise ?",
+        "Qu'avez-vous dit au chien de Gérard ?",
+        "Comment avez-vous appelé votre citrouille ?",
+        "Quelle rancune avez-vous contre Gérard ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous trouvé dans la Grosse Josette ?",
+        "Qui de vous est resté coincé ?",
+        "Qu'avez-vous bu là-dedans ?",
+        "Comment avez-vous refermé la porte ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pâtes à tarte",
+          "text": "Soixante fonds de tarte surgelés ont été achetés vendredi à 21 h avec un bon de réduction à votre nom.",
+          "ask": "Pour qui avez-vous cuisiné ?"
+        },
+        {
+          "tag": "Radio de la grange",
+          "text": "La radio de Gérard était réglée sur une station de jazz doux que personne n'écoute dans sa famille.",
+          "ask": "Qui a choisi la station ?"
+        },
+        {
+          "tag": "Botte crottée",
+          "text": "Une de vos bottes, tachée d'orange, a été retrouvée sur le toit de la grange.",
+          "ask": "Comment une botte est-elle arrivée là-haut ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La Grosse Josette a été inscrite dans la catégorie des petites et a remporté le premier prix.",
+          "ask": "Qui l'a cultivée, selon vous ?"
+        },
+        {
+          "text": "Gérard dit l'avoir évidée lui-même avant vous et voudrait savoir qui s'est assis sur sa chaise.",
+          "ask": "Qu'est-ce que Gérard gardait là-dedans ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "detective-017",
+      "title": "Affaire mal résolue",
+      "charge": "Vous avez joué les deux inspecteurs de votre propre affaire, et l'avez résolue de travers.",
+      "brief": "Les inspecteurs Ruiz et Kowalski enquêtaient sur le coffre disparu d'une boulangerie. Deux personnes en imperméables identiques ont convoqué la presse et arrêté le chat du maire.",
+      "place": "Perron du commissariat central",
+      "time": "Mercredi, 11 h 15",
+      "known": [
+        "Les insignes étaient découpés dans un paquet de céréales.",
+        "Les vrais inspecteurs étaient coincés au drive, où vous les aviez envoyés.",
+        "Chez vous, un tableau d'enquête affiche vos propres visages, barrés."
+      ],
+      "questions": [
+        "Qui de vous faisait Ruiz ?",
+        "Pour quel motif avez-vous arrêté le chat ?",
+        "Où est le coffre à présent ?",
+        "Quelle était votre théorie, en une phrase ?",
+        "Qu'avez-vous déclaré aux journalistes ?",
+        "Qu'avez-vous commandé pour les vrais inspecteurs ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous dessiné sur le tableau d'enquête ?",
+        "Qui de vous faisait la voix rocailleuse ?",
+        "Qu'a fait le chat quand on l'a menotté ?",
+        "Qu'avez-vous dit au maire ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Reçu des imperméables",
+          "text": "Deux imperméables loués à un théâtre, avec la mention : « pour le truc, taille Sûr de soi ».",
+          "ask": "C'était quoi, le truc, dit au théâtre ?"
+        },
+        {
+          "tag": "Brioche",
+          "text": "À la boulangerie, une brioche de la veille porte le mot : « Pièce à conviction. Ne pas manger. » Elle est entamée.",
+          "ask": "Qui a croqué dedans ?"
+        },
+        {
+          "tag": "Notes de presse",
+          "text": "Un journaliste a noté : « L'inspecteur dit que le coffre est chez la tante de son collègue. Aussitôt rétracté. »",
+          "ask": "Comment avez-vous fait marche arrière ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le commissaire a aimé la conférence de presse et vous confie une deuxième affaire.",
+          "ask": "Quelle est votre première mesure ?"
+        },
+        {
+          "text": "Le chat est passé aux aveux, et le maire paie ses frais d'avocat.",
+          "ask": "Qu'a dit le chat, selon vous ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "detective-018",
+      "title": "Dernière page arrachée",
+      "charge": "Vous avez découpé la fin de tous les polars d'un rayon de la bibliothèque pour la revendre un euro.",
+      "brief": "Quatre cent douze lecteurs sont arrivés à la page 318 sans savoir qui a fait le coup. Depuis vendredi, un homme installé à la table 5 propose des noms à voix haute.",
+      "place": "Médiathèque Jules-Carré, rayon M",
+      "time": "Pendant un long week-end",
+      "known": [
+        "Les pages ont été découpées aux ciseaux, parfaitement droit.",
+        "Une pancarte est apparue : « La fin : 1 euro. »",
+        "L'un de vous a renouvelé sa carte cette semaine-là."
+      ],
+      "questions": [
+        "Dans quoi avez-vous sorti les pages ?",
+        "Qui découpait ?",
+        "Où sont gardées les pages ?",
+        "Quel livre avez-vous épargné, et pourquoi ?",
+        "Qu'avez-vous dit à la bibliothécaire ?",
+        "De quel livre avez-vous vendu la fin en premier ?"
+      ],
+      "followUps": [
+        "Quel prix avez-vous fait à un habitué ?",
+        "Qui de vous les a toutes lues, et qu'est-ce qui l'a surpris ?",
+        "Qu'avez-vous fait des papillons adhésifs ?",
+        "Qu'a proposé l'homme de la table 5 ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Boîte à chaussures",
+          "text": "Une boîte marquée « Fins, A à K » est sous votre lit. La boîte « L à Z » manque.",
+          "ask": "Où est la seconde boîte ?"
+        },
+        {
+          "tag": "Fiche signalée",
+          "text": "La bibliothécaire a annoté votre carte : « a gâché le livre d'une dame très gentille, Paulette ».",
+          "ask": "Qu'avez-vous dit à Paulette ?"
+        },
+        {
+          "tag": "Rognures",
+          "text": "Un petit tas de marges, annotées au crayon, a été trouvé dans le porte-gobelet de votre voiture.",
+          "ask": "Qu'avez-vous écrit dans les marges ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Les lecteurs préfèrent maintenant deviner et ont ouvert des paris.",
+          "ask": "Comment truquez-vous les cotes ?"
+        },
+        {
+          "text": "Une autrice de passage doit lire son dernier chapitre à 18 h. Sa dernière page est chez vous.",
+          "ask": "Quelle fin lui donnez-vous si vous ne la retrouvez pas ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "detective-019",
+      "title": "Examen de conduite",
+      "charge": "Vous avez engagé pour votre fuite un chauffeur qui passait justement son permis.",
+      "brief": "La voiture du casse de la bijouterie s'est arrêtée à chaque stop. L'inspecteur du permis, sur le siège passager, prenait des notes pendant que vous réclamiez d'accélérer.",
+      "place": "Rue des Ormes, bijouterie Pemberton",
+      "time": "Lundi, 14 h 05",
+      "known": [
+        "Le chauffeur a dix-neuf ans et s'appelle Kévin.",
+        "L'inspecteur n'a pas lâché son porte-bloc.",
+        "Kévin a eu son permis, avec une mention pour son sang-froid."
+      ],
+      "questions": [
+        "Où avez-vous trouvé Kévin ?",
+        "En quoi consistait le travail, avez-vous dit à Kévin ?",
+        "Qui est monté en premier, et où étiez-vous assis ?",
+        "Qu'avez-vous dit à l'inspecteur ?",
+        "Qu'aviez-vous dans le sac ?",
+        "Où Kévin vous a-t-il finalement déposés ?"
+      ],
+      "followUps": [
+        "Qu'a fait Kévin au feu orange ?",
+        "Qui de vous a crié, et quoi ?",
+        "Que deviez-vous à Kévin ensuite ?",
+        "Quelle musique l'inspecteur a-t-il mise ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Grille d'examen",
+          "text": "La fiche note « deux passagers calmes, dont un en cagoule » et ne retire aucun point à Kévin.",
+          "ask": "Qui portait la cagoule, et pourquoi l'avoir mise ?"
+        },
+        {
+          "tag": "Photo du créneau",
+          "text": "La voiture est impeccablement garée devant le commissariat, votre sac posé sur le toit.",
+          "ask": "Pourquoi vous être arrêtés là ?"
+        },
+        {
+          "tag": "Mot de remerciement",
+          "text": "La mère de Kévin écrit : « Merci de l'avoir gardé calme. Il dit que vous l'avez beaucoup encouragé. »",
+          "ask": "Qu'avez-vous encouragé, exactement ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Kévin postule comme livreur et vous a cités comme anciens employeurs.",
+          "ask": "Que direz-vous de Kévin ?"
+        },
+        {
+          "text": "L'inspecteur demande à toucher un tiers du butin.",
+          "ask": "Qu'avez-vous proposé à l'inspecteur ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "detective-020",
+      "title": "Remis à sa place",
+      "charge": "Vous êtes entrés par effraction au local des scellés de la police pour y rapporter quelque chose.",
+      "brief": "Les agents ont trouvé le casier ouvert et un objet en plus : des figurines de pièce montée, dans un torchon, classées dans un dossier clos en 2009.",
+      "place": "Commissariat du 3e, sous-sol",
+      "time": "Dimanche, 3 h 50",
+      "known": [
+        "Vous avez signé le registre « Brigadier Dudu » et « Brigadier Dudu aussi ».",
+        "Le distributeur a été vidé de ses biscuits au beurre.",
+        "Une carte de remerciement était scotchée sur le casier."
+      ],
+      "questions": [
+        "Comment étaient habillées les deux figurines ?",
+        "Quand les aviez-vous prises ?",
+        "Que disait la carte ?",
+        "Comment avez-vous passé l'accueil ?",
+        "Qui faisait le guet ?",
+        "Pourquoi fallait-il les rapporter cette semaine ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous pris à part les biscuits ?",
+        "Qu'avez-vous lu pendant que vous étiez en bas ?",
+        "Qui de vous portait un uniforme, et venu d'où ?",
+        "Qu'avez-vous dit au brigadier de nuit ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Dossier",
+          "text": "Le dossier de 2009 porte un nouveau papillon : « Désolés pour le retard. C'était au congélateur. »",
+          "ask": "Le congélateur de qui, et pendant combien de temps ?"
+        },
+        {
+          "tag": "Torchon",
+          "text": "Le torchon est brodé d'un nom de famille qui est celui de l'un de vous.",
+          "ask": "Qui, dans la famille, était mêlé à l'affaire de 2009 ?"
+        },
+        {
+          "tag": "Bande de l'accueil",
+          "text": "On entend le brigadier dire : « Encore ? Bon, mais faites vite. Et je veux la recette. »",
+          "ask": "Qu'avez-vous promis au brigadier ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La propriétaire d'origine de l'objet a été prévenue et elle est en route.",
+          "ask": "Qu'allez-vous lui dire ?"
+        },
+        {
+          "text": "Depuis votre visite, un deuxième objet manque dans le casier.",
+          "ask": "Qu'avez-vous emporté chez vous sans faire exprès ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "detective-021",
+      "title": "La Chaise à deux millions",
+      "charge": "Vous avez enchéri l'un contre l'autre jusqu'à devoir deux millions d'euros pour une chaise.",
+      "brief": "Le lot 62 était une chaise en bois avec un pied trop court. Deux enchérisseurs aux deux bouts de la salle se sont affrontés pendant dix-neuf minutes. C'était vous.",
+      "place": "Hôtel des ventes Sterlin",
+      "time": "Jeudi, 16 h 18",
+      "known": [
+        "Chacun de vous prenait l'autre pour un riche collectionneur belge.",
+        "Une des raquettes était tenue à l'envers.",
+        "Aucun de vous n'a deux millions d'euros."
+      ],
+      "questions": [
+        "Qu'est-ce que cette chaise avait de si spécial, selon vous ?",
+        "Qui a enchéri en premier, et combien ?",
+        "Où étiez-vous assis chacun ?",
+        "Quel déguisement portiez-vous chacun ?",
+        "Comment avez-vous compris que c'était vous deux ?",
+        "Qu'avez-vous dit au commissaire-priseur ?"
+      ],
+      "followUps": [
+        "Qu'est-ce qui vous a fait hocher la tête par accident ?",
+        "Qui de vous tenait la raquette à l'envers ?",
+        "Qu'y a-t-il de caché dans le pied court ?",
+        "Où est la chaise à présent ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Catalogue",
+          "text": "Le lot 62 est entouré avec « Elle va adorer » d'une écriture et « IL va adorer » d'une autre.",
+          "ask": "Qui devait adorer, selon vous ?"
+        },
+        {
+          "tag": "Pochette d'allumettes",
+          "text": "Sur des allumettes de bar, un code au crayon : « tirer l'oreille = stop ». Il n'a pas été suivi.",
+          "ask": "Qui a tiré l'oreille et qui n'en a pas tenu compte ?"
+        },
+        {
+          "tag": "Expertise",
+          "text": "Un expert estime la chaise à 19 euros et signale un chewing-gum d'intérêt historique.",
+          "ask": "À qui est ce chewing-gum ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un musée offre 2,1 millions, si vous pouvez raconter l'histoire de la chaise.",
+          "ask": "Qui s'est assis sur cette chaise, selon vous ?"
+        },
+        {
+          "text": "L'hôtel des ventes accepte le paiement en travail. Un contrat de douze ans est prêt.",
+          "ask": "Quel poste prendrez-vous chacun ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    }
+  ]
+}

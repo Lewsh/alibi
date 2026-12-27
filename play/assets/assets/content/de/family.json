@@ -1,0 +1,1241 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "de",
+  "category": "family",
+  "pack": "family",
+  "cases": [
+    {
+      "id": "family-001",
+      "title": "Er kam zurück",
+      "charge": "Ihr habt dem Klassenhamster das Ausbrechen beigebracht, und er ist zurückgekommen, um die anderen zu holen.",
+      "brief": "Am Montag hat Krümel Raum 12 allein verlassen. Am Dienstagabend kam er wieder. Am Mittwoch fehlten auch die Rennmäuse, das Meerschweinchen und eine sehr langsame Schildkröte.",
+      "place": "Raum 12, Grundschule am Anger",
+      "time": "Mittwoch, vor dem ersten Gong",
+      "known": [
+        "Im Käfig fand sich eine winzige Leiter aus Eisstielen.",
+        "Krümels Laufrad wurde durch eine Landkarte ersetzt.",
+        "Ihr habt euch drei Wochenenden in Folge zum Füttern gemeldet."
+      ],
+      "questions": [
+        "Welches Kunststück habt ihr ihm zuerst beigebracht?",
+        "Was habt ihr als Belohnung benutzt?",
+        "Wo ist das Meerschweinchen jetzt?",
+        "Wer hat die Leiter gebaut?",
+        "Was habt ihr der Lehrerin am Mittwoch erzählt?",
+        "Was war auf der Karte des Hamsters eingezeichnet?"
+      ],
+      "followUps": [
+        "Welches Tier wollte nicht mitkommen?",
+        "Was habt ihr beim Training als Hürden benutzt?",
+        "Wer hat das Zeichen gegeben, und wie ging es?",
+        "Was hat die Schildkröte mitgenommen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Kernspur",
+          "text": "Eine Spur aus Sonnenblumenkernen führt von Raum 12 bis auf die Rückbank eures Familienautos.",
+          "ask": "Wie sind die Kerne ins Auto gekommen?"
+        },
+        {
+          "tag": "Übungstunnel",
+          "text": "Unter deinem Bett lagen 42 Küchenrollen aus Pappe, der Länge nach zusammengeklebt.",
+          "ask": "Wer hat geklebt, und wo endete der Tunnel?"
+        },
+        {
+          "tag": "Leseausweis",
+          "text": "Zwei Tage vor dem Ausbruch wurde mit einem Leseausweis „So funktionieren Schlösser“ ausgeliehen.",
+          "ask": "Wer hat dem Hamster daraus vorgelesen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Das Goldfischglas der Rektorin ist jetzt leer, und daneben sind winzige nasse Fußspuren.",
+          "ask": "Wie ist der Goldfisch gereist?"
+        },
+        {
+          "text": "Krümel sitzt wieder in seinem Käfig, allein, mit einem sehr kleinen Rucksack.",
+          "ask": "Was ist in dem Rucksack?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-002",
+      "title": "Torte mit Polsterfüllung",
+      "charge": "Ihr habt die Geburtstagstorte der Rektorin gegessen und durch ein glasiertes Sofakissen ersetzt.",
+      "brief": "Um 14 Uhr hat Rektorin Dunkel sich etwas gewünscht, das große Messer genommen und die Torte nicht anschneiden können. Sie versuchte es mit Nachdruck. Innen war Schaumstoff.",
+      "place": "Lehrerzimmer, Schule am Ahornweg",
+      "time": "Freitag, 14:00 Uhr",
+      "known": [
+        "Die Glasur war die gute, mit dem Lineal glatt gezogen.",
+        "Jemand von euch hat eine blaue Zunge.",
+        "Dem Sofa im Krankenzimmer fehlt seitdem ein Kissen."
+      ],
+      "questions": [
+        "Welche Sorte war die echte Torte?",
+        "Wer hat das Kissen getragen?",
+        "Welche Farbe hatte eure Glasur?",
+        "Wo habt ihr die Torte gegessen?",
+        "Was habt ihr oben draufgeschrieben?",
+        "Wer sollte die Tür vom Lehrerzimmer im Auge behalten?"
+      ],
+      "followUps": [
+        "Wie habt ihr die Glasur zum Halten gebracht?",
+        "Wer von euch hat das Randstück bekommen?",
+        "Was habt ihr gesagt, als sie anschneiden wollte?",
+        "Was habt ihr als Gabeln benutzt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pappteller",
+          "text": "Unter deinem Tisch: ein Teller mit der Notiz „Liebe Rektorin, die Marzipanrose ist für Sie. Doch nicht.“",
+          "ask": "Welche Farbe hatte die Rose, und wer hat sie gegessen?"
+        },
+        {
+          "tag": "Krankenzimmer-Buch",
+          "text": "Laut Schulsekretärin baten zwei Kinder um „was gegen Bauchweh, wenn drin vor allem Glasur ist“.",
+          "ask": "Was habt ihr ihr gesagt, das ihr gegessen habt?"
+        },
+        {
+          "tag": "Bastelraum-Liste",
+          "text": "Im Bastelraum fehlen eine Tube rote Lebensmittelfarbe und eine Tortenpalette, von der niemand wusste.",
+          "ask": "Wo ist die Palette jetzt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Rektorin Dunkel fand das Kissen gut und will für ihre Pensionsfeier dieselbe Konditorei.",
+          "ask": "Welche Form bekommt die Abschiedstorte?"
+        },
+        {
+          "text": "Die echte Torte gehörte dem Konrektor. Die der Rektorin steht noch im Kühlschrank.",
+          "ask": "Was macht ihr mit der zweiten Torte?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-003",
+      "title": "Die Nacht der Wackelaugen",
+      "charge": "Ihr habt in einem Supermarkt auf absolut alles Wackelaugen geklebt.",
+      "brief": "Als Supermarkt Hadler am Samstag öffnete, schauten 4000 Augenpaare zurück. Melonen, Wischmopps, die Wursttheke. Der Filialleiter steht sehr still bei der Tiefkühlkost.",
+      "place": "Supermarkt Hadler, alle neun Gänge",
+      "time": "Freitag, zwischen 21 und 22 Uhr",
+      "known": [
+        "Ein Ei hat drei Augen.",
+        "Ein Bastelladen hat sein ganzes Augenregal an jemanden auf einem Fahrrad verkauft.",
+        "Die Hummer haben zusätzlich Augenbrauen bekommen."
+      ],
+      "questions": [
+        "In welchem Gang habt ihr angefangen?",
+        "Was hat die größten Augen bekommen?",
+        "Wie viele Tüten Augen habt ihr gekauft?",
+        "Wer hat die Hummeraugenbrauen gemacht?",
+        "Wie habt ihr die Augen reingeschmuggelt?",
+        "Welches Produkt sah am überraschtesten aus?"
+      ],
+      "followUps": [
+        "Welchen Namen habt ihr der Melone gegeben?",
+        "Was habt ihr gekauft, um wie Kundschaft auszusehen?",
+        "Wer von euch stand auf dem Einkaufswagen?",
+        "Was habt ihr zu dem Mann gesagt, der die Regale eingeräumt hat?"
+      ],
+      "evidence": [
+        {
+          "tag": "Wagenrolle",
+          "text": "Ein Wagen auf dem Parkplatz hat an jeder Rolle ein Auge und darin einen Zettel: „Erbsen machen.“",
+          "ask": "Habt ihr die Erbsen einzeln gemacht?"
+        },
+        {
+          "tag": "Kassenbon",
+          "text": "Um 21:58 Uhr wurde an der SB-Kasse eine einzelne Banane mit Münzen bezahlt. Sie hatte schon Augen.",
+          "ask": "Warum habt ihr die Banane gekauft?"
+        },
+        {
+          "tag": "Trockner-Fund",
+          "text": "Deine Mutter hat im Trockner ein einzelnes Wackelauge gefunden und danach etwa zweihundert weitere.",
+          "ask": "Wofür sind die, habt ihr ihr gesagt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Umsatz steigt. Der Filialleiter will die Augen behalten und zu jeder Jahreszeit neue.",
+          "ask": "Was bekommen die Weihnachtsgänse?"
+        },
+        {
+          "text": "Eine Kundin sagt, der Wischmopp sei ihr bis nach Hause gefolgt.",
+          "ask": "Wie habt ihr den Mopp genannt?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-004",
+      "title": "Waldmeisterbad",
+      "charge": "Ihr habt das Schulschwimmbad mit Waldmeister-Götterspeise gefüllt, und sie ist fest geworden.",
+      "brief": "Die Schwimm-AG kam um 6 Uhr, und Trainerin Alvermann trat aufs Wasser und ging nicht unter. Das Becken ist jetzt ein sehr großer Nachtisch.",
+      "place": "Gesamtschule Bachtal, Hallenbad",
+      "time": "Montag, 6:00 Uhr",
+      "known": [
+        "In der Umkleide stapelten sich achthundert leere Packungen.",
+        "Aus der Theater-AG wurde ein Bollerwagen geliehen.",
+        "Im tiefen Ende stand ein Löffel aufrecht."
+      ],
+      "questions": [
+        "Womit habt ihr umgerührt?",
+        "Wie habt ihr das Wasser heiß bekommen?",
+        "Wo kauft man so viele Packungen?",
+        "Wer hat die letzte Packung reingeschüttet?",
+        "Was habt ihr in die Mitte gelegt?",
+        "Wer hat zuerst probiert?"
+      ],
+      "followUps": [
+        "Welche Sorte hättet ihr fast genommen?",
+        "Wer von euch ist reingefallen, bevor es fest war?",
+        "Was habt ihr zum Hausmeister gesagt?",
+        "Wonach hat es am Morgen gerochen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Grüne Turnschuhe",
+          "text": "Vor eurer Haustür standen Turnschuhe, bis zum Knöchel dauerhaft grün.",
+          "ask": "Wem gehören die Schuhe, und wie tief wart ihr drin?"
+        },
+        {
+          "tag": "Jugend forscht",
+          "text": "Auf eurem Anmeldebogen steht: „Wie groß kann ein Nachtisch werden? Methode: Vertrauen Sie uns.“",
+          "ask": "Was war eure Vermutung?"
+        },
+        {
+          "tag": "Dosendeckel",
+          "text": "Neben dem Sprungbrett lagen vierzig Deckel von Obstcocktail-Dosen.",
+          "ask": "Wo ist das Obst jetzt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Schwimm-AG trainiert jetzt oben drauf und hat zwei Rekorde gebrochen.",
+          "ask": "Welche Sorte empfehlt ihr für die Landesmeisterschaft?"
+        },
+        {
+          "text": "Über Nacht ist im Nichtschwimmerbereich ein Floß aus Schaumzucker aufgetaucht.",
+          "ask": "Wer sitzt auf dem Floß?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-005",
+      "title": "Mond schließt um neun",
+      "charge": "Ihr habt einem ganzen Zeltlager erzählt, dass der Mond um neun Uhr schließt.",
+      "brief": "Seit dem 3. Juli liegen neunzig Kinder im Zeltlager Uhlenhorst um 20:55 Uhr im Schlafsack, um keinen geschlossenen Mond anzusehen. Zwei Betreuer inzwischen auch.",
+      "place": "Zeltlager Uhlenhorst, Feuerstelle",
+      "time": "Erster Abend, 20:40 Uhr",
+      "known": [
+        "Am Fahnenmast hängt ein selbstgemaltes Schild: „ÖFFNUNGSZEITEN MOND“.",
+        "Ein Kind verlangt Erstattung für einen verspäteten Mond.",
+        "Ihr hattet eine Taschenlampe, eine Trillerpfeife und ein Klemmbrett."
+      ],
+      "questions": [
+        "Warum schließt der Mond laut euch?",
+        "Für wen arbeitet der Mond?",
+        "Was passiert, wenn man nach neun hinschaut?",
+        "Um wie viel Uhr macht er wieder auf?",
+        "Wer hat in die Trillerpfeife geblasen?",
+        "Was habt ihr zu den Öffnungszeiten am Wochenende gesagt?"
+      ],
+      "followUps": [
+        "Was ist laut euch auf der Rückseite?",
+        "Welcher Betreuer hat es zuerst geglaubt?",
+        "Was habt ihr gemacht, während alle geschlafen haben?",
+        "Was stand auf dem Schild unter den Uhrzeiten?"
+      ],
+      "evidence": [
+        {
+          "tag": "Brief nach Hause",
+          "text": "Frieda, 8 Jahre, schreibt: „Der Mondmann heißt Herr Kalle. Er hat zwei Kinder und hasst Überstunden.“",
+          "ask": "Wie heißen die Kinder von Herrn Kalle?"
+        },
+        {
+          "tag": "Schokoladenschwund",
+          "text": "Die Küche vermisst an jedem Abend mit Mond-Sperrstunde nach 21:05 Uhr 140 Tafeln Schokolade.",
+          "ask": "Wohin ist die Schokolade gewandert?"
+        },
+        {
+          "tag": "Wildkamera",
+          "text": "Eine Wildkamera zeigt um 22 Uhr zwei Kinder im Schlafanzug, die dem Himmel zuwinken.",
+          "ask": "Wem habt ihr da gewunken?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Lagerleitung hat einen Zettel aufgehängt: Der Mond kostet jetzt Eintritt.",
+          "ask": "Wie viel kostet er, und wer kassiert?"
+        },
+        {
+          "text": "Zum Lagerfeuer am Freitag kommt die Oma eines Kindes, eine Astronomin im Ruhestand.",
+          "ask": "Was erzählt ihr ihr über Herrn Kalle?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-006",
+      "title": "Bronze für Opa",
+      "charge": "Ihr habt euren Opa bei einem Skateboard-Wettbewerb angemeldet, und er wurde Dritter.",
+      "brief": "Günther, 81, trat in der offenen Klasse an, mit Strickjacke über den Schonern. Die Jury will einen Trick nach ihm benennen.",
+      "place": "Skatepark West, große Schüssel",
+      "time": "Samstag, 10:30 Uhr",
+      "known": [
+        "Oma wurde gesagt, ihr seid alle in der Bücherei.",
+        "Opa trug seine gute Strickjacke über vorschriftsmäßigen Ellbogenschonern.",
+        "Er hat eine Thermoskanne und einen Klappstuhl mit in die Schüssel genommen."
+      ],
+      "questions": [
+        "Wie heißt sein Trick?",
+        "Wer hat ihm das beigebracht, und wo?",
+        "Was hatte Opa vorne auf dem Helm?",
+        "Was hat er aus der Thermoskanne getrunken?",
+        "Wie hat ihn der Ansager genannt?",
+        "Welches Buch hat Opa laut eurer Aussage gegenüber Oma ausgeliehen?"
+      ],
+      "followUps": [
+        "Zu welchem Lied ist er gefahren?",
+        "Wer von euch hat während seines Laufs die Strickjacke gehalten?",
+        "Was hat er beim Runterfahren gerufen?",
+        "Wo ist die Medaille jetzt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Kannendeckel",
+          "text": "Unten in der Schüssel lag der Deckel von Opas Thermoskanne, obendrauf ein Flammenaufkleber.",
+          "ask": "Wer hat den Aufkleber draufgeklebt?"
+        },
+        {
+          "tag": "Sponsorenbrief",
+          "text": "Ein Rollenhersteller bietet Günther einen Vertrag an, teilweise bezahlt in Grießpudding.",
+          "ask": "Wer hat den Pudding ausgehandelt?"
+        },
+        {
+          "tag": "Trainingsvideo",
+          "text": "Ein Video aus eurer Einfahrt zeigt Opa auf einem Skateboard, das von zwei Ziegelsteinen gehalten wird.",
+          "ask": "Wie lange hat er auf den Steinen geübt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Oma hat den Bericht in der Zeitung gesehen und sich für den nächsten Wettbewerb angemeldet.",
+          "ask": "Was ist ihr Trick?"
+        },
+        {
+          "text": "Opa hat jetzt ein Skateboard-Tattoo und sagt, ihr wart dabei.",
+          "ask": "Wo ist es, und was steht unter dem Brett?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-007",
+      "title": "Deckenburg mit Postleitzahl",
+      "charge": "Ihr habt eine so große Deckenburg gebaut, dass sie eine eigene Briefträgerin hat.",
+      "brief": "Die Burg im Pappelweg umfasst inzwischen drei Zimmer und die Terrasse. Eine Postbotin namens Sabine kriecht jeden Nachmittag hinein. Es gibt sechs Einwohner und eine Warteliste.",
+      "place": "Pappelweg, das ganze Erdgeschoss",
+      "time": "Seit dem zweiten schulfreien Schneetag",
+      "known": [
+        "Alle Decken im Haus fehlen, dazu zwei von der Nachbarin.",
+        "In einem Briefkasten aus einer Müslipackung liegen echte Rechnungen.",
+        "Euer Vater hat sich auf dem Rückweg vom Klo verlaufen."
+      ],
+      "questions": [
+        "Wie heißt die Burg?",
+        "Welches Zimmer ist die Hauptstadt?",
+        "Wie lautet das Passwort?",
+        "Was hält die Mitte oben?",
+        "Was hat Sabine als Erstes geliefert?",
+        "Was ist drinnen verboten?"
+      ],
+      "followUps": [
+        "Wie ist Papa wieder rausgekommen?",
+        "Wie hoch sind die Steuern, und wer kassiert sie?",
+        "Wer von euch regiert die Burg, und wie wurde das entschieden?",
+        "Welcher Snack liegt im Tresor?"
+      ],
+      "evidence": [
+        {
+          "tag": "Stadtrecht",
+          "text": "Paragraf 4, mit lila Wachsmaler: „Nach sechs keine Schwestern, außer der guten.“",
+          "ask": "Welche Schwester ist die gute?"
+        },
+        {
+          "tag": "Stadtwerke-Notiz",
+          "text": "Die Stadtwerke bemerken ein verdächtiges Verlängerungskabel zu Lampe, Ventilator und Popcornmaschine.",
+          "ask": "Wo steht die Popcornmaschine?"
+        },
+        {
+          "tag": "Nachsendeantrag",
+          "text": "Für die Familienkatze wurde ein Nachsendeantrag gestellt: neue Adresse Deckenburg, Eingang B.",
+          "ask": "Warum ist die Katze umgezogen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Stadt verlangt, dass die Burg Wahlen abhält, und Sabine kandidiert.",
+          "ask": "Was verspricht Sabine?"
+        },
+        {
+          "text": "Samstag ist Waschtag, und die einzige Nordwand der Burg ist Mamas gute Tagesdecke.",
+          "ask": "Was ersetzt die Nordwand?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-008",
+      "title": "Durchsage auf Seeräuber",
+      "charge": "Ihr habt die Morgendurchsage der Schule auf Piratensprache umgestellt, und einen Monat lang hat es keiner behoben.",
+      "brief": "Seit 23 Schultagen beginnt der Tag an der Zedernschule damit, dass eine heisere Stimme den Mensaplan vorliest. Lehrkräfte antworten inzwischen mit „Aye“.",
+      "place": "Sekretariat, am Mikrofon",
+      "time": "Jeden Morgen um 8:05 Uhr",
+      "known": [
+        "Über der Durchsagetaste hing ein Hut aus Papier.",
+        "Der Konrektor sagt jetzt auch in Konferenzen „Landratte“.",
+        "Jemand von euch war im Sekretariat, um „einen Zettel abzugeben“."
+      ],
+      "questions": [
+        "Wie lautet dein Piratenname?",
+        "Wie habt ihr den Pizzafreitag genannt?",
+        "Wer hat die Papageiengeräusche gemacht?",
+        "Wie seid ihr ans Mikrofon gekommen?",
+        "Was ist der Rektor laut eurer Durchsage?",
+        "Wie habt ihr die Bücherei genannt?"
+      ],
+      "followUps": [
+        "Welches Lied habt ihr am zehnten Tag gesungen?",
+        "Welche Lehrkraft hat als Erste mitgemacht?",
+        "Was ist laut euch mit dem Schiff des Konrektors passiert?",
+        "Wer von euch macht die Stimme, und wie klingt sie?"
+      ],
+      "evidence": [
+        {
+          "tag": "Skriptheft",
+          "text": "Im Heft steht: „Tag 9. Bus hat Verspätung. Auf die Riesenkrake schieben. Jule hat Geburtstag.“",
+          "ask": "Was hat die Krake mit dem Bus gemacht?"
+        },
+        {
+          "tag": "Papageienpuppe",
+          "text": "Neben dem Lautsprecher lag ein Stoffpapagei mit einem Leihstempel der Bücherei am Fuß.",
+          "ask": "Wer hat den Papagei ausgeliehen?"
+        },
+        {
+          "tag": "Mitschnitt",
+          "text": "Auf der Aufnahme eines Vaters fragt jemand von euch mit normaler Stimme: „Ist das Ding noch an?“",
+          "ask": "Was hat die andere Person geantwortet, in der Rolle?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Morgen kommt die Schulrätin und möchte die Morgendurchsage hören.",
+          "ask": "Wie fangt ihr an?"
+        },
+        {
+          "text": "Die Schulkonferenz behält die Piraten und will montags zusätzlich Cowboys.",
+          "ask": "Wie lautet die Mensa-Durchsage auf Cowboy?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-009",
+      "title": "Klingelhunde",
+      "charge": "Ihr habt jedem Hund im Viertel beigebracht, an der Haustür zu klingeln.",
+      "brief": "Die Leute in der Haselstraße haben diese Woche 340-mal die Tür geöffnet, und unten saß ein Hund, der höflich hochschaute. Ein Beagle hat gelernt wegzurennen.",
+      "place": "Haselstraße, jede Haustür",
+      "time": "Vorwiegend zur Abendbrotzeit",
+      "known": [
+        "An einem Baum in eurem Garten klebt eine Übungsklingel.",
+        "Eure Jackentaschen riechen noch immer nach Wiener Würstchen.",
+        "Frau Öztürk hat dreimal einen Golden Retriever reingelassen."
+      ],
+      "questions": [
+        "Welcher Hund hat es zuerst gelernt?",
+        "Was habt ihr als Leckerli benutzt?",
+        "Bei welchem Wort sollten sie klingeln?",
+        "Welcher Hund war der schlechteste Schüler?",
+        "Wer hat die Übungsklingel gehalten?",
+        "Was habt ihr den Haltern für den Unterricht berechnet?"
+      ],
+      "followUps": [
+        "Wo versteckt sich der Beagle nach dem Klingeln?",
+        "Wessen Hund habt ihr ungefragt ausgeliehen?",
+        "Wie habt ihr euren Kurs genannt?",
+        "Wer von euch hat das Klingeln mit der Nase vorgemacht?"
+      ],
+      "evidence": [
+        {
+          "tag": "Hundezeugnisse",
+          "text": "Selbstgebastelte Zeugnisse: Bruno hat eine Eins in Klingeln und eine Fünf in Warten.",
+          "ask": "Welche Note habt ihr Frau Öztürk gegeben?"
+        },
+        {
+          "tag": "Türkamera",
+          "text": "Ein Dackel steht auf einem Stapel aus drei eurer Schulbücher, um an den Knopf zu kommen.",
+          "ask": "Wer hat die Bücher mitgebracht?"
+        },
+        {
+          "tag": "Metzgerzettel",
+          "text": "Der Metzger schreibt: „28 Euro sind noch offen. Außerdem war der Pudel allein hier.“",
+          "ask": "Was wollte der Pudel kaufen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Hunde klingeln jetzt um 3 Uhr nachts, in einer Reihe.",
+          "ask": "Wer führt die Reihe an?"
+        },
+        {
+          "text": "Ein Hund ist beim Rathaus erschienen und hat die Nachtglocke geläutet.",
+          "ask": "Was wollte dieser Hund?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-010",
+      "title": "Sechs Stundenkilometer",
+      "charge": "Ihr habt einen Eismann dazu gebracht, seinen Wagen in Schrittgeschwindigkeit zum Park zu fahren.",
+      "brief": "Herr Salvatore hat sich zu einem Umweg mit seinem Eiswagen bereit erklärt. Er hielt das Tempo zweier Kinder zu Fuß und ließ sechs Straßen lang seine Melodie laufen.",
+      "place": "Lindenallee, Richtung Stadtpark",
+      "time": "Mittwoch, 15:12 Uhr",
+      "known": [
+        "Der Wagen brauchte 41 Minuten bis zum Park.",
+        "Unterwegs wurden sechs Wassereis verschenkt.",
+        "Ein Mann mit Rasenmäher hat den Wagen zweimal überholt."
+      ],
+      "questions": [
+        "Wer von euch ist mit dem Stadtplan vorangegangen?",
+        "Wie klang die Melodie, und ließ sie sich abstellen?",
+        "Welche Eissorte habt ihr zuerst verschenkt?",
+        "Durch welchen Eingang seid ihr in den Park?",
+        "Was habt ihr zu dem Mann mit dem Rasenmäher gesagt?",
+        "Womit habt ihr die Eiskarte am Fenster abgestützt?"
+      ],
+      "followUps": [
+        "Was habt ihr am Stoppschild gemacht?",
+        "Wer von euch hat dauernd gegessen, und was?",
+        "Welchen Knopf habt ihr gedrückt, den ihr nicht hättet drücken sollen?",
+        "Was habt ihr Herrn Salvatore an der nächsten Kreuzung gesagt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Stickerheft",
+          "text": "Im Wagen hängt eine Liste mit neun Sternen für euch in der Spalte „Gute Wegbeschreibung“.",
+          "ask": "Wer hat die Sterne vergeben?"
+        },
+        {
+          "tag": "Geschmolzenes Eis",
+          "text": "An der Decke klebt ein rotes Wassereis, auf beiden Seiten angebissen.",
+          "ask": "Wie kommt ein Eis an die Decke?"
+        },
+        {
+          "tag": "Polizeinotiz",
+          "text": "Polizeimeister Kemper notiert: „Zwei Straßen nebenhergegangen. Waffel mit Streuseln abgelehnt, dann genommen.“",
+          "ask": "Was hat der Polizist beim Nebenhergehen gesagt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Herr Salvatore hat auf eurer Strecke doppelt so viel verkauft und will, dass ihr die nächste Woche plant.",
+          "ask": "Wohin geht die Runde am Freitag?"
+        },
+        {
+          "text": "Die Melodie klemmt und läuft seit gestern Abend aus eurer Garage.",
+          "ask": "Wie ist der Eiswagen in eure Garage gekommen?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-011",
+      "title": "Im Inneren von Brummel",
+      "charge": "Ihr seid zu zweit ins Vereinsmaskottchen gestiegen und habt einen Tanz erfunden, der das Spiel gekostet hat.",
+      "brief": "Brummel der Bär war in der Halbzeit doppelt so groß wie sonst. Bei seiner neuen Nummer haben drei unserer Spieler im laufenden Spiel mitgetanzt. Wir haben mit einem Punkt verloren.",
+      "place": "Turnhalle am Lindenfeld, Mittellinie",
+      "time": "Freitag, drittes Viertel",
+      "known": [
+        "Das Bärenkostüm ist an der Rückennaht aufgeplatzt.",
+        "Ein Bein von Brummel ging in die falsche Richtung.",
+        "Das echte Maskottchen saß im Geräteraum und aß Kekse."
+      ],
+      "questions": [
+        "Wer war vorne und wer hinten?",
+        "Wie heißt der Tanz?",
+        "Was war die dritte Bewegung?",
+        "Welches Lied lief dabei?",
+        "Wie habt ihr das echte Maskottchen in den Geräteraum bekommen?",
+        "Was hat der Trainer gebrüllt?"
+      ],
+      "followUps": [
+        "Welcher Spieler hat am besten mitgetanzt?",
+        "Wonach hat es im Kostüm gerochen?",
+        "Wer von euch musste niesen, und was hat der Kopf gemacht?",
+        "Wie hat das gegnerische Maskottchen geantwortet?"
+      ],
+      "evidence": [
+        {
+          "tag": "Choreografie",
+          "text": "Auf einer Serviette steht: „1: wackeln. 2: doll wackeln. 3: der hinteren Hälfte vertrauen.“",
+          "ask": "Was ist bei Schritt drei passiert?"
+        },
+        {
+          "tag": "Kekskrümel",
+          "text": "Im Geräteraum liegt eine Quittung vom echten Maskottchen: „Bezahlt in Butterkeksen. Drei Packungen. Abgemacht.“",
+          "ask": "Was habt ihr außer den Keksen versprochen?"
+        },
+        {
+          "tag": "Hallenvideo",
+          "text": "Auf der Leinwand sieht man, wie Brummels Schwanz von einem Springseil hochgehalten wird.",
+          "ask": "Wer hat das Seil festgeknotet, und woran?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Tanz hat im ganzen Kreis die Runde gemacht, und jetzt tanzen ihn auch die Sieger.",
+          "ask": "Wie geht das neue Ende?"
+        },
+        {
+          "text": "Zur Landesmeisterschaft soll Brummel auftreten, ausdrücklich in der doppelten Ausführung.",
+          "ask": "Was habt ihr am Tanz geändert?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-012",
+      "title": "Limonade erster Klasse",
+      "charge": "Ihr habt Limonade für vierhundert Euro das Glas verkauft, und die Leute standen Schlange.",
+      "brief": "Ein Klapptisch im Sonnenweg lockte einen Sparkassendirektor, zwei Zahnärzte und einen Mann mit Aktenkoffer an. Umsatz: 11.600 Euro. Die Limonade wird als „ganz okay“ beschrieben.",
+      "place": "Sonnenweg, am Bordstein",
+      "time": "Samstag, 12 bis 16 Uhr",
+      "known": [
+        "Ein Schild verspricht in Goldstift „das gewisse Extra“.",
+        "Die Kundschaft ging mit einer Krone aus Pappe.",
+        "Die Zitronen stammen vom Baum der Nachbarin, ohne Rücksprache."
+      ],
+      "questions": [
+        "Was war das gewisse Extra?",
+        "Was war eure geheime Zutat?",
+        "Wer war euer erster Kunde?",
+        "Wer hat kassiert, und wohin ist das Geld?",
+        "Warum ist das Glas laut euch 400 Euro wert?",
+        "Woraus habt ihr eingeschenkt?"
+      ],
+      "followUps": [
+        "Was hat der Mann mit dem Aktenkoffer gesagt?",
+        "Wer von euch hat die Verkaufsrede gehalten?",
+        "Was habt ihr mit den ersten 400 Euro gemacht?",
+        "Was habt ihr der Nachbarin für die Zitronen angeboten?"
+      ],
+      "evidence": [
+        {
+          "tag": "Preisschild",
+          "text": "Unter dem Preis ist „Nachschenken 2 Euro“ durchgestrichen. Neu: „Nachschenken: nach Mitgliedschaft fragen.“",
+          "ask": "Was bekommt man mit der Mitgliedschaft?"
+        },
+        {
+          "tag": "Kundenkarte",
+          "text": "Eine Karte: „Dass ihr gesagt habt, ich mache das toll, war jeden Cent wert. Bis Dienstag.“",
+          "ask": "Was habt ihr dieser Person noch gesagt?"
+        },
+        {
+          "tag": "Sparschwein",
+          "text": "Neben deinem Sparschwein stehen jetzt ein zweites Sparschwein und ein kleiner Tresor.",
+          "ask": "Wer von euch hat den Tresorschlüssel?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Eine Getränkekette will euren Stand kaufen, für zwei Millionen Euro und eine Krone.",
+          "ask": "Was behaltet ihr für euch?"
+        },
+        {
+          "text": "Es regnet, und die Schlange steht immer noch da.",
+          "ask": "Was verkauft ihr bei Regen?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-013",
+      "title": "Probeliegen bis morgens",
+      "charge": "Ihr habt heimlich in einem Matratzenladen übernachtet.",
+      "brief": "Als das Matratzenland Schlummer am Sonntag öffnete, hatte das Doppelbett zwei Kuhlen im Kissen, ein halbes Puzzle und einen Dankeszettel für „die beste Nacht“.",
+      "place": "Matratzenland Schlummer, hinterer Saal",
+      "time": "Samstag Ladenschluss bis Sonntag, 10 Uhr",
+      "known": [
+        "Über den Ladencomputer wurde Pfannkuchenmischung bestellt.",
+        "Zurück blieb ein Schlafsack mit Dinosauriern.",
+        "Eure Eltern dachten, ihr übernachtet beim jeweils anderen."
+      ],
+      "questions": [
+        "Wo habt ihr euch bei Ladenschluss versteckt?",
+        "Welche Matratze habt ihr zuerst ausprobiert?",
+        "Was war auf dem Puzzle zu sehen?",
+        "Wer ist zuerst eingeschlafen?",
+        "Welche Snacks hattet ihr dabei?",
+        "Welches Geräusch hat euch erschreckt?"
+      ],
+      "followUps": [
+        "Was habt ihr den beiden Elternpaaren erzählt?",
+        "Wer von euch ist auf dem Bett gehüpft?",
+        "Was habt ihr als Licht fürs Klo benutzt?",
+        "Welche Noten haben die Matratzen von euch bekommen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Taschenlampe",
+          "text": "Eine Taschenlampe lag im 3000-Euro-Verstellbett, das zu einem V zusammengefahren war.",
+          "ask": "Wer wurde zusammengeklappt?"
+        },
+        {
+          "tag": "Zahnbürsten",
+          "text": "Im Ausstellungs-Nachttisch liegen zwei Zahnbürsten mit euren Namen auf Kreppband.",
+          "ask": "Wohin habt ihr gespuckt?"
+        },
+        {
+          "tag": "Gruselbuch",
+          "text": "Ein Büchereibuch mit Geistergeschichten lag auf Seite 40, quer darüber mit Kreide: „NEIN“.",
+          "ask": "Was passiert auf Seite 40?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Chef will euch als offizielle Schlaftester anstellen und in Kissen bezahlen.",
+          "ask": "Was steht in eurem ersten Bericht?"
+        },
+        {
+          "text": "Die Kameras zeigen eine dritte Person, die im Etagenbett schläft.",
+          "ask": "Wer ist das, und wann ist die Person dazugekommen?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-014",
+      "title": "Mittagsschlafverordnung",
+      "charge": "Ihr habt einem Vertretungslehrer erzählt, dass Mittagsschlaf bis zur achten Klasse Pflicht ist.",
+      "brief": "Herr Blumentritt, für einen Tag eingesprungen, hat um 13 Uhr bei 28 Siebtklässlern das Licht ausgemacht und Walgesänge abgespielt. Ausnahmen ließ er nicht zu.",
+      "place": "Raum 204, Gesamtschule Eichenpark",
+      "time": "Donnerstag, 13:00 bis 14:15 Uhr",
+      "known": [
+        "An der Tür bekam er eine laminierte „Schlafordnung“ überreicht.",
+        "Ihr hattet an dem Tag beide ein Kissen dabei.",
+        "Der Schulleiter kam herein und legte sich dazu."
+      ],
+      "questions": [
+        "Womit wird das Schlafen in der Verordnung begründet?",
+        "Wer hat sie ihm überreicht?",
+        "Was passiert laut euch, wenn ein Kind nicht schläft?",
+        "Wer hat die Walgesänge mitgebracht?",
+        "Was gibt es laut euch danach zu essen?",
+        "Wer außer euch war eingeweiht?"
+      ],
+      "followUps": [
+        "Was habt ihr neben die Unterschrift gemacht, damit es amtlich aussieht?",
+        "Wer aus der Klasse hat wirklich geschlafen?",
+        "Was hat Herr Blumentritt gesummt?",
+        "Wie habt ihr den Schulleiter geweckt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Verordnungsblatt",
+          "text": "Paragraf 3: „Lehrkräfte decken auf Wunsch zu.“ Unterzeichnet von „Dr. Schnarch“.",
+          "ask": "Womit wollte das erste Kind zugedeckt werden?"
+        },
+        {
+          "tag": "Fundsachen",
+          "text": "Bei den Fundsachen liegt eine winzige Decke mit Ente, euer Nachname ist eingestickt.",
+          "ask": "Wem gehört die Entendecke?"
+        },
+        {
+          "tag": "Vertretungsbericht",
+          "text": "Herr Blumentritt notiert: „Reizende Klasse. Die zwei Wortführer wollten eine zweite Geschichte. Bekamen sie.“",
+          "ask": "Wovon handelte die Geschichte?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Nach dem Schlaf waren die Testergebnisse die besten der Schule, und das Schulamt will Details.",
+          "ask": "Wie lange dauert laut eurer Forschung der ideale Mittagsschlaf?"
+        },
+        {
+          "text": "Herr Blumentritt ist jetzt euer Klassenlehrer und nimmt die Verordnung sehr ernst.",
+          "ask": "Was schreibt ihr in Paragraf 4?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-015",
+      "title": "Überfällige Schildkröte",
+      "charge": "Ihr habt euch mit dem Büchereiausweis eine Schildkröte aus dem Zoo ausgeliehen, und sie ist überfällig.",
+      "brief": "Die Zooschule verleiht Bücher über Schildkröten. Jemand hat eine Schildkröte herausgegeben. Theodor, 50 Kilo, war vor neunzehn Tagen fällig und schuldet 4,75 Euro.",
+      "place": "Euer Garten, hinter dem Schuppen",
+      "time": "Ausgeliehen am 2. Juni, 11:40 Uhr",
+      "known": [
+        "Theodor ist im Bollerwagen nach Hause gereist.",
+        "Deiner Mutter ist der Salatverbrauch aufgefallen.",
+        "In Theodors Salatschüssel lag verkehrt herum ein Partyhütchen."
+      ],
+      "questions": [
+        "Was habt ihr der Frau am Schalter gesagt?",
+        "Wer hat den Bollerwagen gezogen?",
+        "Wo schläft Theodor?",
+        "Was frisst er am liebsten?",
+        "Was habt ihr Mama gesagt, was er ist?",
+        "Was wurde da gefeiert?"
+      ],
+      "followUps": [
+        "Wie weit ist Theodor bei seinem Fluchtversuch gekommen?",
+        "Was habt ihr seitlich auf den Bollerwagen gemalt?",
+        "Wer von euch hat ihm vorgelesen, und was?",
+        "Womit bezahlt ihr die Gebühr?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fristzettel",
+          "text": "Unter seinem Panzer klemmt der Leihzettel mit deiner Schrift: „Bitte verlängern. Ihm gefällt es hier.“",
+          "ask": "Wie habt ihr versucht, ihn zu verlängern?"
+        },
+        {
+          "tag": "Einkaufszettel",
+          "text": "Am Kühlschrank steht: „Erdbeeren, Römersalat, Hibiskus, ein Kuchen für Theodor.“",
+          "ask": "Wo habt ihr den Hibiskus aufgetrieben?"
+        },
+        {
+          "tag": "Verfolgungsfoto",
+          "text": "Eine Nachbarin hat euch bäuchlings im Rasen fotografiert, Auge in Auge mit einer Schildkröte Richtung Petunien.",
+          "ask": "Was habt ihr ihm geboten, damit er umdreht?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Zoo schreibt freundlich: Theodor ist 90 und möchte schon länger in Rente.",
+          "ask": "In welchem Zimmer verbringt er den Ruhestand?"
+        },
+        {
+          "text": "Die Bücherei hat versehentlich eine zweite Schildkröte geschickt, ebenfalls mit Frist.",
+          "ask": "Wie habt ihr die zweite genannt?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-016",
+      "title": "Saurier auf Rollen",
+      "charge": "Ihr habt über Nacht den Saurier im Museum umgebaut, und jetzt hat er Räder.",
+      "brief": "Das T-Rex-Skelett im Museum Hartfeld stand am Montag auf vier Rollen von Einkaufswagen, mit eingebautem Liegestuhl. Am Schwanz hängt eine Fahrradklingel.",
+      "place": "Museum Hartfeld, Fossiliensaal",
+      "time": "Sonntagnacht, nach dem Schulausflug",
+      "known": [
+        "Im Mumienraum lagen ein Schlafsack und zwei Trinkpäckchen.",
+        "Der Saurier hat jetzt eine Rippe mit dem Schild „Ersatz“.",
+        "Der Nachtwächter sagt, er habe eine Klingel gehört und beschlossen weiterzugehen."
+      ],
+      "questions": [
+        "Wie seid ihr nach dem Ausflug im Museum geblieben?",
+        "Woher kamen die Räder?",
+        "Welcher Knochen hat Ärger gemacht?",
+        "Wer ist zuerst damit gefahren?",
+        "Womit habt ihr alles zusammengehalten?",
+        "Wie habt ihr den Saurier genannt?"
+      ],
+      "followUps": [
+        "Wie schnell war er auf dem Flur?",
+        "Wogegen seid ihr gekracht?",
+        "Wer von euch hatte die Mütze vom Wächter auf?",
+        "Was habt ihr mit den übrigen Knochen gemacht?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bauplan",
+          "text": "Auf einem Wachsmalplan heißt der Schädel „Fahrersitz“, die Arme „leider nutzlos“.",
+          "ask": "Wer saß im Schädel?"
+        },
+        {
+          "tag": "Klebstoffbon",
+          "text": "Ein Schreibwarenladen hat zwei Kindern vierzig Tuben Bastelkleber verkauft, bezahlt mit Geburtstagsgeld.",
+          "ask": "Wessen Geburtstagsgeld war das?"
+        },
+        {
+          "tag": "Ausflugszettel",
+          "text": "Beide Einverständniserklärungen sind unterschrieben, handschriftlich ergänzt um „darf Ausstellungsstücke verbessern“.",
+          "ask": "Wer hat das ergänzt, und haben die Eltern es gesehen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Besucherzahlen steigen, und das Museum will bis Freitag einen zweiten Saurier motorisiert.",
+          "ask": "Was bekommt der Triceratops?"
+        },
+        {
+          "text": "Der Saurier wurde im Carport einer Familie am anderen Ende der Stadt gesichtet.",
+          "ask": "Wie ist er quer durch die Stadt gekommen?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "family-017",
+      "title": "Blubbi erwacht",
+      "charge": "Ihr habt eine wunderschöne Beerdigung für einen Goldfisch abgehalten, der nur geschlafen hat.",
+      "brief": "Achtzehn Trauergäste, ein Boot aus einem Schuhkarton und ein Kazoo-Solo verabschiedeten Blubbi am Gartenteich. Während der Rede drehte er sich um und machte eine Blase.",
+      "place": "Garten, am Plastikteich",
+      "time": "Samstag, 16:00 Uhr",
+      "known": [
+        "Die Einladungen hatten einen Trauerrand aus schwarzem Wachsmaler.",
+        "Oma trug einen Schleier aus einem Geschirrtuch.",
+        "Der Fisch lag beim Nickerchen in einem Glas Leitungswasser."
+      ],
+      "questions": [
+        "Wer hat die Trauerrede gehalten?",
+        "Wofür war er laut euch bekannt?",
+        "Welches Lied hat das Kazoo gespielt?",
+        "Wer hat die Blase bemerkt?",
+        "Was gab es danach zu essen?",
+        "Wer hat den Stein für das Grab ausgesucht?"
+      ],
+      "followUps": [
+        "Was habt ihr in das Schuhkartonboot gelegt?",
+        "Wer von euch hat geweint, und wie doll?",
+        "Wer war sauer, überhaupt gekommen zu sein?",
+        "Was habt ihr Blubbi zur Feier angezogen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Trauerprogramm",
+          "text": "Im Ablauf stehen „Schweigeminute (90 Sekunden)“ und „Cousin Jannis sagt was über Enten“.",
+          "ask": "Was hat Jannis über Enten gesagt?"
+        },
+        {
+          "tag": "Grabstein",
+          "text": "Auf einem flachen Stein steht: „Blubbi. Er schwamm. 2024 bis 2026“. Die 2026 ist durchgekritzelt.",
+          "ask": "Was habt ihr stattdessen hingeschrieben?"
+        },
+        {
+          "tag": "Auflaufform",
+          "text": "Die Nachbarin hat zum Trauerfall Nudelauflauf gebracht und möchte die Form zurück, samt Wahrheit.",
+          "ask": "Was habt ihr der Nachbarin erzählt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Blubbi schläft seit zwanzig Minuten wieder, und Oma hat schon den Schleier auf.",
+          "ask": "Wie prüft ihr das vor der nächsten Feier?"
+        },
+        {
+          "text": "Die Zoohandlung sagt, euer Fisch heißt Susi und wurde als Weibchen verkauft.",
+          "ask": "Wie bringt ihr das der Familie bei?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-018",
+      "title": "Papas großer Festwagen",
+      "charge": "Ihr habt Papas Auto in der Nacht vor seinem Vorstellungsgespräch in einen Festwagen verwandelt.",
+      "brief": "Papa fuhr um 9 Uhr zum Gespräch in einer Limousine voller Seidenpapierblumen, obendrauf ein Pappmaché-Schwan mit dem Schild „HEIDEKÖNIGIN“.",
+      "place": "Eure Einfahrt, dann die Innenstadt",
+      "time": "Von Mittwochnacht auf Donnerstag",
+      "known": [
+        "Mamas gutes Mehl ist komplett aufgebraucht.",
+        "Im Getränkehalter lag ein Zauberstab.",
+        "Papa war so nervös, dass er das Auto erst an der zweiten roten Ampel angesehen hat."
+      ],
+      "questions": [
+        "Wie hieß euer Schwan?",
+        "Wer hat die Papierblumen gemacht?",
+        "Was habt ihr auf die Motorhaube geklebt?",
+        "Was hat Papa gerufen, als er es gesehen hat?",
+        "Was habt ihr im Handschuhfach versteckt?",
+        "Was habt ihr gesagt, was ihr um Mitternacht in der Garage macht?"
+      ],
+      "followUps": [
+        "Wo ist der Kleber jetzt?",
+        "Welche Verzierung ist noch in der Einfahrt abgefallen?",
+        "Was hat der Personalchef zuerst gesehen?",
+        "Was habt ihr Papa in die Brotdose gepackt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Klebezettel",
+          "text": "Am Lenkrad: „Viel Glück, Papi. So winken.“ Darunter eine Zeichnung einer Hand.",
+          "ask": "Wer hat die Hand gezeichnet, und in welche Richtung winkt sie?"
+        },
+        {
+          "tag": "Kontoauszug",
+          "text": "Zwölf Rollen Krepppapier und eine Tube Zuckerschrift, abends um 20 Uhr mit Mamas Karte bezahlt.",
+          "ask": "Wie seid ihr zum Laden gekommen?"
+        },
+        {
+          "tag": "Firmenzeitung",
+          "text": "Die Firma, bei der Papa sich vorgestellt hat, druckt ein Foto des Autos in der Mitarbeiterzeitung.",
+          "ask": "Was steht unter dem Foto?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Papa hat die Stelle, und die neue Chefin will den Festwagen beim Betriebsfest sehen.",
+          "ask": "Was baut ihr fürs Betriebsfest dazu?"
+        },
+        {
+          "text": "Die amtierende Heidekönigin steht vor der Tür. Sie braucht den Schwan für den Umzug am Samstag.",
+          "ask": "Was habt ihr ihr angeboten?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-019",
+      "title": "Sirup auf der Bahn",
+      "charge": "Ihr habt die Riesenrutsche der Stadt mit Ahornsirup eingeschmiert, und jemand hat es bis zu den Picknicktischen geschafft.",
+      "brief": "Für die zwanzig Meter lange Rutsche brauchte man früher sechs Sekunden. Am Samstag rutschte ein Zahnarzt im Ruhestand auf einem Sack und hielt erst unter einem Picknicktisch.",
+      "place": "Stadtpark, die große Rutsche",
+      "time": "Samstag, 8:30 Uhr",
+      "known": [
+        "In eurem Bollerwagen standen vier Kanister Sirup.",
+        "Seitdem laufen euch Enten hinterher.",
+        "Jemand von euch ist zuerst gerutscht, um „kurz zu prüfen“."
+      ],
+      "questions": [
+        "Wer ist als Letztes die Leiter zur Rutsche hoch?",
+        "Wer ist zuerst gerutscht, und wie weit?",
+        "Worauf habt ihr gesessen?",
+        "Warum Sirup und nichts anderes?",
+        "Von wo aus habt ihr zugeschaut?",
+        "Was klebt laut euch gegenüber dem Parkwächter an euren Schuhen?"
+      ],
+      "followUps": [
+        "Wie viele Pfannkuchen habt ihr danach gebacken?",
+        "An wem von euch ist eine Ente kleben geblieben?",
+        "Was hat der Zahnarzt unter dem Tisch gesagt?",
+        "Wer war als Nächstes dran?"
+      ],
+      "evidence": [
+        {
+          "tag": "Wannenrand",
+          "text": "Eine Mutter meldet: Der Rand in eurer Badewanne ist bernsteinfarben und riecht stark nach Ahorn.",
+          "ask": "Wer hat zuerst gebadet, und was hat die Person gesagt?"
+        },
+        {
+          "tag": "Stoppuhr-Liste",
+          "text": "Ein Heft listet Rutschzeiten. Letzter Eintrag: „Dr. Neumann: hat nicht angehalten.“",
+          "ask": "Wer hatte die Stoppuhr?"
+        },
+        {
+          "tag": "Pensionsquittung",
+          "text": "Eine Frühstückspension hat euch „einen Eimer Sirup zum Mitnehmen“ verkauft und nach dem Anlass gefragt.",
+          "ask": "Was habt ihr dort als Anlass genannt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Bürgermeister will eine zweite Rutschpartie, diesmal fürs Volksfest.",
+          "ask": "Was verlangt ihr pro Fahrt?"
+        },
+        {
+          "text": "Ein Wildschwein klettert von unten die Rutsche hoch.",
+          "ask": "Was ist euer Plan für das Wildschwein?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-020",
+      "title": "Himmel und Hölle",
+      "charge": "Ihr habt den Zebrastreifen zu einem Hüpfkästchen umgemalt, und der Verkehr hat gewartet, bis er dran war.",
+      "brief": "In der Ulmenstraße hüpfen Herren mit Aktentasche jetzt auf einem Bein zur Sparkasse. Ein Linienbus stand zwanzig Minuten, weil der Fahrer warten musste, bis er dran war.",
+      "place": "Übergang Ulmenstraße, Ecke Kirchgasse",
+      "time": "Seit Dienstag, 6:45 Uhr",
+      "known": [
+        "In eurer Garage standen zwei Eimer rosa Farbe.",
+        "Auf dem neuen Spielfeld heißt ein Kästchen „Doppelte Punkte“.",
+        "Ein Schülerlotse ist zu euch übergelaufen."
+      ],
+      "questions": [
+        "Wie viele Kästchen sind es?",
+        "Was ist im letzten Kästchen?",
+        "Was habt ihr als Wurfstein benutzt?",
+        "Wer hat die Zahlen gemalt?",
+        "Um wie viel Uhr wart ihr fertig?",
+        "Was passiert, wenn man danebentritt?"
+      ],
+      "followUps": [
+        "Welcher Autofahrer war sauer, und was hat ihn umgestimmt?",
+        "Was habt ihr dem Schülerlotsen geschenkt?",
+        "Wer von euch hat etwas verkehrt herum gemalt?",
+        "Was habt ihr mit der restlichen Farbe gemacht?"
+      ],
+      "evidence": [
+        {
+          "tag": "Schuhabdruck",
+          "text": "Kleine rosa Fußspuren führen vom Übergang bis vor euer Haus und enden am Gartenschlauch.",
+          "ask": "Wer wollte sich abspritzen, und mit welchem Ergebnis?"
+        },
+        {
+          "tag": "Busfahrplan",
+          "text": "Im Fahrplan an der Haltestelle steht per Kuli „Hüpfzeit“, als Ansprechpartner eure Namen.",
+          "ask": "Wie lange dauert die Hüpfzeit?"
+        },
+        {
+          "tag": "Amtsschreiben",
+          "text": "Die Stadt fragt nach eurem Genehmigungsbescheid. Ihr habt mit der Zeichnung eines Bescheids geantwortet.",
+          "ask": "Wie sah euer gezeichneter Bescheid aus?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Bürgermeister will bis Freitag jeden Zebrastreifen im Ort, jeden mit einem anderen Spiel.",
+          "ask": "Welches Spiel kommt auf die Hauptstraße?"
+        },
+        {
+          "text": "Die Freiwillige Feuerwehr übt auf einer Kopie im Park. Der Wehrführer steht seit einer Minute auf einem Bein.",
+          "ask": "Auf welchem Kästchen hängt der Wehrführer fest?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-021",
+      "title": "Bürgermeister Frostmann",
+      "charge": "Ihr habt einen Schneemann zur Bürgermeisterwahl angemeldet, und er liegt vorn.",
+      "brief": "Der Kandidat Friedrich Frostmann hat keine Vergangenheit, keine Stimme und eine Möhrennase. Er führt mit 340 Stimmen. Sein Gegner fordert ein Streitgespräch an einem warmen Tag.",
+      "place": "Pavillon auf dem Marktplatz",
+      "time": "Wahltag, minus sechs Grad",
+      "known": [
+        "Auf seinen Plakaten steht: „Kühler Kopf. Gutes Herz.“",
+        "Jemand hat ihn aus einem Lieferwagen mit Eis versorgt.",
+        "Er trägt Schal und Krawatte eures Vaters."
+      ],
+      "questions": [
+        "Was ist sein Wahlversprechen?",
+        "Wer hat seinen Körper gebaut?",
+        "Was habt ihr für die Augen benutzt?",
+        "Wer spricht bei Veranstaltungen für ihn?",
+        "Wer bringt Eis, wenn es wärmer wird?",
+        "Wie steht er zu den Parkgebühren in der Stadt?"
+      ],
+      "followUps": [
+        "Was habt ihr bei Wahlkampfauftritten verteilt?",
+        "Was ist am Sonntag mit seinem Kopf passiert?",
+        "Wer von euch hat seine Rede geschrieben, und was ist der beste Satz?",
+        "Wen habt ihr mit Kakao bezahlt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Redekärtchen",
+          "text": "Auf einer Karteikarte steht: „Bei Fragen zum Winterdienst: kein Kommentar. Du bist der Schnee.“",
+          "ask": "Was habt ihr auf die Rückseite geschrieben?"
+        },
+        {
+          "tag": "Lieferschein",
+          "text": "Eine gemietete Gefriertruhe wurde geliefert an „F. Frostmann, bei seinen Eltern“.",
+          "ask": "Was liegt außer ihm in der Truhe?"
+        },
+        {
+          "tag": "Wahlempfehlung",
+          "text": "Der Verein der Pinguinfreunde Ulmenstraße unterstützt ihn. Der Verein hat zwei Mitglieder.",
+          "ask": "Wer sind die zwei Mitglieder?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Für morgen sind 14 Grad angesagt. Die Vereidigung ist um zwölf.",
+          "ask": "Wie legt er den Amtseid ab?"
+        },
+        {
+          "text": "Ein zweiter Schneemann tritt an, gebaut von eurem Nachbarn.",
+          "ask": "Welchen Skandal hängt ihr ihm an?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-022",
+      "title": "Ententanz zum Jawort",
+      "charge": "Ihr habt den Hochzeitsmarsch gegen den Ententanz getauscht, und die Braut hat mitgemacht.",
+      "brief": "Tante Carola stand am Ende des Gangs, hörte die ersten Töne und zog es durch. Zweihundert Gäste flatterten. Die Mutter des Bräutigams prüft noch das Video.",
+      "place": "Kapelle am Hügel",
+      "time": "Samstag, 14:00 Uhr",
+      "known": [
+        "Die Musik war euer allererster Hochzeitsauftrag.",
+        "Das Blumenmädchen sagt, jemand von euch habe ihr zugezwinkert.",
+        "Am Lautsprecher klebte ein Zettel: „VERTRAUT UNS.“"
+      ],
+      "questions": [
+        "Wer hat auf Start gedrückt?",
+        "Was hat der Bräutigam am Altar gemacht?",
+        "Wer hat als Erstes geflattert?",
+        "Was habt ihr mit dem richtigen Lied gemacht?",
+        "Was hat Tante Carola danach zu euch gesagt?",
+        "Welches Lied kam nach dem Tanz?"
+      ],
+      "followUps": [
+        "Welcher Opa oder welche Oma hat am längsten getanzt?",
+        "Was hat der Pfarrer mit den Händen gemacht?",
+        "Wer von euch sollte die Ringe halten?",
+        "Was habt ihr gerufen, als die Musik schneller wurde?"
+      ],
+      "evidence": [
+        {
+          "tag": "Musikliste",
+          "text": "In der Liste der Planerin ist „Hochzeitsmarsch“ durchgestrichen, daneben „ENTE“ in deiner Stiftfarbe.",
+          "ask": "Wessen Stift war das?"
+        },
+        {
+          "tag": "Feder",
+          "text": "Eine gelbe Bastelfeder lag auf der Schleppe der Braut und steckte in deiner Socke.",
+          "ask": "Woher kamen die Federn?"
+        },
+        {
+          "tag": "Videoschnipsel",
+          "text": "Der Kameramann hat jemanden von euch vor der Trauung hinter dem Klavier beim Proben erwischt.",
+          "ask": "Was habt ihr da laut mitgezählt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Onkel Theo heiratet in drei Wochen und hat euch schon namentlich angefragt.",
+          "ask": "Mit welchem Lied überrascht ihr ihn?"
+        },
+        {
+          "text": "Die Mutter des Bräutigams gesteht, jemanden dafür bezahlt zu haben. Wen, sagt sie nicht.",
+          "ask": "Was hat sie euch gezahlt?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    }
+  ]
+}

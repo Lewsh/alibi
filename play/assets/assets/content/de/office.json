@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "de",
+  "category": "office",
+  "pack": "office",
+  "cases": [
+    {
+      "id": "office-001",
+      "title": "Brigitte aus der Buchhaltung",
+      "charge": "Ihr habt eine Kollegin namens Brigitte erfunden, und letzten Monat wurde sie befördert.",
+      "brief": "Brigitte arbeitet seit drei Jahren bei Halvers Logistik. Sie hat einen Schreibtisch, einen Stellplatz und gute Beurteilungen. Niemand kann ihr Gesicht beschreiben.",
+      "place": "Halvers Logistik, 4. Stock",
+      "time": "2. März bis heute",
+      "known": [
+        "Brigitte hat neunzehn Urlaubstage genommen, alle an Freitagen.",
+        "Über ihrem Stuhl hängt eine Strickjacke, die ab und zu wandert.",
+        "Sie hat auf jeder Geburtstagskarte im Haus unterschrieben."
+      ],
+      "questions": [
+        "Wie heißt Brigitte mit Nachnamen?",
+        "Was macht Brigitte den ganzen Tag, offiziell?",
+        "Wer spricht am Telefon mit Brigittes Stimme?",
+        "Was ist auf dem gerahmten Foto auf ihrem Schreibtisch?",
+        "Welche Ausrede hattet ihr, als sie bei der Weihnachtsfeier fehlte?",
+        "Wohin fließt Brigittes Gehalt?"
+      ],
+      "followUps": [
+        "Wogegen ist Brigitte allergisch?",
+        "Wer aus dem Büro schwärmt für Brigitte?",
+        "Was hat Brigitte zum letzten Mitbringbuffet beigesteuert?",
+        "Wer von euch kam auf den Namen, und nach wem ist sie benannt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bürotasse",
+          "text": "In Brigittes Schublade stand eine Tasse „Halbwegs brauchbarer Chef“, noch warm.",
+          "ask": "Wer hat Brigitte die Tasse geschenkt, und warum?"
+        },
+        {
+          "tag": "Personalakte",
+          "text": "Brigitte hat im Juni eine Beschwerde über eine Person von euch eingereicht. Vier Seiten.",
+          "ask": "Über wen von euch, und weswegen?"
+        },
+        {
+          "tag": "Zugangschip",
+          "text": "Brigittes Chip wurde an einem Sonntag um 6:10 Uhr benutzt. Sie blieb neun Stunden.",
+          "ask": "Was hat Brigitte am Sonntag hier gemacht?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Eine Frau namens Brigitte steht gerade am Empfang. Sie sagt, sie arbeite hier.",
+          "ask": "Wie sieht sie aus?"
+        },
+        {
+          "text": "Brigitte ist Mitarbeiterin des Jahres. Heute Abend soll sie eine Rede halten.",
+          "ask": "Was ist euer Plan für die Rede?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-002",
+      "title": "Der große Jahresausblick",
+      "charge": "Ihr habt die Rede des Chefs durch eure Urlaubsfotos ersetzt, und er hat alle gezeigt.",
+      "brief": "Herr Dr. Lederer sprach vor 600 Leuten über das kommende Jahr. Folie 4 war ein verbrannter Fuß. Er nannte es unser Bekenntnis zur Widerstandskraft und machte weiter.",
+      "place": "Kongresszentrum, Saal B",
+      "time": "Dienstag, 9:00 Uhr",
+      "known": [
+        "Es waren insgesamt 52 Folien.",
+        "Eine zeigt ein Buffet und eine Hand mit einem Turm aus Garnelen.",
+        "Dr. Lederer will das Budget für Grafiken verdoppeln."
+      ],
+      "questions": [
+        "Wo habt ihr Urlaub gemacht?",
+        "Was war auf der ersten Folie?",
+        "Wie ist die Datei auf seinen Laptop gekommen?",
+        "Wie hat er das Bild genannt, auf dem du schläfst?",
+        "Welche Folie hat Applaus bekommen?",
+        "Was habt ihr gemacht, während er auf der Bühne stand?"
+      ],
+      "followUps": [
+        "Wessen Badehose ist auf Folie 29?",
+        "Wer ist sonst noch auf den Fotos?",
+        "Wofür stand laut ihm der Delfin?",
+        "Was habt ihr hinterher eurer Teamleitung gesagt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Zettel am Pult",
+          "text": "Am Rednerpult klebt in deiner Schrift: „Nicht auf die Leinwand schauen. Weiterreden.“",
+          "ask": "Warum hat er nicht auf die Leinwand geschaut?"
+        },
+        {
+          "tag": "Ausdruck",
+          "text": "Die Strategieabteilung hat Folie 17 als Poster gedruckt: ein Mann, der auf einem Schwimmschwan schläft.",
+          "ask": "Wer ist der Mann, und wie heißt das Poster jetzt?"
+        },
+        {
+          "tag": "Reisekosten",
+          "text": "Ein Antrag für „Feldforschung“ über einen Hotelurlaub, unterschrieben, aber nicht eingereicht.",
+          "ask": "Wer von euch wollte das einreichen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Vorstand war begeistert und will jedes Quartal einen Bericht vom selben Strand.",
+          "ask": "Wer fährt, und was stellt ihr als Nächstes vor?"
+        },
+        {
+          "text": "Dr. Lederer will wissen, warum seine Frau auf Folie 38 ist.",
+          "ask": "Was sagt ihr ihm?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-003",
+      "title": "Probealarm",
+      "charge": "Ihr habt den Feueralarm ausgelöst, um als Erste am Currywurstwagen zu stehen.",
+      "brief": "Um 11:58 Uhr leerte der Alarm vier Stockwerke auf den Parkplatz. Um 11:59 Uhr standen zwei Angestellte mit Portemonnaie am Fenster des Dienstagswagens.",
+      "place": "Parkplatz am Bürohaus Meridian",
+      "time": "Dienstag, 11:58 Uhr",
+      "known": [
+        "Jemand von euch hatte schon eine Serviette im Kragen.",
+        "Die Brandschutzbeauftragte hat Fotos.",
+        "Ihr habt für elf Personen bestellt."
+      ],
+      "questions": [
+        "Wer hat den Alarm ausgelöst?",
+        "Wie ist die andere Person so schnell hingekommen?",
+        "Was habt ihr bestellt?",
+        "Was brannte laut eurer Auskunft an die Feuerwehr?",
+        "Wen habt ihr im Treppenhaus zurückgelassen?",
+        "Vor wen habt ihr euch in der Schlange gedrängelt?"
+      ],
+      "followUps": [
+        "Was habt ihr vom Schreibtisch mitgenommen?",
+        "Was hatte die Brandschutzbeauftragte an?",
+        "Wer hat euren Platz freigehalten?",
+        "Wessen Bestellung habt ihr falsch mitgebracht?"
+      ],
+      "evidence": [
+        {
+          "tag": "Kalendereintrag",
+          "text": "Ein Serientermin dienstags namens „Operation Ketchup“, ihr beide als Pflichtteilnehmer.",
+          "ask": "Was steht auf der Tagesordnung?"
+        },
+        {
+          "tag": "Chipsstaub",
+          "text": "Oranger Chipsstaub am Alarmgriff und auf dem Ordner für Brandschutz.",
+          "ask": "Was habt ihr um 11:57 Uhr gegessen?"
+        },
+        {
+          "tag": "Stempelkarte",
+          "text": "Eine Karte vom Wurstwagen mit Notiz des Besitzers: „Ihr schuldet mir was für den Umgekippten.“",
+          "ask": "Wer ist umgekippt, und was habt ihr getan?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Alarm hat auch die Sprinkleranlage im Serverraum ausgelöst.",
+          "ask": "Was sagt ihr der IT?"
+        },
+        {
+          "text": "Der Wagenbesitzer sagt für euch aus, wenn ihr eine Mittagsschicht übernehmt.",
+          "ask": "Wer von euch macht welchen Posten?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-004",
+      "title": "Besprechungsraum B",
+      "charge": "Ihr habt den Besprechungsraum B an die Öffentlichkeit vermietet, und er hat 4,8 Sterne.",
+      "brief": "Fremde haben im zweiten Stock eine Taufe, zwei Buchpremieren und einen Messerschleifkurs abgehalten. Der Hausdienst hielt sie für das neue Marketingteam.",
+      "place": "Zweiter Stock, Besprechungsraum B",
+      "time": "Seit Februar, meist am Wochenende",
+      "known": [
+        "Als WLAN-Passwort bekommen Gäste den Firmenslogan.",
+        "Eine Bewertung lobt „die künstlichen Pflanzen und die echten Krapfen“.",
+        "Euer Chef war dort einmal auf einer Feier, ohne es zu merken."
+      ],
+      "questions": [
+        "Unter welchem Namen war der Raum inseriert?",
+        "Was habt ihr pro Stunde verlangt?",
+        "Wie kamen die Gäste am Wochenende rein?",
+        "Welche Ausstattung habt ihr versprochen?",
+        "Was habt ihr mit dem Geld gemacht?",
+        "Was habt ihr dem Hausdienst erzählt?"
+      ],
+      "followUps": [
+        "Welche Feier hat einen Fleck hinterlassen, und wovon?",
+        "Welcher Gast ist euch am liebsten?",
+        "Was stand in der einzigen schlechten Bewertung?",
+        "Wer saugt danach?"
+      ],
+      "evidence": [
+        {
+          "tag": "Klappbett",
+          "text": "Hinter dem Whiteboard steht ein Gästebett mit Schild: „Übernachtungsgast, bitte nicht stören.“",
+          "ask": "Wer hat da geschlafen, und was hat die Person bezahlt?"
+        },
+        {
+          "tag": "Cateringrechnung",
+          "text": "Eine Rechnung über 30 Muffins, gebucht auf die Kostenstelle der Buchhaltung.",
+          "ask": "Wessen Feier war das?"
+        },
+        {
+          "tag": "Schlüsseltresor",
+          "text": "Am Treppengeländer hängt ein Schlüsseltresor, der Code ist der Geburtstag deines Komplizen.",
+          "ask": "Wer hat den Code gewählt, und wer kennt ihn jetzt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Chef hat dort am Montag ein Meeting, und zur selben Zeit ist eine Generalprobe zur Hochzeit gebucht.",
+          "ask": "Wie bekommt ihr beides hin?"
+        },
+        {
+          "text": "Das Portal hat den Raum zur besten Location im Landkreis gekürt, und die Zeitung kommt.",
+          "ask": "Welchen Satz sagt ihr der Zeitung?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-005",
+      "title": "Hausregeln",
+      "charge": "Ihr habt im Materialraum ein Casino betrieben, und jemand hat sein Auto verloren.",
+      "brief": "Büroklammern dienten als Jetons, Stückwert ein Euro. Der größte Einsatz des Abends war eine Limousine von 2014, gesetzt von Herrn Gottfried aus der Lohnbuchhaltung.",
+      "place": "Materialraum, dritter Stock",
+      "time": "Donnerstags, 17:30 Uhr",
+      "known": [
+        "Das Roulette ist ein Drehteller aus der Teeküche.",
+        "Das Schild zum Höchsteinsatz besteht aus einem Paketaufkleber.",
+        "Gottfried fährt jetzt Bus."
+      ],
+      "questions": [
+        "Welches Spiel hat Gottfried gespielt?",
+        "Wer hat gegeben?",
+        "Wie ging das geheime Klopfzeichen?",
+        "Was habt ihr als Spieltisch benutzt?",
+        "Wo sind Gottfrieds Schlüssel?",
+        "Was habt ihr den großen Spielern serviert?"
+      ],
+      "followUps": [
+        "Was hat Gottfried zuletzt gesagt, bevor das Auto weg war?",
+        "Wer hat die Tür bewacht?",
+        "Wie nannte sich das Casino?",
+        "Was wurde sonst schon gesetzt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Schuldzettel",
+          "text": "Klebezettel mit „ein Mittagessen“, „zwei Freitage“ und „mein guter Tacker“. Einer trägt die Unterschrift eurer Chefin.",
+          "ask": "Was hat eure Chefin gesetzt, und hat sie gewonnen?"
+        },
+        {
+          "tag": "Büroklammern",
+          "text": "Eine Tüte mit 900 Klammern, gebogen zu etwas, das die Revision als Jetonstapel erkennt.",
+          "ask": "Wer hat sie gebogen, und warum so?"
+        },
+        {
+          "tag": "Gottfrieds Foto",
+          "text": "Im Materialraum hängt ein gerahmtes Bild von Gottfrieds Limousine mit goldenem Punkt.",
+          "ask": "Was steht unter dem Bild?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Gottfrieds Frau steht im Foyer und hat selbst eine Büroklammersammlung.",
+          "ask": "Welchen Handel bietet ihr ihr an?"
+        },
+        {
+          "text": "Die Revision will am Donnerstag dabeisitzen, um „die Quoten zu prüfen“.",
+          "ask": "Was bekommt die Revision zu sehen?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-006",
+      "title": "Neunzig Sekunden volle Leistung",
+      "charge": "Ihr habt in der Mikrowelle etwas erhitzt, das drei Stockwerke geräumt hat.",
+      "brief": "Die Feuerwehr traf um 12:14 Uhr ein und fand kein Feuer. Ein Brandmeister mit 22 Dienstjahren beschrieb den Geruch mit einem Wort und bat, sich setzen zu dürfen.",
+      "place": "Teeküche im dritten Stock",
+      "time": "Montag, 12:11 Uhr",
+      "known": [
+        "Auf der Dose stand „NICHT ESSEN, VERSUCH“.",
+        "Ihr wurdet beide gesehen, wie ihr euch die Nase zugehalten und gegrinst habt.",
+        "Die Mikrowelle wurde in einem verschweißten Sack abtransportiert."
+      ],
+      "questions": [
+        "Was war in der Dose?",
+        "Wer hat auf Start gedrückt?",
+        "Was lag danach noch auf dem Drehteller?",
+        "Wessen Rezept war das?",
+        "Was hat der Brandmeister beim Rauskommen gesagt?",
+        "Was habt ihr stattdessen zu Mittag gegessen?"
+      ],
+      "followUps": [
+        "Welche Farbe hatte es, als ihr die Tür aufgemacht habt?",
+        "Wen habt ihr zuerst beschuldigt?",
+        "Womit habt ihr dagegen angesprüht?",
+        "Was klebte am Deckel?"
+      ],
+      "evidence": [
+        {
+          "tag": "Geruchsmeldung",
+          "text": "Die Rechtsabteilung im fünften Stock beschreibt „Fisch, heiße Münzen und Sporttasche“.",
+          "ask": "Welcher Teil waren die Münzen?"
+        },
+        {
+          "tag": "Kühlschrank-Etikett",
+          "text": "Hinter der Hafermilch lag ein Etikett in deiner Schrift, datiert auf den 3. August.",
+          "ask": "Warum stand das seit August da?"
+        },
+        {
+          "tag": "Duftbäume",
+          "text": "Um 12:12 Uhr hingen elf Duftbäume fürs Auto an den Deckenplatten.",
+          "ask": "Woher hattet ihr so schnell elf Stück?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ein Kochsender hat vom Vorfall gelesen und will das Gericht nachkochen.",
+          "ask": "Was sind die drei Hauptzutaten?"
+        },
+        {
+          "text": "Eure Kollegin Frau Lorenz sagt, das war das Rezept ihrer Mutter. Sie verlangt ein Versöhnungsessen.",
+          "ask": "Was kocht ihr für Frau Lorenz?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-007",
+      "title": "Alles Gute, Ronny",
+      "charge": "Ihr habt eine Verabschiedung in den Ruhestand für einen Mann gefeiert, der nicht aufhören wollte, und er hat mitgemacht.",
+      "brief": "Ronny Petrak, 44, aus dem Versand, bekam eine goldene Uhr, Blechkuchen und eine Rede über seine vierzig Dienstjahre. Er war gerührt und kam seit Freitag nicht mehr.",
+      "place": "Laderampe und Pausenecke",
+      "time": "Freitag, 15:00 Uhr",
+      "known": [
+        "Auf dem Banner steht PETRI HEIL IM RUHESTAND.",
+        "Ronny hat noch nie geangelt.",
+        "Die Diashow mit Babyfotos zeigt jemand anderen."
+      ],
+      "questions": [
+        "Was hat Ronny laut eurer Rede an seinem ersten Tag getan?",
+        "Wer hat die Rede gehalten?",
+        "Woher kam die goldene Uhr?",
+        "Was hat Ronny in seiner Dankesrede gesagt?",
+        "Was stand auf dem Kuchen?",
+        "Warum habt ihr geglaubt, dass er geht?"
+      ],
+      "followUps": [
+        "Welche Ronny-Anekdote war die beste?",
+        "Wer hat auf der Karte ein trauriges Gesicht gemalt?",
+        "Wer hat fürs Geschenk gesammelt, und wie viel?",
+        "Was hat Ronny außer der Uhr mit heimgenommen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Gästebuch",
+          "text": "Der Prokurist schreibt: „Ronny, du hast mir alles beigebracht.“ Er ist seit letztem Monat da.",
+          "ask": "Was habt ihr dem Prokuristen über Ronny erzählt?"
+        },
+        {
+          "tag": "Angelrute",
+          "text": "An Ronnys Schreibtisch lehnt eine neue Rute mit Schleife, Kassenbon über 189 Euro.",
+          "ask": "Wer hat am meisten dazugegeben?"
+        },
+        {
+          "tag": "Mailbox-Nachricht",
+          "text": "Ronnys Frau sagt, er sei seit drei Tagen auf dem Sofa „in Rente“ und sehr glücklich.",
+          "ask": "Was habt ihr Ronnys Frau erzählt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Personalabteilung hat den Ruhestand gebucht. Ronny soll den Rentenantrag unterschreiben und bleibt weg.",
+          "ask": "Wie erklärt ihr der Personalabteilung Ronnys Rente?"
+        },
+        {
+          "text": "Ronny ist am Montag zurück, nennt es den schönsten Tag seines Lebens und will eine zweite Feier.",
+          "ask": "Was wird bei der zweiten Feier gefeiert?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-008",
+      "title": "Abwesenheitsnotiz",
+      "charge": "Ihr habt für neun Monate die Abwesenheitsnotiz aktiviert, seid nach Portugal gezogen und habt beide Bestnoten bekommen.",
+      "brief": "Jede Mail bekam dieselbe fröhliche Antwort. Eure Jahresgespräche loben die „außergewöhnliche Reaktionszeit“. Eure Stühle wurden von Unbekannt abgestaubt.",
+      "place": "Lissabon und die Plätze 14 und 15",
+      "time": "8. Januar bis 1. Oktober",
+      "known": [
+        "Die Notiz verspricht Antwort „noch heute“.",
+        "Über deinem Stuhl hing die ganze Zeit eine Jacke.",
+        "Eure Chefin wähnt euch im Büro in Bielefeld."
+      ],
+      "questions": [
+        "Was stand wörtlich in der Abwesenheitsnotiz?",
+        "Wie hieß eure Straße in Lissabon?",
+        "Wer hat eure Videocalls übernommen, und wie?",
+        "Womit habt ihr dort Geld verdient?",
+        "Was habt ihr eurer Chefin über Bielefeld erzählt?",
+        "Welchen Hintergrund habt ihr bei Videocalls eingestellt?"
+      ],
+      "followUps": [
+        "Was liegt jetzt gerade auf deinem Schreibtisch?",
+        "Wer aus dem Kollegium war eingeweiht?",
+        "Was habt ihr zur Weihnachtsfeier geschickt?",
+        "Was genau wurde in deiner Beurteilung gelobt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Sardinendose",
+          "text": "Auf dem Schreibtisch eurer Chefin stand eine Geschenkdose aus Lissabon: „Grüße vom Büro Bielefeld.“",
+          "ask": "Wer hat sie geschickt, und wie hat die Chefin reagiert?"
+        },
+        {
+          "tag": "Antwort um 3 Uhr",
+          "text": "Um 3 Uhr nachts ging eine Antwort raus, angehängt ein Foto von einem Teller Puddingtörtchen.",
+          "ask": "Warum habt ihr Törtchen angehängt?"
+        },
+        {
+          "tag": "Büropflanze",
+          "text": "Der Farn auf deinem Tisch gedeiht, täglich gegossen von einer unbekannten Person mit Schlüssel.",
+          "ask": "Wem hast du den Schlüssel gegeben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ihr seid beide zur Leitung des Büros Lissabon befördert worden, das es nicht gibt.",
+          "ask": "Was erzählt ihr der Chefin über die Belegschaft dort?"
+        },
+        {
+          "text": "Eure Chefin ist nächste Woche zur Tagung in Lissabon und möchte mit euch mittagessen.",
+          "ask": "Wohin geht ihr mit ihr, und wie lautet eure Geschichte?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "office-009",
+      "title": "Lizenz zum Rückmelden",
+      "charge": "Ihr habt von Kollegen jedes Mal eine Lizenzgebühr verlangt, wenn sie „zeitnah“ gesagt haben.",
+      "brief": "Seit Juni gingen Rechnungen über 2,50 Euro pro Nutzung an sechzig Beschäftigte. Die Buchhaltung hat 412 ohne Rückfrage bezahlt. Das Wort ist fast ausgestorben.",
+      "place": "Hafenkap Versicherung, 2. Stock",
+      "time": "Seit dem 3. Juni",
+      "known": [
+        "Die Rechnungen tragen ein Goldsiegel aus dem Bastelladen.",
+        "Für „auf dem Schirm haben“ kam eine zweite Gebühr dazu.",
+        "Ein Abteilungsleiter sagte nur noch „alsbald“ und bekam trotzdem eine Rechnung."
+      ],
+      "questions": [
+        "Wie heißt eure Lizenzfirma?",
+        "Wer hat mitgezählt, und wie?",
+        "Was kostet einmal „auf dem Schirm haben“?",
+        "Wer schuldet euch am meisten?",
+        "Was habt ihr von den Gebühren gekauft?",
+        "Was sagt ihr, wenn jemand nicht zahlen will?"
+      ],
+      "followUps": [
+        "Welcher Aufschlag gilt bei Verwendung in einer Mail?",
+        "Welche Floskel wollt ihr als Nächstes lizenzieren?",
+        "Wer hat Rabatt bekommen, und warum?",
+        "Wo bewahrt ihr das Bargeld auf?"
+      ],
+      "evidence": [
+        {
+          "tag": "Strichliste",
+          "text": "Ein Whiteboard mit Kürzeln und Strichen. Eine Zeile heißt „DOREEN (Wiederholungstäterin)“.",
+          "ask": "Was war mit Doreen los?"
+        },
+        {
+          "tag": "Unterlassung",
+          "text": "Ein Schreiben auf eurem eigenen Briefkopf an den Finanzchef, versiegelt mit einem Löwenaufkleber.",
+          "ask": "Womit habt ihr darin gedroht?"
+        },
+        {
+          "tag": "Knautschapfel",
+          "text": "Im Schaumstoffapfel auf dem Konferenztisch steckte ein winziges Aufnahmegerät.",
+          "ask": "Wer hat den Apfel dort hingelegt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Finanzchef will eine Firmenlizenz zum Festpreis für ein Jahr.",
+          "ask": "Welchen Preis nennt ihr?"
+        },
+        {
+          "text": "Ein Mann aus dem Vertrieb behauptet, „zeitnah“ 2008 erfunden zu haben, und will Nachzahlungen.",
+          "ask": "Wie beweist ihr das Gegenteil?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-010",
+      "title": "Großer Preis vom achten Stock",
+      "charge": "Ihr seid auf Bürostühlen vom achten Stock bis zum Brunnen im Foyer um die Wette gefahren.",
+      "brief": "Zwei Stühle, einer mit kaputter Rolle, schafften acht Stockwerke in unter sechs Minuten, per Lastenaufzug. Einer steht noch im Brunnen.",
+      "place": "Turmhaus Carlsen, 8. Stock bis Foyer",
+      "time": "Freitag, 18:45 Uhr",
+      "known": [
+        "Als Knieschoner dienten festgeschnallte Aktenordner.",
+        "Ein Hausmeister musste mit dem Wischmopp abwinken.",
+        "Die Verliererseite verließ das Haus, in ein Foyerbanner gewickelt."
+      ],
+      "questions": [
+        "Wer hat gewonnen, und wie knapp?",
+        "Was hattet ihr auf dem Kopf?",
+        "Worum habt ihr gewettet?",
+        "Wo war der erste Unfall?",
+        "Was hat der Hausmeister im Ziel gesagt?",
+        "Wer von euch ist im Brunnen gelandet?"
+      ],
+      "followUps": [
+        "Durch welche Abteilung habt ihr abgekürzt?",
+        "Wer ist zu euch in den Aufzug gestiegen, und in welchem Stock?",
+        "Womit wolltet ihr schneller werden?",
+        "Wie hat die Siegerseite gefeiert?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bremsspur",
+          "text": "Ein schwarzer Bogen führt durchs Marketing und endet am gerahmten Porträt des Firmengründers.",
+          "ask": "Was ist mit dem Porträt passiert?"
+        },
+        {
+          "tag": "Handy-Stoppuhr",
+          "text": "Die Uhr steht bei 5:52,3. Gehalten hat sie ein Praktikant, dem ein Titel versprochen wurde.",
+          "ask": "Welchen Titel habt ihr ihm versprochen?"
+        },
+        {
+          "tag": "Nasser Turnschuh",
+          "text": "Im Brunnen trieb ein Turnschuh, in der Lasche eine Euromünze.",
+          "ask": "Wofür war die Münze?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Chef hat die letzte Runde gesehen und fordert euch Montag mit seinem Ledersessel heraus.",
+          "ask": "Wie wollt ihr ihn schlagen, oder auch nicht?"
+        },
+        {
+          "text": "Der Werkschutz will die Strecke für den Fluchtplan haben.",
+          "ask": "Beschreibt sie: Wo seid ihr wie abgebogen?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-011",
+      "title": "Stellentausch",
+      "charge": "Ihr habt euch gegenseitig auf eure Stellen beworben und beide Zusagen bekommen.",
+      "brief": "Die Personalabteilung von Dunmann Feinkost hat für zwei besetzte Stellen zwei neue Leute eingestellt. Jede Person von euch bekam eine Willkommenstüte und eine Führung zum eigenen Schreibtisch.",
+      "place": "Dunmann Feinkost, Personalbüro",
+      "time": "Mittwoch und Donnerstag",
+      "known": [
+        "Jemand von euch hat sich mit dem Zweitnamen beworben.",
+        "Ihr habt beide mehr Gehalt bekommen.",
+        "Laut Protokoll haben beide „die Stelle wirklich verstanden“."
+      ],
+      "questions": [
+        "Unter welchem Namen hast du dich beworben?",
+        "Was ist laut dir deine größte Schwäche?",
+        "Wer hat das Gespräch geführt?",
+        "Was habt ihr übereinander als bisherige Kollegen gesagt?",
+        "Wie habt ihr euch verkleidet?",
+        "Welches Gehalt habt ihr gefordert?"
+      ],
+      "followUps": [
+        "Welche Frage zur Stelle deines Komplizen hat dich umgehauen?",
+        "Wen habt ihr als Referenz angegeben?",
+        "Was war in der Willkommenstüte?",
+        "Was stand in eurer Dankesmail?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lebenslauf",
+          "text": "In einem Lebenslauf steht unter Erfolge: „Abteilung vor einem Ordnerbrand gerettet.“",
+          "ask": "Welcher Ordnerbrand?"
+        },
+        {
+          "tag": "Gesprächsnotizen",
+          "text": "Der Abteilungsleiter notiert: „Stark. Seltsam vertraut. Riecht wie die alte Besetzung.“",
+          "ask": "Was habt ihr benutzt, um anders zu riechen?"
+        },
+        {
+          "tag": "Türschilder",
+          "text": "Die beiden Messingschilder wurden vertauscht. Auf einem Klebezettel steht „passt schon“.",
+          "ask": "Wer hat getauscht, und wer hat den Zettel geschrieben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Morgen ist euer erstes Probezeitgespräch, und ihr müsst eure eigene Nachfolge einarbeiten.",
+          "ask": "Was bringst du deinem Komplizen am ersten Tag bei?"
+        },
+        {
+          "text": "Die Personalabteilung hat es gemerkt und bietet euch für euer Schweigen eine dritte Stelle.",
+          "ask": "Was ist das für eine Stelle, und wer nimmt sie?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-012",
+      "title": "Praktikant am Steuer",
+      "charge": "Ihr habt einen Tag lang den Praktikanten zum Chef gemacht, und die Aktie steht neun Prozent höher.",
+      "brief": "Tim, neunzehn, saß mit eurem Segen von 9 bis 17 Uhr im Chefbüro. Er strich drei Meetings, schloss die Lagerzufahrt in Hanau und genehmigte Mittagsschlaf.",
+      "place": "Chefbüro, 12. Stock",
+      "time": "Montag, 9 bis 17 Uhr",
+      "known": [
+        "Tims Sakko war zwei Nummern zu groß.",
+        "Anleger fragen, wer die neue Stimme in der Telefonkonferenz war.",
+        "Dem Aufsichtsrat habt ihr gesagt, Tim stehe „unter Beobachtung“."
+      ],
+      "questions": [
+        "Was war Tims erste Entscheidung?",
+        "Woher hattet ihr das Sakko?",
+        "Was hat Tim am großen Schreibtisch zu Mittag gegessen?",
+        "Wen hat Tim befördert?",
+        "Was habt ihr in der Anlegerkonferenz gesagt?",
+        "Was habt ihr Tim bezahlt?"
+      ],
+      "followUps": [
+        "Welches Meeting hat Tim vorzeitig beendet?",
+        "Was hat Tim umbenannt?",
+        "Was hat Tims Mutter am Telefon gesagt?",
+        "Wen habt ihr an dem Tag vom Büro ferngehalten?"
+      ],
+      "evidence": [
+        {
+          "tag": "Rundschreiben",
+          "text": "An alle: „Jede Mail hat ab jetzt weniger als einen Satz. Liebe Grüße, Tim.“",
+          "ask": "Wer hat ihm beim Verschicken geholfen?"
+        },
+        {
+          "tag": "Energydosen",
+          "text": "Vierzehn leere Dosen im Papierkorb des Chefs und unterm Tisch eine Skateboardrolle.",
+          "ask": "Was ist mit dem restlichen Skateboard passiert?"
+        },
+        {
+          "tag": "Organigramm",
+          "text": "Ein Wachsmal-Organigramm zeigt Tim ganz oben und euch beide unter „Sonstiges“.",
+          "ask": "Warum steht ihr unter „Sonstiges“?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Freitag endet Tims Praktikum, und der Aufsichtsrat will ihn zum Vorstand machen.",
+          "ask": "Welchen Rat gebt ihr Tim?"
+        },
+        {
+          "text": "Tim sagt, er habe sich Notizen über euch gemacht und werde sie gleich vorlesen.",
+          "ask": "Was in den Notizen macht euch Sorgen?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-013",
+      "title": "Die gute Teeküche",
+      "charge": "Ihr habt hinter der Teeküche eine zweite, bessere gebaut und niemandem davon erzählt.",
+      "brief": "Ein Hausmeister hat den Snackautomaten verschoben und eine Tür gefunden, dahinter zwei Fernsehsessel, ein Waffeleisen und ein gerahmter Plan mit nur euren Namen.",
+      "place": "Hinter dem Snackautomaten, 5. Stock",
+      "time": "Seit elf Monaten in Betrieb",
+      "known": [
+        "Der Raum ist besser beleuchtet als das Chefbüro.",
+        "Eine Lavalampe wurde über die IT abgerechnet.",
+        "Seit dem Frühjahr riecht man Ahornsirup durch die Rigipswand."
+      ],
+      "questions": [
+        "Wie kommt man rein?",
+        "Wie lautet das Passwort?",
+        "Welches Möbelstück habt ihr zuerst reingeschafft?",
+        "Was hängt an der Wand?",
+        "Wer hätte den Raum fast entdeckt, und wie habt ihr das vertuscht?",
+        "Was steht freitags auf der Karte?"
+      ],
+      "followUps": [
+        "Wer von euch hat den besseren Sessel?",
+        "Was macht ihr laut eigener Aussage in der Mittagspause?",
+        "Wohin ist die Wand, als ihr die Tür reingeschnitten habt?",
+        "Wie habt ihr den Raum genannt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Waffelbuch",
+          "text": "Ein Heft zählt 212 Waffeln, 34 davon „für Gast“, ohne Namen.",
+          "ask": "Wer ist der Gast?"
+        },
+        {
+          "tag": "Farbmuster",
+          "text": "Auf der Karte „Stiller Ozean“ sind zwei Häkchen und ein sehr wütendes Kreuz.",
+          "ask": "Wer wollte welche Farbe?"
+        },
+        {
+          "tag": "Schnarchaufnahme",
+          "text": "Ein Kollege hat dienstags um 14:30 Uhr gleichmäßiges Schnarchen aus der Wand aufgenommen.",
+          "ask": "Wer hat geschnarcht, und was hat die andere Person getan?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Firma will euren Raum zur neuen Lounge für die Geschäftsleitung machen.",
+          "ask": "Was würdet ihr vor der Übergabe rausräumen?"
+        },
+        {
+          "text": "In eurem Raum gibt es eine dritte Tür, die keiner von euch gebaut hat.",
+          "ask": "Wen habt ihr dahinter gefunden?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-014",
+      "title": "Spesenposten neun",
+      "charge": "Ihr habt ein Pferd als Spesen abgerechnet.",
+      "brief": "Eure Oktoberabrechnung nennt Taxi, Mittagessen, Parkgebühr und ein Kaltblut für 4800 Euro, gebucht unter „Kundenfahrten“. Sie wurde genehmigt.",
+      "place": "Kreditorenbuchhaltung und ein Stall",
+      "time": "Eingereicht am 4. Oktober",
+      "known": [
+        "Auf der Quittung steht der Name des Pferdes: Brezel.",
+        "Ein Sattel wurde separat als „ergonomisches Sitzen“ eingereicht.",
+        "Brezel trägt einen Firmenausweis um den Hals."
+      ],
+      "questions": [
+        "Was war der geschäftliche Grund für das Pferd?",
+        "Wer hat die Abrechnung genehmigt?",
+        "Wo steht Brezel im Stall?",
+        "Wer ist damit zum Kunden geritten?",
+        "Was hat der Kunde gesagt?",
+        "Unter welchem Posten habt ihr das Heu gebucht?"
+      ],
+      "followUps": [
+        "Welche Farbe hat Brezel?",
+        "Wer hat in den Sattel gebissen, und warum?",
+        "Was habt ihr der Prüferin zur Abschreibung gesagt?",
+        "Wer von euch ist runtergefallen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Futtermittelquittung",
+          "text": "Zwei Ballen, ein Leckstein und ein Geburtstags-Möhrenkuchen, gebucht als „Teamessen“.",
+          "ask": "Wessen Geburtstag stand auf dem Kuchen?"
+        },
+        {
+          "tag": "Kamerabild",
+          "text": "Um 7:42 Uhr ist in Aufzug 2 ein Pferdehinterteil zu sehen.",
+          "ask": "In welchen Stock wolltet ihr mit Brezel?"
+        },
+        {
+          "tag": "Strafzettel",
+          "text": "Ein Knöllchen ohne zugehöriges Auto, mit Strohband an eine Laterne gebunden.",
+          "ask": "Wem habt ihr das Knöllchen angehängt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Brezel steht jetzt im Mitarbeiterverzeichnis, und das Jahresgespräch ist fällig.",
+          "ask": "Welche Note bekommt Brezel?"
+        },
+        {
+          "text": "Die Prüfung erkennt das Pferd an. Jetzt soll Brezel persönlich zur Besprechung über Kundenfahrten.",
+          "ask": "Was habt ihr auf Brezels Tischkarte geschrieben?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-015",
+      "title": "Mikro an",
+      "charge": "Ihr habt einen privaten Streit über Suppe an viertausend Aktionäre übertragen.",
+      "brief": "Während der Quartalskonferenz blieben zwei Mikrofone acht Minuten lang offen. Zu hören waren klare Ansichten über Linsen. Der Kurs gab nach und erholte sich.",
+      "place": "Raum für Anlegerpflege",
+      "time": "Donnerstag, 14:00 bis 14:08 Uhr",
+      "known": [
+        "Jemand sagte: „Du weißt, was du mit der Kelle gemacht hast.“",
+        "Ein Analyst hat eine Rückfrage zur Hummersuppe.",
+        "Die Rechtsabteilung ist gespalten."
+      ],
+      "questions": [
+        "Mit welcher Suppe fing es an?",
+        "Was wurde als Erstes gesagt, als ihr euch stumm glaubtet?",
+        "Wer hat gesagt: „Immer machst du das“?",
+        "Was habt ihr geworfen, falls überhaupt?",
+        "Wer hat euch auf die Schulter getippt?",
+        "Wie habt ihr die Konferenz beendet?"
+      ],
+      "followUps": [
+        "Was stimmt mit der Suppe deines Komplizen nicht?",
+        "Wessen Oma wurde erwähnt?",
+        "Wer unter den Aktionären stand auf deiner Seite?",
+        "Was habt ihr danach zu Mittag gegessen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Mitschrift",
+          "text": "Zeile 44: „Wenn du da noch einmal Liebstöckel reintust, verkaufe ich meine Aktien.“",
+          "ask": "Wer von euch hat das gesagt?"
+        },
+        {
+          "tag": "Kannendeckel",
+          "text": "Ein Thermosdeckel klemmte im Konferenztelefon und drückte die Stummtaste falsch herum.",
+          "ask": "Wessen Kanne war das, und was war drin?"
+        },
+        {
+          "tag": "Aktionärsmail",
+          "text": "Ein Rentner schreibt: „Beim Satz mit den Croutons musste ich weinen. Rufen Sie mich wegen Ihrer Ehe an.“",
+          "ask": "Was habt ihr über Croutons gesagt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Aktionäre haben beschlossen, die Suppenfrage auf der Hauptversammlung abzustimmen.",
+          "ask": "Wie formuliert ihr eure Seite?"
+        },
+        {
+          "text": "Ein Suppenhersteller will euch als Ehepaar sponsern, obwohl ihr nur Kollegen seid.",
+          "ask": "Welchen Werbespruch schlagt ihr vor?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-016",
+      "title": "Blatt für Blatt",
+      "charge": "Ihr habt den Gummibaum aus dem Büro entführt und Erpresserbriefe mit je einem Blatt verschickt.",
+      "brief": "Der Gummibaum, genannt Stefan, verließ am Montag das Foyer. Vier Briefe sind da, jeder mit Blatt. Der Finanzchef hatte Stefan elf Jahre und steckt das schlecht weg.",
+      "place": "Foyer von Pfennig & Partner",
+      "time": "Montag, 18:20 Uhr, und danach",
+      "known": [
+        "Die Briefe sind in der Firmenschrift getippt.",
+        "Stefan wurde mit Sonnenbrille in einem Taxi gesehen.",
+        "Zu den Forderungen gehört ein freier Freitag."
+      ],
+      "questions": [
+        "Wo wird Stefan festgehalten?",
+        "Wie lauten eure Forderungen, der Reihe nach?",
+        "Wie habt ihr ihn aus dem Foyer bekommen?",
+        "Was stand im ersten Brief?",
+        "Wer gießt ihn?",
+        "Welches Foto habt ihr als Lebenszeichen geschickt?"
+      ],
+      "followUps": [
+        "Wie viele Blätter hat er noch?",
+        "Wie habt ihr euch im Brief genannt?",
+        "Wen hat der Finanzchef zuerst verdächtigt?",
+        "Was hat der Finanzchef am Telefon geboten?"
+      ],
+      "evidence": [
+        {
+          "tag": "Blumenerde",
+          "text": "Eine Erdspur führt vom Foyer zu einem Kombi und dann in die Badewanne einer Wohnung.",
+          "ask": "Wessen Badewanne?"
+        },
+        {
+          "tag": "Lebenszeichen",
+          "text": "Stefan neben der Zeitung von heute, einer Tasse Kaffee und einem winzigen Strickmützchen.",
+          "ask": "Wer hat die Mütze gestrickt?"
+        },
+        {
+          "tag": "Druckprotokoll",
+          "text": "Um 17:58 Uhr wurde von deinem Platz „ERPRESSUNG FINAL v3“ gedruckt.",
+          "ask": "Was war an Fassung eins und zwei falsch?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Finanzchef zahlt: euren Freitag und zwei weitere. In einer Stunde will er Stefan.",
+          "ask": "Stefan hat eine neue Verletzung. Was ist passiert?"
+        },
+        {
+          "text": "Eine andere Abteilung hat euch Stefan geklaut und verlangt eine Pizzarunde.",
+          "ask": "Wie verhandelt ihr um eure eigene Geisel?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-017",
+      "title": "Hutmittwoch",
+      "charge": "Ihr habt allen Neuen erzählt, dass mittwochs Hutpflicht ist, und jetzt steht es im Handbuch.",
+      "brief": "23 neue Leute tragen seit Januar jeden Mittwoch Hut. Abschnitt 7.4 nennt die zulässigen Krempen. Ein Mann aus der Rechtsabteilung wurde wegen einer Wollmütze abgemahnt.",
+      "place": "Eichgrund Abrechnungsdienst",
+      "time": "Jeden Mittwoch seit Januar",
+      "known": [
+        "Ihr habt erzählt, der Gründer sei einem Sonnenbrand erlegen.",
+        "Auch die alte Belegschaft glaubt es und macht mit.",
+        "Der Gründer lebt und spielt Boule."
+      ],
+      "questions": [
+        "Welche Vorgeschichte habt ihr den Neuen erzählt?",
+        "Was ist die Strafe für keinen Hut?",
+        "Welchen Hut trägst du?",
+        "Wer sitzt im Hutausschuss?",
+        "Was habt ihr gesagt, als der Gründer ohne Hut kam?",
+        "Welche Hüte sind verboten?"
+      ],
+      "followUps": [
+        "Was habt ihr zu den Krempen ins Handbuch geschrieben?",
+        "Wer wurde als Erstes abgemahnt?",
+        "Was gibt es für den schönsten Hut?",
+        "Womit habt ihr die Personalabteilung überzeugt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Handbuchentwurf",
+          "text": "Neben 7.4 steht in deiner Schrift: „Noch was zu Bommeln. Wegen Carsten.“",
+          "ask": "Womit hat Carsten eine Bommelregel verdient?"
+        },
+        {
+          "tag": "Porträt",
+          "text": "Im Flur trägt der Gründer auf seinem Porträt jetzt einen Sombrero aus Filzstift.",
+          "ask": "Wer hat ihn gemalt, und an welchem Tag?"
+        },
+        {
+          "tag": "Papierhüte",
+          "text": "Sechzig Schiffchenhüte aus Papier, über das Schulungsbudget bestellt, geliefert zu dir nach Hause.",
+          "ask": "Wo sind die Hüte jetzt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Zentrale will den Hutmittwoch an allen 40 Standorten, mit Startvideo.",
+          "ask": "Wie lautet der erste Satz im Video?"
+        },
+        {
+          "text": "Jemand Neues hat den Schwindel entdeckt und verlangt fürs Schweigen den Sockendonnerstag.",
+          "ask": "Worauf lasst ihr euch ein?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-018",
+      "title": "Vertrauensfall",
+      "charge": "Ihr habt aus dem Teamausflug eine echte Überlebenslage gemacht.",
+      "brief": "Geplant waren ein Klettergarten und ein Mittagessen. Am Sonntag hatten vierzehn Angestellte einen Unterstand gebaut, eine Führung gewählt und eine Tüte Salzstangen rationiert.",
+      "place": "Waldheim Fichtenrauschen, Hütte 4",
+      "time": "Samstag 10 Uhr bis Sonntag",
+      "known": [
+        "Der Bus wurde vorzeitig weggeschickt.",
+        "Warme Dusche und Snackautomat waren die ganze Zeit sieben Minuten entfernt.",
+        "Jemandem aus dem Marketing ist ein beachtlicher Stoppelbart gewachsen."
+      ],
+      "questions": [
+        "Wer hat den Bus weggeschickt?",
+        "Was stand im Umschlag „Phase zwei“?",
+        "Wen hat die Gruppe zum Anführer gewählt?",
+        "Was ist euch als Erstes ausgegangen?",
+        "Wer hat den Ehering gegen einen Müsliriegel getauscht?",
+        "Was habt ihr im Rucksack versteckt?"
+      ],
+      "followUps": [
+        "Woraus habt ihr den Unterstand gebaut?",
+        "Womit habt ihr den Trainer nach Hause geschickt?",
+        "Wer war nach allgemeiner Meinung nutzlos?",
+        "Welches Notsignal habt ihr nie gegeben?"
+      ],
+      "evidence": [
+        {
+          "tag": "Trillerpfeife",
+          "text": "Unter einem Stein lag die Pfeife des Trainers mit dem Zettel: „Keiner pfeift.“",
+          "ask": "Warum habt ihr sie vergraben?"
+        },
+        {
+          "tag": "Riegelpapier",
+          "text": "Sonntag gefunden: sechs Verpackungen von Schokoriegeln, alle in einem Schlafsack.",
+          "ask": "Wessen Schlafsack, und wer wusste es?"
+        },
+        {
+          "tag": "Geritzter Baum",
+          "text": "In einen Stamm ist „TAG 2“ geritzt, darunter, wer wem einen Müsliriegel schuldet.",
+          "ask": "Wem schuldest du was, und wofür?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Firma meldet bessere Stimmung und will von euch im Januar die Winterausgabe.",
+          "ask": "Was wird im Januar anders?"
+        },
+        {
+          "text": "Ein Kollege ist nicht aus dem Wald gekommen und schreibt, es gefalle ihm dort.",
+          "ask": "Was habt ihr seiner Vorgesetzten gesagt?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-019",
+      "title": "Der koffeinfreie Monat",
+      "charge": "Ihr habt das ganze Haus einen Monat lang auf koffeinfreien Kaffee gesetzt, um zu sehen, was passiert.",
+      "brief": "Vom 1. Februar bis 1. März sank die Leistung, zwei Abteilungen fusionierten aus Verwirrung, und die Buchhaltung geht seitdem um 20:30 Uhr ins Bett.",
+      "place": "Alle sechs Etagen im Haus Delmer",
+      "time": "1. Februar bis 1. März",
+      "known": [
+        "Die Bohnenbehälter wurden nach 22 Uhr nachgefüllt.",
+        "Ein Mann aus dem Versand sagt, ihr habt ihm „eine echte Tasse“ für elf Euro verkauft.",
+        "Eine Tabelle erfasst „beobachtete Nickerchen“."
+      ],
+      "questions": [
+        "Wo habt ihr den echten Kaffee versteckt?",
+        "In wessen Kofferraum lagen die echten Bohnen?",
+        "Wer hat im Montagsmeeting zuerst gegähnt, und was war angeblich schuld?",
+        "Was war laut eurer Auskunft in deiner Thermoskanne?",
+        "Wie habt ihr den Geschmack erklärt?",
+        "Wer ist in einem Meeting eingeschlafen, und in welchem?"
+      ],
+      "followUps": [
+        "Was habt ihr in die Spalte Bemerkungen geschrieben?",
+        "Welche Etage war am wütendsten?",
+        "Was habt ihr dem Kaffeelieferanten gesagt?",
+        "Wer von euch hat mehr geschummelt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bestellschein",
+          "text": "Zwanzig Kilo entkoffeinierter Kaffee, gebucht auf „Gesundheitsförderung“, mit Notiz in deiner Schrift.",
+          "ask": "Was steht in der Notiz?"
+        },
+        {
+          "tag": "Schlafmaske",
+          "text": "In der Schublade des Finanzchefs lag eine Seidenmaske, bestickt mit „Das wart ihr“.",
+          "ask": "Wer hat sie bestickt, und wann habt ihr davon erfahren?"
+        },
+        {
+          "tag": "Aushang",
+          "text": "Die Leitung kündigt eine Klausur an, „um verlorene Energie zurückzuholen“. Mit euren Namen.",
+          "ask": "Was habt ihr für die Klausur vorgeschlagen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Krankmeldungen sind zurückgegangen, und der Vorstand will es für immer koffeinfrei.",
+          "ask": "Wie kommt ihr jetzt an echten Kaffee?"
+        },
+        {
+          "text": "Am Kaffeeautomaten rottet sich eine Menge zusammen, und dein Name ist gefallen.",
+          "ask": "Was sagt ihr der Menge?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-020",
+      "title": "Am Apparat",
+      "charge": "Ihr seid eine Woche lang als Chefin ans Telefon gegangen und habt eine Fusion abgeschlossen.",
+      "brief": "Frau Witkamp war auf Schweigekreuzfahrt. Ihr Telefon schwieg nicht. Die Spedition Cordes hat in fünf Gesprächen einer Fusion zugestimmt und will jetzt persönlich einschlagen.",
+      "place": "Witkamp Holding, Chefetage",
+      "time": "10. bis 17. Juli",
+      "known": [
+        "Eine Person sprach, die andere flüsterte Zahlen.",
+        "Am Samstag ist Abendessen mit Handschlag.",
+        "Der Vertrag enthält eine Klausel über ein Firmenboot."
+      ],
+      "questions": [
+        "Wie habt ihr euch als sie am Telefon gemeldet?",
+        "Wie hieß der Mann bei Cordes?",
+        "Auf welchen Preis habt ihr euch geeinigt?",
+        "Was habt ihr verlangt, das nichts mit dem Geschäft zu tun hat?",
+        "Was habt ihr zum Boot gesagt?",
+        "Was habt ihr gemacht, als ihre Mutter anrief?"
+      ],
+      "followUps": [
+        "Wie habt ihr den Cordes-Chef genannt, als der Name weg war?",
+        "Womit habt ihr eure Stimme verstellt?",
+        "Welches Essen habt ihr zugesagt?",
+        "Wer von euch hat die Zahlen falsch notiert?"
+      ],
+      "evidence": [
+        {
+          "tag": "Gesprächsmitschnitt",
+          "text": "Jedes Gespräch endet bei euch mit „Hab dich lieb, tschüss“. Cordes sagt es inzwischen zurück.",
+          "ask": "Wer hat damit angefangen, und warum?"
+        },
+        {
+          "tag": "Schreibunterlage",
+          "text": "Gekritzelt sind ein Boot, die Zahl 4,2 und „WAHRSCHEINLICH KEIN ECHTES GELD“.",
+          "ask": "Wofür steht die 4,2?"
+        },
+        {
+          "tag": "Reinigung",
+          "text": "Am Freitag wurden unter deinem Namen zwei Blazer von Frau Witkamp abgeholt.",
+          "ask": "Wer trägt beim Essen welchen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Kreuzfahrt endete früher. Frau Witkamp sitzt beim Essen neben euch.",
+          "ask": "Wie stellt ihr sie vor?"
+        },
+        {
+          "text": "Der Cordes-Chef gesteht, dass er auch nicht der Chef ist. Er ist der Fahrer.",
+          "ask": "Was wird aus dem Geschäft?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "office-021",
+      "title": "Wöchentlicher Austausch",
+      "charge": "Ihr habt eine zweistündige Besprechung ohne jeden Zweck angesetzt, um zu sehen, wer es merkt.",
+      "brief": "Neunzehn Leute kamen zum „Abstimmungstermin“. Laut Protokoll ging es elf Minuten um das Wort Abstimmung. Der Termin wurde verlängert, läuft wöchentlich und hat ein Budget.",
+      "place": "Besprechungsraum 3, Kessler Gruppe",
+      "time": "Dienstags, 14 bis 16 Uhr",
+      "known": [
+        "Die Tagesordnung bestand aus einem Punkt: „Gedanken“.",
+        "Zwei Direktoren wollen inzwischen den Vorsitz.",
+        "Jemand hat ein Flipchart geholt und ein Dreieck gemalt."
+      ],
+      "questions": [
+        "Was stand in der ersten Einladung bei „Ort“?",
+        "Wer hat die erste Sitzung geleitet?",
+        "Wofür stand das Dreieck?",
+        "Welche Aufgaben habt ihr verteilt?",
+        "Mit welchem Gebäck habt ihr die Leute gehalten?",
+        "Wer hat endlich gefragt, wozu das gut ist?"
+      ],
+      "followUps": [
+        "Was habt ihr darauf geantwortet?",
+        "Wer von euch konnte schlechter ernst bleiben?",
+        "Was kam in den Themenspeicher?",
+        "Wer hat es am ernstesten genommen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Protokoll",
+          "text": "Punkt 6: „Beide Einladenden sehen Priorität.“ Punkt 7: „Einladende waren 20 Minuten weg.“",
+          "ask": "Wo wart ihr die zwanzig Minuten?"
+        },
+        {
+          "tag": "Bingozettel",
+          "text": "Ein Bingo mit „Synergie“, „Kapazitäten“ und „wie gesagt“, eine Reihe durchgestrichen.",
+          "ask": "Wer hat gewonnen, und was gab es?"
+        },
+        {
+          "tag": "Budgetantrag",
+          "text": "1800 Euro für „Besprechungsmaterial“, genehmigt von jemandem, der selbst teilnimmt.",
+          "ask": "Was ist das für Material?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Runde liefert jetzt Ergebnisse. Ein neues Produkt ist dabei entstanden.",
+          "ask": "Was ist das Produkt?"
+        },
+        {
+          "text": "Eine Beraterin soll eure Besprechung auf Effizienz prüfen. Sie sitzt schon im Raum.",
+          "ask": "Wie rechtfertigt ihr den Termin?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    }
+  ]
+}

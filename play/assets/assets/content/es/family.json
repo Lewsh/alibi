@@ -1,0 +1,1241 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "es",
+  "category": "family",
+  "pack": "family",
+  "cases": [
+    {
+      "id": "family-001",
+      "title": "Volvió por los demás",
+      "charge": "Le enseñaron al hámster de la clase a escaparse, y volvió por los otros.",
+      "brief": "El lunes, Galletita escapó del aula 12 por su cuenta. Volvió el martes por la noche. El miércoles también faltaban los jerbos, el conejillo de Indias y una tortuga muy lenta.",
+      "place": "Sala 12, Escuela de la Vista Linda",
+      "time": "Miércoles, antes del primer timbre",
+      "known": [
+        "Encontraron en la jaula una escalerita hecha con palitos de manualidades.",
+        "La rueda de Galletita había sido reemplazada por un mapa.",
+        "Se anotaron para darle de comer al hámster tres fines de semana seguidos."
+      ],
+      "questions": [
+        "¿Qué truco le enseñaste primero?",
+        "¿Qué usabas como premio?",
+        "¿Dónde está ahora el conejillo de Indias?",
+        "¿Quién armó la escalerita?",
+        "¿Qué le dijiste a la maestra el miércoles?",
+        "¿Qué estaba dibujado en el mapa del hámster?"
+      ],
+      "followUps": [
+        "¿Qué animal no quiso irse?",
+        "¿Qué usaron como vallas de entrenamiento?",
+        "¿Quién dio la señal y cuál fue?",
+        "¿Qué se llevó la tortuga?"
+      ],
+      "evidence": [
+        {
+          "tag": "Rastro de semillas",
+          "text": "Un rastro de semillas de girasol va del aula 12 al asiento trasero del auto de su familia.",
+          "ask": "¿Cómo llegaron semillas al coche?"
+        },
+        {
+          "tag": "Túnel de práctica",
+          "text": "Cuarenta y dos tubos de papel de cocina pegados de punta a punta aparecieron bajo su cama.",
+          "ask": "¿Quién pegó los tubos y dónde terminaban?"
+        },
+        {
+          "tag": "Carnet de biblioteca",
+          "text": "Un carnet se usó para retirar «Las cerraduras y su funcionamiento» dos días antes de la fuga.",
+          "ask": "¿Quién se lo leyó al hámster?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La pecera de la directora está vacía y hay unas huellas húmedas minúsculas.",
+          "ask": "¿Cómo viajó el pez dorado?"
+        },
+        {
+          "text": "Galletita volvió a su jaula, solo, con una mochilita muy chica puesta.",
+          "ask": "¿Qué hay en la mochilita?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-002",
+      "title": "Torta de sillón",
+      "charge": "Se comieron la torta de cumpleaños de la directora y la reemplazaron por un cojín del sillón cubierto de glaseado.",
+      "brief": "A las dos de la tarde, la directora Dunbar pidió un deseo, tomó el cuchillo grande y no pudo cortar su torta. Lo intentó de nuevo, con ganas. Por dentro era espuma.",
+      "place": "Sala de maestros, Escuela del Cabo del Arce",
+      "time": "Viernes, 14:00 h",
+      "known": [
+        "El glaseado era del bueno, aplicado con una regla.",
+        "Uno de ustedes tiene la lengua azul.",
+        "Al sillón de la sala de enfermería le falta un cojín."
+      ],
+      "questions": [
+        "¿De qué sabor era la torta de verdad?",
+        "¿Quién llevó el cojín?",
+        "¿De qué color era el glaseado que usaron?",
+        "¿Dónde se comieron la torta?",
+        "¿Qué escribieron arriba?",
+        "¿Quién debía estar cuidando la puerta de la sala?"
+      ],
+      "followUps": [
+        "¿Cómo hicieron para que el glaseado se pegara?",
+        "¿Cuál de ustedes se quedó con la esquina del pastel?",
+        "¿Qué dijiste cuando ella intentó cortarla?",
+        "¿Qué usaron como tenedores?"
+      ],
+      "evidence": [
+        {
+          "tag": "Plato de papel",
+          "text": "En un plato debajo del escritorio hay una nota: «Querida directora: te guardé la flor de azúcar. Luego me la comí».",
+          "ask": "¿Qué flor era y quién se la comió?"
+        },
+        {
+          "tag": "Parte de enfermería",
+          "text": "La enfermera dice que dos niños pidieron «algo para el dolor de barriga. Tenemos más glaseado que barriga».",
+          "ask": "¿Qué le dijiste que habías comido?"
+        },
+        {
+          "tag": "Registro de arte",
+          "text": "En el aula de arte faltan un tubo de colorante rojo y una espátula para pasteles que nadie recuerda haber visto antes.",
+          "ask": "¿Dónde está la espátula ahora?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A la directora Dunbar le gustó el cojín y quiere el mismo pastelero para su fiesta de jubilación.",
+          "ask": "¿Qué forma tendrá la torta de la jubilación?"
+        },
+        {
+          "text": "El pastel que se comieron era de la subdirectora. El de la directora sigue en el refrigerador.",
+          "ask": "¿Qué van a hacer con la segunda torta?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-003",
+      "title": "Noche de ojos saltones",
+      "charge": "Le pusieron ojos saltones a absolutamente todo en un supermercado.",
+      "brief": "El supermercado de don Hadley abrió el sábado y encontró 4.000 pares de ojos mirándolo. Melones, trapeadores, la vidriera de la farmacia. Un gerente está quietísimo en congelados.",
+      "place": "Supermercado de don Hadley, los nueve pasillos",
+      "time": "Viernes, entre las 21 y las 22",
+      "known": [
+        "Un huevo tiene tres ojos.",
+        "Una tienda de manualidades le vendió toda su góndola de ojos saltones a alguien en bicicleta.",
+        "También les pintaron cejas a las langostas."
+      ],
+      "questions": [
+        "¿En qué pasillo empezaron?",
+        "¿Qué se llevó los ojos más grandes?",
+        "¿Cuántas bolsas de ojos compraron?",
+        "¿Quién hizo las cejas de las langostas?",
+        "¿Cómo metieron los ojos al supermercado?",
+        "¿Qué cosa tenía la cara más sorprendida?"
+      ],
+      "followUps": [
+        "¿Qué nombre le pusieron al melón?",
+        "¿Qué compraron para parecer clientes?",
+        "¿Cuál de ustedes se subió al carrito?",
+        "¿Qué le dijiste a la persona que llenaba los estantes de noche?"
+      ],
+      "evidence": [
+        {
+          "tag": "Rueda de carrito",
+          "text": "Un carrito en el estacionamiento tiene un ojo en cada rueda y una nota escrita con tu letra: «Ponles ojos a los guisantes».",
+          "ask": "¿Pusieron un ojo a cada guisante?"
+        },
+        {
+          "tag": "Recibo de caja automática",
+          "text": "A las 21:58 alguien compró una sola banana y pagó en monedas. La banana ya tenía ojos.",
+          "ask": "¿Por qué compraron la banana?"
+        },
+        {
+          "tag": "Bolsillo de chaqueta",
+          "text": "Tu mamá encontró un ojo suelto en la secadora y luego unos doscientos más en el bolsillo de tu chaqueta.",
+          "ask": "¿Qué le dijiste a mamá que eran?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Las ventas subieron. El gerente quiere que los ojos se queden y que pongan otros nuevos cada temporada.",
+          "ask": "¿Qué les ponen a los pavos navideños?"
+        },
+        {
+          "text": "Una clienta dice que el trapeador la siguió hasta su casa.",
+          "ask": "¿Qué nombre le pusiste al trapeador?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-004",
+      "title": "Piscina de gelatina",
+      "charge": "Llenaron la piscina de la escuela con gelatina de lima, y cuajó.",
+      "brief": "El equipo de natación de Brookdale llegó a las seis. La entrenadora Álvarez dio un paso dentro de la piscina y se quedó de pie sobre la superficie.",
+      "place": "Escuela de Brookdale, piscina techada",
+      "time": "Lunes, 6:00 h",
+      "known": [
+        "Ochocientas cajas vacías se apilaban en el vestuario.",
+        "Tomaron prestado un carro del departamento de teatro.",
+        "Encontraron una cuchara parada de punta en la parte honda."
+      ],
+      "questions": [
+        "¿Con qué la revolvieron?",
+        "¿Cómo calentaron el agua?",
+        "¿Dónde compraron tantas cajas?",
+        "¿Quién vació la última caja?",
+        "¿Qué pusieron en el medio?",
+        "¿Quién la probó primero?"
+      ],
+      "followUps": [
+        "¿Qué sabor estuvieron a punto de usar?",
+        "¿Cuál de ustedes se cayó antes de que cuajara?",
+        "¿Qué le dijiste al bedel?",
+        "¿A qué olía por la mañana?"
+      ],
+      "evidence": [
+        {
+          "tag": "Zapatillas verdes",
+          "text": "En la entrada de su casa apareció un par de zapatos deportivos teñidos de verde lima hasta los tobillos.",
+          "ask": "¿De quién son y hasta dónde se metieron?"
+        },
+        {
+          "tag": "Feria de ciencias",
+          "text": "En el cartel de su proyecto se lee: «¿Qué tamaño puede alcanzar un bocado? Método: confíen en mí».",
+          "ask": "¿Cuál era tu hipótesis?"
+        },
+        {
+          "tag": "Tapas de lata de frutas",
+          "text": "Cuarenta tapas de latas de cóctel de frutas aparecieron junto al trampolín.",
+          "ask": "¿Dónde está la fruta ahora?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El equipo de natación entrena encima de ella y ya batió dos récords.",
+          "ask": "¿Qué sabor recomiendas para el campeonato provincial?"
+        },
+        {
+          "text": "Apareció una balsa de malvaviscos en la parte poco profunda durante la noche.",
+          "ask": "¿Quién va en la balsa?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-005",
+      "title": "La luna cierra a las nueve",
+      "charge": "Le dijeron a todo un campamento que la luna cierra a las nueve.",
+      "brief": "Desde el 3 de julio, noventa campistas del Campamento Chichicúa se acuestan antes de las 20:55 para no ver la luna después del cierre. Dos monitores también se fueron a la cama.",
+      "place": "Campamento Chichicúa, fogata",
+      "time": "Primera noche, 20:40 h",
+      "known": [
+        "Un cartel hecho a mano que dice «HORARIO DE LA LUNA» cuelga del mástil.",
+        "Un campista pidió que le devolvieran el dinero porque la luna salió tarde.",
+        "Tenían una linterna, un silbato y un portapapeles."
+      ],
+      "questions": [
+        "¿Por qué cierra la luna, según ustedes?",
+        "¿Para quién trabaja la luna?",
+        "¿Qué pasa si la miras después de las nueve?",
+        "¿A qué hora abre?",
+        "¿Quién tocó el silbato?",
+        "¿Qué dijeron sobre el horario de la luna del fin de semana?"
+      ],
+      "followUps": [
+        "¿Qué dijeron que hay en el lado de atrás?",
+        "¿Qué monitor se lo creyó primero?",
+        "¿Qué hacían mientras todos dormían?",
+        "¿Qué decía el cartel debajo del horario?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carta del campamento",
+          "text": "Ruby, de ocho años, escribió a su familia: «El hombre de la luna se llama Carl. Tiene dos hijos y odia las horas extra».",
+          "ask": "¿Cómo se llaman los hijos de Carl?"
+        },
+        {
+          "tag": "Cuenta del chocolate",
+          "text": "La cocina informa que faltan 140 barras de chocolate después de las 21:05 cada noche de toque de queda lunar.",
+          "ask": "¿A dónde fue el chocolate?"
+        },
+        {
+          "tag": "Foto nocturna",
+          "text": "Una cámara de rastreo muestra a dos campistas a las 22 en pijama, saludando al cielo.",
+          "ask": "¿A qué estaban saludando?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El director del campamento hizo un volante: la luna ahora cobra entrada.",
+          "ask": "¿Cuánto cuesta y quién cobra?"
+        },
+        {
+          "text": "La abuela de una campista, astrónoma jubilada, viene al fogón del viernes.",
+          "ask": "¿Qué le van a contar de Carl?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-006",
+      "title": "Abuelo de bronce",
+      "charge": "Inscribieron a su abuelo en un concurso de patineta y quedó tercero.",
+      "brief": "Don Braulio, de 81 años, entró en la categoría abierta con un cárdigan sobre las protecciones. Los jueces están poniéndole nombre a un truco suyo.",
+      "place": "Parque de patinaje del Oeste, foso grande",
+      "time": "Sábado, 10:30 h",
+      "known": [
+        "A la abuela le dijeron que estaban todos en la biblioteca.",
+        "El abuelo usó su buen cárdigan sobre las coderas reglamentarias.",
+        "El abuelo bajó al foso con un termo y una silla plegable."
+      ],
+      "questions": [
+        "¿Cómo se llama su truco?",
+        "¿Quién le enseñó y dónde?",
+        "¿Qué puso el abuelo en la parte delantera del casco?",
+        "¿Qué tomó del termo?",
+        "¿Cómo lo llamó el locutor?",
+        "¿Qué libro le dijiste a la abuela que retiró el abuelo?"
+      ],
+      "followUps": [
+        "¿Qué canción usó para patinar?",
+        "¿Cuál de ustedes sostuvo el cárdigan del abuelo durante su pasada?",
+        "¿Qué gritó de bajada?",
+        "¿Dónde está la medalla ahora?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tapa de termo",
+          "text": "La tapa del termo del abuelo apareció en el fondo del foso con una calcomanía de una llama pegada encima.",
+          "ask": "¿Quién le puso la calcomanía?"
+        },
+        {
+          "tag": "Oferta de patrocinio",
+          "text": "Una marca de ruedas le ofrece a don Braulio un contrato de patrocinio. Parte del pago sería en vasitos de flan.",
+          "ask": "¿Quién negoció el flan?"
+        },
+        {
+          "tag": "Video de práctica",
+          "text": "En una grabación de la práctica se ve al abuelo sobre la patineta, que no se mueve porque está calzada con dos ladrillos.",
+          "ask": "¿Cuánto practicó sobre los ladrillos?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La abuela vio las noticias y se anotó para el próximo concurso.",
+          "ask": "¿Cuál es su truco?"
+        },
+        {
+          "text": "El abuelo ahora tiene un tatuaje de una patineta y dice que ustedes estaban ahí cuando se lo hicieron.",
+          "ask": "¿Dónde está y qué dice debajo de la tabla?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-007",
+      "title": "La fortaleza postal",
+      "charge": "Construyeron un fuerte de mantas tan grande que consiguió su propio cartero.",
+      "brief": "El fuerte de la calle de los Álamos ocupa tres habitaciones y la terraza. Juana, la encargada del correo, entra a gatas cada tarde. Hay seis residentes y una lista de espera.",
+      "place": "Calle de los Álamos, toda la planta baja",
+      "time": "Desde el segundo día de nieve",
+      "known": [
+        "Faltan todas las mantas de la casa y dos más del vecino.",
+        "Un buzón hecho con una caja de cereal recibe cuentas de verdad.",
+        "Tu papá se perdió al salir del baño."
+      ],
+      "questions": [
+        "¿Cómo se llama el fuerte?",
+        "¿Qué habitación es la capital?",
+        "¿Cuál es la contraseña?",
+        "¿Quién sostiene el techo en el centro?",
+        "¿Qué entregó Juana primero?",
+        "¿Qué está prohibido adentro?"
+      ],
+      "followUps": [
+        "¿Cómo salió papá?",
+        "¿Cuánto se paga de impuestos y quién los cobra?",
+        "¿Cuál de ustedes es el intendente y cómo se decidió?",
+        "¿Qué bocadito guardan en la bóveda?"
+      ],
+      "evidence": [
+        {
+          "tag": "Acta fundacional",
+          "text": "La regla 4 de un acta escrita en crayón violeta dice: «Prohibidas las hermanas después de las seis, salvo la buena».",
+          "ask": "¿Cuál hermana es la buena?"
+        },
+        {
+          "tag": "Aviso de servicios",
+          "text": "La empresa de electricidad anotó un cable sospechoso que llega a una lámpara, un ventilador y una máquina de palomitas.",
+          "ask": "¿Dónde está la máquina de palomitas?"
+        },
+        {
+          "tag": "Formulario de reenvío",
+          "text": "Según un formulario de cambio de domicilio, el gato de la familia vive ahora en el fuerte, unidad B.",
+          "ask": "¿Por qué se mudó el gato?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La ciudad le pidió al fuerte que haga elecciones y Juana se presenta.",
+          "ask": "¿Qué promete Juana?"
+        },
+        {
+          "text": "El sábado toca lavar la ropa. La pared norte del fuerte es la colcha buena de mamá.",
+          "ask": "¿Qué reemplaza la pared norte?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-008",
+      "title": "Avisos en pirata",
+      "charge": "Dieron los avisos de la mañana de la escuela con voz de pirata y nadie los corrigió en un mes.",
+      "brief": "Durante veintitrés días de clase, la jornada en la Escuela de la Colina empezó con una voz grave leyendo el menú del almuerzo. Ahora las maestras dicen «Aquí, capitán» al pasar lista.",
+      "place": "Dirección, el micrófono",
+      "time": "Todos los días a las 8:05",
+      "known": [
+        "Colgaron un gorro de papel sobre el botón del interfono.",
+        "La subdirectora ahora llama «marineros» a los miembros del consejo escolar.",
+        "Uno de ustedes estuvo en la dirección «devolviendo un permiso»."
+      ],
+      "questions": [
+        "¿Cuál es tu nombre pirata?",
+        "¿Cómo llamaron al viernes de la pizza?",
+        "¿Quién hacía los ruidos del loro?",
+        "¿Cómo consiguieron el micrófono?",
+        "¿Qué dijiste que era la directora?",
+        "¿Cómo llamaron a la biblioteca?"
+      ],
+      "followUps": [
+        "¿Qué canción cantaron el día diez?",
+        "¿Qué maestra se sumó primero?",
+        "¿Qué dijiste que le pasó al barco de la vicedirectora?",
+        "¿Cuál de ustedes hace la voz y cómo suena?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cuaderno de guion",
+          "text": "Una página dice: «Día 9. El autobús llega tarde. Échenle la culpa al kraken. Mencionen también el cumpleaños de Leticia».",
+          "ask": "¿Qué le hizo el kraken al autobús?"
+        },
+        {
+          "tag": "Títere de loro",
+          "text": "Junto al altavoz apareció un títere de loro con la fecha de devolución estampada en la pata.",
+          "ask": "¿Quién retiró el loro?"
+        },
+        {
+          "tag": "Grabación",
+          "text": "Una grabación de una mamá tiene a uno de ustedes diciendo con voz normal «¿sigue prendido esto?».",
+          "ask": "¿Qué contestó el otro, en su personaje?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El inspector de zona viene mañana y quiere escuchar los avisos matinales.",
+          "ask": "¿Cómo van a abrir?"
+        },
+        {
+          "text": "El consejo escolar votó quedarse con el pirata y sumarle vaquero los lunes.",
+          "ask": "¿Cómo anunciarán el almuerzo del lunes con voz de vaquero?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-009",
+      "title": "Perros que tocan el timbre",
+      "charge": "Les enseñaron a todos los perros de la cuadra a tocar el timbre.",
+      "brief": "Los vecinos de la calle del Nogal atendieron la puerta 340 veces esta semana y encontraron a un perro mirándolos con educación. Un beagle aprendió a salir corriendo.",
+      "place": "Calle del Nogal, todos los porches",
+      "time": "Casi siempre a la hora de la cena",
+      "known": [
+        "Hay un timbre de práctica pegado con cinta a un árbol de su patio.",
+        "Sus bolsillos todavía huelen a salchichas.",
+        "La señora Ortiz dejó entrar a un golden retriever tres veces."
+      ],
+      "questions": [
+        "¿Qué perro aprendió primero?",
+        "¿Qué usaban como premio?",
+        "¿Qué palabra decían para que tocaran?",
+        "¿Qué perro fue el peor alumno?",
+        "¿Quién sostenía el timbre de práctica?",
+        "¿Cuánto les cobraron a los dueños por las clases?"
+      ],
+      "followUps": [
+        "¿Dónde se esconde el beagle después de tocar?",
+        "¿De qué vecino se llevaron al perro sin permiso?",
+        "¿Cómo llamaron a la clase?",
+        "¿Cuál de ustedes les enseñó a pulsar el timbre con la nariz?"
+      ],
+      "evidence": [
+        {
+          "tag": "Boletines",
+          "text": "Boletines caseros para perros. Duke sacó «A» en Tocar y «debe mejorar» en Esperar.",
+          "ask": "¿Qué nota le pusiste a la señora Ortiz?"
+        },
+        {
+          "tag": "Video del porche",
+          "text": "Un video muestra a un perro salchicha parado sobre tres de tus libros para alcanzar el botón.",
+          "ask": "¿Quién llevó los libros?"
+        },
+        {
+          "tag": "Nota del carnicero",
+          "text": "El carnicero escribió: «Tu cuenta es de 28 dólares. También vi entrar al caniche solo».",
+          "ask": "¿Qué vino a comprar el caniche?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Los perros ahora tocan a las tres de la mañana, en fila.",
+          "ask": "¿Quién va al frente de la fila?"
+        },
+        {
+          "text": "Un perro apareció en el ayuntamiento y tocó la campana de emergencia.",
+          "ask": "¿Qué quería ese perro?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-010",
+      "title": "Cuatro kilómetros por hora",
+      "charge": "Consiguieron que un heladero llevara su camioneta hasta el parque a paso de peatón.",
+      "brief": "Don Sal aceptó hacer un desvío con su camioneta de helados. Mantuvo el paso de dos chicos a pie, tocando la musiquita por seis cuadras.",
+      "place": "Avenida Franklin, rumbo al parque",
+      "time": "Miércoles, 15:12 h",
+      "known": [
+        "La camioneta llegó al parque en cuarenta y un minutos.",
+        "Se repartieron seis helados de agua gratis en el camino.",
+        "Un hombre empujando un cortacésped adelantó a la camioneta dos veces."
+      ],
+      "questions": [
+        "¿Cuál de ustedes caminaba adelante con el mapa?",
+        "¿Cómo sonaba la música y con qué botón podían apagarla?",
+        "¿Qué sabor repartieron primero?",
+        "¿Qué entrada usaron en el parque?",
+        "¿Qué le dijiste al hombre del cortacésped?",
+        "¿Qué usaron para sostener el menú de la ventanilla?"
+      ],
+      "followUps": [
+        "¿Qué hicieron al llegar a la señal de alto?",
+        "¿Cuál de ustedes siguió comiendo y qué?",
+        "¿Qué botón apretaron que no debían?",
+        "¿Qué le dijiste a don Sal cuando preguntó dónde tenía que doblar?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tablero de estrellas",
+          "text": "En el tablero de la camioneta hay nueve estrellas junto a sus nombres, en la categoría «Buenas indicaciones».",
+          "ask": "¿Quién repartía las estrellas?"
+        },
+        {
+          "tag": "Helado derretido",
+          "text": "Hay un helado rojo pegado al techo, con un mordisco de cada lado.",
+          "ask": "¿Cómo llegó un helado al techo?"
+        },
+        {
+          "tag": "Nota policial",
+          "text": "El oficial Campo anotó: «Acompañé a la camioneta a pie durante dos cuadras. Al principio rechacé un cono con chispas de chocolate. Luego lo acepté».",
+          "ask": "¿Qué dijo el oficial mientras caminaba junto a ustedes?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Don Sal vio que las ventas se duplicaron en su ruta y quiere que ustedes armen la de la próxima semana.",
+          "ask": "¿Por dónde pasa la ruta el viernes?"
+        },
+        {
+          "text": "La musiquita de la camioneta se quedó pegada y suena desde su garaje desde anoche.",
+          "ask": "¿Cómo entró la camioneta al garaje?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-011",
+      "title": "Adentro de Buster",
+      "charge": "Se metieron los dos en el disfraz de la mascota e inventaron un baile que le costó el partido al equipo.",
+      "brief": "Buster el Bulldog salió en el descanso con el doble de su tamaño habitual. Tres jugadores se pusieron a imitar su nuevo baile en pleno partido. El equipo perdió por un punto.",
+      "place": "Gimnasio Lincoln, media pista",
+      "time": "Viernes, tercer cuarto",
+      "known": [
+        "El traje de la mascota tiene un tajo en la costura de atrás.",
+        "Una pierna de Buster caminó para el lado equivocado.",
+        "Encontraron a quien suele hacer de Buster comiendo galletas en el armario del material deportivo."
+      ],
+      "questions": [
+        "¿Quién iba delante y quién iba detrás en el disfraz?",
+        "¿Cómo se llama el baile?",
+        "¿Cuál era el paso número tres?",
+        "¿Qué canción sonaba?",
+        "¿Cómo consiguieron que la persona que hace de Buster se metiera en el armario?",
+        "¿Qué gritó el entrenador?"
+      ],
+      "followUps": [
+        "¿Qué jugador bailó mejor?",
+        "¿A qué olía adentro?",
+        "¿Cuál de ustedes estornudó y qué hizo la cabeza?",
+        "¿Qué hizo la mascota del otro equipo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Coreografía",
+          "text": "Una servilleta dice «Paso 1: muévete. Paso 2: muévete mucho. Paso 3: confía en la mitad de atrás».",
+          "ask": "¿Qué pasó en el paso tres?"
+        },
+        {
+          "tag": "Migas de galleta",
+          "text": "En el armario hay una nota de quien suele llevar el disfraz: «Acepto galletas de queso como pago. Tres paquetes. Trato hecho».",
+          "ask": "¿Qué le prometieron además de las galletitas?"
+        },
+        {
+          "tag": "Video del marcador",
+          "text": "La pantalla grande captó la cola de Buster sostenida por una soga de saltar.",
+          "ask": "¿Quién ató la soga y a qué?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El baile dio la vuelta al condado y el equipo ganador ahora también lo hace.",
+          "ask": "¿Cuál es el nuevo final?"
+        },
+        {
+          "text": "La final provincial necesita que Buster actúe, y piden la versión doble.",
+          "ask": "¿Qué cambiaron del baile?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-012",
+      "title": "Limonada de lujo",
+      "charge": "Vendieron limonada a cuatrocientos dólares el vaso, y había fila.",
+      "brief": "Una mesita en la Avenida del Atardecer atrajo a un banquero, dos dentistas y un hombre con maletín. Ventas totales: 11.600 dólares. La limonada está descrita como «rica».",
+      "place": "Avenida del Atardecer, en la vereda",
+      "time": "Sábado, de 12 a 16",
+      "known": [
+        "En un cartel, alguien escribió «Algo extra» con marcador dorado.",
+        "Los clientes se iban con una corona de papel.",
+        "Los limones salieron del árbol del vecino sin avisar."
+      ],
+      "questions": [
+        "¿Qué incluía el «algo extra»?",
+        "¿Cuál era tu ingrediente secreto?",
+        "¿Quién fue tu primer cliente?",
+        "¿Quién juntaba el dinero y a dónde iba?",
+        "¿Qué dijiste que la hacía valer 400 dólares?",
+        "¿De dónde la servían?"
+      ],
+      "followUps": [
+        "¿Qué dijo el hombre del maletín?",
+        "¿Cuál de ustedes hizo el discurso de venta?",
+        "¿Qué hicieron con los primeros 400 dólares?",
+        "¿Qué le ofrecieron al vecino por los limones?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cartel de precios",
+          "text": "Debajo del precio está tachado: «Recargas 2 dólares». Una línea nueva dice «Recargas: pregunta por la membresía».",
+          "ask": "¿Qué te da la membresía?"
+        },
+        {
+          "tag": "Tarjeta de cliente",
+          "text": "Una tarjeta dice: «La parte en la que me dijiste que lo estaba haciendo genial valió cada centavo. Vuelvo el martes».",
+          "ask": "¿Qué más le dijiste a esta persona?"
+        },
+        {
+          "tag": "Alcancía",
+          "text": "Junto a tu alcancía de cerdito hay otra igual y una caja con llave para el cambio.",
+          "ask": "¿Cuál de ustedes tiene la llave de la caja?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Una cadena de franquicias quiere comprar tu puesto por 2 millones y una corona.",
+          "ask": "¿Con qué parte del puesto se quedan ustedes?"
+        },
+        {
+          "text": "Empezó a llover y la fila sigue ahí, con paraguas.",
+          "ask": "¿Qué están vendiendo bajo la lluvia?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-013",
+      "title": "Pijamada entre colchones",
+      "charge": "Organizaron una pijamada a escondidas en una tienda de colchones.",
+      "brief": "Cuando abrió el Rincón del Sueño el domingo, en la cama más grande había dos almohadas aplastadas, un rompecabezas a medio armar y una nota que daba las gracias al personal por «la mejor noche».",
+      "place": "Rincón del Sueño, salón del fondo",
+      "time": "Del cierre del sábado al domingo, 10 h",
+      "known": [
+        "Alguien pidió mezcla para panqueques desde la computadora de la tienda.",
+        "Quedó una bolsa de dormir con estampado de dinosaurios.",
+        "Sus padres creían que estaban en la casa del otro."
+      ],
+      "questions": [
+        "¿Dónde se escondieron a la hora del cierre?",
+        "¿Qué colchón probaron primero?",
+        "¿De qué era el dibujo del rompecabezas?",
+        "¿Quién se durmió primero?",
+        "¿Qué bocaditos llevaron?",
+        "¿Qué ruido los asustó?"
+      ],
+      "followUps": [
+        "¿Qué le dijiste a cada grupo de padres?",
+        "¿Cuál de ustedes saltó en la cama?",
+        "¿Qué usaron de luz para el baño?",
+        "¿Qué nota le pusieron a cada colchón?"
+      ],
+      "evidence": [
+        {
+          "tag": "Linterna",
+          "text": "Una linterna con pilas nuevas apareció en la cama ajustable de 3.000 dólares, que estaba doblada en V.",
+          "ask": "¿A quién doblaron?"
+        },
+        {
+          "tag": "Cepillo de dientes",
+          "text": "En la mesita de noche del escaparate hay dos cepillos de dientes con sus nombres escritos en cinta adhesiva.",
+          "ask": "¿Dónde escupieron?"
+        },
+        {
+          "tag": "Libro de fantasmas",
+          "text": "Un libro de cuentos de fantasmas prestado por la biblioteca estaba abierto en la página 40. Al lado, alguien escribió «NO» con tiza.",
+          "ask": "¿Qué pasa en la página 40?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El gerente los quiere como probadores oficiales de camas y les paga en almohadas.",
+          "ask": "¿Qué va a decir tu primer informe?"
+        },
+        {
+          "text": "Las cámaras muestran a una tercera persona durmiendo en una de las camas del camarote.",
+          "ask": "¿Quién es y cuándo llegó?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-014",
+      "title": "Política oficial de siesta",
+      "charge": "Le dijeron a un maestro suplente que la siesta era obligatoria hasta octavo grado.",
+      "brief": "Don Campana, el suplente de ese día, apagó las luces a la una y puso sonidos de ballenas para los veintiocho alumnos de séptimo. Nadie pudo saltarse la siesta.",
+      "place": "Aula 204, Instituto del Roble",
+      "time": "Jueves, de 13:00 a 14:15",
+      "known": [
+        "Le entregaron al suplente una «Política de Siesta» plastificada en la puerta.",
+        "Los dos llevaron una almohada a la escuela ese día.",
+        "La directora entró y también se acostó."
+      ],
+      "questions": [
+        "¿Qué motivo daba el reglamento para dormir la siesta?",
+        "¿Quién se la entregó?",
+        "¿Qué dijiste que pasa si un alumno no duerme la siesta?",
+        "¿Quién llevó los sonidos de ballena?",
+        "¿Qué dijiste que iban a servir de comer después de la siesta?",
+        "¿Quién más estaba enterado además de ustedes?"
+      ],
+      "followUps": [
+        "¿Qué pusieron al lado de la firma para que pareciera oficial?",
+        "¿Qué compañero se durmió de verdad?",
+        "¿Qué tarareaba don Campana?",
+        "¿Cómo despertaron a la directora?"
+      ],
+      "evidence": [
+        {
+          "tag": "Hoja de política",
+          "text": "La sección 3 dice: «Los maestros arroparán a pedido». Está firmada «Dr. Ronquido».",
+          "ask": "¿Qué le dijo el primer alumno al maestro para que lo arropara?"
+        },
+        {
+          "tag": "Manta perdida",
+          "text": "Una mantita con un patito está en objetos perdidos con su apellido cosido.",
+          "ask": "¿De quién es la manta del pato?"
+        },
+        {
+          "tag": "Informe del suplente",
+          "text": "La nota de don Campana dice: «Clase encantadora. Los dos delegados pidieron otro cuento. Se lo leí».",
+          "ask": "¿De qué era el cuento?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Las notas después de la siesta fueron las más altas de la escuela y el consejo quiere detalles.",
+          "ask": "¿Cuánto dura la siesta ideal, según su investigación?"
+        },
+        {
+          "text": "Don Campana ahora es su maestro permanente y se toma la política en serio.",
+          "ask": "¿Qué le agregan a la sección 4?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-015",
+      "title": "Tortuga con retraso",
+      "charge": "Sacaron una tortuga del zoológico con una tarjeta de la biblioteca y ya se les pasó la fecha de devolución.",
+      "brief": "El puesto de la biblioteca en el zoológico presta libros sobre tortugas. Esta vez prestó una tortuga. Don Armando pesa 50 kilos, lleva diecinueve días de retraso y debe 4,75 dólares.",
+      "place": "Su patio trasero, detrás del cobertizo",
+      "time": "Retirada el 2 de junio, 11:40 h",
+      "known": [
+        "Don Armando viajó a casa en un carro rojo.",
+        "Tu mamá se dio cuenta de cuánto estaban gastando en lechuga.",
+        "Encontraron un gorro de fiesta boca abajo en el bol de lechuga de don Armando."
+      ],
+      "questions": [
+        "¿Qué le dijiste a la mujer del mostrador?",
+        "¿Quién tiró del carro?",
+        "¿Dónde duerme don Armando?",
+        "¿Cuál es su comida favorita?",
+        "¿Qué le dijiste a mamá que es?",
+        "¿Para qué era la fiesta?"
+      ],
+      "followUps": [
+        "¿Hasta dónde llegó don Armando cuando se escapó?",
+        "¿Qué pintaron en el costado del carro de don Armando?",
+        "¿Cuál de ustedes intentó leerle y qué?",
+        "¿Cómo van a pagar la multa?"
+      ],
+      "evidence": [
+        {
+          "tag": "Sello de devolución",
+          "text": "Debajo del caparazón hay una tira de papel con un sello y una nota escrita por ustedes: «Renueven el préstamo, por favor. Le gusta estar aquí».",
+          "ask": "¿Cómo intentaron renovar el préstamo?"
+        },
+        {
+          "tag": "Lista de compras",
+          "text": "Una lista en la heladera dice «fresas, lechuga, hibisco, una torta para don Armando».",
+          "ask": "¿Dónde consiguieron el hibisco?"
+        },
+        {
+          "tag": "Foto de la caza lenta",
+          "text": "Un vecino los fotografió a los dos tirados en el césped, cara a cara con una tortuga que iba hacia las petunias.",
+          "ask": "¿Qué le ofrecieron para que diera la vuelta?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El zoológico mandó una carta amable. Don Armando tiene 90 años y lleva tiempo pidiendo que lo jubilen.",
+          "ask": "¿En qué habitación se va a jubilar?"
+        },
+        {
+          "text": "La biblioteca mandó por error una segunda tortuga, que también lleva retraso en la devolución.",
+          "ask": "¿Qué nombre le pusiste a la segunda?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-016",
+      "title": "Dino con ruedas",
+      "charge": "Reconstruyeron el dinosaurio del museo en una noche, y ahora tiene ruedas.",
+      "brief": "El esqueleto de T. rex del Museo Hartwell apareció el lunes montado sobre cuatro ruedas de carrito de supermercado y una silla de playa. La cola tiene un timbre de bicicleta.",
+      "place": "Museo Hartwell, sala de fósiles",
+      "time": "Domingo por la noche, después del cierre",
+      "known": [
+        "Encontraron una bolsa de dormir y dos bolsitas de jugo en la sala de las momias.",
+        "El dinosaurio ahora tiene una costilla rotulada «repuesto».",
+        "El guardia nocturno dice que escuchó un timbre y eligió seguir caminando."
+      ],
+      "questions": [
+        "¿Cómo lograron quedarse en el museo después del cierre?",
+        "¿De dónde salieron las ruedas?",
+        "¿Qué hueso les dio problemas?",
+        "¿Quién lo montó primero?",
+        "¿Qué usaron para sujetarlo?",
+        "¿Qué nombre le pusieron al dinosaurio?"
+      ],
+      "followUps": [
+        "¿Qué tan rápido bajó por el pasillo?",
+        "¿Contra qué chocaron?",
+        "¿Cuál de ustedes usó el gorro del guardia?",
+        "¿Qué hicieron con los huesos de más?"
+      ],
+      "evidence": [
+        {
+          "tag": "Plano en crayón",
+          "text": "Un plano en crayón rotula el cráneo «asiento del conductor» y los brazos «inútiles, perdón».",
+          "ask": "¿Quién se sentó en el cráneo?"
+        },
+        {
+          "tag": "Recibo de ferretería",
+          "text": "Dos niños compraron cuarenta tubos de pegamento escolar en una ferretería. Pagaron con dinero que les habían regalado por su cumpleaños.",
+          "ask": "¿De quién era el dinero?"
+        },
+        {
+          "tag": "Formulario de salida",
+          "text": "Sus dos permisos están firmados, con «puede mejorar las exhibiciones» agregado a mano.",
+          "ask": "¿Quién agregó esa línea y la vio un adulto?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Las visitas subieron y el museo quiere un segundo dinosaurio motorizado para el viernes.",
+          "ask": "¿Qué le toca al triceratops?"
+        },
+        {
+          "text": "Alguien avisó que vio al dinosaurio en el garaje de un vecino.",
+          "ask": "¿Cómo cruzó la ciudad?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "family-017",
+      "title": "Don Burbujas despierta",
+      "charge": "Le hicieron un funeral hermoso a un pez dorado que solo estaba durmiendo.",
+      "brief": "Dieciocho dolientes, un barco de caja de zapatos y un solo de kazoo despidieron a don Burbujas junto al estanque del patio. Durante la despedida, se dio vuelta y soltó una burbuja.",
+      "place": "Patio trasero, el estanque de plástico",
+      "time": "Sábado, 16:00 h",
+      "known": [
+        "Las invitaciones se repartieron a mano con borde de crayón negro.",
+        "La abuela usó un velo hecho con un paño de cocina.",
+        "El pez estaba en plena siesta en un vaso de agua del grifo."
+      ],
+      "questions": [
+        "¿Quién dio la despedida?",
+        "¿Por qué dijiste que era famoso don Burbujas?",
+        "¿Qué canción tocó el kazoo?",
+        "¿Quién notó la burbuja?",
+        "¿Qué sirvieron después?",
+        "¿Quién eligió la piedra para la lápida?"
+      ],
+      "followUps": [
+        "¿Qué pusieron en el barco hecho con la caja de zapatos?",
+        "¿Cuál de ustedes lloró y cuánto?",
+        "¿Quién se enojó de haber venido?",
+        "¿Qué le pusieron a don Burbujas para el funeral?"
+      ],
+      "evidence": [
+        {
+          "tag": "Programa",
+          "text": "El programa lista «Minuto de silencio (90 segundos)» y «El primo Iván dice algo de los patos».",
+          "ask": "¿Qué dijo Iván de los patos?"
+        },
+        {
+          "tag": "Lápida",
+          "text": "Una piedra plana dice «Don Burbujas. Nadó. 2024 a 2026» con el «2026» ahora tachado.",
+          "ask": "¿Qué escribieron después de tachar?"
+        },
+        {
+          "tag": "Fuente de cocina",
+          "text": "Una vecina les trajo pasta al horno para darles el pésame. Ahora quiere que le devuelvan la fuente y que le cuenten la verdad.",
+          "ask": "¿Qué le dijiste a la vecina?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Don Burbujas lleva otra vez veinte minutos dormido y la abuela tiene el velo puesto.",
+          "ask": "¿Cómo lo verifican antes del próximo servicio?"
+        },
+        {
+          "text": "La tienda de mascotas dice que su pez se llama Susana y se vendió como hembra.",
+          "ask": "¿Qué le van a decir a la familia?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-018",
+      "title": "La carroza de papá",
+      "charge": "Convirtieron el auto de papá en una carroza de desfile la noche antes de su entrevista importante.",
+      "brief": "Papá salió a su entrevista de las nueve de la mañana en un sedán cubierto de flores de papel de seda. Sobre el techo iba un cisne de papel maché bajo un cartel: «REINA DE LA MANTEQUILLA DEL CONDADO».",
+      "place": "Entrada de su garaje y luego el centro",
+      "time": "Del miércoles por la noche al jueves",
+      "known": [
+        "Se acabó la harina buena de mamá.",
+        "Encontraron una varita en el portavasos.",
+        "Papá estaba tan nervioso que no miró el auto hasta el segundo semáforo en rojo."
+      ],
+      "questions": [
+        "¿Cómo se llamaba el cisne?",
+        "¿Quién hizo las flores de papel?",
+        "¿Qué pegaron en el capó?",
+        "¿Qué gritó papá cuando lo vio?",
+        "¿Qué escondieron en la guantera?",
+        "¿Qué dijiste que estaban haciendo en el garaje a medianoche?"
+      ],
+      "followUps": [
+        "¿Dónde está el pegamento ahora?",
+        "¿Qué decoración se soltó antes de que papá saliera de la entrada?",
+        "¿Qué vio primero el entrevistador?",
+        "¿Qué le prepararon a papá para el almuerzo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Nota adhesiva",
+          "text": "En el volante hay una nota: «Buena suerte, papá. Saluda así». Debajo hay un dibujo de una mano.",
+          "ask": "¿Quién dibujó la mano y para qué lado saluda?"
+        },
+        {
+          "tag": "Recibo del supermercado",
+          "text": "Doce rollos de papel crepé y un tubo de glaseado, pagados con la tarjeta de mamá a las ocho de la noche.",
+          "ask": "¿Cómo llegaron a la tienda?"
+        },
+        {
+          "tag": "Boletín de la empresa",
+          "text": "La empresa que entrevistó a papá puso una foto del auto en su boletín de personal.",
+          "ask": "¿Qué dice el pie de foto?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Papá consiguió el trabajo y su nuevo jefe quiere la carroza en el picnic de la empresa.",
+          "ask": "¿Qué le agregan para el picnic?"
+        },
+        {
+          "text": "La actual Reina de la Mantequilla del Condado está en su puerta. Necesita el cisne para el desfile del sábado.",
+          "ask": "¿Qué le ofreciste?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-019",
+      "title": "Tobogán de almíbar",
+      "charge": "Untaron el tobogán gigante del pueblo con jarabe para panqueques y alguien se deslizó hasta las mesas de picnic.",
+      "brief": "Antes se tardaba seis segundos en bajar el tobogán de veinte metros del Parque de los Fundadores. El sábado, un dentista jubilado bajó sentado sobre un saco y frenó debajo de una mesa de picnic.",
+      "place": "Parque de los Fundadores, el tobogán grande",
+      "time": "Sábado, 8:30 h",
+      "known": [
+        "Llevaban cuatro garrafas de jarabe de casi cuatro litros cada una en su carrito.",
+        "Los patos los siguen desde entonces.",
+        "Uno de ustedes bajó primero «para revisar»."
+      ],
+      "questions": [
+        "¿Quién subió por última vez la escalera del tobogán?",
+        "¿Quién bajó primero y hasta dónde llegó?",
+        "¿Sobre qué se sentaron?",
+        "¿Por qué usaron jarabe en vez de otra cosa?",
+        "¿Desde dónde miraban?",
+        "¿Qué le dijiste al guardaparque que había en tus zapatillas?"
+      ],
+      "followUps": [
+        "¿Cuántos panqueques hicieron después?",
+        "¿A cuál de ustedes se le quedó pegado un pato?",
+        "¿Qué dijo el dentista desde abajo de la mesa?",
+        "¿A quién le tocaba bajar después?"
+      ],
+      "evidence": [
+        {
+          "tag": "Marca en la bañera",
+          "text": "Uno de sus padres dice que quedó una marca color ámbar alrededor de la bañera y que huele mucho a jarabe de arce.",
+          "ask": "¿Quién se bañó primero y qué dijo?"
+        },
+        {
+          "tag": "Registro de cronómetro",
+          "text": "Un cuaderno anota los tiempos de bajada, y termina con «Dr. Nguyen: no se detuvo».",
+          "ask": "¿Quién tenía el cronómetro?"
+        },
+        {
+          "tag": "Recibo de la cafetería",
+          "text": "En una cafetería les vendieron una cubeta de jarabe para llevar y les preguntaron qué iban a celebrar.",
+          "ask": "¿Qué le contestaste a quien les vendió el jarabe?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El alcalde quiere que repitan la bajada en la feria del condado.",
+          "ask": "¿Cuánto cobran por un turno?"
+        },
+        {
+          "text": "Un oso está subiendo el tobogán desde abajo.",
+          "ask": "¿Cuál es tu plan para el oso?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-020",
+      "title": "Cruce de rayuela",
+      "charge": "Repintaron el cruce peatonal como una rayuela, y el tránsito esperó su turno.",
+      "brief": "En la calle del Olmo, los ejecutivos con maletín ahora cruzan saltando en un pie para llegar al banco. Un autobús urbano lleva veinte minutos detenido mientras su conductor espera el turno.",
+      "place": "Cruce de la calle del Olmo y la Iglesia",
+      "time": "Desde el martes, 6:45 h",
+      "known": [
+        "Dos baldes de pintura rosa aparecieron en su garaje.",
+        "La rayuela tiene una casilla marcada «Puntos dobles».",
+        "Uno de los encargados de ayudar a la gente a cruzar la calle se puso de su lado."
+      ],
+      "questions": [
+        "¿Cuántas casillas hay?",
+        "¿Qué hay en la última casilla?",
+        "¿Qué lanzaban para marcar la casilla?",
+        "¿Quién pintó los números?",
+        "¿A qué hora terminaron?",
+        "¿Qué pasa si fallas?"
+      ],
+      "followUps": [
+        "¿Qué conductor se enojó y qué le cambió la idea?",
+        "¿Qué le dieron al encargado de ayudar a la gente a cruzar?",
+        "¿Cuál de ustedes pintó algo al revés?",
+        "¿Qué hicieron con la pintura que sobró?"
+      ],
+      "evidence": [
+        {
+          "tag": "Huella de zapato",
+          "text": "Un rastro de pequeñas pisadas rosas va del cruce a la entrada de su casa. Termina junto a una manguera.",
+          "ask": "¿Quién intentó lavarse con la manguera y cómo le fue?"
+        },
+        {
+          "tag": "Horario de autobús",
+          "text": "Un conductor agregó con bolígrafo «Hora de saltar» al horario de la parada y puso sus nombres como contactos.",
+          "ask": "¿Cuánto dura la Hora de Saltar?"
+        },
+        {
+          "tag": "Carta de la ciudad",
+          "text": "La ciudad pide su número de permiso. Ustedes respondieron con un dibujo de un permiso.",
+          "ask": "¿Cómo era tu dibujo de un permiso?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El alcalde quiere que pinten un juego diferente en cada cruce del pueblo antes del viernes.",
+          "ask": "¿Qué juego va en la calle principal?"
+        },
+        {
+          "text": "El capitán de bomberos llevó a su brigada al parque a probar una copia de la rayuela. Lleva un minuto entero en un pie.",
+          "ask": "¿En qué casilla está trabado el capitán?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "family-021",
+      "title": "Alcalde Escarcha",
+      "charge": "Anotaron a un muñeco de nieve en la elección del pueblo, y va ganando.",
+      "brief": "El candidato Chester Escarcha nunca ha ocupado un cargo público, no tiene voz y tiene una zanahoria por nariz. Va ganando por 340 votos. Su oponente pidió que el debate se celebre un día de calor.",
+      "place": "Glorieta de la plaza",
+      "time": "Día de elecciones, seis grados bajo cero",
+      "known": [
+        "Sus carteles de campaña dicen «Cabeza fría. Buen corazón».",
+        "Alguien le viene entregando hielo desde una camioneta.",
+        "Lleva la bufanda y la corbata de tu papá."
+      ],
+      "questions": [
+        "¿Cuál es su promesa de campaña?",
+        "¿Quién armó su cuerpo?",
+        "¿Qué usaron para los ojos?",
+        "¿Quién habla por él en los actos?",
+        "¿Quién le lleva hielo cuando sube la temperatura?",
+        "¿Cuál es su postura sobre los parquímetros del pueblo?"
+      ],
+      "followUps": [
+        "¿Qué repartían en los actos?",
+        "¿Qué le pasó a la cabeza el domingo?",
+        "¿Cuál de ustedes escribió su discurso y cuál es la mejor frase?",
+        "¿A quién pagaron con chocolate caliente?"
+      ],
+      "evidence": [
+        {
+          "tag": "Apuntes de debate",
+          "text": "Una tarjeta dice «Si preguntan por la limpieza de nieve, no opines. Tú eres la nieve».",
+          "ask": "¿Qué escribiste al dorso de la tarjeta?"
+        },
+        {
+          "tag": "Recibo del congelador",
+          "text": "Entregaron un congelador horizontal de alquiler a nombre de «C. Escarcha, a la atención de sus padres».",
+          "ask": "¿Qué más hay en el congelador?"
+        },
+        {
+          "tag": "Carta de apoyo",
+          "text": "La Asociación de Amigos de los Pingüinos de la calle del Olmo apoya su candidatura. Tiene dos socios.",
+          "ask": "¿Quiénes son los dos socios?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Para mañana se esperan 14 grados. La toma de posesión es al mediodía.",
+          "ask": "¿Cómo va a jurar?"
+        },
+        {
+          "text": "Se presentó un segundo muñeco de nieve, armado por su vecino de al lado.",
+          "ask": "¿Qué escándalo van a sacar a la luz sobre el nuevo candidato?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "family-022",
+      "title": "Boda con baile del pollito",
+      "charge": "Cambiaron la marcha nupcial por el baile del pollito y la novia se puso a bailarlo.",
+      "brief": "La tía Carla llegó a la entrada del pasillo, oyó las primeras notas y se puso a bailar. Doscientos invitados batieron las alas. La madre del novio todavía revisa la grabación.",
+      "place": "Capilla de la Loma",
+      "time": "Sábado, 14:00 h",
+      "known": [
+        "Era su primer trabajo en una boda y estaban a cargo de la música.",
+        "La niña que llevaba las flores dice que uno de ustedes le guiñó un ojo.",
+        "En el altavoz había una hoja que decía «CONFÍEN EN NOSOTROS»."
+      ],
+      "questions": [
+        "¿Quién puso la música?",
+        "¿Qué hacía el novio en el altar?",
+        "¿Quién empezó a batir las alas primero?",
+        "¿Qué hicieron con la canción de verdad?",
+        "¿Qué te dijo la tía Carla después?",
+        "¿Qué canción pusieron cuando terminó el baile?"
+      ],
+      "followUps": [
+        "¿Qué abuelo bailó más rato?",
+        "¿Qué hizo el cura con las manos?",
+        "¿Cuál de ustedes tenía que cuidar los anillos?",
+        "¿Qué gritaron cuando la música se hizo más rápida?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lista de música",
+          "text": "En la lista de quien organizó la boda, «Canon en re» está tachado. Al lado dice «PÁJARO», escrito con el color de tinta que usaban ustedes.",
+          "ask": "¿De quién era ese bolígrafo?"
+        },
+        {
+          "tag": "Pluma",
+          "text": "Encontraron una pluma amarilla en la cola del vestido de la novia y otra en uno de tus calcetines.",
+          "ask": "¿De dónde salieron las plumas?"
+        },
+        {
+          "tag": "Clip de video",
+          "text": "El camarógrafo captó a uno de ustedes ensayando pasos detrás del piano antes de la ceremonia.",
+          "ask": "¿Qué estabas contando en voz alta?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El tío Ted se casa en tres semanas y ya pidió que ustedes se encarguen de la música.",
+          "ask": "¿Con qué canción lo vas a sorprender?"
+        },
+        {
+          "text": "La madre del novio confiesa que le pagó a alguien para que cambiara la música. No dirá a quién.",
+          "ask": "¿Cuánto te pagó?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    }
+  ]
+}

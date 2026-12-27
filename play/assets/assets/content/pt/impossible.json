@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "pt",
+  "category": "impossible",
+  "pack": "impossible",
+  "cases": [
+    {
+      "id": "impossible-001",
+      "title": "Cadê a Terça",
+      "charge": "Vocês roubaram a terça-feira, e o país inteiro pulou de segunda para quarta.",
+      "brief": "Os calendários têm um buraco. A coleta de lixo está em disputa. Quarenta mil consultas no dentista não aconteceram. Vocês foram vistos segunda à noite com uma mala grande e mole.",
+      "place": "No país todo, mas mais na sua garagem",
+      "time": "Segunda, 23h59",
+      "known": [
+        "Um de vocês tinha dentista marcado naquela terça.",
+        "A garagem de vocês agora está morna e cheira a café.",
+        "Um homem chamado Estêvão diz que era o aniversário dele."
+      ],
+      "questions": [
+        "Onde está a terça-feira agora?",
+        "Em que tipo de mala vocês a fecharam?",
+        "Quanto ela pesava?",
+        "Quem tinha a consulta de que vocês estavam fugindo?",
+        "O que vocês fizeram com o aniversário do Estêvão?",
+        "Que barulho a terça fez quando vocês fecharam a tampa?"
+      ],
+      "followUps": [
+        "De que cor ela era?",
+        "Que hora caiu pelo caminho?",
+        "O que vocês deram para ela comer?",
+        "O que vocês disseram aos lixeiros?"
+      ],
+      "evidence": [
+        {
+          "tag": "Folhinha de mesa",
+          "text": "Uma página escrita TERÇA, arrancada e dobrada em forma de chapeuzinho, foi achada num abajur.",
+          "ask": "Quem usou o chapéu?"
+        },
+        {
+          "tag": "Áudio do Estêvão",
+          "text": "Estêvão diz que perdoa vocês se receber a terça de volta com o bolo ainda dentro.",
+          "ask": "O que aconteceu com o bolo?"
+        },
+        {
+          "tag": "Multa",
+          "text": "Há uma multa para um carro estacionado de segunda até quarta sem talão de zona azul.",
+          "ask": "Por que vocês não tiraram o carro?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O Congresso oferece um segundo sábado em troca da terça-feira.",
+          "ask": "Que condições vocês exigem?"
+        },
+        {
+          "text": "A terça escapou e agora está acontecendo só na sala do vizinho.",
+          "ask": "O que o vizinho está fazendo dentro dela?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-002",
+      "title": "Dois Lugares ao Mesmo Tempo",
+      "charge": "Vocês assaltaram o mesmo banco no mesmo minuto em duas cidades diferentes.",
+      "brief": "Câmeras em Porto Alegre e Belém mostram duas duplas idênticas, com a roupa de vocês, às 14h11. Nas duas cidades vocês pediram a mesma coisa e levaram.",
+      "place": "Banco União, Porto Alegre e Belém",
+      "time": "Quinta, 14h11 nos dois lugares",
+      "known": [
+        "A dupla de Porto Alegre disse “por favor” mais vezes.",
+        "Nenhuma das duplas tocou nas balinhas do pote.",
+        "Vocês têm um único comprovante da biblioteca naquele dia."
+      ],
+      "questions": [
+        "Em que cidade vocês estavam?",
+        "O que vocês pediram no caixa?",
+        "O que estava escrito no bilhete de vocês?",
+        "Quem dirigia, e que carro era?",
+        "O que vocês fizeram no minuto seguinte?",
+        "O que vocês comeram no café da manhã naquele dia?"
+      ],
+      "followUps": [
+        "O que os outros vocês fizeram melhor?",
+        "Para quem vocês ligaram naquela tarde?",
+        "O que havia na sacola além de dinheiro?",
+        "De que o caixa de Belém chamou vocês?"
+      ],
+      "evidence": [
+        {
+          "tag": "Retrato falado",
+          "text": "Dois retratos falados feitos a 3.000 quilômetros um do outro, com a mesma mancha de café na sua camisa.",
+          "ask": "Como você arrumou essa mancha?"
+        },
+        {
+          "tag": "Passagem de ônibus",
+          "text": "Não consta nenhum voo de vocês, mas às 14h10 compraram uma passagem de ônibus para lugar nenhum.",
+          "ask": "Para onde vocês iam?"
+        },
+        {
+          "tag": "Envelope de depósito",
+          "text": "Nos dois balcões ficou um envelope escrito “para a mãe”, na sua letra.",
+          "ask": "Do que a mãe estava precisando?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Um terceiro banco, em Campina Grande, também acusa vocês. Pelo que consta, foram muito educados.",
+          "ask": "Qual de vocês estava em Campina Grande?"
+        },
+        {
+          "text": "A outra dupla foi presa e diz que vocês é que são as cópias.",
+          "ask": "Como vocês provam que são os originais?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-003",
+      "title": "Leitura Obrigatória",
+      "charge": "Vocês ensinaram um tubarão a ler, e ele acaba de revisar o seu processo.",
+      "brief": "O tubarão do Aquário Enseada terminou um livro de bolso na terça e pediu outro. Desde então anotou a acusação contra vocês e discorda dela em dois pontos.",
+      "place": "Aquário Enseada, tanque 4",
+      "time": "Aulas noturnas desde junho",
+      "known": [
+        "O tubarão prefere letra grande.",
+        "O vidro do tanque está coberto de caneta de quadro branco.",
+        "Um de vocês usa roupa de mergulho com crachá de biblioteca."
+      ],
+      "questions": [
+        "Qual foi a primeira palavra que ele aprendeu?",
+        "Como se chama o tubarão?",
+        "Que livro vocês usaram?",
+        "Como ele vira as páginas?",
+        "Com o que vocês o recompensam?",
+        "Qual de vocês faz as vozes?"
+      ],
+      "followUps": [
+        "Em que ele corrigiu você?",
+        "O que ele disse sobre seu cúmplice?",
+        "Que palavra ele se recusa a dizer?",
+        "Onde vocês guardam a carteirinha de biblioteca dele?"
+      ],
+      "evidence": [
+        {
+          "tag": "Notas na margem",
+          "text": "Um romance policial encharcado tem “o mordomo é inocente, óbvio” sublinhado duas vezes.",
+          "ask": "De quem o tubarão suspeita?"
+        },
+        {
+          "tag": "Fichas de leitura",
+          "text": "Quarenta fichas à prova d’água. Uma delas mostra a foto de vocês com a palavra LANCHE.",
+          "ask": "Por que está escrito lanche?"
+        },
+        {
+          "tag": "Redação escolar",
+          "text": "Uma criança escreveu que o tubarão levantou uma placa: “MAIS VOGAIS, POR FAVOR”.",
+          "ask": "O que vocês fizeram para arrumar mais vogais?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O tubarão escreveu a própria versão dos fatos. Ela não bate com a de vocês.",
+          "ask": "O que vocês acham que ele deixou de fora?"
+        },
+        {
+          "text": "Uma editora ofereceu ao tubarão um livro de memórias e ele precisa de agente.",
+          "ask": "Quanto vocês cobram para ser o agente dele?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-004",
+      "title": "Retirada por Conta do Cliente",
+      "charge": "Vocês venderam Sergipe, e quem comprou quer saber onde retira.",
+      "brief": "Uma certa senhora Ingrid Vos, da Holanda, fez o Pix por um estado, no estado em que se encontra. A mudança está marcada para sexta. Sergipe não foi consultado.",
+      "place": "Uma barraca na Feira do Caminhoneiro",
+      "time": "Sábado, 14h40",
+      "known": [
+        "O anúncio dizia “seminovo, quase todo plano”.",
+        "Vocês incluíram Aracaju de brinde.",
+        "O recibo foi escrito no verso de um mapa de canavial."
+      ],
+      "questions": [
+        "Que preço vocês combinaram?",
+        "O que vocês prometeram que vai junto?",
+        "Como vocês descreveram o clima?",
+        "Em que vocês vão despachar o estado?",
+        "O que a senhora Vos pediu para ver primeiro?",
+        "O que vocês compraram com o sinal?"
+      ],
+      "followUps": [
+        "Que cidade vocês guardaram para vocês?",
+        "O que vocês disseram sobre os caranguejos?",
+        "O que vocês disseram no gabinete do governador?",
+        "Qual é a política de devolução?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lista de embalagem",
+          "text": "Uma lista item a item que termina em “um farol, um pouco de lama, dois coqueiros muito bons”.",
+          "ask": "O que vocês deixaram fora da lista?"
+        },
+        {
+          "tag": "Postal holandês",
+          "text": "A senhora Vos escreve que já liberou espaço na garagem dela e mediu duas vezes.",
+          "ask": "Como é que vai caber na garagem?"
+        },
+        {
+          "tag": "Amostra",
+          "text": "Uma caixa de sapato com terra, escrita “AMOSTRA, NÃO SACUDIR”, foi entregue ao portador.",
+          "ask": "Onde vocês cavaram a amostra?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Alagoas ofereceu o dobro do que a senhora Vos pagou. Ela já contratou o caminhão de mudança.",
+          "ask": "O que vocês ofereceram a ela para desfazer a venda?"
+        },
+        {
+          "text": "A senhora Vos chegou e gostaria de levar um canto para casa hoje mesmo.",
+          "ask": "Que canto vocês entregam a ela?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-005",
+      "title": "Cachorro Errado, Ano Certo",
+      "charge": "Vocês voltaram a 1987 e trouxeram para casa o cachorro errado.",
+      "brief": "Vocês saíram com um beagle chamado Biscoito e voltaram com um peludo de bandana verde-limão que só atende por “Rocco”. Em algum lugar de 1987, há uma família chateada.",
+      "place": "Sua garagem e, rapidamente, 1987",
+      "time": "Hoje à noite, 21h05",
+      "known": [
+        "O cachorro traz um disquete na coleira.",
+        "Vocês ainda têm uma nota de cem cruzados.",
+        "Biscoito não voltou."
+      ],
+      "questions": [
+        "Em que vocês viajaram?",
+        "Quem foi a primeira pessoa que vocês encontraram lá?",
+        "O que vocês comeram em 1987?",
+        "Onde vocês perderam o Biscoito?",
+        "Sobre o que vocês avisaram alguém?",
+        "Que música estava tocando quando vocês saíram?"
+      ],
+      "followUps": [
+        "O que há no disquete?",
+        "Quem em 1987 perguntou dos seus sapatos?",
+        "Qual de vocês pegou a guia errada?",
+        "O que vocês deixaram lá sem querer?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fotos de cabine",
+          "text": "Uma tirinha de fotos de 1987 mostra você de cabelo armado e um cachorro que certamente não é o Biscoito.",
+          "ask": "Quem fez o seu cabelo?"
+        },
+        {
+          "tag": "Comprovante da locadora",
+          "text": "Há um comprovante de locadora de uma fita, “devolver em junho de 1987”, no nome de um de vocês.",
+          "ask": "Que filme vocês alugaram?"
+        },
+        {
+          "tag": "Carta antiga",
+          "text": "Uma carta postada em 1987 chegou hoje: “Fiquem com o Rocco. O Biscoito está com a gente. Vai bem.”",
+          "ask": "Quem escreveu a carta?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Uma senhora de idade está na porta de vocês com uma foto do Rocco filhote.",
+          "ask": "O que vocês contam a ela?"
+        },
+        {
+          "text": "Os seus próprios avós se lembram de um casal esquisito com um beagle em 1987.",
+          "ask": "O que vocês disseram a eles naquela época?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-006",
+      "title": "Nove Minutos sem Peso",
+      "charge": "Vocês desligaram a gravidade de Curitiba por nove minutos.",
+      "brief": "Às 15h04 toda pessoa, carro e travessa de maionese solta subiu uns dois metros e meio. Às 15h13 tudo desceu. A companhia de luz rastreou a origem até o porão de vocês.",
+      "place": "Curitiba, principalmente o seu porão",
+      "time": "Domingo, das 15h04 às 15h13",
+      "known": [
+        "O quadro de luz de vocês tem um disjuntor marcado BAIXO.",
+        "Um casamento na Rua XV terminou em pleno ar.",
+        "A tia de alguém continua no telhado da biblioteca."
+      ],
+      "questions": [
+        "Quem virou a chave?",
+        "O que vocês estavam tentando desligar?",
+        "Em que vocês se seguraram?",
+        "O que passou flutuando pela janela?",
+        "O que vocês fizeram durante os nove minutos?",
+        "Quem ligou para vocês nesse tempo?"
+      ],
+      "followUps": [
+        "O que aterrissou no quintal de vocês?",
+        "O que vocês comeram flutuando?",
+        "Como vocês religaram a chave?",
+        "O que vocês acharam no teto depois?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pegadas no teto",
+          "text": "Dois pares de pegadas de barro atravessam o teto da cozinha até a geladeira.",
+          "ask": "O que vocês pegaram na geladeira?"
+        },
+        {
+          "tag": "Conta de luz",
+          "text": "Uma cobrança de “religação de gravidade”, R$ 48, com a nota: “NÃO MEXAM NO BAIXO”.",
+          "ask": "Alguém avisou vocês antes de hoje?"
+        },
+        {
+          "tag": "Peixe na panela",
+          "text": "Um peixinho dourado está numa panela, ao lado de um tapete de corredor encharcado.",
+          "ask": "Quem pegou o peixe, e como?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Os corredores da maratona de Curitiba querem mais nove minutos durante a prova.",
+          "ask": "Quanto vocês cobram, e qual é a pegadinha?"
+        },
+        {
+          "text": "Um homem não desceu e está acenando a 600 metros de altura.",
+          "ask": "Como vocês trazem o homem para baixo?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-007",
+      "title": "Senta um Pouco",
+      "charge": "Vocês convenceram uma colossal estátua de bronze no porto a se sentar.",
+      "brief": "A Senhora do Bom Porto ficou um século de pé, com cinquenta e cinco metros. Ao amanhecer estava sentada na alfândega com os pés na baía. Parece descansada.",
+      "place": "Porto de Santa Elisa",
+      "time": "Na madrugada, até 6h05",
+      "known": [
+        "Um barco com dois remos estava amarrado no tornozelo dela.",
+        "Entregaram um massageador de pés do tamanho de um ônibus.",
+        "Corre o boato de que ela suspirou."
+      ],
+      "questions": [
+        "O que vocês disseram para ela se sentar?",
+        "O que vocês levaram para ela?",
+        "Como vocês subiram até o ouvido dela?",
+        "Qual foi a primeira coisa que ela disse?",
+        "Que prédio ela quase esmagou?",
+        "O que vocês fizeram com a tocha?"
+      ],
+      "followUps": [
+        "Segundo ela, há quanto tempo doem as costas?",
+        "O que ela perguntou a vocês sobre a cidade?",
+        "O que vocês cantarolaram?",
+        "Quem viu vocês da balsa?"
+      ],
+      "evidence": [
+        {
+          "tag": "Nota do creme",
+          "text": "Cento e cinquenta litros de creme para os pés no nome de vocês, recebidos no cais às 2h.",
+          "ask": "Quem fez a massagem, e onde?"
+        },
+        {
+          "tag": "Diário da balsa",
+          "text": "O mestre da balsa diz que uma voz lá do alto perguntou: “Tem problema eu tirar cinco minutinhos?”",
+          "ask": "O que vocês responderam?"
+        },
+        {
+          "tag": "Chinelo gigante",
+          "text": "Um chinelo feito de colchões e fita adesiva foi recolhido boiando perto do farol.",
+          "ask": "De quem eram os colchões?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A estátua só se levanta se o prefeito pedir desculpa. Ela é bem específica sobre o motivo.",
+          "ask": "Pelo que o prefeito tem de se desculpar?"
+        },
+        {
+          "text": "Ela pediu que vocês ocupem o lugar dela por uma hora enquanto dá uma caminhada.",
+          "ask": "O que vocês seguram, e que pose fazem?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-008",
+      "title": "Sem Quê Nem Porquê",
+      "charge": "Vocês roubaram a letra Q, e o alfabeto registrou ocorrência.",
+      "brief": "Os teclados têm uma tecla em branco. Uma cidade do Ceará agora se chama Uixadá. O alfabeto, representado pela letra P, declarou que sempre foi muito próximo do Q.",
+      "place": "Museu da Imprensa, fora do horário",
+      "time": "Quarta, 1h26",
+      "known": [
+        "A noite de jogos de vocês acabou em briga por causa da palavra “quá”.",
+        "Um bloco de madeira foi arrancado da vitrine do museu.",
+        "Todo queijo é, no momento, um ueijo."
+      ],
+      "questions": [
+        "Onde está o Q neste momento?",
+        "Em que vocês o carregaram?",
+        "O que vocês alegaram, no jogo, que “quá” significava?",
+        "Quem ficou de vigia?",
+        "O que vocês puseram no lugar dele?",
+        "O que o P disse a vocês?"
+      ],
+      "followUps": [
+        "O que vocês quase levaram no lugar dele?",
+        "O que acontece com o rabinho do Q quando ele senta?",
+        "De que palavra vocês sentem mais falta?",
+        "Para quem vocês contaram primeiro?"
+      ],
+      "evidence": [
+        {
+          "tag": "Placar do jogo",
+          "text": "No placar do jogo está escrito “ZERO” em vermelho ao lado do nome de um de vocês.",
+          "ask": "O que aconteceu depois disso?"
+        },
+        {
+          "tag": "Ímãs de geladeira",
+          "text": "Todas as letras estão na geladeira de vocês, menos o Q, que deixou um quadrado limpo.",
+          "ask": "Por que ficar com as outras?"
+        },
+        {
+          "tag": "Pedido de resgate",
+          "text": "Um bilhete com letras recortadas exige “um jogo limpo e um pedido de desculpas ao U”.",
+          "ask": "O que vocês fizeram com o U?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O alfabeto retira a queixa se vocês devolverem o Q e levarem o X no lugar.",
+          "ask": "Vocês aceitam, e por que o X vale a pena?"
+        },
+        {
+          "text": "O Q pediu para morar com vocês. Diz que nunca foi valorizado.",
+          "ask": "Onde ele mora agora?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-009",
+      "title": "Rodízio de Concreto",
+      "charge": "Vocês comeram uma ponte inteira, de uma sentada só.",
+      "brief": "No sábado à tarde a ponte da rodovia tinha cem metros. Domingo de manhã o rio tinha nenhuma ponte, um guardanapo e duas pessoas voltando para casa bem devagar.",
+      "place": "Ponte sobre o Rio das Antas",
+      "time": "Sábado à noite, de uma vez só",
+      "known": [
+        "Os cones de trânsito foram servidos de entrada.",
+        "Vocês pediram molho de pimenta por caixa fechada.",
+        "O engenheiro da prefeitura achou marcas de dente num pilar."
+      ],
+      "questions": [
+        "Por que ponta cada um de vocês começou?",
+        "Que parte estava mais gostosa, e tinha gosto de quê?",
+        "O que vocês beberam para acompanhar?",
+        "Qual de vocês comeu mais?",
+        "O que vocês guardaram para mais tarde?",
+        "O que vocês disseram ao homem com o reboque de cavalo que esperava para passar?"
+      ],
+      "followUps": [
+        "O que deu azia?",
+        "Que talheres vocês usaram?",
+        "O que havia no guardanapo?",
+        "O que vocês pediram de sobremesa?"
+      ],
+      "evidence": [
+        {
+          "tag": "Babadores",
+          "text": "Dois babadores de churrascaria: um coberto de asfalto, outro dobradinho e limpo.",
+          "ask": "Por que um deles está limpo?"
+        },
+        {
+          "tag": "Sal de fruta",
+          "text": "Sessenta envelopes de sal de fruta comprados no posto antes do amanhecer.",
+          "ask": "Quem tomou mais, e o que disseram ao caixa?"
+        },
+        {
+          "tag": "Ficha de receita",
+          "text": "“Salgar o guarda-corpo. Deixar os rebites descansarem.” Escrito em letra de avó.",
+          "ask": "A avó de quem escreveu isso?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A prefeitura quer a ponte de volta e funcionando até sexta.",
+          "ask": "Como vocês vão devolver a ponte?"
+        },
+        {
+          "text": "Um crítico gastronômico avaliou a refeição de vocês e sugere o túnel em seguida.",
+          "ask": "Qual é a resposta de vocês?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-010",
+      "title": "Turno da Noite",
+      "charge": "Vocês trocaram o dia pela noite em Goiânia.",
+      "brief": "Desde segunda o sol nasce em Goiânia na hora do jantar e se põe no café da manhã. Os galos estão protestando. Uma padaria se adaptou. Vocês foram vistos num telhado com uma manivela.",
+      "place": "Telhado na Avenida Goiás",
+      "time": "Segunda, meio-dia, no escuro",
+      "known": [
+        "Um de vocês trabalha à noite e tinha reclamado disso.",
+        "Uma manivela do tamanho de uma canoa foi parafusada no telhado.",
+        "Um regador de grama agora gira ao contrário."
+      ],
+      "questions": [
+        "Qual de vocês girou a manivela?",
+        "Quantas voltas foram necessárias?",
+        "A janela do quarto de quem começou tudo, e o que ela tinha de errado?",
+        "Que refeição vocês fizeram na primeira manhã escura?",
+        "O que o padeiro da esquina deu a vocês por isso?",
+        "Onde está o cabo da manivela agora?"
+      ],
+      "followUps": [
+        "O que aconteceu com a lua durante a troca?",
+        "Quem acordou com raiva de vocês?",
+        "O que vocês usaram de graxa?",
+        "O que o galo fez com seu cúmplice?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cupom da farmácia",
+          "text": "Um cupom de dois protetores solares às 2h da manhã e uma lanterna ao meio-dia.",
+          "ask": "O que vocês procuravam de lanterna ao meio-dia?"
+        },
+        {
+          "tag": "Pena de coruja",
+          "text": "Uma coruja na varanda de vocês usa máscara de dormir e deixa pedrinhas na porta.",
+          "ask": "O que a coruja quer?"
+        },
+        {
+          "tag": "Imagens da TV",
+          "text": "A previsão do tempo mostra duas pessoas de pijama acenando para o helicóptero.",
+          "ask": "Por que de pijama?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Quem trabalha no turno da noite votou por manter e quer Anápolis em seguida.",
+          "ask": "Como vocês levam a manivela para Anápolis?"
+        },
+        {
+          "text": "A manivela emperrou no meio. Agora é fim de tarde permanente.",
+          "ask": "Com o que vocês vão bater nela?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-011",
+      "title": "Qual dos Dois É Você",
+      "charge": "Vocês fizeram uma cópia de um de vocês e perderam a noção de qual é qual.",
+      "brief": "Uma impressora doméstica com bandeja generosa produziu uma segunda pessoa, idêntica a um de vocês. Desde então um deles assinou um aluguel e o outro lavou a louça.",
+      "place": "O quartinho de vocês",
+      "time": "Sábado, 16h44",
+      "known": [
+        "Um deles tem o toner um pouco mais claro.",
+        "Os dois sabem a senha de streaming da casa.",
+        "A louça foi lavada num padrão altíssimo."
+      ],
+      "questions": [
+        "Qual de vocês foi copiado?",
+        "Em que configuração estava a impressora?",
+        "Qual foi a primeira coisa que a cópia disse?",
+        "Que teste vocês usaram para diferenciar os dois?",
+        "Que nome vocês deram ao outro?",
+        "Onde o outro dorme?"
+      ],
+      "followUps": [
+        "O que a cópia fez melhor que o original?",
+        "Que segredo vocês perguntaram para conferir?",
+        "Quem ficou com a guarda do carro?",
+        "O que saiu impresso errado?"
+      ],
+      "evidence": [
+        {
+          "tag": "Papel atolado",
+          "text": "Uma folha amassada presa na bandeja de saída mostra uma orelha esquerda.",
+          "ask": "De quem é a orelha que falta, e vocês consertaram?"
+        },
+        {
+          "tag": "Selfie a três",
+          "text": "Uma selfie de três pessoas, sendo que duas fazem exatamente o mesmo joinha.",
+          "ask": "Qual deles tirou a foto?"
+        },
+        {
+          "tag": "Etiqueta",
+          "text": "Uma etiqueta escrita “ORIGINAL” foi achada na geladeira, descolada e recolada duas vezes.",
+          "ask": "Quem mudou a etiqueta de lugar?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A mãe de um de vocês percebe a diferença na hora e prefere o outro.",
+          "ask": "Como ela soube?"
+        },
+        {
+          "text": "A cópia diz que também fez uma cópia.",
+          "ask": "Onde está o terceiro, e o que anda fazendo?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-012",
+      "title": "Bateria Fraca",
+      "charge": "Vocês derrubaram a internet ao tirar da tomada para carregar um celular.",
+      "brief": "Nos fundos de um lava-jato, um fio amarelo marcado “INTERNET” estava no chão, debaixo de um carregador de celular. Desde então o mundo está carregando.",
+      "place": "Quartinho do Lava-Jato Rei da Espuma",
+      "time": "Quinta, 20h17",
+      "known": [
+        "O celular chegou a 34 por cento.",
+        "Um bilhete no plugue dizia “não”.",
+        "As bibliotecárias passaram o dia respondendo perguntas."
+      ],
+      "questions": [
+        "De quem era o celular?",
+        "Com quantos por cento a bateria estava no começo?",
+        "O que estava enrolado no plugue amarelo grande?",
+        "De quem o celular esperava uma ligação?",
+        "Quem vocês viram na saída?",
+        "Quantas tentativas para religar, e de quem foi a ideia de assoprar?"
+      ],
+      "followUps": [
+        "Do que vocês mais sentiram falta sem internet?",
+        "O que o gerente do lava-jato disse?",
+        "O que vocês tentaram pesquisar?",
+        "Como vocês leram o bilhete depois?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cabo do carregador",
+          "text": "Um cabo rosa desfiado, com um pingente de coxinha, ainda pende da parede.",
+          "ask": "De quem é o pingente?"
+        },
+        {
+          "tag": "Memes de papel",
+          "text": "Há um álbum de fotos de gato impressas, com legendas, que vocês montaram à mão durante o apagão.",
+          "ask": "O que dizia a melhor legenda de vocês?"
+        },
+        {
+          "tag": "Nota do lava-jato",
+          "text": "Às 20h02, compraram uma “Cera Premium” para conseguir entrar na sala dos fundos.",
+          "ask": "Para que vocês disseram ao caixa que era a cera?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A internet voltou, mas só mostra as fotos antigas das férias de vocês.",
+          "ask": "Que foto está em todas as telas?"
+        },
+        {
+          "text": "Um homem da universidade diz que só vocês dois sabem onde fica a tomada.",
+          "ask": "Como vocês vão negociar?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-013",
+      "title": "Separação de Lava",
+      "charge": "Vocês se casaram com um vulcão e agora querem anular.",
+      "brief": "Consta uma cerimônia na encosta do Monte Brasa em abril. Um de vocês disse “sim”. O vulcão roncou. Desde então as partes vivem em endereços separados.",
+      "place": "Mirante da lava, Parque da Ilha",
+      "time": "12 de abril, ao pôr do sol",
+      "known": [
+        "A aliança foi jogada lá dentro e não voltou.",
+        "O vulcão mandou cinzas para o seu trabalho.",
+        "Há uma pedra de lava no seu criado-mudo."
+      ],
+      "questions": [
+        "Qual de vocês se casou com o vulcão?",
+        "Quem celebrou a cerimônia?",
+        "Que votos foram trocados?",
+        "Qual foi a primeira briga?",
+        "Quem fica com a casa?",
+        "Que cheiro vocês disseram que o vulcão tinha?"
+      ],
+      "followUps": [
+        "O que a família do vulcão achou?",
+        "Que nome vocês deram à lua de mel?",
+        "O que fez vocês perceberem que tinha acabado?",
+        "O que o vulcão deve a vocês?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carta de fuligem",
+          "text": "Uma carta escrita com fuligem: “Fiquei adormecido por você. Volta para casa.”",
+          "ask": "Vocês respondem, e o que dizem?"
+        },
+        {
+          "tag": "Extintores",
+          "text": "Há uma nota de quatro extintores e um cartão à prova de fogo com um coração.",
+          "ask": "Por que quatro extintores?"
+        },
+        {
+          "tag": "Brinde de casamento",
+          "text": "A ficha do discurso de um convidado diz: “Aos noivos, que o fogo nunca apague.”",
+          "ask": "Quem fez o brinde, e o que houve em seguida?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O vulcão começou a namorar uma geleira e quer apresentar vocês.",
+          "ask": "Como é esse jantar?"
+        },
+        {
+          "text": "O vulcão aceita assinar a anulação se vocês devolverem o buquê.",
+          "ask": "Onde está o buquê?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-014",
+      "title": "Sua Majestade",
+      "charge": "Vocês encerraram uma guerra com as abelhas por tratado, e um de vocês assinou como Rainha.",
+      "brief": "As hostilidades, iniciadas em maio por um cortador de grama, terminaram domingo sob a mesa do quintal. O documento tem selo hexagonal e dá a varanda às abelhas.",
+      "place": "Mesa do quintal",
+      "time": "Domingo, 6h",
+      "known": [
+        "Um de vocês usava um roupão amarelo e preto.",
+        "Ofereceram mel como gesto de boa-fé.",
+        "Um marimbondo pediu para participar e foi recusado."
+      ],
+      "questions": [
+        "Qual de vocês assinou como Rainha?",
+        "O que a outra pessoa segurava?",
+        "O que as abelhas exigiram primeiro?",
+        "O que vocês cederam além da varanda?",
+        "Quem serviu de intérprete?",
+        "Quem levou ferroada durante a negociação?"
+      ],
+      "followUps": [
+        "Com o que vocês assinaram?",
+        "O que começou a guerra, exatamente?",
+        "O que vocês devem às abelhas às sextas?",
+        "Como vocês dispensaram o marimbondo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Coroa de papelão",
+          "text": "Uma coroa feita de caixa de cereal e fita amarela, grudenta por dentro.",
+          "ask": "Quem fez a coroa?"
+        },
+        {
+          "tag": "Minuta do tratado",
+          "text": "No artigo 4, alguém acrescentou “PROIBIDO CORTAR GRAMA ÀS QUARTAS” com outra letra.",
+          "ask": "Quem acrescentou o artigo 4?"
+        },
+        {
+          "tag": "Fumegador",
+          "text": "Um fumegador de apicultor, alugado na véspera das negociações, nunca foi devolvido.",
+          "ask": "O que vocês planejavam fazer com ele?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "As abelhas declararam a Rainha da assinatura como a verdadeira e estão a caminho.",
+          "ask": "O que vocês fazem com 40.000 súditas?"
+        },
+        {
+          "text": "Os marimbondos entraram com ação. Dizem que um de vocês prometeu o galpão a eles.",
+          "ask": "O que foi que seu cúmplice prometeu?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-015",
+      "title": "Máximo de Duas Horas",
+      "charge": "Vocês estacionaram um transatlântico numa vaga de zona azul.",
+      "brief": "Um navio de cruzeiro de 270 metros está parado junto ao parquímetro no centro de Belo Horizonte, a 400 quilômetros do mar. Há uma multa sob a âncora. Há passageiros a bordo.",
+      "place": "Rua da Bahia, centro de BH",
+      "time": "Terça, desde as 9h10",
+      "known": [
+        "Vocês puseram duas moedas no parquímetro.",
+        "O bufê de bordo continua aberto.",
+        "No documento do veículo de vocês consta “sedã”."
+      ],
+      "questions": [
+        "Como vocês trouxeram o navio até o centro?",
+        "Aonde vocês disseram que iam?",
+        "Quem estava no leme?",
+        "O que vocês disseram aos passageiros?",
+        "O que vocês fizeram quando o tempo da vaga acabou?",
+        "O que vocês compraram enquanto estavam estacionados?"
+      ],
+      "followUps": [
+        "Em que vocês rasparam na chegada?",
+        "Quem está com o quepe do comandante?",
+        "O que o prefeito queria de vocês?",
+        "Até que altura do quarteirão o navio vai?"
+      ],
+      "evidence": [
+        {
+          "tag": "Multa",
+          "text": "Uma multa de R$ 195,23 com um recado do agente: “Favor retirar sua embarcação.”",
+          "ask": "O que vocês disseram ao agente?"
+        },
+        {
+          "tag": "Disco de convés",
+          "text": "Um disco de jogo de convés foi recuperado pela vitrine de uma sapataria.",
+          "ask": "Quem estava jogando, e quem marcou ponto?"
+        },
+        {
+          "tag": "Pesquisa de bordo",
+          "text": "Um passageiro dá quatro estrelas à Rua da Bahia e pergunta quando zarpam para Fernando de Noronha.",
+          "ask": "O que vocês prometeram sobre Noronha?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Um guincheiro chegou e está medindo o navio com muita confiança.",
+          "ask": "Como vocês impedem o homem?"
+        },
+        {
+          "text": "Os passageiros votaram por ficar e elegeram um de vocês para capitão do porto.",
+          "ask": "Qual dos dois, e qual é a primeira regra?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-016",
+      "title": "Sobe",
+      "charge": "Vocês mantiveram uma elefanta num elevador de hotel por três semanas.",
+      "brief": "Hóspedes do Grande Hotel Marlim contam que o elevador 2 só para no sexto andar e cheira a amendoim. A elefanta lá dentro se chama Bernadete e usa roupão.",
+      "place": "Grande Hotel Marlim, elevador 2",
+      "time": "Três semanas, só no sexto andar",
+      "known": [
+        "O hotel cobrou do quarto 612 quatrocentos quilos de feno.",
+        "Bernadete só aperta o botão do seis.",
+        "Um mensageiro entrou na folha de pagamento do silêncio de vocês."
+      ],
+      "questions": [
+        "Como vocês puseram a Bernadete no elevador?",
+        "Por que ele para no sexto andar?",
+        "O que vocês dão para ela comer?",
+        "O que vocês dizem a quem entra no elevador?",
+        "Onde ela toma banho?",
+        "Quanto vocês pagaram ao mensageiro?"
+      ],
+      "followUps": [
+        "Que música ela gosta de ouvir lá dentro?",
+        "De que hóspede ela tirou o chapéu?",
+        "O que o gerente viu na câmera?",
+        "Que nome vocês deram ao andar?"
+      ],
+      "evidence": [
+        {
+          "tag": "Roupão",
+          "text": "Um roupão costurado com quatro roupões do hotel, com um “B” bordado no peito.",
+          "ask": "Quem fez a costura?"
+        },
+        {
+          "tag": "Marca de tromba",
+          "text": "Uma lambuzada comprida atravessa o botão do seis e o cardápio do serviço de quarto.",
+          "ask": "O que ela pediu?"
+        },
+        {
+          "tag": "Reclamação",
+          "text": "O quarto 603 escreve que alguém devolveu a noite inteira, em trombetadas, a canção de ninar.",
+          "ask": "Quem cantou primeiro?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Bernadete finalmente apertou o T. A festa de um casamento está esperando no saguão.",
+          "ask": "O que acontece quando a porta abre?"
+        },
+        {
+          "text": "O circo diz que ela nunca foi deles e tem um bilhete com os nomes de vocês.",
+          "ask": "O que diz o bilhete?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-017",
+      "title": "Pediram Truco",
+      "charge": "Vocês perderam o Cânion do Itaimbezinho numa partida de truco.",
+      "brief": "Um dentista aposentado, doutor Pimenta, tem agora a escritura de quilômetros de precipício. Ganhou com um zap. Os guarda-parques perguntam quando vocês pretendem recuperar.",
+      "place": "Mesa de cozinha em Cambará do Sul",
+      "time": "Sexta, 23h30",
+      "known": [
+        "Vocês também perderam uma cadeira de praia e uma mula.",
+        "A escritura foi redigida num jogo americano de papel.",
+        "Um de vocês apostou enquanto o outro estava no banheiro."
+      ],
+      "questions": [
+        "Quem apostou o cânion?",
+        "Quem vocês tinham de parceiro na mesa?",
+        "Que cartas vocês tinham na mão?",
+        "Quem estava no banheiro, e por quanto tempo?",
+        "O que o doutor Pimenta disse ao recolher o prêmio?",
+        "Onde vocês tinham arrumado a escritura?"
+      ],
+      "followUps": [
+        "O que havia na aposta antes do cânion?",
+        "Que petisco o doutor Pimenta serviu?",
+        "Qual é o nome da mula?",
+        "O que vocês gritaram?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carta de baralho",
+          "text": "Um quatro de paus, meio dobrado, foi achado colado embaixo da mesa do doutor Pimenta.",
+          "ask": "Quem colou o zap ali?"
+        },
+        {
+          "tag": "Escritura",
+          "text": "Um jogo americano com uma mancha de catchup em cima das palavras “sujeito a revanche”.",
+          "ask": "Quem acrescentou a cláusula da revanche?"
+        },
+        {
+          "tag": "Memorando do parque",
+          "text": "Um guarda relata uma placa na borda do cânion: “PARQUE DO PIMENTA. PROIBIDO GRITAR.”",
+          "ask": "O que vocês ajudaram o homem a instalar?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O doutor Pimenta topa revanche se vocês apostarem uma coisa do mesmo tamanho.",
+          "ask": "O que vocês põem na mesa?"
+        },
+        {
+          "text": "O doutor Pimenta perdeu o cânion para a irmã numa partida de dama.",
+          "ask": "Qual é o plano de vocês com a irmã?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-018",
+      "title": "Funcionário do Milênio",
+      "charge": "Vocês acordaram uma múmia e arrumaram para ela um emprego de vendedor.",
+      "brief": "Um senhor de 3.000 anos chamado Anquet foi desenrolado, de leve, no porão do museu. Hoje lidera o ranking de uma loja de colchões e tem carro da firma.",
+      "place": "Rei dos Colchões, filial de Sono Alto",
+      "time": "Contratado em 3 de março",
+      "known": [
+        "No currículo dele consta “corte do faraó, 40 anos”.",
+        "Vocês são as duas referências que ele deu.",
+        "Ele vende colchão deitando em cima e não se mexendo."
+      ],
+      "questions": [
+        "Como vocês o acordaram?",
+        "O que ele pediu primeiro?",
+        "Com que roupa vocês o vestiram para a entrevista?",
+        "Qual é o discurso de venda dele?",
+        "Que nome está no cartão de visita?",
+        "De que vocês levam uma porcentagem?"
+      ],
+      "followUps": [
+        "O que mais o ofendeu no mundo moderno?",
+        "De que colega ele não gosta?",
+        "O que ele levou de marmita?",
+        "De que maldição ele já falou?"
+      ],
+      "evidence": [
+        {
+          "tag": "Colchão troféu",
+          "text": "Um colchão de casal com a placa “Vendedor do Trimestre” e uma tira de linho grudada.",
+          "ask": "De quem é esse linho?"
+        },
+        {
+          "tag": "Cola",
+          "text": "Uma folha na sua letra: “Sorrir. Nada de pragas. Jamais citar tumba.”",
+          "ask": "Que regra ele descumpriu?"
+        },
+        {
+          "tag": "Holerite",
+          "text": "Um holerite em nome de “A. Quet” com desconto de “ataduras, em andamento”.",
+          "ask": "Quem lava a roupa dele?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Anquet foi promovido a gerente regional. Agora ele é chefe de vocês dois.",
+          "ask": "Sobre o que é a primeira avaliação de desempenho de vocês?"
+        },
+        {
+          "text": "O museu quer o homem de volta e a audiência está marcada.",
+          "ask": "Qual é o argumento de vocês para ficar com ele?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-019",
+      "title": "Sem Linha",
+      "charge": "Vocês roubaram o horizonte, e os navios receberam ordem de esperar.",
+      "brief": "Do píer da Praia do Cambuí, o mar agora sobe direto para o céu, sem linha no meio. Os marinheiros estão confusos. Um rolo azul comprido foi visto saindo de bicicleta.",
+      "place": "Píer da Praia do Cambuí",
+      "time": "Domingo, 6h30",
+      "known": [
+        "Vocês tinham discutido sobre onde o mar termina.",
+        "Uma trena ficou no píer.",
+        "Há um pôr do sol agendado sem ter onde se pôr."
+      ],
+      "questions": [
+        "Como vocês o desengancharam?",
+        "Em volta de que vocês o enrolaram?",
+        "Onde ele está guardado?",
+        "Qual é o comprimento dele?",
+        "Quem pedalava a bicicleta?",
+        "O que vocês disseram ao faroleiro?"
+      ],
+      "followUps": [
+        "Que lado dele era mais quente?",
+        "O que as gaivotas fizeram?",
+        "Em que ponto vocês cortaram?",
+        "Em que vocês o penduraram em casa?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tubo de carpete",
+          "text": "Um tubo de papelão de cinco metros, com fiapos azuis e um bilhete: “manter nivelado”.",
+          "ask": "Quem mandou vocês manterem nivelado?"
+        },
+        {
+          "tag": "Nível de pedreiro",
+          "text": "Um nível emprestado de um vizinho foi devolvido com sal e um peixinho dentro.",
+          "ask": "O que vocês disseram ao vizinho?"
+        },
+        {
+          "tag": "Rádio do navio",
+          "text": "Um comandante diz que alguém avisou pelo rádio: “Segura aí, estamos quase acabando.”",
+          "ask": "O que o dono da voz estava fazendo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A Marinha aceita um horizonte substituto, desde que entregue antes de escurecer.",
+          "ask": "O que vocês vão usar no lugar?"
+        },
+        {
+          "text": "Uma empresa de cruzeiros quer alugar o antigo para o convés de um navio.",
+          "ask": "Quanto vocês cobram por hora?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-020",
+      "title": "Um Pequeno Cenário",
+      "charge": "Vocês forjaram um pouso na Lua em cima da própria Lua.",
+      "brief": "Peritos confirmam que vocês estiveram na Lua. Confirmam também que a bandeira era uma canga, que as pegadas foram carimbadas à mão e que os capacetes eram saladeiras.",
+      "place": "Mar da Tranquilidade, mais ou menos",
+      "time": "Sábado, tarde lunar",
+      "known": [
+        "O cenário era iluminado por um abajur.",
+        "Vocês levaram um isopor com dois sanduíches.",
+        "Um discurso emocionante foi lido de uma ficha."
+      ],
+      "questions": [
+        "Como vocês foram até a Lua?",
+        "O que havia na bandeira?",
+        "O que dizia o discurso?",
+        "Quem segurava a câmera?",
+        "O que havia em cada um dos sanduíches que vocês levaram?",
+        "O que vocês fizeram quando o abajur apagou?"
+      ],
+      "followUps": [
+        "O que vocês falsificaram, tendo o de verdade ali?",
+        "O que vocês deixaram para trás?",
+        "Quem fazia os pulinhos?",
+        "O que vocês trouxeram de lembrança?"
+      ],
+      "evidence": [
+        {
+          "tag": "Roteiro desenhado",
+          "text": "Um guardanapo tem seis cenas. A quatro se chama “CRATERA DE MENTIRA”, ao lado de uma cratera real.",
+          "ask": "Por que vocês precisavam de uma cratera falsa?"
+        },
+        {
+          "tag": "Marca de chinelo",
+          "text": "Há na poeira uma única marca de chinelo, número 38, virada para o lado errado.",
+          "ask": "Quem perdeu um chinelo?"
+        },
+        {
+          "tag": "Conta do celular",
+          "text": "Uma ligação de 4 minutos da Lua para a mãe de um de vocês. Ela diz que parecia uma garagem.",
+          "ask": "O que vocês disseram à mãe?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Uma agência espacial quer as imagens e topa dizer que são autênticas.",
+          "ask": "Que cortes vocês fazem questão de fazer?"
+        },
+        {
+          "text": "Um astronauta de verdade achou as cascas dos sanduíches e vem tirar satisfação.",
+          "ask": "O que vocês dizem ao astronauta?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-021",
+      "title": "Vale-Troca",
+      "charge": "Vocês devolveram o oceano numa loja, sem nota fiscal, e ganharam um vale-troca.",
+      "brief": "Nas Lojas Marluce, vocês encostaram no balcão de trocas com o Atlântico em 40.000 baldes. A atendente chamou o gerente. Vocês saíram com um cartão-presente.",
+      "place": "Lojas Marluce, balcão de trocas",
+      "time": "Sexta, 16h50",
+      "known": [
+        "Vocês disseram que era um presente que não serviu.",
+        "Uma baleia continua no estacionamento.",
+        "O cartão é de R$ 34,12."
+      ],
+      "questions": [
+        "Por que vocês queriam devolver?",
+        "Segundo vocês, quem tinha dado o oceano de presente?",
+        "Em cima de que vocês empilharam os baldes para alcançar o balcão?",
+        "O que o gerente disse?",
+        "O que vocês compraram com o vale?",
+        "O que vocês guardaram para vocês?"
+      ],
+      "followUps": [
+        "Qual era o defeito?",
+        "O que saiu dos baldes em cima do balcão?",
+        "O que vocês fizeram com a baleia?",
+        "Qual de vocês discutiu o preço?"
+      ],
+      "evidence": [
+        {
+          "tag": "Etiqueta molhada",
+          "text": "Uma etiqueta “40% OFF, NO ESTADO” foi achada colada numa estrela-do-mar.",
+          "ask": "Quem etiquetou a estrela-do-mar?"
+        },
+        {
+          "tag": "Câmera da loja",
+          "text": "A imagem mostra vocês discutindo com o gerente enquanto seguram um caranguejo enorme pelos lados.",
+          "ask": "Para que vocês disseram que era o caranguejo?"
+        },
+        {
+          "tag": "Conta dos rodos",
+          "text": "As Lojas Marluce cobram de vocês 60 rodos, 12 toalhas e as meias secas de um funcionário.",
+          "ask": "Quem está devendo as meias?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Santos quer a praia de volta e achou a nota fiscal que vocês perderam.",
+          "ask": "O que está escrito na nota?"
+        },
+        {
+          "text": "A loja revendeu o oceano a um homem de Goiás. Ele quer que vocês façam a entrega.",
+          "ask": "Quanto vocês cobram de frete?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    }
+  ]
+}

@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "fr",
+  "category": "impossible",
+  "pack": "impossible",
+  "cases": [
+    {
+      "id": "impossible-001",
+      "title": "Le Mardi disparu",
+      "charge": "Vous avez volé le mardi, et le pays entier est passé du lundi au mercredi.",
+      "brief": "Les calendriers ont un trou. Le ramassage des poubelles est contesté. Quarante mille rendez-vous chez le dentiste n'ont pas eu lieu. On vous a vus lundi soir avec une grosse valise souple.",
+      "place": "Toute la France, surtout votre garage",
+      "time": "Lundi, 23 h 59",
+      "known": [
+        "L'un de vous avait rendez-vous chez le dentiste ce mardi-là.",
+        "Il fait désormais chaud dans votre garage, et ça sent le café.",
+        "Un certain Momo dit que c'était son anniversaire."
+      ],
+      "questions": [
+        "Où est le mardi à présent ?",
+        "Dans quel genre de valise l'avez-vous enfermé ?",
+        "Combien pesait-il ?",
+        "Qui avait le rendez-vous que vous vouliez éviter ?",
+        "Qu'avez-vous fait de l'anniversaire de Momo ?",
+        "Quel bruit a fait le mardi quand vous avez fermé le couvercle ?"
+      ],
+      "followUps": [
+        "De quelle couleur était-il ?",
+        "Quelle heure est tombée en route ?",
+        "Que lui avez-vous donné à manger ?",
+        "Qu'avez-vous dit aux éboueurs ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Éphéméride",
+          "text": "Une page MARDI, arrachée et pliée en petit chapeau, a été trouvée sur une lampe.",
+          "ask": "Qui a porté le chapeau ?"
+        },
+        {
+          "tag": "Répondeur",
+          "text": "Momo dit qu'il vous pardonnera s'il récupère son mardi avec le gâteau encore dedans.",
+          "ask": "Qu'est devenu le gâteau ?"
+        },
+        {
+          "tag": "Contravention",
+          "text": "Une amende vise une voiture garée sans autorisation du lundi au mercredi.",
+          "ask": "Pourquoi ne pas avoir déplacé la voiture ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'Assemblée nationale propose de racheter le mardi contre un deuxième samedi.",
+          "ask": "Quelles conditions exigez-vous ?"
+        },
+        {
+          "text": "Le mardi s'est échappé et n'a plus lieu que dans le salon de votre voisin.",
+          "ask": "Que fait votre voisin dedans ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-002",
+      "title": "Deux endroits à la fois",
+      "charge": "Vous avez braqué la même banque à la même minute dans deux villes différentes.",
+      "brief": "Les caméras de Brest et de Nice montrent deux paires identiques, habillées comme vous, à 14 h 11. Dans les deux villes, vous avez demandé la même chose et vous l'avez obtenue.",
+      "place": "Crédit Fédéral, à Brest et à Nice",
+      "time": "Jeudi, 14 h 11 aux deux endroits",
+      "known": [
+        "La paire de Brest a dit « s'il vous plaît » plus souvent.",
+        "Les deux paires ont laissé les sucettes du bocal intactes.",
+        "Vous n'avez qu'un seul reçu de médiathèque pour ce jour-là."
+      ],
+      "questions": [
+        "Dans quelle ville étiez-vous ?",
+        "Qu'avez-vous demandé au guichet ?",
+        "Qu'y avait-il d'écrit sur votre mot ?",
+        "Qui conduisait, et quelle voiture ?",
+        "Qu'avez-vous fait dans la minute suivante ?",
+        "Qu'avez-vous pris au petit-déjeuner ce matin-là ?"
+      ],
+      "followUps": [
+        "Qu'est-ce que vos doubles ont mieux fait que vous ?",
+        "Qui avez-vous appelé cet après-midi-là ?",
+        "Qu'y avait-il dans le sac à part l'argent ?",
+        "Comment le guichetier de Nice vous a-t-il appelés ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Portraits-robots",
+          "text": "Deux portraits dressés à 1 400 kilomètres l'un de l'autre montrent la même tache de café sur votre chemise.",
+          "ask": "Comment vous êtes-vous fait cette tache ?"
+        },
+        {
+          "tag": "Ticket de car",
+          "text": "Aucun vol à vos noms, mais un billet de car pour « terminus, on verra » a été acheté à 14 h 10.",
+          "ask": "Où alliez-vous ?"
+        },
+        {
+          "tag": "Bordereau",
+          "text": "Un bordereau « pour Maman », de votre écriture, a été laissé aux deux guichets.",
+          "ask": "De quoi Maman avait-elle besoin ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Une troisième banque, à Metz, vous signale aussi. Vous avez été, de l'avis général, très polis.",
+          "ask": "Qui de vous était à Metz ?"
+        },
+        {
+          "text": "L'autre paire a été arrêtée et affirme que les copies, c'est vous.",
+          "ask": "Comment prouvez-vous que vous êtes les originaux ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-003",
+      "title": "Lecture obligatoire",
+      "charge": "Vous avez appris à lire à un requin, et il vient d'étudier votre dossier.",
+      "brief": "Le requin de l'aquarium de la Baie a fini un livre de poche mardi et en a réclamé un autre. Il a depuis annoté votre acte d'accusation et le conteste sur deux points.",
+      "place": "Aquarium de la Baie, bassin 4",
+      "time": "Des cours chaque nuit depuis juin",
+      "known": [
+        "Le requin préfère les gros caractères.",
+        "La vitre du bassin est couverte de feutre effaçable.",
+        "L'un de vous porte une combinaison de plongée avec un badge de bibliothèque."
+      ],
+      "questions": [
+        "Quel est le premier mot qu'il a appris ?",
+        "Comment s'appelle le requin ?",
+        "Quel livre avez-vous utilisé ?",
+        "Comment tourne-t-il les pages ?",
+        "Avec quoi le récompensez-vous ?",
+        "Qui de vous fait les voix ?"
+      ],
+      "followUps": [
+        "Sur quoi vous a-t-il repris ?",
+        "Qu'a-t-il dit sur votre complice ?",
+        "Quel mot refuse-t-il de prononcer ?",
+        "Où rangez-vous sa carte de bibliothèque ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Notes en marge",
+          "text": "Un polar détrempé où « le majordome est innocent, évidemment » est souligné deux fois.",
+          "ask": "Qui le requin soupçonne-t-il ?"
+        },
+        {
+          "tag": "Cartes illustrées",
+          "text": "Quarante cartes étanches, dont une montre votre photo avec la légende GOÛTER.",
+          "ask": "Pourquoi est-il écrit « goûter » ?"
+        },
+        {
+          "tag": "Devoir d'école",
+          "text": "Une élève écrit que le requin brandissait une pancarte : « PLUS DE VOYELLES SVP ».",
+          "ask": "Qu'avez-vous fait pour lui trouver des voyelles ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le requin a rédigé sa propre version des faits. Elle ne correspond pas à la vôtre.",
+          "ask": "Qu'a-t-il oublié, à votre avis ?"
+        },
+        {
+          "text": "Un éditeur propose au requin d'écrire ses mémoires, et il lui faut un agent.",
+          "ask": "Combien prenez-vous comme agents ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-004",
+      "title": "À monter soi-même",
+      "charge": "Vous avez vendu la Creuse, et l'acheteuse voudrait savoir où la retirer.",
+      "brief": "Mme Ingrid Vos, des Pays-Bas, a viré le paiement d'un département, vendu en l'état. Ses déménageurs sont réservés pour vendredi. La Creuse n'a pas été consultée.",
+      "place": "Un stand à la foire de Limoges",
+      "time": "Samedi, 14 h 40",
+      "known": [
+        "L'annonce disait « peu servie, plutôt vallonnée ».",
+        "Vous avez offert Guéret avec le lot.",
+        "Le reçu est écrit au dos d'une carte routière."
+      ],
+      "questions": [
+        "Sur quel prix vous êtes-vous mis d'accord ?",
+        "Qu'avez-vous promis comme étant fourni avec ?",
+        "Comment avez-vous décrit le climat ?",
+        "Dans quoi allez-vous l'expédier ?",
+        "Qu'est-ce que Mme Vos a demandé à voir d'abord ?",
+        "Qu'avez-vous acheté avec l'acompte ?"
+      ],
+      "followUps": [
+        "Quel village avez-vous gardé pour vous ?",
+        "Qu'avez-vous dit au sujet des vaches ?",
+        "Qu'avez-vous raconté à la préfecture ?",
+        "Quelles sont les conditions de retour ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Inventaire",
+          "text": "Une liste détaillée qui se termine par « un moulin, de la boue, deux très beaux silos ».",
+          "ask": "Qu'avez-vous omis sur la liste ?"
+        },
+        {
+          "tag": "Carte hollandaise",
+          "text": "Mme Vos écrit qu'elle a fait de la place dans son garage et qu'elle a mesuré deux fois.",
+          "ask": "Comment est-ce que ça va entrer dans le garage ?"
+        },
+        {
+          "tag": "Échantillon",
+          "text": "Une boîte à chaussures pleine de terre, « ÉCHANTILLON, NE PAS SECOUER », remise au coursier de l'acheteuse.",
+          "ask": "Où avez-vous creusé ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Avant l'enlèvement, la Belgique offre le double. Mais Mme Vos a déjà engagé les déménageurs.",
+          "ask": "Qu'avez-vous proposé à Mme Vos pour annuler la vente ?"
+        },
+        {
+          "text": "Mme Vos est arrivée et voudrait emporter un premier coin dès aujourd'hui.",
+          "ask": "Quel coin lui donnez-vous ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-005",
+      "title": "Bonne année, mauvais chien",
+      "charge": "Vous êtes retournés en 1987 et vous êtes rentrés avec le mauvais chien.",
+      "brief": "Partis avec un beagle nommé Biscotte, vous êtes revenus avec un chien ébouriffé au bandana fluo qui ne répond qu'à « Rocky ». Quelque part en 1987, une famille est contrariée.",
+      "place": "Votre allée et, brièvement, 1987",
+      "time": "Ce soir, 21 h 05",
+      "known": [
+        "Le chien porte une disquette à son collier.",
+        "Vous avez encore une pièce de dix francs de 1987.",
+        "Biscotte n'est pas rentré."
+      ],
+      "questions": [
+        "Dans quoi avez-vous voyagé ?",
+        "Qui avez-vous rencontré en premier là-bas ?",
+        "Qu'avez-vous mangé en 1987 ?",
+        "Où avez-vous perdu Biscotte ?",
+        "De quoi avez-vous prévenu quelqu'un ?",
+        "Quelle chanson passait quand vous êtes repartis ?"
+      ],
+      "followUps": [
+        "Qu'y a-t-il sur la disquette ?",
+        "Qui, en 1987, vous a posé des questions sur vos chaussures ?",
+        "Qui de vous a attrapé la mauvaise laisse ?",
+        "Qu'avez-vous oublié là-bas sans le vouloir ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Photomaton",
+          "text": "Une bande de 1987 vous montre avec les cheveux crêpés et un chien qui n'est assurément pas Biscotte.",
+          "ask": "Qui vous a coiffés ?"
+        },
+        {
+          "tag": "Ticket vidéoclub",
+          "text": "Un ticket de vidéoclub pour une cassette « à rendre en juin 1987 », au nom de l'un de vous.",
+          "ask": "Qu'avez-vous loué ?"
+        },
+        {
+          "tag": "Vieille lettre",
+          "text": "Une lettre postée en 1987 et distribuée ce jour : « Gardez Rocky. On a Biscotte. Il va bien. »",
+          "ask": "Qui a écrit la lettre ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Une vieille dame est à votre porte avec une photo de Rocky quand il était jeune.",
+          "ask": "Que lui dites-vous ?"
+        },
+        {
+          "text": "Vos propres grands-parents se souviennent d'un couple bizarre avec un beagle, en 1987.",
+          "ask": "Qu'est-ce que vous leur avez dit à l'époque ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-006",
+      "title": "Neuf minutes sans poids",
+      "charge": "Vous avez coupé la pesanteur à Clermont-Ferrand pendant neuf minutes.",
+      "brief": "À 15 h 04, toutes les personnes, voitures et cocottes non attachées sont montées de deux mètres cinquante. À 15 h 13, tout est retombé. Le fournisseur d'énergie a remonté jusqu'à votre cave.",
+      "place": "Clermont-Ferrand, surtout votre cave",
+      "time": "Dimanche, de 15 h 04 à 15 h 13",
+      "known": [
+        "Votre tableau électrique a un interrupteur marqué BAS.",
+        "Un mariage de la rue des Ormes s'est terminé en plein vol.",
+        "La tante de quelqu'un est toujours sur le toit de la médiathèque."
+      ],
+      "questions": [
+        "Qui a actionné l'interrupteur ?",
+        "Qu'est-ce que vous vouliez éteindre ?",
+        "À quoi vous êtes-vous accrochés ?",
+        "Qu'est-ce qui a flotté devant votre fenêtre ?",
+        "Qu'avez-vous fait pendant ces neuf minutes ?",
+        "Qui vous a téléphoné pendant ce temps ?"
+      ],
+      "followUps": [
+        "Qu'est-ce qui a atterri dans votre jardin ?",
+        "Qu'avez-vous mangé en flottant ?",
+        "Comment avez-vous remis l'interrupteur ?",
+        "Qu'avez-vous trouvé au plafond ensuite ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Traces au plafond",
+          "text": "Deux séries de pas boueux traversent le plafond de votre cuisine jusqu'au frigo.",
+          "ask": "Qu'avez-vous pris dans le frigo ?"
+        },
+        {
+          "tag": "Avis de facture",
+          "text": "Une facture de « remise en pesanteur », 48 euros, avec la mention : « NE PLUS TOUCHER AU BAS. »",
+          "ask": "Vous avait-on prévenus avant aujourd'hui ?"
+        },
+        {
+          "tag": "Poisson rouge",
+          "text": "Un poisson rouge dans une casserole, et un tapis de couloir complètement trempé.",
+          "ask": "Qui a attrapé le poisson, et comment ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Les coureurs du marathon de Clermont veulent neuf minutes de plus pour l'épreuve.",
+          "ask": "Combien demandez-vous, et où est l'arnaque ?"
+        },
+        {
+          "text": "Un homme n'est pas redescendu et fait signe depuis 600 mètres d'altitude.",
+          "ask": "Comment le faites-vous descendre ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-007",
+      "title": "Posez-vous cinq minutes",
+      "charge": "Vous avez réussi à faire asseoir la statue de bronze géante du port.",
+      "brief": "La Dame de Bonport se tenait debout, 55 mètres de haut, depuis un siècle. À l'aube, on l'a trouvée assise sur la douane, les pieds dans la baie. Elle paraît reposée.",
+      "place": "Port de Bonport",
+      "time": "Dans la nuit, jusqu'à 6 h 05",
+      "known": [
+        "Une barque avec deux rames était attachée à sa cheville.",
+        "Un masseur de pieds de la taille d'un autocar a été livré.",
+        "On raconte qu'elle a soupiré."
+      ],
+      "questions": [
+        "Qu'avez-vous dit pour qu'elle s'asseye ?",
+        "Que lui avez-vous apporté ?",
+        "Comment êtes-vous montés jusqu'à son oreille ?",
+        "Qu'a-t-elle dit en premier ?",
+        "Quel bâtiment a-t-elle failli écraser ?",
+        "Qu'avez-vous fait de son flambeau ?"
+      ],
+      "followUps": [
+        "Depuis quand a-t-elle mal au dos, d'après elle ?",
+        "Qu'est-ce qu'elle vous a demandé sur la ville ?",
+        "Qu'avez-vous fredonné ?",
+        "Qui vous a vus depuis le bac ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Facture de crème",
+          "text": "Cent cinquante litres de crème pour les pieds à vos noms, réceptionnés sur le quai à 2 h du matin.",
+          "ask": "Qui a massé, et où ?"
+        },
+        {
+          "tag": "Journal du bac",
+          "text": "Le capitaine dit qu'une voix venue d'en haut a demandé : « Ça ne dérange pas si je fais une pause ? »",
+          "ask": "Qu'avez-vous répondu ?"
+        },
+        {
+          "tag": "Pantoufle géante",
+          "text": "Une pantoufle en matelas et ruban adhésif a été repêchée flottant près du phare.",
+          "ask": "À qui étaient les matelas ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La statue ne se relèvera que si le maire s'excuse. Elle sait très précisément de quoi.",
+          "ask": "De quoi doit-il s'excuser ?"
+        },
+        {
+          "text": "Elle vous demande de la remplacer une heure pendant qu'elle va marcher.",
+          "ask": "Que tenez-vous, et quelle pose prenez-vous ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-008",
+      "title": "La lettre qui manque",
+      "charge": "Vous avez volé la lettre Q, et l'alphabet a porté plainte.",
+      "brief": "Les claviers ont une touche vide. Une ville du Finistère s'appelle désormais Uimper. L'alphabet, représenté par la lettre P, déclare que le Q ne serait jamais parti sans prévenir.",
+      "place": "Un musée de l'imprimerie, après la fermeture",
+      "time": "Mercredi, 1 h 26",
+      "known": [
+        "Votre soirée Scrabble s'était terminée par une dispute sur le mot « qi ».",
+        "Un caractère en bois a été arraché à la vitrine du musée.",
+        "Les joueurs de pétanque et de uilles n'ont pas été touchés de la même façon."
+      ],
+      "questions": [
+        "Où est le Q en ce moment ?",
+        "Dans quoi l'avez-vous transporté ?",
+        "Que voulait dire « qi », selon vous, pendant la partie ?",
+        "Qui faisait le guet ?",
+        "Qu'avez-vous mis à sa place ?",
+        "Qu'est-ce que le P vous a dit ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous failli prendre à la place ?",
+        "Que fait le Q de sa petite barre quand il s'assied ?",
+        "Quel mot vous manque le plus ?",
+        "À qui l'avez-vous dit en premier ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Feuille de score",
+          "text": "Sur une feuille de score, « ZÉRO » est écrit en rouge à côté du nom de l'un de vous.",
+          "ask": "Que s'est-il passé après ça ?"
+        },
+        {
+          "tag": "Aimants du frigo",
+          "text": "Toutes les lettres sont sur votre frigo sauf le Q, qui a laissé un carré tout propre.",
+          "ask": "Pourquoi avoir gardé les autres ?"
+        },
+        {
+          "tag": "Demande de rançon",
+          "text": "Une lettre en caractères découpés exige « une partie loyale et des excuses au U ».",
+          "ask": "Qu'avez-vous fait au U ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'alphabet retire sa plainte si vous rendez le Q et prenez le X à la place.",
+          "ask": "Acceptez-vous, et pourquoi le X en vaut-il la peine ?"
+        },
+        {
+          "text": "Le Q demande à rester chez vous. Il dit n'avoir jamais été apprécié à sa juste valeur.",
+          "ask": "Où habite-t-il désormais ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-009",
+      "title": "Formule à volonté",
+      "charge": "Vous avez mangé un pont, en entier, en un seul repas.",
+      "brief": "Le pont de la départementale 16 mesurait 104 mètres samedi soir. Dimanche matin, il restait sur la rivière zéro pont, une serviette et deux personnes rentrant chez elles très lentement.",
+      "place": "La départementale 16, sur la Froide",
+      "time": "Samedi soir, d'une traite",
+      "known": [
+        "Les plots orange avaient été disposés en amuse-bouches.",
+        "Vous vous étiez fait livrer de la moutarde par caisses entières.",
+        "L'ingénieur du département a relevé des traces de dents sur une pile."
+      ],
+      "questions": [
+        "De quel bout avez-vous commencé chacun ?",
+        "Quelle partie était la meilleure, et quel goût avait-elle ?",
+        "Qu'avez-vous bu avec ?",
+        "Qui de vous a mangé le plus ?",
+        "Qu'avez-vous gardé pour plus tard ?",
+        "Qu'avez-vous dit à l'homme au van à chevaux qui attendait pour traverser ?"
+      ],
+      "followUps": [
+        "Qu'est-ce qui vous est resté sur l'estomac ?",
+        "Quels couverts avez-vous utilisés ?",
+        "Qu'y avait-il sur la serviette ?",
+        "Qu'avez-vous pris en dessert ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bavoirs",
+          "text": "Deux bavoirs à homard : l'un couvert de bitume, l'autre plié avec soin et parfaitement propre.",
+          "ask": "Pourquoi l'un des deux est-il propre ?"
+        },
+        {
+          "tag": "Pansement gastrique",
+          "text": "Soixante boîtes de remède contre les aigreurs ont été achetées à la station-service avant l'aube.",
+          "ask": "Qui en a pris le plus, et qu'a-t-on dit à la caissière ?"
+        },
+        {
+          "tag": "Fiche recette",
+          "text": "« Saler le garde-corps. Laisser reposer les rivets. » Écriture de grand-mère.",
+          "ask": "La grand-mère de qui a écrit ça ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le département veut récupérer son pont en état de marche pour vendredi.",
+          "ask": "Comment allez-vous le rendre ?"
+        },
+        {
+          "text": "Un critique gastronomique a commenté votre repas et vous conseille le tunnel.",
+          "ask": "Que lui répondez-vous ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-010",
+      "title": "Poste de nuit",
+      "charge": "Vous avez interverti le jour et la nuit au-dessus de Dijon.",
+      "brief": "Depuis lundi, le soleil se lève sur Dijon à l'heure du dîner et se couche au petit-déjeuner. Les coqs portent réclamation. Un boulanger s'est adapté. On vous a vus sur un toit avec une manivelle.",
+      "place": "Un toit, rue de la Liberté, à Dijon",
+      "time": "Lundi midi, il faisait noir",
+      "known": [
+        "L'un de vous travaille de nuit et s'en était plaint.",
+        "Une manivelle de la taille d'un canoë était boulonnée au toit.",
+        "Un arroseur de pelouse tourne désormais à l'envers."
+      ],
+      "questions": [
+        "Qui de vous a tourné la manivelle ?",
+        "Combien de tours a-t-il fallu ?",
+        "Tout est parti d'une fenêtre de chambre : laquelle, et qu'avait-elle ?",
+        "Quel repas avez-vous préparé le premier matin noir ?",
+        "Que vous a offert le boulanger du coin pour ça ?",
+        "Où est la poignée de la manivelle à présent ?"
+      ],
+      "followUps": [
+        "Qu'est-il arrivé à la lune pendant l'échange ?",
+        "Qui s'est réveillé furieux contre vous ?",
+        "Qu'avez-vous utilisé comme graisse ?",
+        "Qu'est-ce que le coq a fait à votre complice ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Ticket de nuit",
+          "text": "Un ticket pour deux tubes de crème solaire à 2 h du matin et une lampe torche à midi.",
+          "ask": "Que cherchiez-vous à midi avec une lampe torche ?"
+        },
+        {
+          "tag": "Plume de hibou",
+          "text": "Un hibou en masque de sommeil stationne sur votre perron et dépose des petits cailloux.",
+          "ask": "Que veut le hibou ?"
+        },
+        {
+          "tag": "Images météo",
+          "text": "Le bulletin du soir montre deux silhouettes en pyjama faisant signe à l'hélicoptère.",
+          "ask": "Pourquoi en pyjama ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Les travailleurs de nuit ont voté pour garder le système et veulent qu'on fasse Beaune ensuite.",
+          "ask": "Comment transportez-vous la manivelle à Beaune ?"
+        },
+        {
+          "text": "La manivelle s'est bloquée à mi-course. Le crépuscule est désormais permanent.",
+          "ask": "Avec quoi tapez-vous dessus ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-011",
+      "title": "Lequel est le bon",
+      "charge": "Vous avez photocopié l'un de vous deux et vous ne savez plus qui est qui.",
+      "brief": "Une imprimante familiale au bac généreux a sorti une personne de plus, identique à l'un de vous. Depuis, l'un des deux exemplaires a signé un bail et l'autre fait la vaisselle.",
+      "place": "Votre chambre d'amis",
+      "time": "Samedi, 16 h 44",
+      "known": [
+        "L'un des exemplaires est légèrement moins encré.",
+        "Les deux connaissent le mot de passe de votre abonnement vidéo.",
+        "La vaisselle a été faite à un très haut niveau d'exigence."
+      ],
+      "questions": [
+        "Qui de vous a été photocopié ?",
+        "Sur quel réglage était l'imprimante ?",
+        "Qu'a dit la copie en premier ?",
+        "Quel test avez-vous utilisé pour les distinguer ?",
+        "Comment avez-vous appelé l'autre ?",
+        "Où dort l'autre ?"
+      ],
+      "followUps": [
+        "Qu'est-ce que la copie fait mieux que l'original ?",
+        "Quel secret avez-vous demandé pour vérifier ?",
+        "Qui a obtenu la garde de la voiture ?",
+        "Qu'est-ce qui a été mal imprimé ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bourrage papier",
+          "text": "Une feuille froissée montrant une oreille gauche est restée coincée dans le bac de sortie.",
+          "ask": "À qui manque une oreille, et avez-vous réparé ça ?"
+        },
+        {
+          "tag": "Selfie à trois",
+          "text": "Un selfie de trois personnes, dont deux lèvent le pouce exactement de la même façon.",
+          "ask": "Lequel des trois a pris la photo ?"
+        },
+        {
+          "tag": "Étiquette",
+          "text": "Une étiquette « ORIGINAL » a été trouvée sur le frigo, décollée puis recollée deux fois.",
+          "ask": "Qui a déplacé l'étiquette ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Une de vos mères fait la différence immédiatement et préfère l'autre.",
+          "ask": "Comment a-t-elle su ?"
+        },
+        {
+          "text": "La copie dit qu'elle a fait une copie, elle aussi.",
+          "ask": "Où est le troisième exemplaire, et que fait-il ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-012",
+      "title": "Batterie faible",
+      "charge": "Vous avez cassé internet en le débranchant pour charger un téléphone.",
+      "brief": "Derrière un lavage auto, un câble jaune marqué « INTERNET » gisait par terre, sous un chargeur de téléphone branché à sa place. Depuis, le monde entier rame.",
+      "place": "Placard technique, Lavage Roi Mousse",
+      "time": "Jeudi, 20 h 17",
+      "known": [
+        "Le téléphone a atteint 34 pour cent.",
+        "Un mot manuscrit sur la prise disait « non ».",
+        "Les bibliothécaires se font poser des questions depuis le matin."
+      ],
+      "questions": [
+        "À qui était le téléphone ?",
+        "Quel était le niveau de batterie au départ ?",
+        "Qu'y avait-il de scotché autour de la grosse prise jaune ?",
+        "De qui le téléphone attendait-il un appel ?",
+        "Qui avez-vous croisé en sortant ?",
+        "Combien d'essais pour rebrancher, et qui a eu l'idée de souffler dessus ?"
+      ],
+      "followUps": [
+        "Qu'est-ce qui vous a le plus manqué pendant la coupure ?",
+        "Qu'a dit le gérant du lavage auto ?",
+        "Qu'avez-vous essayé de chercher ?",
+        "Comment avez-vous relu le mot après coup ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Câble",
+          "text": "Un câble rose effiloché, avec une breloque en forme de saucisson, pend encore au mur.",
+          "ask": "À qui est la breloque ?"
+        },
+        {
+          "tag": "Album de chats",
+          "text": "Pendant la panne, vous avez fabriqué à la main un album de photos de chats avec des légendes.",
+          "ask": "Que disait votre meilleure légende ?"
+        },
+        {
+          "tag": "Reçu de lavage",
+          "text": "Un « Lustrage Prestige » a été acheté à 20 h 02 pour accéder à l'arrière-boutique.",
+          "ask": "Pour quoi le lustrage, avez-vous dit à la caisse ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Internet est revenu mais n'affiche que vos vieilles photos de vacances.",
+          "ask": "Quelle photo est sur tous les écrans ?"
+        },
+        {
+          "text": "Un universitaire affirme que vous êtes les deux seules personnes à savoir où est la prise.",
+          "ask": "Comment négociez-vous ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-013",
+      "title": "Magma irréconciliable",
+      "charge": "Vous avez épousé un volcan et vous voulez maintenant faire annuler le mariage.",
+      "brief": "Les registres mentionnent une cérémonie en avril sur les pentes du puy Cendré. L'un de vous a dit oui. Le volcan a grondé. Vous vivez depuis à des adresses séparées.",
+      "place": "Belvédère des laves, parc des Volcans",
+      "time": "12 avril, au coucher du soleil",
+      "known": [
+        "L'alliance a été jetée dedans et n'a pas été rendue.",
+        "Le volcan a envoyé des cendres à votre lieu de travail.",
+        "Une pierre de lave trône sur votre table de nuit."
+      ],
+      "questions": [
+        "Qui de vous a épousé le volcan ?",
+        "Qui a célébré le mariage ?",
+        "Quels vœux avez-vous échangés ?",
+        "Quelle a été votre première dispute ?",
+        "Qui garde la maison ?",
+        "Que sentait le volcan, selon vous ?"
+      ],
+      "followUps": [
+        "Qu'en a pensé la famille du volcan ?",
+        "Comment avez-vous baptisé la lune de miel ?",
+        "Qu'est-ce qui vous a fait comprendre que c'était fini ?",
+        "Qu'est-ce que le volcan vous doit ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lettre de suie",
+          "text": "Une lettre écrite à la suie : « Je suis resté éteint pour toi. Rentre à la maison. »",
+          "ask": "Répondez-vous, et que dites-vous ?"
+        },
+        {
+          "tag": "Extincteurs",
+          "text": "Un ticket pour quatre extincteurs et une carte ignifugée ornée d'un cœur.",
+          "ask": "Pourquoi quatre extincteurs ?"
+        },
+        {
+          "tag": "Discours de noce",
+          "text": "Les notes d'un invité : « Aux mariés, puissiez-vous ne jamais refroidir. »",
+          "ask": "Qui a porté ce toast, et que s'est-il passé ensuite ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le volcan fréquente un glacier et tient à vous le présenter.",
+          "ask": "Comment se passe le dîner ?"
+        },
+        {
+          "text": "Le volcan accepte de signer, si vous rendez le bouquet.",
+          "ask": "Où est le bouquet ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-014",
+      "title": "Sa Majesté la Reine",
+      "charge": "Vous avez signé la paix avec les abeilles, et l'un de vous a paraphé le traité en qualité de Reine.",
+      "brief": "Les hostilités, ouvertes en mai par un coup de tondeuse, ont pris fin dimanche sous la table de jardin. Le traité porte un sceau hexagonal et une clause cédant votre terrasse aux abeilles.",
+      "place": "La table de jardin",
+      "time": "Dimanche, 6 h",
+      "known": [
+        "L'un de vous portait un peignoir rayé jaune et noir.",
+        "Du miel a été offert en gage de bonne foi.",
+        "Une guêpe a demandé à participer et s'est vu refuser l'entrée."
+      ],
+      "questions": [
+        "Qui de vous a signé comme Reine ?",
+        "Que tenait l'autre ?",
+        "Qu'est-ce que les abeilles ont exigé en premier ?",
+        "Qu'avez-vous cédé en plus de la terrasse ?",
+        "Qui faisait l'interprète ?",
+        "Qui s'est fait piquer pendant les pourparlers ?"
+      ],
+      "followUps": [
+        "Avec quoi avez-vous signé ?",
+        "Qu'est-ce qui a déclenché la guerre, au juste ?",
+        "Que devez-vous aux abeilles le vendredi ?",
+        "Comment avez-vous éconduit la guêpe ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Couronne en carton",
+          "text": "Une couronne en boîte de céréales et ruban jaune, toute collante à l'intérieur.",
+          "ask": "Qui a fabriqué la couronne ?"
+        },
+        {
+          "tag": "Brouillon du traité",
+          "text": "À l'article 4, « PAS DE TONTE LE MERCREDI » a été ajouté d'une autre écriture.",
+          "ask": "Qui a ajouté l'article 4 ?"
+        },
+        {
+          "tag": "Enfumoir",
+          "text": "Un enfumoir d'apiculteur, loué la veille des pourparlers de paix, n'a jamais été rendu.",
+          "ask": "Que comptiez-vous en faire ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Les abeilles ont proclamé votre signataire seule vraie Reine et sont en route.",
+          "ask": "Que faites-vous de 40 000 sujets ?"
+        },
+        {
+          "text": "Les guêpes contre-attaquent en justice. Elles disent que votre complice leur avait promis l'abri de jardin.",
+          "ask": "Qu'est-ce que votre complice a promis ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-015",
+      "title": "Deux heures maximum",
+      "charge": "Vous avez garé un paquebot en zone bleue.",
+      "brief": "Un navire de croisière de 270 mètres est stationné devant l'horodateur de la rue des Châtaigniers, à 60 kilomètres de la mer. Il y a un PV sous l'ancre. Les passagers sont toujours à bord.",
+      "place": "Rue des Châtaigniers, centre-ville",
+      "time": "Depuis mardi, 9 h 10",
+      "known": [
+        "Vous avez mis deux euros dans l'horodateur.",
+        "Le buffet à bord est toujours ouvert.",
+        "Votre carte grise indique « berline »."
+      ],
+      "questions": [
+        "Comment l'avez-vous amené en centre-ville ?",
+        "Où avez-vous dit que vous alliez ?",
+        "Qui tenait la barre ?",
+        "Qu'avez-vous annoncé aux passagers ?",
+        "Qu'avez-vous fait quand l'horodateur a expiré ?",
+        "Qu'avez-vous acheté pendant le stationnement ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous éraflé en arrivant ?",
+        "Qui a la casquette du commandant ?",
+        "Que vous voulait le maire ?",
+        "Jusqu'où va-t-il dans la rue ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Procès-verbal",
+          "text": "Une amende de 75 euros avec ce mot de l'agent : « Merci de déplacer votre bâtiment. »",
+          "ask": "Qu'avez-vous dit à l'agent ?"
+        },
+        {
+          "tag": "Palet de pont",
+          "text": "Un palet de jeu de pont a été récupéré derrière la vitrine d'un marchand de chaussures.",
+          "ask": "Qui jouait, et qui a marqué ?"
+        },
+        {
+          "tag": "Questionnaire",
+          "text": "Un passager donne quatre étoiles à la rue des Châtaigniers et demande quand on repart pour la Corse.",
+          "ask": "Qu'avez-vous promis pour la Corse ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un dépanneur est arrivé et mesure le navire avec une grande assurance.",
+          "ask": "Comment l'arrêtez-vous ?"
+        },
+        {
+          "text": "Les passagers ont voté pour rester et élu l'un de vous capitaine du port.",
+          "ask": "Lequel, et quelle est votre première règle ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-016",
+      "title": "Ça monte",
+      "charge": "Vous avez logé un éléphant trois semaines dans l'ascenseur d'un hôtel.",
+      "brief": "Les clients du Grand Hôtel Beaurivage signalent que l'ascenseur 2 ne s'arrête qu'au sixième et sent la cacahuète. L'éléphante à l'intérieur s'appelle Bernadette et porte un peignoir.",
+      "place": "Grand Hôtel Beaurivage, ascenseur 2",
+      "time": "Trois semaines, sixième étage seulement",
+      "known": [
+        "L'hôtel a mis 400 kilos de foin sur la note de la chambre 612.",
+        "Bernadette n'appuie que sur le bouton du six.",
+        "Un groom figure sur la liste de paie de votre silence."
+      ],
+      "questions": [
+        "Comment l'avez-vous fait entrer dans l'ascenseur ?",
+        "Pourquoi s'arrête-t-il au sixième ?",
+        "Que lui donnez-vous à manger ?",
+        "Que dites-vous aux clients qui montent ?",
+        "Où prend-elle sa douche ?",
+        "Combien avez-vous payé le groom ?"
+      ],
+      "followUps": [
+        "Quelle musique aime-t-elle là-dedans ?",
+        "À quel client a-t-elle pris son chapeau ?",
+        "Qu'a vu le directeur sur la caméra ?",
+        "Comment avez-vous rebaptisé l'étage ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Peignoir XXL",
+          "text": "Un peignoir cousu à partir de quatre peignoirs de l'hôtel, avec un « B » brodé sur la poitrine.",
+          "ask": "Qui a fait la couture ?"
+        },
+        {
+          "tag": "Trace de trompe",
+          "text": "Une longue traînée couvre le bouton du six et la carte du service en chambre.",
+          "ask": "Qu'a-t-elle commandé ?"
+        },
+        {
+          "tag": "Réclamation",
+          "text": "La chambre 603 écrit qu'on lui a barri sa berceuse en retour toute la nuit.",
+          "ask": "Qui a chanté en premier ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Bernadette a enfin appuyé sur Accueil. Une noce entière attend en bas.",
+          "ask": "Que se passe-t-il quand les portes s'ouvrent ?"
+        },
+        {
+          "text": "Le cirque affirme qu'elle n'a jamais été à eux, et détient un mot signé de vos noms.",
+          "ask": "Que dit le mot ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-017",
+      "title": "Tapis",
+      "charge": "Vous avez perdu les gorges du Verdon aux cartes.",
+      "brief": "Un orthodontiste à la retraite, le docteur Pim, détient désormais l'acte de 25 kilomètres de gorges. Il les a gagnées avec une paire de quatre. Les gardes du parc demandent quand vous comptez les récupérer.",
+      "place": "Une table de cuisine à Moustiers",
+      "time": "Vendredi, 23 h 30",
+      "known": [
+        "Vous avez aussi perdu une chaise pliante et une mule.",
+        "L'acte a été rédigé sur un set de table en papier.",
+        "L'un de vous les a misées pendant que l'autre était aux toilettes."
+      ],
+      "questions": [
+        "Qui a misé les gorges ?",
+        "À quel jeu jouiez-vous ?",
+        "Quelle main aviez-vous ?",
+        "Qui était aux toilettes, et combien de temps ?",
+        "Qu'a dit le docteur Pim en ramassant ?",
+        "D'où teniez-vous l'acte, au départ ?"
+      ],
+      "followUps": [
+        "Qu'aviez-vous mis au pot avant les gorges ?",
+        "Qu'est-ce que le docteur Pim a servi à grignoter ?",
+        "Comment s'appelle la mule ?",
+        "Qu'avez-vous crié ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carte à jouer",
+          "text": "L'as de pique, un peu plié, a été trouvé scotché sous la table du docteur Pim.",
+          "ask": "Qui l'a scotché là ?"
+        },
+        {
+          "tag": "Set de table",
+          "text": "Sur le set, une tache de ketchup recouvre les mots « sous réserve d'une revanche ».",
+          "ask": "Qui a ajouté la clause de revanche ?"
+        },
+        {
+          "tag": "Note des gardes",
+          "text": "Un garde signale au point Sublime un panneau neuf : « PARC PIM. DÉFENSE DE CRIER. »",
+          "ask": "Qu'est-ce que vous l'avez aidé à installer ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le docteur Pim veut bien rejouer, si vous misez quelque chose d'aussi gros.",
+          "ask": "Que posez-vous sur la table ?"
+        },
+        {
+          "text": "Le docteur Pim a perdu les gorges aux dames contre sa sœur.",
+          "ask": "Quel est votre plan avec la sœur ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-018",
+      "title": "Employé du millénaire",
+      "charge": "Vous avez réveillé une momie et vous lui avez trouvé un emploi de commercial.",
+      "brief": "Un monsieur de 3 000 ans, Ânkhet, a été légèrement déroulé dans les réserves du musée. Il est désormais premier vendeur chez un marchand de matelas et dispose d'une voiture de fonction.",
+      "place": "Matelas Discount, zone commerciale",
+      "time": "Embauché le 3 mars",
+      "known": [
+        "Son CV indique « cour du pharaon, 40 ans ».",
+        "Vous lui servez de références, tous les deux.",
+        "Il vend des matelas en s'allongeant dessus sans bouger."
+      ],
+      "questions": [
+        "Comment l'avez-vous réveillé ?",
+        "Qu'a-t-il demandé en premier ?",
+        "Comment l'avez-vous habillé pour l'entretien ?",
+        "Quel est son argument de vente ?",
+        "Quel nom figure sur sa carte de visite ?",
+        "Sur quoi touchez-vous une commission ?"
+      ],
+      "followUps": [
+        "Qu'est-ce qui l'a le plus choqué dans le monde moderne ?",
+        "Quel collègue ne supporte-t-il pas ?",
+        "Qu'a-t-il apporté pour le déjeuner ?",
+        "De quelle malédiction a-t-il parlé ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Matelas trophée",
+          "text": "Un matelas en 160 avec la plaque « Vendeur du trimestre » et une bandelette de lin collée dessus.",
+          "ask": "À qui est cette bandelette ?"
+        },
+        {
+          "tag": "Antisèche",
+          "text": "Une fiche de votre écriture : « Sourire. Pas de plaies d'Égypte. Ne jamais dire tombeau. »",
+          "ask": "Quelle consigne a-t-il enfreinte ?"
+        },
+        {
+          "tag": "Fiche de paie",
+          "text": "Une fiche au nom de « A. Khet » porte une retenue « bandelettes, en cours ».",
+          "ask": "Qui lui fait sa lessive ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ânkhet est promu chef de secteur. Il est désormais votre supérieur à tous les deux.",
+          "ask": "Sur quoi porte votre premier entretien annuel ?"
+        },
+        {
+          "text": "Le musée veut le récupérer et l'audience est fixée.",
+          "ask": "Quel est votre argument pour le garder ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-019",
+      "title": "Plus de ligne",
+      "charge": "Vous avez volé l'horizon, et les bateaux ont été priés de patienter.",
+      "brief": "Depuis la jetée de l'Anse-aux-Sables, la mer monte maintenant droit dans le ciel sans aucune ligne entre les deux. Les marins sont perdus. Un long rouleau bleu a été vu partant à vélo.",
+      "place": "Jetée de l'Anse-aux-Sables",
+      "time": "Dimanche, 6 h 30",
+      "known": [
+        "Vous vous étiez disputés sur l'endroit où finit la mer.",
+        "Un mètre ruban a été oublié sur la jetée.",
+        "Un coucher de soleil est prévu et n'a nulle part où aller."
+      ],
+      "questions": [
+        "Comment l'avez-vous décroché ?",
+        "Autour de quoi l'avez-vous enroulé ?",
+        "Où est-il rangé ?",
+        "Quelle longueur fait-il ?",
+        "Qui pédalait ?",
+        "Qu'avez-vous dit au gardien du phare ?"
+      ],
+      "followUps": [
+        "Quel côté était le plus chaud ?",
+        "Qu'ont fait les goélands ?",
+        "À quel endroit l'avez-vous coupé ?",
+        "À quoi l'avez-vous accroché chez vous ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tube à moquette",
+          "text": "Un tube en carton de cinq mètres, plein de peluches bleues, avec la mention « tenir à plat ».",
+          "ask": "Qui vous a dit de le tenir à plat ?"
+        },
+        {
+          "tag": "Niveau à bulle",
+          "text": "Un niveau emprunté à un voisin a été rendu couvert de sel, avec un petit poisson dedans.",
+          "ask": "Qu'avez-vous dit au voisin ?"
+        },
+        {
+          "tag": "Radio du capitaine",
+          "text": "Un capitaine dit avoir entendu à la radio : « Restez où vous êtes, on a presque fini. »",
+          "ask": "Que faisait la voix ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La Marine acceptera un horizon de remplacement s'il est livré avant la nuit.",
+          "ask": "Qu'allez-vous utiliser ?"
+        },
+        {
+          "text": "Une compagnie de croisières veut louer l'ancien pour le pont de son navire.",
+          "ask": "Quel est votre tarif à l'heure ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-020",
+      "title": "Petit décor",
+      "charge": "Vous avez truqué un alunissage sur la vraie Lune.",
+      "brief": "Les experts confirment que vous étiez sur la Lune. Ils confirment aussi que le drapeau était une serviette de plage, les empreintes faites à la main et vos casques des saladiers.",
+      "place": "Mer de la Tranquillité, à peu près",
+      "time": "Samedi, après-midi lunaire",
+      "known": [
+        "Le plateau était éclairé par une seule lampe de bureau.",
+        "Vous aviez emporté une glacière avec deux sandwichs.",
+        "Un discours grave a été lu sur une petite fiche."
+      ],
+      "questions": [
+        "Comment êtes-vous allés sur la Lune ?",
+        "Qu'y avait-il sur le drapeau ?",
+        "Que disait le discours ?",
+        "Qui tenait la caméra ?",
+        "Qu'y avait-il dans chacun des sandwichs emportés ?",
+        "Qu'avez-vous fait quand la lampe s'est éteinte ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous truqué, alors que le vrai était sous la main ?",
+        "Qu'avez-vous laissé derrière vous ?",
+        "Qui faisait les bonds ?",
+        "Qu'avez-vous rapporté en souvenir ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Story-board",
+          "text": "Six plans dessinés sur une serviette, dont le quatrième, « FAUX CRATÈRE », juste à côté d'un vrai.",
+          "ask": "Pourquoi fallait-il un faux cratère ?"
+        },
+        {
+          "tag": "Trace de tong",
+          "text": "Une seule empreinte de sandale dans la poussière, pointure 38, tournée dans le mauvais sens.",
+          "ask": "Qui a perdu une tong ?"
+        },
+        {
+          "tag": "Facture de mobile",
+          "text": "Un appel de quatre minutes à une maman depuis la Lune. Elle dit que ça résonnait comme un garage.",
+          "ask": "Qu'avez-vous dit à cette maman ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Une agence spatiale veut vos images et se dit prête à les déclarer authentiques.",
+          "ask": "Quelles coupes exigez-vous ?"
+        },
+        {
+          "text": "Un vrai astronaute a repéré vos croûtes de pain et vient s'expliquer.",
+          "ask": "Que dites-vous à l'astronaute ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-021",
+      "title": "Avoir en magasin",
+      "charge": "Vous avez rapporté l'océan dans un magasin sans ticket et obtenu un avoir.",
+      "brief": "Chez Tout Pour La Maison, vous vous êtes présentés au service retours avec l'Atlantique dans 40 000 seaux d'aquarium. L'employé a consulté un responsable. Vous êtes repartis avec une carte.",
+      "place": "Tout Pour La Maison, service retours",
+      "time": "Vendredi, 16 h 50",
+      "known": [
+        "Vous avez dit que c'était un cadeau qui n'allait pas.",
+        "Une baleine est toujours sur le parking.",
+        "La carte d'avoir est de 34 euros 12."
+      ],
+      "questions": [
+        "Pourquoi vouliez-vous le rendre ?",
+        "Qui vous l'avait offert, selon vous ?",
+        "Sur quoi avez-vous empilé les seaux pour atteindre le comptoir ?",
+        "Qu'a dit le responsable ?",
+        "Qu'avez-vous acheté avec l'avoir ?",
+        "Qu'avez-vous gardé pour vous ?"
+      ],
+      "followUps": [
+        "Qu'est-ce qui n'allait pas avec ?",
+        "Qu'est-ce qui est sorti des seaux sur le comptoir ?",
+        "Qu'avez-vous fait pour la baleine ?",
+        "Qui de vous a discuté le prix ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Étiquette mouillée",
+          "text": "Une étiquette « moins 40 %, vendu en l'état » était collée sur une étoile de mer.",
+          "ask": "Qui a étiqueté l'étoile de mer ?"
+        },
+        {
+          "tag": "Caméra du magasin",
+          "text": "On vous voit argumenter avec un responsable en tenant un gros crabe par les côtés.",
+          "ask": "À quoi devait servir le crabe, selon vous ?"
+        },
+        {
+          "tag": "Note de serpillières",
+          "text": "Le magasin vous facture 60 serpillières, 12 torchons et les chaussettes sèches d'un employé.",
+          "ask": "Qui doit des chaussettes à l'employé ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La Bretagne réclame ses plages et a retrouvé le ticket que vous aviez perdu.",
+          "ask": "Qu'y a-t-il d'écrit sur le ticket ?"
+        },
+        {
+          "text": "Le magasin a revendu l'océan à un monsieur en Lozère. Il attend de vous la livraison.",
+          "ask": "Combien prenez-vous pour la livraison ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    }
+  ]
+}

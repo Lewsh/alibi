@@ -1,0 +1,1185 @@
+{
+ "schema": 1,
+ "version": 1,
+ "lang": "en",
+ "category": "office",
+ "pack": "office",
+ "cases": [
+  {
+   "id": "office-001",
+   "title": "Brenda from Accounting",
+   "charge": "You invented a coworker named Brenda, and last month she got promoted.",
+   "brief": "Brenda has worked at Halvorsen Logistics for three years. She has a desk, a parking space and strong performance reviews. No one can describe her face.",
+   "place": "Halvorsen Logistics, 4th floor",
+   "time": "March 2 to present",
+   "known": [
+    "Brenda has used nineteen vacation days, all of them on Fridays.",
+    "Her desk has a cardigan on the chair that moves around.",
+    "She signed the birthday card of every person in the building."
+   ],
+   "questions": [
+    "What is Brenda's last name?",
+    "What does Brenda do all day, officially?",
+    "Who does Brenda's voice on the phone?",
+    "What is in the framed photo on her desk?",
+    "What was your excuse when she missed the holiday party?",
+    "Where does Brenda's paycheck go?"
+   ],
+   "followUps": [
+    "What is Brenda allergic to?",
+    "Which coworker has a crush on Brenda?",
+    "What did Brenda bring to the last potluck?",
+    "Which one of you came up with the name, and who is it named after?"
+   ],
+   "evidence": [
+    {
+     "tag": "Office mug",
+     "text": "A mug reading 'World's Okayest Boss' was found in Brenda's drawer, still warm.",
+     "ask": "Who gave Brenda the mug, and why?"
+    },
+    {
+     "tag": "HR file",
+     "text": "Brenda filed a complaint about one of you in June. It is four pages long.",
+     "ask": "Which one of you, and what for?"
+    },
+    {
+     "tag": "Security badge",
+     "text": "Brenda badged in on a Sunday at 6:10 a.m. and stayed for nine hours.",
+     "ask": "What was Brenda doing here on a Sunday?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A woman named Brenda has just arrived at the front desk. She says she works here.",
+     "ask": "What does she look like?"
+    },
+    {
+     "text": "Brenda has been named Employee of the Year. She is expected to give a speech tonight.",
+     "ask": "What is your plan for the speech?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "office-002",
+   "title": "Keynote",
+   "charge": "You replaced the CEO's keynote with your vacation slides, and he presented all of them.",
+   "brief": "Mr. Ledbetter addressed 600 employees on the year ahead. Slide 4 was a sunburned foot. He explained it as our commitment to resilience and went on.",
+   "place": "Convention Center, Ballroom B",
+   "time": "Tuesday, 9:00 a.m.",
+   "known": [
+    "There were fifty-two slides.",
+    "One shows a buffet with a hand holding a shrimp tower.",
+    "Mr. Ledbetter has asked for the clip art budget to be doubled."
+   ],
+   "questions": [
+    "Where was the vacation?",
+    "What was on the first slide?",
+    "How did you get the file onto his laptop?",
+    "What did he call the picture of you asleep?",
+    "Which slide got applause?",
+    "What did you do while he was on stage?"
+   ],
+   "followUps": [
+    "Whose swimsuit is on slide 29?",
+    "Who else is in the photos?",
+    "What did he say the dolphin represented?",
+    "What did you tell your manager afterward?"
+   ],
+   "evidence": [
+    {
+     "tag": "Sticky keynote note",
+     "text": "A note on the podium in your handwriting: 'Do not look at screen. Keep talking.'",
+     "ask": "Why was he not looking at the screen?"
+    },
+    {
+     "tag": "Printout",
+     "text": "The strategy team has made a poster of slide 17, a man asleep on an inflatable swan.",
+     "ask": "Who is the man, and what is the poster's new title?"
+    },
+    {
+     "tag": "Travel claim",
+     "text": "A reimbursement for 'field research' covering one resort stay, signed but not submitted.",
+     "ask": "Which of you planned to submit it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The board loved it and has scheduled quarterly updates from the same beach.",
+     "ask": "Who goes, and what do you pitch next?"
+    },
+    {
+     "text": "Mr. Ledbetter wants to know why his wife is in slide 38.",
+     "ask": "What do you tell him?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "office-003",
+   "title": "Fire Drill",
+   "charge": "You pulled the fire alarm to be first in line at the taco truck.",
+   "brief": "At 11:58 the alarm cleared four floors into the parking lot. By 11:59 two employees were at the window of the Tuesday taco truck, holding their wallets.",
+   "place": "Meridian Plaza parking lot",
+   "time": "Tuesday, 11:58 a.m.",
+   "known": [
+    "One of you had a napkin tucked into your collar already.",
+    "The safety warden has photos.",
+    "You ordered for eleven people."
+   ],
+   "questions": [
+    "Who pulled the alarm?",
+    "What did the other one do to get there?",
+    "What was your order?",
+    "What did you say was burning when the fire marshal asked?",
+    "Which coworker did you leave behind on the stairs?",
+    "Who did you cut in front of in line?"
+   ],
+   "followUps": [
+    "What did you bring from your desk?",
+    "What was the safety warden wearing?",
+    "Who held your spot?",
+    "Which coworker's order did you get wrong?"
+   ],
+   "evidence": [
+    {
+     "tag": "Calendar entry",
+     "text": "A recurring Tuesday meeting titled 'Operation Guac' with both of you as required attendees.",
+     "ask": "What is on the agenda?"
+    },
+    {
+     "tag": "Handle dust",
+     "text": "Orange chip dust on the alarm handle and on the cover of the fire safety binder.",
+     "ask": "What were you eating at 11:57?"
+    },
+    {
+     "tag": "Loyalty sleeve",
+     "text": "A punch card from the truck with a note from the owner: 'You owe me for the man who fainted.'",
+     "ask": "Who fainted and what did you do?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The alarm also released the sprinklers in the server room.",
+     "ask": "What do you say to IT?"
+    },
+    {
+     "text": "The taco truck owner says he will testify for you if you work one lunch shift.",
+     "ask": "Which station does each of you take?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "office-004",
+   "title": "Conference Room B",
+   "charge": "You rented out Conference Room B to the public, and it has 4.8 stars.",
+   "brief": "Strangers have held a quinceañera, two book launches and a knife sharpening class on the second floor. Facilities believed it was the new marketing team.",
+   "place": "Second floor, Conference Room B",
+   "time": "Since February, mostly weekends",
+   "known": [
+    "Guests are told the wifi password is the company motto.",
+    "A review praises 'the fake plants and the real donuts.'",
+    "Your boss once attended a party there without knowing."
+   ],
+   "questions": [
+    "What was the listing called?",
+    "What did you charge per hour?",
+    "How did you let guests in on weekends?",
+    "What amenities did you promise?",
+    "What did you do with the money?",
+    "What did you tell facilities?"
+   ],
+   "followUps": [
+    "Which event left a stain, and of what?",
+    "Which guest is your favorite?",
+    "What did the one bad review say?",
+    "Who does the vacuuming?"
+   ],
+   "evidence": [
+    {
+     "tag": "Folded cot",
+     "text": "A rollaway cot behind the whiteboard, with a name tag: 'Overnight Guest, Do Not Disturb.'",
+     "ask": "Who slept over, and what did they pay?"
+    },
+    {
+     "tag": "Catering invoice",
+     "text": "A bill for 30 cupcakes charged to the accounting department code.",
+     "ask": "Whose party was that?"
+    },
+    {
+     "tag": "Lockbox",
+     "text": "A key lockbox zip-tied to the stairwell, code set to your partner's birthday.",
+     "ask": "Who chose the code, and who has it now?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The CEO has a meeting in there Monday and a wedding rehearsal is booked at the same hour.",
+     "ask": "How do you run both?"
+    },
+    {
+     "text": "The review site has named it Best Venue in the county and a reporter is coming.",
+     "ask": "What is your quote for the reporter?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "office-005",
+   "title": "House Rules",
+   "charge": "You ran a casino in the supply closet, and someone lost a car.",
+   "brief": "Paper clips served as chips at a rate of one dollar each. The night's largest pot was a 2014 sedan, put up by a man in payroll named Gordon.",
+   "place": "Supply closet, third floor",
+   "time": "Thursdays, 5:30 p.m.",
+   "known": [
+    "The roulette wheel is a lazy Susan from the break room.",
+    "A table limit sign was made from a shipping label.",
+    "Gordon now takes the bus."
+   ],
+   "questions": [
+    "Which game was Gordon playing?",
+    "Who was the dealer?",
+    "What was the secret knock?",
+    "What did you use as a table?",
+    "Where are Gordon's keys?",
+    "What did you serve the high rollers?"
+   ],
+   "followUps": [
+    "What was the last thing Gordon said before he lost the car?",
+    "Who was watching the door?",
+    "What did the casino call itself?",
+    "What else has someone wagered?"
+   ],
+   "evidence": [
+    {
+     "tag": "IOU stack",
+     "text": "Sticky notes reading 'one lunch,' 'two Fridays' and 'my good stapler.' One is signed by your boss.",
+     "ask": "What did your boss bet, and did they win?"
+    },
+    {
+     "tag": "Bent paperclips",
+     "text": "A bag of 900 clips bent into a shape that the auditor identifies as a chip stack.",
+     "ask": "Who bent them, and why that shape?"
+    },
+    {
+     "tag": "Gordon's photo",
+     "text": "A framed picture of Gordon's sedan hangs in the closet with a small gold sticker.",
+     "ask": "What is written under the picture?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Gordon's wife is in the lobby and has a paper clip collection of her own.",
+     "ask": "What deal do you offer her?"
+    },
+    {
+     "text": "Internal audit wants to sit in on Thursday to 'verify the odds.'",
+     "ask": "What will the auditor see?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "office-006",
+   "title": "Ninety Seconds on High",
+   "charge": "You microwaved something that evacuated three floors.",
+   "brief": "The fire department arrived at 12:14 p.m. and found no fire. A captain with 22 years of service described the odor in one word and then asked to sit down.",
+   "place": "Third floor break room",
+   "time": "Monday, 12:11 p.m.",
+   "known": [
+    "The container was labeled 'DO NOT EAT, EXPERIMENT.'",
+    "Both of you were seen holding your noses and smiling.",
+    "The microwave has been removed in a sealed bag."
+   ],
+   "questions": [
+    "What was in the container?",
+    "Who pressed start?",
+    "What was left on the microwave turntable afterward?",
+    "Whose recipe was it?",
+    "What did the captain say when he came out?",
+    "What did you eat for lunch instead?"
+   ],
+   "followUps": [
+    "What color was it when you opened the door?",
+    "Who did you blame first?",
+    "What did you spray to cover it?",
+    "What was on the lid?"
+   ],
+   "evidence": [
+    {
+     "tag": "Smell report",
+     "text": "Legal on the fifth floor describes 'fish, hot coins and a gym bag.'",
+     "ask": "Which part was the coins?"
+    },
+    {
+     "tag": "Fridge label",
+     "text": "A label dated August 3, found inside the fridge behind the oat milk, in your handwriting.",
+     "ask": "Why had it been there since August?"
+    },
+    {
+     "tag": "Air freshener",
+     "text": "Eleven pine tree car fresheners were hung from the ceiling tiles at 12:12 p.m.",
+     "ask": "Where did you get eleven so fast?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A food network has seen the incident report and wants the dish recreated.",
+     "ask": "What are the three main ingredients?"
+    },
+    {
+     "text": "Your coworker Lorraine says that was her mother's recipe and she wants an apology lunch.",
+     "ask": "What do you cook for Lorraine?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "office-007",
+   "title": "Happy Retirement, Ron",
+   "charge": "You threw a retirement party for a man who was not retiring, and he went along with it.",
+   "brief": "Ron Petrakis, 44, in shipping, received a gold watch, a sheet cake and a speech about his forty years. He teared up and has not come in since Friday.",
+   "place": "Loading dock and break area",
+   "time": "Friday, 3:00 p.m.",
+   "known": [
+    "The banner says ENJOY THE FISHING.",
+    "Ron has never fished.",
+    "A slideshow of baby pictures belongs to someone else."
+   ],
+   "questions": [
+    "What did you say Ron did on his first day?",
+    "Who gave the speech?",
+    "Where did the gold watch come from?",
+    "What did Ron say in his remarks?",
+    "What was written on the cake?",
+    "Why did you believe he was leaving?"
+   ],
+   "followUps": [
+    "What is the best Ron story you told?",
+    "Who signed the card with a sad face?",
+    "Who collected money for the gift, and how much?",
+    "What did Ron take home besides the watch?"
+   ],
+   "evidence": [
+    {
+     "tag": "Guest signature book",
+     "text": "A vice president wrote: 'Ron, you taught me everything.' The VP started last month.",
+     "ask": "What did you tell the VP about Ron?"
+    },
+    {
+     "tag": "Fishing pole",
+     "text": "A new rod with a bow, leaning against Ron's desk, with a receipt for 189 dollars.",
+     "ask": "Who chipped in the most?"
+    },
+    {
+     "tag": "Voicemail",
+     "text": "Ron's wife says he has been 'retired' on the couch for three days and is very happy.",
+     "ask": "What did you tell Ron's wife?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "HR has processed the retirement. Ron has a pension form to sign and no intention of returning.",
+     "ask": "How do you explain Ron's pension to HR?"
+    },
+    {
+     "text": "Ron is back Monday, saying it was the best day of his life and asking for a second party.",
+     "ask": "What is the second party for?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "office-008",
+   "title": "Out of Office",
+   "charge": "You set an auto-reply for nine months, moved to Portugal and both got Exceeds Expectations.",
+   "brief": "Every message received the same cheerful reply. Your annual reviews cite 'exceptional responsiveness.' Your chairs have been dusted by a stranger.",
+   "place": "Lisbon, and Cubicles 14 and 15",
+   "time": "January 8 to October 1",
+   "known": [
+    "The auto-reply promises an answer 'by end of day.'",
+    "A jacket has been on your chair the entire time.",
+    "Your boss thinks you are in the Denver office."
+   ],
+   "questions": [
+    "What exactly did the auto-reply say?",
+    "What was the name of the street you lived on in Lisbon?",
+    "Who covered your video calls, and how?",
+    "What did you do there for money?",
+    "What did you tell your boss about Denver?",
+    "What background did you use on calls?"
+   ],
+   "followUps": [
+    "What is on your desk right now?",
+    "Which coworker was in on it?",
+    "What did you mail back for the holiday party?",
+    "What did your review specifically praise?"
+   ],
+   "evidence": [
+    {
+     "tag": "Sardine tin",
+     "text": "A gift tin from Lisbon was found on your manager's desk with a card: 'From the Denver office.'",
+     "ask": "Who sent it, and how did your manager react?"
+    },
+    {
+     "tag": "3 a.m. reply",
+     "text": "A reply went out at 3 a.m. with a photo attached of a plate of pastries.",
+     "ask": "Why did you attach pastries?"
+    },
+    {
+     "tag": "Desk plant",
+     "text": "The fern on your desk is thriving, watered daily by an unidentified person with a key.",
+     "ask": "Who did you give your key to?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "You have both been promoted to manage the Lisbon office, which does not exist.",
+     "ask": "What do you tell your boss about the Lisbon staff?"
+    },
+    {
+     "text": "Your boss is in Lisbon next week for a conference and wants lunch.",
+     "ask": "Where do you take your boss, and what is your story?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "office-009",
+   "title": "Circle Back Royalties",
+   "charge": "You charged coworkers a licensing fee every time they said 'circle back.'",
+   "brief": "Since June, invoices for 2.50 a use have gone out to sixty employees. Finance paid 412 of them without asking. The phrase is now nearly extinct.",
+   "place": "Harbor Point Insurance, floor 2",
+   "time": "Since June 3",
+   "known": [
+    "The invoices bear a gold foil seal from a craft store.",
+    "A second fee was added for 'touch base.'",
+    "One manager switched to 'revisit' and was billed anyway."
+   ],
+   "questions": [
+    "What name is on your licensing company?",
+    "Who counted the uses, and how?",
+    "What did you charge for 'touch base'?",
+    "Who owes you the most?",
+    "What did you buy with the royalties?",
+    "What do you say when someone refuses to pay?"
+   ],
+   "followUps": [
+    "What is the penalty for using it in an email?",
+    "Which phrase are you planning to license next?",
+    "Who got a discount, and why?",
+    "Where do you keep the cash?"
+   ],
+   "evidence": [
+    {
+     "tag": "Tally board",
+     "text": "A whiteboard with initials and hash marks. One row is labeled 'DENISE (repeat offender).'",
+     "ask": "What happened with Denise?"
+    },
+    {
+     "tag": "Cease and desist",
+     "text": "A letter on your own letterhead, addressed to the CFO, sealed with a sticker of a lion.",
+     "ask": "What did the letter threaten?"
+    },
+    {
+     "tag": "Stress apple",
+     "text": "A tiny recorder hidden inside a foam stress apple on the conference table.",
+     "ask": "Who put the apple there?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The CFO wants a company-wide license at a flat rate for the year.",
+     "ask": "What price do you quote?"
+    },
+    {
+     "text": "A man in sales claims he invented 'circle back' in 2008 and wants back royalties.",
+     "ask": "How do you prove he did not?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "office-010",
+   "title": "Ninth Floor Grand Prix",
+   "charge": "You raced office chairs from the ninth floor to the lobby fountain.",
+   "brief": "Two chairs, one with a broken caster, traveled nine floors in under six minutes, using the freight elevator. One of them is still in the fountain.",
+   "place": "Carver Tower, floors 9 through 1",
+   "time": "Friday, 6:45 p.m.",
+   "known": [
+    "Racers wore binders strapped to their knees as pads.",
+    "A janitor was drafted to wave a mop as the flag.",
+    "The loser left the building wearing a lobby banner."
+   ],
+   "questions": [
+    "Who won, and by how much?",
+    "What did you wear on your head?",
+    "What did you bet?",
+    "Where did the first crash happen?",
+    "What did the janitor say at the finish?",
+    "Which of you ended up in the fountain?"
+   ],
+   "followUps": [
+    "What did you take a shortcut through?",
+    "Who got on the elevator with you, and at what floor?",
+    "What did you use to go faster?",
+    "What did the winner do to celebrate?"
+   ],
+   "evidence": [
+    {
+     "tag": "Skid marks",
+     "text": "A black arc through the marketing department, ending at a framed portrait of the founder.",
+     "ask": "What happened to the portrait?"
+    },
+    {
+     "tag": "Phone stopwatch",
+     "text": "A phone timer at 5:52.3, held by an intern who says he was promised a title.",
+     "ask": "What title did you promise him?"
+    },
+    {
+     "tag": "Soaked sneaker",
+     "text": "One sneaker floating in the lobby fountain, with a quarter tucked in the tongue.",
+     "ask": "What was the quarter for?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The CEO watched the last lap and wants to race you on Monday with his own leather chair.",
+     "ask": "How will you beat him, or not?"
+    },
+    {
+     "text": "Building security asks for the route so they can add it to the evacuation plan.",
+     "ask": "Draw it in words: what turns did you take?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "office-011",
+   "title": "Trading Places",
+   "charge": "You interviewed for each other's job and both got it.",
+   "brief": "HR at Dunmore Foods hired two new people for two existing roles. The offers were signed. Each of you received a welcome bag and a tour of your own desk.",
+   "place": "Dunmore Foods, HR office",
+   "time": "Wednesday and Thursday",
+   "known": [
+    "One of you applied under a middle name.",
+    "Both of you were given a raise.",
+    "The interviewer said each of you 'really understood the role.'"
+   ],
+   "questions": [
+    "What name did you apply under?",
+    "What did you say was your biggest weakness?",
+    "Who was the interviewer?",
+    "What did you say about your old coworker, your partner?",
+    "How did you disguise yourself?",
+    "What starting salary did you ask for?"
+   ],
+   "followUps": [
+    "What question about your partner's job stumped you?",
+    "Who did you list as your reference?",
+    "What was in the welcome bag?",
+    "What did you say in the thank-you email?"
+   ],
+   "evidence": [
+    {
+     "tag": "Resume",
+     "text": "One resume lists 'saved the department from a binder fire' under achievements.",
+     "ask": "What binder fire?"
+    },
+    {
+     "tag": "Interview notes",
+     "text": "The hiring manager wrote: 'Strong candidate. Weirdly familiar. Smells like the old one.'",
+     "ask": "What did you wear to smell different?"
+    },
+    {
+     "tag": "Name plate",
+     "text": "Both brass name plates have been swapped. A sticky note reads 'this is fine.'",
+     "ask": "Who swapped them and who wrote the note?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Your first review as new hires is tomorrow, and you must train your own replacement.",
+     "ask": "What do you teach your partner on day one?"
+    },
+    {
+     "text": "HR noticed and is offering you both a third job to keep quiet.",
+     "ask": "What is the job, and who takes it?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "office-012",
+   "title": "Intern in Charge",
+   "charge": "You put the intern in charge for one day, and the stock is up nine percent.",
+   "brief": "Tyler, nineteen, sat in the corner office from 9 to 5 with your blessing. He canceled three meetings, closed the Akron warehouse's drive-through and approved naps.",
+   "place": "Corner office, 12th floor",
+   "time": "Monday, 9 a.m. to 5 p.m.",
+   "known": [
+    "Tyler wore a blazer two sizes too big.",
+    "Investors have asked who the new voice on the call was.",
+    "You told the board you were taking Tyler 'under advisement.'"
+   ],
+   "questions": [
+    "What was Tyler's first decision?",
+    "Where did you get the blazer?",
+    "What did Tyler eat for lunch at the big desk?",
+    "Who did Tyler promote?",
+    "What did you say on the investor call?",
+    "What did you pay Tyler?"
+   ],
+   "followUps": [
+    "Which meeting did Tyler end early?",
+    "What did Tyler rename?",
+    "What did Tyler's mother say when she called?",
+    "Who did you keep out of the office that day?"
+   ],
+   "evidence": [
+    {
+     "tag": "Memo",
+     "text": "A company-wide memo reads: 'Every email must now be under one sentence. Love, Tyler.'",
+     "ask": "Who helped him send it?"
+    },
+    {
+     "tag": "Energy drink cans",
+     "text": "Fourteen empty cans in the CEO's wastebasket and a skateboard wheel under the desk.",
+     "ask": "What happened to the rest of the skateboard?"
+    },
+    {
+     "tag": "Org chart",
+     "text": "A crayon chart places Tyler at the top and both of you under 'misc.'",
+     "ask": "Why are you under misc?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Tyler's internship ends Friday and the board wants to make him CEO.",
+     "ask": "What advice do you give Tyler?"
+    },
+    {
+     "text": "Tyler says he has been taking notes on you and is about to share them.",
+     "ask": "What is in the notes that worries you?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "office-013",
+   "title": "The Good One",
+   "charge": "You built a second, better break room behind the first one and told nobody.",
+   "brief": "A facilities worker moved a vending machine and found a doorway, two recliners, a waffle iron and a framed schedule with only your names on it.",
+   "place": "Behind the vending machine, floor 5",
+   "time": "In use for eleven months",
+   "known": [
+    "The room has better lighting than the CEO's office.",
+    "A lava lamp is billed to IT.",
+    "Maple syrup has been smelled through the drywall since spring."
+   ],
+   "questions": [
+    "How do you get in?",
+    "What is the password?",
+    "What was the first piece of furniture you moved in?",
+    "What is on the wall?",
+    "Who nearly found it, and how did you cover?",
+    "What is on the menu on Fridays?"
+   ],
+   "followUps": [
+    "Which of you has the better recliner?",
+    "What did you tell people you were doing at lunch?",
+    "Where did the wall go when you cut the door?",
+    "What did you name the room?"
+   ],
+   "evidence": [
+    {
+     "tag": "Waffle log",
+     "text": "A ledger logs 212 waffles, 34 of them marked 'for guest' with no guest named.",
+     "ask": "Who is the guest?"
+    },
+    {
+     "tag": "Paint chip",
+     "text": "A swatch labeled 'Calm Ocean' with two checkmarks and one very angry X.",
+     "ask": "Who wanted which color?"
+    },
+    {
+     "tag": "Snore through drywall",
+     "text": "A nearby worker recorded a steady snore from inside the wall at 2:30 p.m. on a Tuesday.",
+     "ask": "Whose snore, and what was the other one doing?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The company wants to make your room the new executive lounge.",
+     "ask": "What would you remove before handing it over?"
+    },
+    {
+     "text": "There is a third door in your room that neither of you built.",
+     "ask": "Who did you find behind it?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "office-014",
+   "title": "Line Item Nine",
+   "charge": "You expensed a horse.",
+   "brief": "Your October report lists taxi, lunch, parking and one quarter horse at 4,800 dollars, filed under 'client travel.' It was approved.",
+   "place": "Accounts Payable, and a barn",
+   "time": "Submitted October 4",
+   "known": [
+    "The horse's name is on the receipt: Pretzel.",
+    "A saddle was filed separately as 'ergonomic seating.'",
+    "Pretzel has a company lanyard."
+   ],
+   "questions": [
+    "What was the business reason for the horse?",
+    "Who signed the approval?",
+    "Where is Pretzel stabled?",
+    "Who rode it to the client?",
+    "What did the client say?",
+    "What did you file the hay under?"
+   ],
+   "followUps": [
+    "Which color is Pretzel?",
+    "Who bit the saddle, and why?",
+    "What did you tell the auditor about depreciation?",
+    "Which of you fell off?"
+   ],
+   "evidence": [
+    {
+     "tag": "Feed store receipt",
+     "text": "Two bales, a salt lick and a birthday carrot cake, filed as 'team lunch.'",
+     "ask": "Whose birthday was on the cake?"
+    },
+    {
+     "tag": "Security still",
+     "text": "A security still shows a horse's rump in elevator 2 at 7:42 a.m.",
+     "ask": "Which floor were you taking Pretzel to?"
+    },
+    {
+     "tag": "Parking ticket",
+     "text": "A ticket under the wiper of no car, tied to a lamp post with baling twine.",
+     "ask": "Who did you blame for the ticket?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Pretzel has been added to the company directory and has a performance review due.",
+     "ask": "What rating do you give Pretzel?"
+    },
+    {
+     "text": "The audit upheld the horse expense. Finance now wants Pretzel at the client travel meeting, in person.",
+     "ask": "What did you put on Pretzel's place card?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "office-015",
+   "title": "Unmuted",
+   "charge": "You broadcast a private argument about soup to four thousand shareholders.",
+   "brief": "During the quarterly call, two microphones stayed live for eight minutes. Listeners heard strong views on lentils. The share price dipped, then recovered.",
+   "place": "Investor relations room",
+   "time": "Thursday, 2:00 to 2:08 p.m.",
+   "known": [
+    "Someone said 'you know what you did with the ladle.'",
+    "An analyst has asked a question about bisque.",
+    "The legal department is divided."
+   ],
+   "questions": [
+    "What kind of soup started it?",
+    "What was the first thing said after you thought you were muted?",
+    "Who said 'you always do this'?",
+    "What did you throw, if anything?",
+    "Who tapped you on the shoulder?",
+    "How did you end the call?"
+   ],
+   "followUps": [
+    "What is wrong with your partner's soup, in your words?",
+    "Whose grandmother was mentioned?",
+    "Which shareholder took your side?",
+    "What did you eat for lunch afterward?"
+   ],
+   "evidence": [
+    {
+     "tag": "Transcript",
+     "text": "Line 44 reads: 'If you put oregano in that one more time I will sell my shares.'",
+     "ask": "Which one of you said it?"
+    },
+    {
+     "tag": "Thermos lid",
+     "text": "A thermos lid wedged in the conference phone, holding down the mute button the wrong way.",
+     "ask": "Whose thermos, and what was in it?"
+    },
+    {
+     "tag": "Shareholder email",
+     "text": "A retiree writes: 'The crackers line made me cry. Please call me about your marriage.'",
+     "ask": "What did you say about crackers?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The shareholders have voted to put the soup question on the annual ballot.",
+     "ask": "How do you word your side?"
+    },
+    {
+     "text": "A soup company wants to sponsor you both as a couple, although you are coworkers.",
+     "ask": "What tagline do you pitch?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "office-016",
+   "title": "Leaf by Leaf",
+   "charge": "You kidnapped the office ficus and sent ransom notes with one leaf in each.",
+   "brief": "The ficus, known as Stanley, left the lobby on Monday. Four notes have arrived, each with a leaf. The CFO has had Stanley for eleven years and is not taking it well.",
+   "place": "Lobby of Pennington & Associates",
+   "time": "Monday, 6:20 p.m., and after",
+   "known": [
+    "The notes are typed in the company's own font.",
+    "Stanley was seen wearing sunglasses in a rideshare.",
+    "The demand included a Friday off."
+   ],
+   "questions": [
+    "Where is Stanley being held?",
+    "What are your demands, in order?",
+    "How did you get him out of the lobby?",
+    "What did the first note say?",
+    "Who waters him?",
+    "What photo did you send as proof?"
+   ],
+   "followUps": [
+    "How many leaves does he have left?",
+    "What did you name yourselves in the note?",
+    "Who did the CFO accuse first?",
+    "What did the CFO offer on the phone?"
+   ],
+   "evidence": [
+    {
+     "tag": "Potting soil",
+     "text": "A trail of soil from the lobby to a sedan and then into an apartment bathtub.",
+     "ask": "Whose bathtub?"
+    },
+    {
+     "tag": "Proof of life",
+     "text": "Stanley beside today's paper, a cup of coffee and a tiny knit hat.",
+     "ask": "Who knit the hat?"
+    },
+    {
+     "tag": "Printer history",
+     "text": "The office printer logs 'RANSOM FINAL v3' printed from your desk at 5:58 p.m.",
+     "ask": "What was wrong with versions one and two?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The CFO has paid: your Friday off and two more. He wants Stanley in one hour.",
+     "ask": "Stanley has a new injury. What happened?"
+    },
+    {
+     "text": "Another department has stolen Stanley from you and is demanding a pizza party.",
+     "ask": "How do you negotiate for your own hostage?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "office-017",
+   "title": "Hat Wednesday",
+   "charge": "You convinced all new hires that Hat Wednesday is mandatory, and it is now in the handbook.",
+   "brief": "Twenty-three new employees have worn hats every Wednesday since January. Section 7.4 now lists approved brims. A man in legal has been written up for a beanie.",
+   "place": "Oakridge Medical Billing",
+   "time": "Every Wednesday since January",
+   "known": [
+    "You told them the founder was lost to a sunburn.",
+    "Veterans believed it too and complied.",
+    "The founder is alive and plays pickleball."
+   ],
+   "questions": [
+    "What did you tell new hires the history was?",
+    "What is the penalty for no hat?",
+    "Which hat do you wear?",
+    "Who is the hat committee?",
+    "What did you say when the founder showed up bareheaded?",
+    "Which hats are banned?"
+   ],
+   "followUps": [
+    "What did you put in the handbook about brims?",
+    "Who got written up first?",
+    "What is the prize for best hat?",
+    "What did you tell HR to get it approved?"
+   ],
+   "evidence": [
+    {
+     "tag": "Handbook draft",
+     "text": "A margin note beside 7.4 in your handwriting: 'Add something about tassels. For Craig.'",
+     "ask": "What did Craig do to deserve a tassel rule?"
+    },
+    {
+     "tag": "Portrait",
+     "text": "A frame in the hall shows the founder's portrait with a sombrero added in marker.",
+     "ask": "Who drew it, and on what date?"
+    },
+    {
+     "tag": "Paper boat hats",
+     "text": "Sixty paper boat hats billed to the training budget, delivered to your home.",
+     "ask": "Where are the boat hats now?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Corporate wants Hat Wednesday rolled out to all 40 offices with a launch video.",
+     "ask": "What is the opening line of the video?"
+    },
+    {
+     "text": "A new hire has discovered it is fake and is demanding Sock Thursday in exchange for silence.",
+     "ask": "What do you agree to?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "office-018",
+   "title": "Trust Fall",
+   "charge": "You turned the team-building retreat into an actual survival situation.",
+   "brief": "The plan was one rope course and lunch. By Sunday, fourteen employees had built a shelter, chosen a leader and rationed a single bag of pretzels.",
+   "place": "Camp Whispering Pines, cabin 4",
+   "time": "Saturday 10 a.m. to Sunday",
+   "known": [
+    "The bus was sent away early.",
+    "A hot shower and a vending machine were seven minutes away the whole time.",
+    "Someone from marketing has grown a stubble of note."
+   ],
+   "questions": [
+    "Who told the bus to leave?",
+    "What did the envelope marked 'Phase Two' say?",
+    "Who did the group choose as leader?",
+    "What was the first thing you ran out of?",
+    "Who traded their wedding ring for a granola bar?",
+    "What did you have hidden in your backpack?"
+   ],
+   "followUps": [
+    "What did you build the shelter from?",
+    "What story did you give the facilitator to send them home?",
+    "Which coworker did everyone agree was useless?",
+    "What was the signal you never sent?"
+   ],
+   "evidence": [
+    {
+     "tag": "Whistle",
+     "text": "A facilitator's whistle, buried under a rock with a note: 'Nobody blow this.'",
+     "ask": "Why did you bury it?"
+    },
+    {
+     "tag": "Candy wrappers",
+     "text": "Six full-size chocolate bar wrappers stuffed into one sleeping bag, found Sunday.",
+     "ask": "Whose sleeping bag, and who knew?"
+    },
+    {
+     "tag": "Scratched tree",
+     "text": "A tree trunk scratched with 'DAY 2' and a list of who owes whom a granola bar.",
+     "ask": "Who do you owe, and for what?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The company says morale is up and wants you to run the winter version in January.",
+     "ask": "What is different about January?"
+    },
+    {
+     "text": "One employee has not come out of the woods and has sent a text saying he likes it there.",
+     "ask": "What did you tell his manager?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "office-019",
+   "title": "The Decaf Month",
+   "charge": "You switched the whole building to decaf for a month to see what would happen.",
+   "brief": "Between February 1 and March 1, productivity fell, two departments merged out of confusion and the accounting team began going to bed at 8:30.",
+   "place": "All six floors, Delmar Building",
+   "time": "February 1 through March 1",
+   "known": [
+    "The coffee bins were refilled after 10 p.m.",
+    "A man in shipping says you sold him 'one real cup' for eleven dollars.",
+    "A spreadsheet tracks 'naps observed.'"
+   ],
+   "questions": [
+    "Where did you hide the real coffee?",
+    "Which coworker's car trunk got the real beans?",
+    "Who yawned first in the Monday meeting, and what did they blame?",
+    "What did you call the thing in your thermos when asked?",
+    "What excuse did you give for the taste?",
+    "Who fell asleep in a meeting, and which one?"
+   ],
+   "followUps": [
+    "What did you write in the notes column?",
+    "Which floor got the angriest?",
+    "What did you tell the coffee supplier?",
+    "Which of you cheated more?"
+   ],
+   "evidence": [
+    {
+     "tag": "Supply order",
+     "text": "Forty pounds of decaf billed to 'wellness initiative' with a note in your handwriting.",
+     "ask": "What does the note say?"
+    },
+    {
+     "tag": "Sleep mask",
+     "text": "A silk eye mask, found in the CFO's drawer, with 'you did this' stitched on.",
+     "ask": "Who stitched it, and when did you find out?"
+    },
+    {
+     "tag": "Retreat notice",
+     "text": "Management announces a company retreat to 'recover lost energy.' Your names are on it.",
+     "ask": "What did you suggest for the retreat?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Health insurance rates fell, and the board wants decaf kept forever.",
+     "ask": "How do you get yourselves real coffee now?"
+    },
+    {
+     "text": "A mob is forming at the coffee machine and someone has said your name.",
+     "ask": "What do you say to the mob?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "office-020",
+   "title": "Speaking",
+   "charge": "You answered the CEO's phone for a week as the CEO and closed a merger.",
+   "brief": "Ms. Whitcomb was on a silent cruise. Her line was not. Cordova Freight agreed to a full merger over five calls and now wants to shake hands in person.",
+   "place": "Whitcomb Holdings, executive suite",
+   "time": "July 10 through 17",
+   "known": [
+    "One of you answered and one of you whispered numbers.",
+    "A handshake dinner is set for Saturday.",
+    "The deal includes a clause about a company boat."
+   ],
+   "questions": [
+    "How did you say hello as her?",
+    "Who was the man at Cordova?",
+    "What price did you agree to?",
+    "What did you ask for that was not business?",
+    "What did you say about the boat?",
+    "What did you do when her mother called?"
+   ],
+   "followUps": [
+    "What did you call Cordova's CEO when you forgot his name?",
+    "What did you use to change your voice?",
+    "What did you promise to cater?",
+    "Which of you wrote down the numbers wrong?"
+   ],
+   "evidence": [
+    {
+     "tag": "Call recording",
+     "text": "You end each call with 'love you, bye.' Cordova has started saying it back.",
+     "ask": "Who said it first, and why?"
+    },
+    {
+     "tag": "Desk blotter",
+     "text": "Doodles of a boat, the number 4.2 and the words 'NOT REAL MONEY PROBABLY.'",
+     "ask": "What does 4.2 stand for?"
+    },
+    {
+     "tag": "Dry cleaning",
+     "text": "Two blazers belonging to Ms. Whitcomb, picked up Friday under your name.",
+     "ask": "Who is wearing which to dinner?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Ms. Whitcomb's cruise ended early. She is at the dinner table, sitting next to you.",
+     "ask": "How do you introduce her?"
+    },
+    {
+     "text": "Cordova's CEO admits he is also not the CEO. He is the driver.",
+     "ask": "What happens to the deal?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "office-021",
+   "title": "Weekly Sync",
+   "charge": "You held a two-hour meeting with no purpose to see who would notice.",
+   "brief": "Nineteen people attended 'Alignment Discussion.' Minutes show eleven minutes on the word 'alignment.' It was extended, scheduled weekly and now has a budget.",
+   "place": "Meeting Room 3, Kessler Group",
+   "time": "Tuesdays, 2 to 4 p.m.",
+   "known": [
+    "The agenda was a single bullet: 'Thoughts.'",
+    "Two directors have since asked to chair it.",
+    "Somebody brought a flip chart and drew a triangle."
+   ],
+   "questions": [
+    "What did you put in the location field of the first invite?",
+    "Who chaired the first one?",
+    "What did the triangle stand for?",
+    "What action items did you assign?",
+    "What snack did you bring to keep them there?",
+    "Who finally asked what it was for?"
+   ],
+   "followUps": [
+    "What did you say when asked?",
+    "Which of you kept a straight face least?",
+    "What got added to the parking lot list?",
+    "Who took it most seriously?"
+   ],
+   "evidence": [
+    {
+     "tag": "Minutes",
+     "text": "Item 6: 'Both organizers agreed this is a priority.' Item 7: 'Organizers left for 20 minutes.'",
+     "ask": "Where did you go for twenty minutes?"
+    },
+    {
+     "tag": "Bingo card",
+     "text": "A handmade card with 'synergy,' 'bandwidth' and 'as I said' and a line crossed out.",
+     "ask": "Who won, and what was the prize?"
+    },
+    {
+     "tag": "Budget form",
+     "text": "A request for 1,800 dollars for 'meeting materials,' approved by someone who attends.",
+     "ask": "What are the materials?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The meeting is now producing results. A new product came out of it.",
+     "ask": "What is the product?"
+    },
+    {
+     "text": "An efficiency consultant has been hired to evaluate your meeting. She is in the room now.",
+     "ask": "How do you justify it to her?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  }
+ ]
+}

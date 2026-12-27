@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "es",
+  "category": "holiday",
+  "pack": "holiday",
+  "cases": [
+    {
+      "id": "holiday-001",
+      "title": "Sobre Delaware",
+      "charge": "Soltaron el globo más grande del desfile de Acción de Gracias.",
+      "brief": "El globo del sargento Waffles, un sabueso de caricatura de dieciocho metros, se elevó desde Center Street mientras dieciséis ayudantes los miraban. Lo vieron por última vez sobre Delaware, rumbo al este.",
+      "place": "Center Street, frente al banco",
+      "time": "Día de Acción de Gracias, 10:12 de la mañana",
+      "known": [
+        "Se inscribieron como ayudantes once minutos antes del desfile.",
+        "Uno de los dos sostiene un burrito de desayuno con las dos manos.",
+        "Encontraron la segunda cuerda con un lazo impecable en el extremo. No estaba atada a nada."
+      ],
+      "questions": [
+        "¿Qué cuerdas sostenía cada uno?",
+        "¿Qué dijeron cuando se elevó?",
+        "¿Qué tenía el burrito?",
+        "¿Quién hizo el lazo?",
+        "¿A dónde fueron inmediatamente después?",
+        "¿Qué le dijeron al director de la banda de música?"
+      ],
+      "followUps": [
+        "¿Qué parte del cuerpo pasó por encima de sus cabezas al final?",
+        "¿Cómo los llamaron los otros ayudantes?",
+        "¿Qué tenían en las manos esa mañana?",
+        "¿Quién intentó atrapar la cuerda con una silla de jardín?"
+      ],
+      "evidence": [
+        {
+          "tag": "Informe del piloto",
+          "text": "El piloto de un avión fumigador vio un sabueso enorme a 1.200 metros de altura. Llevaba algo atado a una pata. El piloto cree que era una chaqueta.",
+          "ask": "¿De quién es la chaqueta y qué hay en los bolsillos?"
+        },
+        {
+          "tag": "Programa del desfile",
+          "text": "En la página seis de su programa hay un dibujo del viento, varias flechas y la palabra «Quizás».",
+          "ask": "¿Qué calculaban en la página seis?"
+        },
+        {
+          "tag": "Postal de rescate",
+          "text": "El alcalde recibió una postal que dice «Él ahora es feliz». El sello fue lamido por uno de ustedes.",
+          "ask": "¿Qué hay en el frente de la postal?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Delaware tiene el globo y no lo devolverá sin una carta formal.",
+          "ask": "¿Qué ofrece su carta a cambio?"
+        },
+        {
+          "text": "El comité del desfile necesita un reemplazo para el sábado y les dio 75 dólares.",
+          "ask": "¿Qué están construyendo?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-002",
+      "title": "Dos Papás Noel",
+      "charge": "Reemplazaron a Papá Noel en el centro comercial y se turnaron para ocupar el trono.",
+      "brief": "El lunes, Papá Noel era alto. El martes, era bajo. Uno prometió ponis. El otro les preguntó a los niños si habían pensado en pedir calcetines. Los padres compararon las fotos.",
+      "place": "Centro Norte, la glorieta de nieve",
+      "time": "Del 14 al 19 de diciembre",
+      "known": [
+        "Encontraron al Papá Noel habitual en el cine, con una nota que decía «Tómate la semana libre».",
+        "Hay un solo traje rojo y está cosido en dos lugares distintos.",
+        "Priya, la elfa, dice que se turnaban para cambiarse detrás del puesto de rosquillas saladas."
+      ],
+      "questions": [
+        "¿Quién trabajó las mañanas?",
+        "¿Cuánto le pagaron al Papá Noel habitual para que se fuera?",
+        "¿Qué fue lo más raro que pidió un niño?",
+        "¿Qué usaron para la panza?",
+        "¿Qué le dijeron a Priya, la elfa?",
+        "¿Dónde se cambiaba el Papá Noel que acababa su turno?"
+      ],
+      "followUps": [
+        "¿Cuál de los dos Papás Noel tenía acento y de dónde era?",
+        "¿Qué le prometieron a un niño y ahora tienen que cumplir?",
+        "¿Qué le pasó a la barba el miércoles?",
+        "¿Cómo llamaron al reno cuando se les olvidó el nombre?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carta de un niño",
+          "text": "Óscar, de seis años, escribe: «Querido Papá Noel bajito: dijiste que el martes. Ya es viernes. ¿Dónde está la tortuga?».",
+          "ask": "¿Cuál es su plan para la tortuga?"
+        },
+        {
+          "tag": "Ticket de tintorería",
+          "text": "Un traje rojo, servicio urgente. Manchas registradas: bastón de caramelo, refresco de naranja y «bebé, varios».",
+          "ask": "¿Quién tuvo el incidente del refresco de naranja?"
+        },
+        {
+          "tag": "Paquete de fotos",
+          "text": "En un retrato familiar de 39 dólares, Papá Noel sale bostezando con un recibo de estacionamiento pegado al guante.",
+          "ask": "¿Cuál de los dos Papás Noel llevaba el guante con el recibo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El centro comercial volvió a contratar al Papá Noel habitual y quiere que uno de ustedes se quede como suplente.",
+          "ask": "¿Cuál de los dos consigue el puesto y por qué?"
+        },
+        {
+          "text": "A cuarenta y dos niños les prometieron lo mismo y sus padres tienen una hoja de inscripción.",
+          "ask": "¿Qué les prometieron a todos?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-003",
+      "title": "Garaje frito",
+      "charge": "Pusieron a freír un pavo y, por unos instantes, también el garaje de sus vecinos.",
+      "brief": "Los bomberos encontraron un pavo de diez kilos en perfecto estado. El garaje de la familia Hollis y la canoa no corrieron la misma suerte.",
+      "place": "Entrada de los Hollis, que no es la suya",
+      "time": "Jueves, 1:47 de la tarde",
+      "known": [
+        "El pavo llegó en una bandeja de horno con una tarjeta que lleva el apellido de otra familia.",
+        "Las instrucciones de la freidora se encontraron sin abrir en el buzón.",
+        "Uno de ustedes llevaba gafas de natación."
+      ],
+      "questions": [
+        "¿Por qué estaban en la entrada de los Hollis y no en la suya?",
+        "¿Quién bajó el pavo al aceite?",
+        "¿Qué usaron para llevar el pavo por la entrada?",
+        "¿Quién llamó a los bomberos y qué dijo?",
+        "¿Qué le dijeron al señor Hollis?",
+        "¿Igual se comieron el pavo y quién se quedó la pierna?"
+      ],
+      "followUps": [
+        "¿Qué había en el garaje que él va a extrañar más?",
+        "¿Quién estaba al teléfono mientras pasaba?",
+        "¿Cuál de ustedes tomó una foto en lugar de ayudar?",
+        "¿Qué pidió el capitán de bomberos al salir?"
+      ],
+      "evidence": [
+        {
+          "tag": "Recibo de la ferretería",
+          "text": "El recibo lista una mesa plegable y un rollo de cinta azul. El cajero escribió «No les presten la mesa de exhibición otra vez».",
+          "ask": "¿Qué pasó con la mesa de exhibición de la ferretería?"
+        },
+        {
+          "tag": "Receta impresa",
+          "text": "El primo Ray marcó las instrucciones de servir y escribió «Usa mi fuente. Diles que yo puse la fuente».",
+          "ask": "¿Qué más les dijo el primo Ray?"
+        },
+        {
+          "tag": "Cisne derretido",
+          "text": "El cisne de césped pintado a mano de la señora Hollis es ahora un charco blanco con un pico naranja, mirando hacia su casa.",
+          "ask": "¿Qué ofrecieron para reemplazarlo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La señora Hollis llevaba años queriendo deshacerse del garaje. Les pidió que la ayuden a elegir entre los planos para reemplazarlo.",
+          "ask": "¿Qué quiere la señora Hollis en lugar del garaje?"
+        },
+        {
+          "text": "Los vecinos probaron el pavo en el jardín delantero y lo eligieron como el más sabroso del barrio.",
+          "ask": "¿Cuál es el condimento secreto?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-004",
+      "title": "Huevo número 500",
+      "charge": "Escondieron quinientos huevos de Pascua y perdieron el mapa.",
+      "brief": "En la búsqueda de Pascua de San Brendan encontraron 212 huevos en abril. Ya es julio y siguen apareciendo: entre misales, dentro de una caja de cambios y en la bota de un diácono.",
+      "place": "San Brendan, terrenos y alrededores",
+      "time": "Encontrados a diario desde el 9 de abril",
+      "known": [
+        "Algunos huevos eran de plástico. Los demás eran de verdad.",
+        "La última persona que vio el mapa dice que tenía una mancha de café.",
+        "Uno de ustedes les dijo a los niños que había un huevo dorado que valía 50 dólares."
+      ],
+      "questions": [
+        "¿Dónde escondieron el huevo dorado?",
+        "¿Cómo era el mapa y en qué estaba dibujado?",
+        "¿Cuántos de los huevos eran reales?",
+        "¿Cuál es el mejor escondite que usaron?",
+        "¿Quién perdió el mapa y dónde estaban?",
+        "¿Qué pusieron dentro de los de plástico?"
+      ],
+      "followUps": [
+        "¿Qué punto de referencia etiquetaron mal?",
+        "¿Cuál de ustedes fue a un lugar donde no debía y a dónde?",
+        "¿Qué le dijeron al párroco en abril?",
+        "¿Qué comían mientras los escondían?"
+      ],
+      "evidence": [
+        {
+          "tag": "Informe de olor",
+          "text": "El personal de la iglesia informa de un olor fuerte que sale del órgano en los días cálidos. El organista lo toma como algo personal.",
+          "ask": "¿Qué hay en el órgano y quién lo puso ahí?"
+        },
+        {
+          "tag": "Fragmento del mapa",
+          "text": "Una esquina rota muestra una X, las palabras «detrás de Gary» y el dibujo de una escalera.",
+          "ask": "¿Quién es Gary?"
+        },
+        {
+          "tag": "Cuenta del mecánico",
+          "text": "Un feligrés pagó 340 dólares para sacar nueve huevos de una camioneta que había estado cerrada toda la primavera.",
+          "ask": "¿Cómo entraron nueve huevos a una camioneta cerrada?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Una niña de nueve años dice que tiene el huevo dorado y no lo abrirá hasta que le paguen 200 dólares.",
+          "ask": "¿Qué hay en realidad dentro del huevo dorado?"
+        },
+        {
+          "text": "Un petirrojo lleva seis semanas empollando uno de sus huevos de plástico.",
+          "ask": "¿De qué color es el huevo y qué va a nacer?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-005",
+      "title": "Impuesto a los dulces",
+      "charge": "Cobraron un impuesto del treinta por ciento sobre los dulces en Halloween, con recibos.",
+      "brief": "Los niños que pedían dulces en la calle Sicomoro pasaron por una mesa de cartón atendida por dos funcionarios con corbata. Se pesó a los niños. Varios han apelado.",
+      "place": "Esquina de Sicomoro y 3ª",
+      "time": "31 de octubre, de 5:45 a 8:30 de la noche",
+      "known": [
+        "Había una báscula de cocina y un sello de tinta sobre la mesa.",
+        "A un niño disfrazado de perrito caliente lo auditaron dos veces.",
+        "Las barras grandes de chocolate pagaban una tarifa especial."
+      ],
+      "questions": [
+        "¿Cómo se llamaba su agencia?",
+        "¿Qué decía el sello?",
+        "¿Qué dulce estaba exento?",
+        "¿Adónde fueron a parar los dulces recaudados esa noche?",
+        "¿Qué le dijeron al primer padre que protestó?",
+        "¿Quién hacía el pesaje?"
+      ],
+      "followUps": [
+        "¿Cuál era la multa por declarar los dulces fuera de plazo?",
+        "¿Qué disfraz recibió un descuento?",
+        "¿Quién fue su mejor cliente?",
+        "¿Qué guardaban en la caja de metal con llave?"
+      ],
+      "evidence": [
+        {
+          "tag": "Recibo en papel carbón",
+          "text": "Un recibo a nombre de «Brujita, unos 7 años» lista «una paleta, incautada, pendiente de revisión».",
+          "ask": "¿Qué tenía de malo la paleta?"
+        },
+        {
+          "tag": "Carta de apelación",
+          "text": "Tomás escribió con crayón para protestar: dice que le contaron como ingreso los granos de maíz de caramelo y que no correspondía.",
+          "ask": "¿Qué resolvieron sobre los granos de maíz de caramelo?"
+        },
+        {
+          "tag": "Tarjeta del dentista",
+          "text": "Un dentista de la calle Sicomoro dejó su tarjeta en su mesa con «Hablemos de una alianza» al dorso.",
+          "ask": "¿Qué trato hicieron con el dentista?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Los niños formaron un sindicato. El del disfraz de perrito caliente está al frente. No entregarán más dulces hasta que ustedes se reúnan con ellos.",
+          "ask": "¿Cuál es su oferta inicial?"
+        },
+        {
+          "text": "El tesorero de la ciudad quiere saber por qué los niños hacen fila para pagar un impuesto cuando los adultos ni abren sus facturas.",
+          "ask": "¿Cuál es su único método de recaudación?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-006",
+      "title": "Detenidos en el tres",
+      "charge": "Detuvieron la cuenta regresiva de Año Nuevo en el tres porque no estaban listos.",
+      "brief": "Cuatrocientas personas en el Salón Lakeside llegaron al tres de la cuenta regresiva. Pasaron veintiséis minutos sin llegar al dos, mientras uno de ustedes resolvía algo.",
+      "place": "Salón Lakeside, junto al reloj grande",
+      "time": "31 de diciembre, 23:59 y contando",
+      "known": [
+        "El enchufe del reloj grande se encontró en el bolsillo de la chaqueta de uno de ustedes.",
+        "Un hombre con un anillo ya se había arrodillado.",
+        "El DJ dice que le prometieron que serían dos minutos."
+      ],
+      "questions": [
+        "¿Para qué no estaban listos?",
+        "¿Quién desenchufó el reloj grande?",
+        "¿Qué dijeron en el micrófono?",
+        "¿A quién se suponía que besaban a la medianoche?",
+        "¿Qué tenía la gente en las manos cuando ustedes pararon la cuenta?",
+        "¿Desde qué número reiniciaron?"
+      ],
+      "followUps": [
+        "¿Qué estaba buscando uno de ustedes cuando pararon la cuenta?",
+        "¿Qué les dijo el hombre arrodillado?",
+        "¿Qué le dieron al DJ por su paciencia?",
+        "¿Cuál de ustedes dijo por fin «ya» y por qué en ese momento?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cámara del guardarropa",
+          "text": "A las 23:58, la cámara grabó a uno de ustedes entrando al guardarropa a toda prisa, con un solo zapato en la mano.",
+          "ask": "¿Dónde estaba el otro zapato?"
+        },
+        {
+          "tag": "Cuenta del champán",
+          "text": "El bar les cobró diecinueve copas de champán que perdieron las burbujas durante la espera.",
+          "ask": "¿Qué le dijeron al cantinero sobre la cuenta?"
+        },
+        {
+          "tag": "Entrada del calendario",
+          "text": "Su teléfono marca las 11:59 de la noche como «LA COSA. Los dos. No dejen que cuenten».",
+          "ask": "¿Qué era la cosa?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El hombre del anillo insiste en que solo puede pedir matrimonio a medianoche en punto. Ya los contrató para el próximo Año Nuevo.",
+          "ask": "¿Qué le prometieron para el año que viene?"
+        },
+        {
+          "text": "La mitad de la sala insiste en que todavía es el año pasado y se ha negado a pagar el alquiler.",
+          "ask": "¿Qué van a decir para arreglar el año?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-007",
+      "title": "Final en cuatro segundos",
+      "charge": "Detonaron todo el espectáculo de fuegos artificiales del 4 de julio en cuatro segundos.",
+      "brief": "Los fuegos artificiales del condado Harmon debían durar veintidós minutos. Duraron cuatro segundos. Los testigos vieron un destello enorme y oyeron a un hombre gritar algo sobre su presupuesto.",
+      "place": "Lago Harmon, la barcaza de lanzamiento",
+      "time": "4 de julio, 8:14 de la noche",
+      "known": [
+        "Remaron hasta la barcaza en un dinosaurio inflable.",
+        "Todavía era pleno día.",
+        "Encontraron a uno de ustedes con un cronómetro dentro de una bolsa hermética para alimentos."
+      ],
+      "questions": [
+        "¿Qué hacían en la barcaza?",
+        "¿Qué se suponía que debían decir cuando el reloj grande llegara a cero?",
+        "¿Quién remaba?",
+        "¿Hacia dónde saltaron desde la barcaza?",
+        "¿Qué les gritó el hombre de los fuegos artificiales?",
+        "¿De qué color era el más grande?"
+      ],
+      "followUps": [
+        "¿Qué llevaron para comer allá?",
+        "¿Cómo quedó el dinosaurio después?",
+        "¿Qué hora habían puesto en el cronómetro?",
+        "¿Qué les dijeron a la multitud que hiciera con el resto del espectáculo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Calcetín mojado",
+          "text": "Se recuperó del lago un calcetín con una etiqueta de nombre cosida, con olor a bengalas.",
+          "ask": "¿De quién es el nombre del calcetín?"
+        },
+        {
+          "tag": "Petición de los vecinos",
+          "text": "Cuarenta vecinos firmaron una queja porque apenas habían abierto su ensalada de papa.",
+          "ask": "¿Cómo se disculparon con la gente de las sillas de jardín?"
+        },
+        {
+          "tag": "Palito de malvavisco",
+          "text": "Se encontró un palito para asar con un malvavisco en cada punta junto a la silla vacía del locutor.",
+          "ask": "¿Quién se suponía que debía sentarse en la silla del locutor?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Una empresa de satélites quiere usar su foto del destello en el calendario del condado. Necesita un pie de foto antes del mediodía.",
+          "ask": "¿Qué pie de foto enviaron para el calendario?"
+        },
+        {
+          "text": "El alcalde pensaba pedir matrimonio cuando el locutor dijera «gran final». El locutor todavía no lo ha dicho.",
+          "ask": "¿Qué le dijeron al alcalde que hiciera?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-008",
+      "title": "Huesos grandes",
+      "charge": "Se llevaron el esqueleto de casi cuatro metros de su vecino y desde entonces lo disfrazan para cada fiesta.",
+      "brief": "El esqueleto del señor Abernathy desapareció de su jardín el 2 de noviembre. Desde entonces lo han visto de Cupido, de duende y de asesor fiscal, siempre mirando hacia la ventana de su cocina.",
+      "place": "Varios jardines, calle Linden",
+      "time": "Del 2 de noviembre en adelante",
+      "known": [
+        "El señor Abernathy recibe una foto del esqueleto cada viernes.",
+        "Alguien compró una bata talla 14XL en el centro comercial.",
+        "La puerta de su garaje ya no cierra del todo."
+      ],
+      "questions": [
+        "¿Qué nombre le pusieron?",
+        "¿Cómo lo sacaron del césped?",
+        "¿Qué tiene puesto ahora mismo?",
+        "¿Dónde duerme?",
+        "¿Qué disfraz festivo fue el más difícil?",
+        "¿Qué hicieron con su cabeza cuando no cabía?"
+      ],
+      "followUps": [
+        "¿De qué hicieron su sombrero de duende?",
+        "¿Cuál de ustedes le habla y de qué?",
+        "¿Qué creyó un policía que era?",
+        "¿Qué hay planeado para el Día de la Bandera?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foto de la caseta de peaje",
+          "text": "Una cámara captó su camioneta a las 3 de la madrugada con un pasajero muy alto cuyo cinturón está bien abrochado.",
+          "ask": "¿A dónde iban los tres?"
+        },
+        {
+          "tag": "Tarjeta de manualidades",
+          "text": "Después de comprar nueve metros de fieltro rosa, uno de ustedes ya tiene suficientes puntos en la tarjeta de la tienda para llevarse un artículo gratis.",
+          "ask": "¿Qué eligieron como artículo gratis?"
+        },
+        {
+          "tag": "Tarjeta de San Valentín",
+          "text": "El señor Abernathy encontró en su puerta una tarjeta de San Valentín firmada con el dibujo de una mano enorme.",
+          "ask": "¿Qué decía la tarjeta?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El señor Abernathy compró un segundo esqueleto y lo puso mirando hacia la ventana de ustedes.",
+          "ask": "¿Qué hizo primero el esqueleto de él?"
+        },
+        {
+          "text": "El pueblo le ha pedido a su esqueleto que encabece el desfile del Día de los Caídos.",
+          "ask": "¿Cómo va a bajar por la calle principal?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-009",
+      "title": "Cupido por código postal",
+      "charge": "Mezclaron las tarjetas de todos los ramos de San Valentín de un mismo código postal.",
+      "brief": "Doscientos treinta ramos llegaron con las tarjetas equivocadas. Desde el 14 de febrero, el condado registra nueve rupturas, tres bodas y un ortodoncista muy confundido.",
+      "place": "Floristería Pétalos, cuarto trasero",
+      "time": "14 de febrero, de 6 a 7 de la mañana",
+      "known": [
+        "Se ofrecieron para ayudar a cargar las camionetas.",
+        "Abrieron con una plancha los sobres de todas las tarjetas.",
+        "Un ramo, el más grande, fue a parar a un ex de uno de ustedes."
+      ],
+      "questions": [
+        "¿Quién los dejó entrar al cuarto trasero?",
+        "¿Quién dejó caer la caja de las tarjetas?",
+        "¿Qué decía la tarjeta del ramo más grande?",
+        "¿Qué flores se llevaron a casa?",
+        "¿Qué le dijeron al repartidor?",
+        "¿Cómo decidieron qué tarjeta iba a dónde?"
+      ],
+      "followUps": [
+        "¿Quién debía recibir la orquídea y recibió claveles?",
+        "¿Qué escribieron en una tarjeta cuando faltó una?",
+        "¿En la boda de quién están ahora?",
+        "¿Qué les escribió su ex esa noche?"
+      ],
+      "evidence": [
+        {
+          "tag": "Nota del ortodoncista",
+          "text": "El doctor Pell recibió una tarjeta que dice «Nunca dejé de pensar en sus manos». Ha cancelado sus citas.",
+          "ask": "¿Para quién era realmente esa tarjeta?"
+        },
+        {
+          "tag": "Ruta de reparto",
+          "text": "La tablilla del repartidor tiene dos direcciones encerradas en círculo y sus iniciales con un corazoncito.",
+          "ask": "¿Qué dos direcciones cambiaron a propósito?"
+        },
+        {
+          "tag": "Invitación de boda",
+          "text": "Una pareja que se conoció por la confusión los invita a su boda para que cuenten cómo pasó.",
+          "ask": "¿Cómo se lo van a contar a los invitados?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La floristería recibió 600 pedidos de personas solteras que quieren que les mezclen las tarjetas de sus ramos.",
+          "ask": "¿Cómo se llama su sistema de emparejamiento?"
+        },
+        {
+          "text": "Una de las parejas que rompieron quiere reconciliarse antes del viernes. Solo ustedes saben qué decía la tarjeta original.",
+          "ask": "¿Qué decía la tarjeta original?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-010",
+      "title": "Fin de semana con Clyde",
+      "charge": "Alquilaron el camello del nacimiento viviente para el fin de semana.",
+      "brief": "Clyde, el camello de la congregación Gracia, debía volver antes de la función de las siete. Lo vieron en un autolavado, en la ventanilla de un banco y en una peluquería unisex.",
+      "place": "Congregación Gracia, terreno lateral",
+      "time": "Viernes 4 p.m. a lunes al amanecer",
+      "known": [
+        "Un rey mago dice que le dieron 60 dólares y le pidieron que no preguntara.",
+        "Clyde volvió con un corte de pelo más corto y mucho más prolijo.",
+        "En su edificio no se permiten mascotas. Ahora hay una huella de pezuña en la entrada."
+      ],
+      "questions": [
+        "¿Para qué necesitaban un camello?",
+        "¿Cuál de ustedes lo montó y hasta dónde?",
+        "¿Dónde pasó Clyde la noche del sábado?",
+        "¿Qué le dieron de comer?",
+        "¿Sobre qué escupió?",
+        "¿Qué le dijeron al cajero del banco?"
+      ],
+      "followUps": [
+        "¿Qué le colgaron de la silla?",
+        "¿Quién sostuvo la correa en el lavadero?",
+        "¿Qué vio su casero?",
+        "¿Cómo llamaron a su nuevo corte de pelo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Comprobante de depósito",
+          "text": "El cajero del banco envió una paleta y una zanahoria por el tubo de la ventanilla. En el comprobante, en lugar de firma, hay una huella del hocico.",
+          "ask": "¿Qué estaban depositando?"
+        },
+        {
+          "tag": "Incidente del pesebre",
+          "text": "El viernes por la noche, un gran danés bajo una manta marrón hizo de camello en el nacimiento. La crítica fue dura.",
+          "ask": "¿De quién fue la idea del gran danés?"
+        },
+        {
+          "tag": "Cuenta del camello",
+          "text": "El cuidador les facturó un limpiaparabrisas comido, un seto y «desgaste emocional».",
+          "ask": "¿Qué seto era y de quién?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Clyde se ha negado a volver y solo camina cuando ve su auto.",
+          "ask": "¿Dónde va a pasar Clyde el resto de la semana?"
+        },
+        {
+          "text": "Unos organizadores de bodas los vieron y ofrecen 900 dólares por contratarlos a ustedes y a Clyde para el sábado.",
+          "ask": "¿Qué le prometieron a la novia que él puede hacer?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-011",
+      "title": "El suéter del apagón",
+      "charge": "Ganaron el concurso del suéter feo con uno que dejó sin electricidad a seis barrios.",
+      "brief": "A las 8:09 de la noche uno de ustedes enchufó un suéter en la fiesta del condado. Seis vecindarios quedaron a oscuras. Los jueces anunciaron al ganador a la luz de las velas.",
+      "place": "Salón social del condado, junto al único enchufe",
+      "time": "17 de diciembre, 8:09 de la noche",
+      "known": [
+        "El suéter tenía 2.000 luces, un horno tostador y un tren que funcionaba.",
+        "El cable solo llegaba al enchufe si quien llevaba el suéter se subía al banco del juez.",
+        "El premio al primer lugar era una linterna."
+      ],
+      "questions": [
+        "¿Quién lo usó?",
+        "¿Por qué había un horno tostador encima?",
+        "¿Cuánto tardaron en construirlo?",
+        "¿Qué tocaba el suéter cuando lo enchufaron?",
+        "¿Quién lo enchufó?",
+        "¿Qué fue lo último que todos vieron antes de la oscuridad?"
+      ],
+      "followUps": [
+        "¿Qué cocinaron en el suéter?",
+        "¿Qué adornos pidieron prestados a un vecino?",
+        "¿Cómo llamó al suéter el técnico de la compañía eléctrica?",
+        "¿Qué suéter quedó en segundo lugar y cómo reaccionaron sus dueños?"
+      ],
+      "evidence": [
+        {
+          "tag": "Dibujo del electricista",
+          "text": "Un diagrama encontrado en su cocina etiqueta una manga «PRINCIPAL» y la otra «no toques ambas».",
+          "ask": "¿Qué manga tocaron?"
+        },
+        {
+          "tag": "Cuenta de electricidad",
+          "text": "La compañía eléctrica les facturó 1.400 dólares y adjuntó una foto de un transformador con un pequeño reno encima.",
+          "ask": "¿Cómo subió el reno hasta allá?"
+        },
+        {
+          "tag": "Nota de tejido",
+          "text": "En una nota escrita con la letra de su abuela se lee: «Yo tejí el suéter. Lo de los cables fue idea de ellos».",
+          "ask": "¿Qué tejió la abuela dentro?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El alcalde quiere que el suéter ilumine el árbol del pueblo el sábado, con alguien adentro.",
+          "ask": "¿Cuál de ustedes lo usa y por qué?"
+        },
+        {
+          "text": "El trencito del suéter sigue funcionando. Una vecina dice que salió del suéter y ahora está en su sótano.",
+          "ask": "¿Qué llevaba el tren cuando se fue?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-012",
+      "title": "Demasiado bueno para inspeccionarlo",
+      "charge": "Construyeron una casa embrujada tan buena que el inspector de incendios no ha salido.",
+      "brief": "El inspector Dwayne Kittle entró a su atracción del garaje a las 7 de la noche del 28 de octubre con una tablilla. Su camioneta sigue estacionada afuera. La tablilla salió por una ranura.",
+      "place": "Su garaje, ahora con un segundo piso",
+      "time": "Desde el 28 de octubre, 7:00 de la noche",
+      "known": [
+        "La construyeron sobre todo con cajas de mudanza y una caminadora.",
+        "Cada noche, a la hora de cenar, se oyen risas apagadas dentro del garaje.",
+        "A la esposa del inspector le han dicho que él «está muy bien»."
+      ],
+      "questions": [
+        "¿Qué hay en el primer cuarto?",
+        "¿Qué es lo que más lo asusta?",
+        "¿Qué le dan de comer y por dónde le pasan la comida?",
+        "¿Quién hace el fantasma?",
+        "¿Dónde está la salida, exactamente?",
+        "¿Cuánto le cobraron por la entrada?"
+      ],
+      "followUps": [
+        "¿Para qué sirve la caminadora?",
+        "¿Cuál de ustedes vio su cara por última vez y dónde?",
+        "¿Qué escribió en la tablilla?",
+        "¿Qué le dijeron a su esposa?"
+      ],
+      "evidence": [
+        {
+          "tag": "Monitor de bebé",
+          "text": "Un monitor en su cocina cruje con la voz de un hombre que dice: «Bueno, bueno, una vez más, haz lo del payaso».",
+          "ask": "¿Qué hace el payaso?"
+        },
+        {
+          "tag": "Lista del supermercado",
+          "text": "Su lista de compras dice: líquido para la máquina de humo, cuarenta murciélagos de goma, dos cenas para Dwayne y sus lentes de lectura.",
+          "ask": "¿Qué le gusta cenar a Dwayne?"
+        },
+        {
+          "tag": "Etiqueta de inspección",
+          "text": "Debajo de la puerta de su vecino apareció un certificado de inspección aprobada, con fecha del 4 de noviembre escrita con letra temblorosa.",
+          "ask": "¿Qué le dieron a cambio?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un segundo inspector entró a buscar al primero. Lo ascendieron a vampiro.",
+          "ask": "¿Qué disfraz le dieron?"
+        },
+        {
+          "text": "Kittle solicitó un puesto con ustedes y puso la casa como su dirección postal.",
+          "ask": "¿Cuál es su cargo?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-013",
+      "title": "Frente a la fila",
+      "charge": "Ocuparon el primer puesto de la fila del Viernes Negro y lo vendieron a cuarenta y una personas.",
+      "brief": "Cuarenta y un compradores creían haber comprado, cada uno, el primer puesto de la fila de TV Town. Cuando abrieron a las cinco de la mañana, todos quisieron entrar primero.",
+      "place": "TV Town, puertas principales",
+      "time": "Viernes, 4:58 de la mañana",
+      "known": [
+        "Tenían una silla de jardín, una hielera y un rollo numerado de boletos de rifa.",
+        "Los precios iban de 20 dólares a un remo de canoa poco usado.",
+        "Un equipo de noticias entrevistó a uno de ustedes con otro nombre."
+      ],
+      "questions": [
+        "¿A qué hora pusieron la silla?",
+        "¿Cuál fue el precio más alto que consiguieron?",
+        "¿Qué dijeron que hacía especial el puesto?",
+        "¿A dónde fueron cuando abrieron las puertas?",
+        "¿Qué nombre le dieron al equipo de noticias?",
+        "¿Qué llevaban puesto para abrigarse?"
+      ],
+      "followUps": [
+        "¿Qué comprador les gustó más?",
+        "¿Quién pagó con el remo de canoa?",
+        "¿Cuál de ustedes escribió los boletos dos veces?",
+        "¿Qué compraron adentro con el dinero?"
+      ],
+      "evidence": [
+        {
+          "tag": "Boletos con el número 1",
+          "text": "Cuarenta y un boletos encontrados en el forro de uno de sus abrigos están todos numerados 1, en colores distintos.",
+          "ask": "¿Por qué cobraron un recargo según el color del boleto?"
+        },
+        {
+          "tag": "Hielera",
+          "text": "En la hielera hay un termo, tres pagarés sacados de billeteras y una foto enmarcada del perro de un comprador.",
+          "ask": "¿Por qué tienen la foto del perro?"
+        },
+        {
+          "tag": "Recibo del abuelo",
+          "text": "Un hombre de 84 años les pagó con un cheque firmado y las palabras «para el televisor azul, según nuestro acuerdo».",
+          "ask": "¿Qué decía exactamente su acuerdo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Los cuarenta y un compradores formaron una fila afuera de su casa.",
+          "ask": "¿A quién dejan entrar primero y por qué?"
+        },
+        {
+          "text": "TV Town quiere contratarlos para administrar su fila. Piden un silbato de árbitro y un plan.",
+          "ask": "¿Cuál es su regla número uno de la fila?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-014",
+      "title": "Dos inviernos",
+      "charge": "Sustituyeron a la marmota oficial el Día de la Marmota y provocaron dos inviernos.",
+      "brief": "El 2 de febrero, Chester, la marmota oficial, salió de su escondite con menos peso y vio su sombra dos veces. Ya es mayo. Nevó esta mañana.",
+      "place": "Hueco del Pavo, el tronco",
+      "time": "2 de febrero, 7:25 de la mañana",
+      "known": [
+        "Se vio una caja de transporte en su asiento trasero el 1 de febrero.",
+        "La marmota nueva responde a otro nombre.",
+        "El alcalde de sombrero alto dice que uno de ustedes pidió sostener el sombrero."
+      ],
+      "questions": [
+        "¿Dónde consiguieron el reemplazo?",
+        "¿Dónde está el Chester real ahora?",
+        "¿Cómo distrajeron al hombre del sombrero alto?",
+        "¿A qué hora hicieron el cambio?",
+        "¿Qué le dieron de comer al nuevo?",
+        "¿Cómo llaman al reemplazo?"
+      ],
+      "followUps": [
+        "¿Qué mordió Chester primero?",
+        "¿Cuál de ustedes se disfrazó y con qué?",
+        "¿Cómo sabían que el nuevo no iba a escapar?",
+        "¿Qué ha estado viendo Chester en su televisor?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pala de nieve",
+          "text": "Llegó a su puerta una pala nueva con una nota del vecino que dice «Tú sabes lo que hiciste».",
+          "ask": "¿Cómo se enteró el vecino del cambio de marmota?"
+        },
+        {
+          "tag": "Historial del veterinario",
+          "text": "Una clínica registra una visita de «Chester Smith» por un caso leve de demasiado melón.",
+          "ask": "¿De quién es el apellido Smith y quién le dio melón?"
+        },
+        {
+          "tag": "Foto de paparazzi",
+          "text": "Una foto muestra a dos personas en batas dejando que una marmota regordeta monte una aspiradora robot.",
+          "ask": "¿De quién fue la idea de la aspiradora?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Chester no quiere salir de su sofá y empezó a predecir el clima dentro de su casa.",
+          "ask": "¿Cómo les avisa que va a llover?"
+        },
+        {
+          "text": "El pueblo quiere un tercer invierno para su cerro de esquí y les ofrece 500 dólares.",
+          "ask": "¿Qué le hacen a la marmota?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-015",
+      "title": "El río equivocado",
+      "charge": "Tiñeron de verde el río equivocado para el Día de San Patricio. El río estaba en Canadá.",
+      "brief": "Una pequeña ciudad de Ontario despertó con un río verde brillante y dos estadounidenses sosteniendo barriles vacíos. Los patos se veían verdes solo en las fotos del puente peatonal.",
+      "place": "Peachfield, Ontario, puente peatonal",
+      "time": "17 de marzo, 6:30 de la mañana",
+      "known": [
+        "Su GPS estaba puesto en «Calle del Río».",
+        "La aduana registró su carga como «suministros para fiesta, líquidos».",
+        "Una mujer que iba en canoa dice que uno de ustedes le preguntó si todavía estaban en Ohio."
+      ],
+      "questions": [
+        "¿Cuántos barriles vaciaron?",
+        "¿Qué le dijeron al oficial de la frontera?",
+        "¿Quién manejaba cuando cruzaron?",
+        "¿Qué fue lo primero que vieron ponerse verde?",
+        "¿Qué le dijeron a la mujer de la canoa?",
+        "¿Cuál era la marca del tinte, tal como la leyeron?"
+      ],
+      "followUps": [
+        "¿Qué se detuvieron a comprar de camino?",
+        "¿Cuál de ustedes iba dormido cuando cruzaron la frontera?",
+        "¿Qué les ofreció el pueblo de desayuno?",
+        "¿Qué más, además del río, quedó teñido?"
+      ],
+      "evidence": [
+        {
+          "tag": "Mapa de la gasolinera",
+          "text": "En un mapa de papel, alguien rodeó un río con tres círculos y escribió al lado «Confía en mí».",
+          "ask": "¿Quién escribió «confía en mí»?"
+        },
+        {
+          "tag": "Bota verde",
+          "text": "En el puente peatonal encontraron una bota verde, todavía pegajosa. La talla coincide con la de uno de ustedes.",
+          "ask": "¿Cómo se salió la bota?"
+        },
+        {
+          "tag": "Boletín del pueblo",
+          "text": "Peachfield ahora anuncia un Festival del Río Verde, fundado por «dos vecinos visionarios del sur».",
+          "ask": "¿En qué dijeron que se adelantaron a todo el mundo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El río se volvió azul de la noche a la mañana y el pueblo exige su verde para el fin de semana.",
+          "ask": "¿Qué color le dijeron al pueblo que usara para los carteles del festival?"
+        },
+        {
+          "text": "Canadá les ofreció un título honorario y quisiera que lo elijan.",
+          "ask": "¿Qué título eligieron?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-016",
+      "title": "La mejor tarjeta navideña",
+      "charge": "Posaron con la familia de otra persona en la foto profesional de su tarjeta navideña.",
+      "brief": "Los Brennan tenían una sesión de fotos a las dos de la tarde e iban con retraso. Ustedes llevaban suéteres a cuadros idénticos. La tarjeta llegó a 140 parientes de los Brennan. Es la mejor que han enviado.",
+      "place": "Estudio Retratos, decorado con pacas de heno",
+      "time": "2 de diciembre, 2:00 de la tarde",
+      "known": [
+        "Al fotógrafo le dijeron que uno de ustedes es «el hijo del medio, ya crecido».",
+        "La abuela Brennan la enmarcó.",
+        "Sus suéteres todavía tenían las etiquetas por dentro."
+      ],
+      "questions": [
+        "¿Qué iban a hacer al estudio?",
+        "¿Dónde se paró o sentó cada uno?",
+        "¿Qué dijeron para que todos sonrieran?",
+        "¿Qué nombre le dieron al fotógrafo?",
+        "¿Qué sostenían en la foto?",
+        "¿De qué color era el estampado a cuadros?"
+      ],
+      "followUps": [
+        "¿A quién de los Brennan sentaron en sus piernas para la foto?",
+        "¿Qué hicieron los Brennan de verdad cuando entraron?",
+        "¿Quién pagó la tarifa de la sesión?",
+        "¿Cuál de ustedes ha recibido una tarjeta de ellos desde entonces?"
+      ],
+      "evidence": [
+        {
+          "tag": "Hoja de pruebas",
+          "text": "En la foto 14, uno de ustedes besa al perro de los Brennan en el hocico. Estuvieron a punto de elegir esa foto.",
+          "ask": "¿De quién fue la idea de la foto 14?"
+        },
+        {
+          "tag": "Sobre de respuesta",
+          "text": "La tía Lorena les envió 20 dólares y escribió «Me alegra que estés mejor. Tú sabes».",
+          "ask": "¿De qué se estaban recuperando, según la tía Lorena?"
+        },
+        {
+          "tag": "Mensaje grupal",
+          "text": "Una prima Brennan los agregó a un chat familiar llamado «Tareas de Nochebuena». Les asignaron los panecillos.",
+          "ask": "¿De dónde van a sacar los panecillos para Nochebuena?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Los Brennan los quieren en la foto de Pascua y ya les compraron las camisas pastel.",
+          "ask": "¿Qué papel juegan para Pascua?"
+        },
+        {
+          "text": "El verdadero hijo del medio volvió de Alaska y quiere saber por qué ustedes salen en el mejor lugar de la foto.",
+          "ask": "¿Qué le dijeron al hijo del medio?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-017",
+      "title": "El secreto de la abuela",
+      "charge": "Presentaron un pastel de la gasolinera en la feria estatal como receta de la abuela y ganó.",
+      "brief": "El jurado elogió la «sencillez de la masa». Después llegaron la cinta azul y un contrato para publicar un libro de cocina. La abuela nunca hornea y le han pedido que dé una clase.",
+      "place": "Feria Estatal, edificio de Artes del Hogar",
+      "time": "Sábado, evaluación a las 11:20 de la mañana",
+      "known": [
+        "En la manga de una de sus camisas encontraron una calcomanía con el precio: 4,99 dólares.",
+        "La ficha de inscripción dice «Receta que trajeron nuestros abuelos de su país natal».",
+        "El pastel seguía en el molde desechable de la gasolinera. Alguien le había marcado el borde con el pulgar."
+      ],
+      "questions": [
+        "¿Qué gasolinera y qué surtidor usaron?",
+        "¿De qué sabor era?",
+        "¿De qué país dijeron que venía la receta?",
+        "¿Quién dejó la marca del pulgar en el borde del pastel?",
+        "¿Qué les dijeron a los jueces que era el ingrediente secreto?",
+        "¿Qué hicieron con el recibo?"
+      ],
+      "followUps": [
+        "¿Qué dijo la abuela cuando vio la cinta por primera vez?",
+        "¿Cuál de ustedes usó el delantal?",
+        "¿Qué más compraron en el surtidor además del pastel?",
+        "¿Cómo llamaron a la receta?"
+      ],
+      "evidence": [
+        {
+          "tag": "Borrador del libro",
+          "text": "La página uno dice: «Primero, maneja hasta la esquina de la Octava y la calle del Olmo». El editor rodeó la frase y le puso un signo de interrogación.",
+          "ask": "¿Cómo están reescribiendo la página uno?"
+        },
+        {
+          "tag": "Declaración de la cajera",
+          "text": "Una cajera llamada Debi dice que reconoce la foto de la cinta y «quiere su parte o una mención».",
+          "ask": "¿Qué le dieron a Debi?"
+        },
+        {
+          "tag": "Mensaje de la abuela",
+          "text": "La abuela dejó un mensaje a gritos: «No sé de qué país hablan. Llámame antes de que llegue el Canal 8».",
+          "ask": "¿Qué frase practicaron con la abuela para la entrevista?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El Canal 8 quiere que la abuela lo hornee en vivo el viernes, desde cero.",
+          "ask": "¿Cómo llega el pastel terminado al horno?"
+        },
+        {
+          "text": "La gasolinera dejó de hacer ese pastel y la editorial quiere una muestra.",
+          "ask": "¿Quién hornea la muestra y cómo?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-018",
+      "title": "Límite de diez dólares",
+      "charge": "Convirtieron el Amigo Secreto de la oficina en una operación de lavado de dinero.",
+      "brief": "El límite por regalo era de diez dólares. Desde el 1 de diciembre, 48.000 dólares pasaron por cuarenta y tres bolsas de regalo. Hal, de Envíos, ahora va a trabajar en lancha.",
+      "place": "Oficina de Reclamos Harker, rincón de suministros",
+      "time": "Del 1 al 23 de diciembre",
+      "known": [
+        "Cada bolsa de regalo tenía el mismo papel de seda verde.",
+        "Su jefe recibió once velas idénticas.",
+        "Sacaron los nombres para el sorteo del bolsillo de uno de sus abrigos."
+      ],
+      "questions": [
+        "¿A quién les tocó regalarle en el sorteo del amigo secreto?",
+        "¿Qué estaba escondido dentro de las bolsas de regalo?",
+        "¿Qué código escribieron en las etiquetas de regalo?",
+        "¿Dónde guardaron la lista real?",
+        "¿Por qué Hal recibió tanto?",
+        "¿Qué le dijeron a Recursos Humanos en la fiesta?"
+      ],
+      "followUps": [
+        "¿Qué aroma de vela significaba «alto»?",
+        "¿Qué compañero no está al tanto y sigue preguntando?",
+        "¿Qué compraron para ustedes mismos?",
+        "¿Quién cuenta el dinero y dónde?"
+      ],
+      "evidence": [
+        {
+          "tag": "Recibo de regalo",
+          "text": "En el recibo de una taza de broma de 9,99 dólares hay una nota a lápiz: «Más lo de siempre, debajo de la espuma».",
+          "ask": "¿Qué es lo de siempre?"
+        },
+        {
+          "tag": "Hoja de cálculo impresa",
+          "text": "Una hoja titulada «Alegría navideña» tiene tres columnas: «Se portó mal», «Se portó bien» e «Islas Caimán».",
+          "ask": "¿Quién aparece en la columna «Islas Caimán»?"
+        },
+        {
+          "tag": "Pastel de frutas",
+          "text": "El pastel de frutas del refrigerador de la sala de descanso pesa cuatro kilos. Hace ruido cuando lo agitan.",
+          "ask": "¿Qué hay dentro del pastel de frutas?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "En el sorteo, al auditor de impuestos le tocó uno de ustedes. Tiene hasta el viernes para conseguirle un regalo de menos de diez dólares.",
+          "ask": "¿Qué le van a regalar al auditor?"
+        },
+        {
+          "text": "Su jefe abrió la vela número once y encontró algo que piensa conservar.",
+          "ask": "¿Qué encontró?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-019",
+      "title": "Mesa para dos",
+      "charge": "Reservaron una mesa para dos para el Día de las Madres y llegaron con diecinueve madres.",
+      "brief": "En el Tenedor de Cobre solo quedaba una mesa para dos, junto a los baños. Ustedes llegaron con diecinueve mujeres que llevaban flores prendidas al pecho. A algunas las habían conocido esa misma mañana.",
+      "place": "El Tenedor de Cobre, bufé de media mañana",
+      "time": "Día de las Madres, 11:30 de la mañana",
+      "known": [
+        "La camioneta para el grupo se alquiló a nombre de uno de ustedes.",
+        "A cada madre le dijeron algo distinto sobre cuál de ustedes es su hijo.",
+        "El puesto donde preparaban tortillas de huevo cerró a las 11:52."
+      ],
+      "questions": [
+        "¿Cuántas de las madres son suyas?",
+        "¿Dónde recogieron a las demás?",
+        "¿Qué les prometieron que estaba incluido?",
+        "¿Quién se quedó con la única silla junto a la ventana?",
+        "¿Qué le dijeron a la anfitriona?",
+        "¿Qué les dieron a cada madre como regalo?"
+      ],
+      "followUps": [
+        "¿Qué madre armó el alboroto en el puesto de gofres?",
+        "¿Qué dijo su madre de verdad en el estacionamiento?",
+        "¿Cuál de ustedes le dice «mamá» a cuál madre?",
+        "¿Quién pagó y cómo se repartió?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cartón de bingo",
+          "text": "En la camioneta quedó el cartón de una madre que ganó al bingo durante el viaje. Junto al resultado alguien anotó: «Premio: el hijo».",
+          "ask": "¿A quién se ganó como hijo y qué implicaba el premio?"
+        },
+        {
+          "tag": "Pedido de flores",
+          "text": "Una florista entregó diecinueve ramilletes idénticos para prender en la ropa. En cada cinta se lee: «La mejor mamá del mundo (temporal)».",
+          "ask": "¿Quién escribió «Temporal»?"
+        },
+        {
+          "tag": "Lista telefónica",
+          "text": "Una de las madres pegó el número de ustedes en el refrigerador de su casa bajo «Llamar una vez por semana». Ya empezó a llamar.",
+          "ask": "¿De qué hablan cuando ella llama?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Seis de las madres quieren repetirlo para el Día del Padre, disfrazadas de padres.",
+          "ask": "¿Quién lleva a los padres a almorzar?"
+        },
+        {
+          "text": "Su madre de verdad ahora lidera a las otras dieciocho y ha hecho reglas.",
+          "ask": "¿Cuál es su primera regla?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-020",
+      "title": "El trabajo de Florida",
+      "charge": "Decoraron la casa equivocada para la Navidad mientras los dueños estaban en Florida.",
+      "brief": "Los Petersen volvieron y encontraron 30.000 luces, un trineo iluminado en el techo y un pesebre inflable de tres metros. Sus vecinos, que los contrataron, no recibieron nada.",
+      "place": "418 Calle del Álamo, se suponía que era 481",
+      "time": "6 de diciembre, nueve horas seguidas",
+      "known": [
+        "Dejaron una tarjeta de presentación con el nombre de su propia empresa mal escrito.",
+        "Los Petersen no celebran la Navidad. Ni siquiera un poco.",
+        "Encontraron su llave de repuesto debajo de una rana de cerámica."
+      ],
+      "questions": [
+        "¿Cómo se llamaba su empresa en la tarjeta?",
+        "¿Quién leyó el número de la casa?",
+        "¿Qué usaron para que el trineo no se resbalara del techo?",
+        "¿Dónde tomaron su descanso para almorzar?",
+        "¿Qué hicieron dentro de la casa de los Petersen?",
+        "¿Cuánto le cobraron al cliente correcto?"
+      ],
+      "followUps": [
+        "¿Qué hizo el temporizador de los Petersen a la medianoche?",
+        "¿Qué dejaron caer de la escalera y dónde aterrizó?",
+        "¿Qué música toca?",
+        "¿Qué pidieron prestado de su refrigerador?"
+      ],
+      "evidence": [
+        {
+          "tag": "Postal de Florida",
+          "text": "Una postal en el refrigerador de los Petersen ahora dice, con su letra, «Disfruten. Regamos el flamenco».",
+          "ask": "¿Por qué escribían en su postal?"
+        },
+        {
+          "tag": "Medidor eléctrico",
+          "text": "El medidor de los Petersen giró tan rápido que la compañía eléctrica mandó a un técnico a ver si tenían un invernadero.",
+          "ask": "¿Qué le dijeron al técnico de la compañía eléctrica?"
+        },
+        {
+          "tag": "Mensaje del vecino",
+          "text": "El cliente real escribió a las 5 de la tarde: «¿Ya llegaron? Veo luces en la casa de al lado y estoy tan celoso».",
+          "ask": "¿Qué le respondieron por mensaje?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A los Petersen les encanta la decoración. Quieren dejarla puesta todo el año y tener también una versión de verano.",
+          "ask": "¿Qué va en el techo en julio?"
+        },
+        {
+          "text": "Los Petersen quieren que retiren todo antes del anochecer. Ustedes enviaron por correo las instrucciones para desmontarlo a la casa que alquilaron en Florida.",
+          "ask": "¿Qué se baja primero y a dónde va?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-021",
+      "title": "Acción de Gracias en Tan-Fastic",
+      "charge": "Trasladaron la cena de Acción de Gracias para treinta personas a un salón de bronceado y sirvieron el pavo en una de sus camas.",
+      "brief": "Una tormenta de hielo cortó la luz justo después de que el pavo saliera del horno. A las seis de la tarde, treinta parientes cenaron en un salón de bronceado. El pavo estaba bajo la tapa de una de las camas.",
+      "place": "Salón Tan-Fastic, cama de bronceado 3",
+      "time": "Día de Acción de Gracias, 12:05 a 6 p.m.",
+      "known": [
+        "A las 12:40 alguien entró con una tarjeta de acceso del salón que pertenecía a un compañero de trabajo de uno de ustedes.",
+        "El relleno huele levemente a coco.",
+        "Su tío lleva unos lentes protectores diminutos en todas las fotos."
+      ],
+      "questions": [
+        "¿Sobre qué apoyaron la bandeja del pavo dentro de la cama de bronceado?",
+        "¿Qué cocinaron en el único horno?",
+        "¿Quién tenía la tarjeta y cómo la consiguieron?",
+        "¿Qué usaron como mesa para servir?",
+        "¿Qué dijo la abuela sobre el sabor?",
+        "¿Qué plato no funcionó?"
+      ],
+      "followUps": [
+        "¿En qué envolvieron el pavo?",
+        "¿Quién se durmió en la cama de bronceado número uno?",
+        "¿Qué le dejaron al dueño del salón?",
+        "¿Cuál de ustedes cortó el pavo en el salón?"
+      ],
+      "evidence": [
+        {
+          "tag": "Termómetro de carne",
+          "text": "Encontraron un termómetro en una canasta de muestras de crema, todavía marcando 74 grados.",
+          "ask": "¿Quién tomó la temperatura y dónde metió el termómetro?"
+        },
+        {
+          "tag": "Tarjeta de receta familiar",
+          "text": "Una tarjeta nueva titulada «El ave bronceada de la tía Dora» ya circula entre sus parientes.",
+          "ask": "¿Por qué es de la tía Dora?"
+        },
+        {
+          "tag": "Cuenta del salón",
+          "text": "El dueño les cobró 342 minutos de cama de bronceado con la tarifa de uso ilimitado. También les cobró una porción de salsa.",
+          "ask": "¿Cómo llegó salsa al techo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El dueño quiere ofrecer cenas navideñas el año que viene. El folleto tiene espacio para una foto y un precio.",
+          "ask": "¿Qué plato eligieron para la foto del folleto?"
+        },
+        {
+          "text": "La luz solo se cortó en su casa. Su vecino de al lado ofreció su cocina al mediodía.",
+          "ask": "¿Por qué rechazaron al vecino?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    }
+  ]
+}

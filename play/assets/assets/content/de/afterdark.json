@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "de",
+  "category": "afterdark",
+  "pack": "afterdark",
+  "cases": [
+    {
+      "id": "afterdark-001",
+      "title": "Zu warm angezogen",
+      "charge": "Ihr seid aus einem FKK-Verein geflogen, weil ihr zu viel anhattet.",
+      "brief": "Die Leitung des FKK-Geländes Sonnenwiese meldet zwei Gäste in Daunenjacke, Skihose und einer Sturmhaube. Andere Mitglieder fühlten sich von der Stoffmenge angestarrt.",
+      "place": "FKK-Gelände Sonnenwiese, Boulebahn",
+      "time": "Samstag, 12:40 Uhr, 33 Grad",
+      "known": [
+        "Ihr habt die Aufnahmeerklärung ungelesen unterschrieben.",
+        "Jemand von euch behielt im Whirlpool den Schal an.",
+        "Am Empfang bot man euch ein Handtuch an, und ihr habt um ein zweites gebeten."
+      ],
+      "questions": [
+        "Warum habt ihr euch angemeldet?",
+        "Wie viele Schichten hatte jede Person von euch an?",
+        "Welches Teil wolltet ihr auf keinen Fall ausziehen?",
+        "Was hat die Leitung zu euch gesagt?",
+        "Worüber habt ihr mit dem Paar an der Boulebahn geredet?",
+        "Wo habt ihr zu Mittag gegessen?"
+      ],
+      "followUps": [
+        "Wofür habt ihr den Prospekt für Werbung gehalten?",
+        "Wer von euch wäre fast schwach geworden?",
+        "Wer ist vor Hitze umgekippt, und auf wen?",
+        "Was hattet ihr in der Badetasche?"
+      ],
+      "evidence": [
+        {
+          "tag": "Mitgliedsausweis",
+          "text": "Auf dem Ausweisfoto ist jemand von euch im Rollkragen, darüber fest gestempelt: „VORLÄUFIG“.",
+          "ask": "Was ist beim Fototermin passiert?"
+        },
+        {
+          "tag": "Kassenbon",
+          "text": "Unterwegs wurden Thermounterwäsche und Handwärmer gekauft, im Juli.",
+          "ask": "Wer hat auf den Handwärmern bestanden?"
+        },
+        {
+          "tag": "Mitgliederpost",
+          "text": "Rentner Waldemar schreibt: „So innigen Blickkontakt mit einem Reißverschluss gab es hier seit Jahren nicht.“",
+          "ask": "Was hat Waldemar dich zu deinem Reißverschluss gefragt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ihr dürft wiederkommen, wenn ihr beim Mitbringbuffet im Sinne des Vereins erscheint.",
+          "ask": "Was bringt ihr mit, und worauf setzt ihr euch?"
+        },
+        {
+          "text": "Deine Chefin ist Mitglied und hat deine Stimme durch die Sturmhaube erkannt.",
+          "ask": "Was ist eure Geschichte für Montag?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-002",
+      "title": "Der Trinkspruch",
+      "charge": "Ihr habt euch auf die Hochzeit einer alten Flamme geschmuggelt und eine Rede gehalten, für die alle aufstanden.",
+      "brief": "Die Gäste nennen die Rede bewegend, genau und viel zu gut informiert. Der Bräutigam hat um eine Kopie gebeten. Die Braut sieht ihren Mann seitdem unverwandt an.",
+      "place": "Festscheune am Fluss, Brauttisch",
+      "time": "Samstag, 19:30 Uhr",
+      "known": [
+        "Eure Einladung war an jemand anderen adressiert.",
+        "Die Rede erwähnte ein Muttermal und ging dann rasch weiter.",
+        "Jemand von euch hat in den Brotkorb geweint."
+      ],
+      "questions": [
+        "Wessen alte Flamme ist das?",
+        "Wie hat die Rede angefangen?",
+        "Welches private Detail hättest du fast ausgesprochen?",
+        "Wer hat das Mikrofon gehalten?",
+        "Was hat die alte Flamme stumm zu euch gesagt?",
+        "An welchem Tisch habt ihr gesessen?"
+      ],
+      "followUps": [
+        "Welcher Kosename ist euch rausgerutscht?",
+        "Wer von euch wurde zum Tanz aufgefordert, und von wem?",
+        "Was hat die Mutter des Bräutigams geflüstert?",
+        "Was habt ihr vom Geschenketisch mitgenommen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Karteikarten",
+          "text": "Auf euren Karten steht unterstrichen „Rimini NICHT erwähnen“, darunter folgt ein langer Bericht über Rimini.",
+          "ask": "Was ist in Rimini passiert?"
+        },
+        {
+          "tag": "Deckel",
+          "text": "Sechs Gläser Mut auf einem Bierdeckel, Name: „angeblich Kumpel vom Trauzeugen“.",
+          "ask": "Wer hat behauptet, ein Kumpel des Trauzeugen zu sein?"
+        },
+        {
+          "tag": "Hochzeitsvideo",
+          "text": "Die Kamera bleibt neun Sekunden auf dem Gesicht der alten Flamme, während du „und diese Hände“ sagst.",
+          "ask": "Was wolltest du über die Hände sagen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Das Paar wünscht sich dieselbe Rede zum ersten Hochzeitstag.",
+          "ask": "Was lasst ihr diesmal weg?"
+        },
+        {
+          "text": "Der Bräutigam sagt, er kennt die Geschichte schon, und in seiner Fassung weinst du.",
+          "ask": "Was passiert in der Fassung des Bräutigams?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-003",
+      "title": "Falscher Chat",
+      "charge": "Ihr habt in den Gruppenchat ein Bildschirmfoto geschickt, auf dem ihr über den Gruppenchat redet.",
+      "brief": "Um 23:52 Uhr erhielt die Gruppe „Brunchlegenden“ ein Bildschirmfoto mit einer Rangliste aller sieben Mitglieder. Drei sind raus. Eins hat das Gruppenbild auf eine Zahl geändert.",
+      "place": "Euer Sofa, ein Handy",
+      "time": "Dienstag, 23:52 Uhr",
+      "known": [
+        "Auf dem Bildschirmfoto steht der Akku bei 4 Prozent.",
+        "Ein Mitglied ist als „lieb, aber anstrengend“ eingestuft.",
+        "Beim Löschen hatten es neun Leute gesehen, in einem Chat mit sieben."
+      ],
+      "questions": [
+        "Wer stand auf dem letzten Platz?",
+        "Wer hat es geschickt, und von wessen Handy?",
+        "Was war die erste Antwort?",
+        "Wozu war die Liste angeblich gedacht?",
+        "Wie habt ihr Jule auf dem Bildschirmfoto genannt?",
+        "Was habt ihr gegessen, während ihr auf Reaktionen gewartet habt?"
+      ],
+      "followUps": [
+        "Wer von euch hat die härteste Zeile geschrieben?",
+        "Wer sind die zwei zusätzlichen Leser?",
+        "Was habt ihr zur Rettung hinterhergeschickt?",
+        "Nach welchen Kriterien wurde sortiert?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tippt gerade",
+          "text": "Bei einem Mitglied stand 41 Minuten lang „schreibt“, dann kam nur: „aha ok“.",
+          "ask": "Wer war das, und was habt ihr privat geschrieben?"
+        },
+        {
+          "tag": "Massagegutschein",
+          "text": "Für die Person auf dem letzten Platz gab es einen Gutschein zur Entschuldigung: 30 Minuten, eine Person.",
+          "ask": "Wem habt ihr ihn gegeben, und was kam zurück?"
+        },
+        {
+          "tag": "Notiz-App",
+          "text": "In deinen Notizen liegt ein Entwurf: „Erklärung Version 6 (die mit dem Hacker)“.",
+          "ask": "Was behauptet Version sechs?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Gruppe hat ohne euch einen neuen Chat, und jemand hat dich versehentlich hinzugefügt.",
+          "ask": "Was hast du gelesen, bevor sie es gemerkt haben?"
+        },
+        {
+          "text": "Sonntag ist Brunch mit Sitzordnung, und ihr sitzt beim letzten Platz der Rangliste.",
+          "ask": "Was sagt ihr zuerst?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-004",
+      "title": "Besetzt",
+      "charge": "Ihr habt vier Monate den Whirlpool eurer Nachbarn benutzt, und das Haus war nicht leer.",
+      "brief": "Familie Wittmann galt seit Januar als auf Gran Canaria. Sie saß oben ohne Licht, zu höflich, um etwas zu sagen, mit guter Sicht.",
+      "place": "Terrasse der Familie Wittmann",
+      "time": "Mittwochs und samstags, 22 Uhr",
+      "known": [
+        "Eure Bademäntel hängen am Haken neben ihrer Terrassentür.",
+        "Unter der Abdeckung lagen eine Kerze und eine Musikbox.",
+        "Frau Wittmann kennt eure Kosenamen."
+      ],
+      "questions": [
+        "Warum dachtet ihr, sie wären weg?",
+        "Was lief auf der Musikbox?",
+        "Wie nennt ihr euch da draußen?",
+        "Was habt ihr im Wasser über die Wittmanns gesagt?",
+        "Welchen Snack habt ihr mitgebracht?",
+        "Wie seid ihr über den Zaun gekommen?"
+      ],
+      "followUps": [
+        "Wer von euch hat Karaoke gesungen, und welches Lied?",
+        "Was habt ihr aus deren Kühlschrank geliehen?",
+        "Welchen Streit haben sie zweimal gehört?",
+        "Was habt ihr getan, als oben ein Licht anging?"
+      ],
+      "evidence": [
+        {
+          "tag": "Dankeskarte",
+          "text": "Unter eurer Tür: „Wir finden, du solltest es deiner Mutter sagen. Du weißt, was.“ Gezeichnet: die Wittmanns.",
+          "ask": "Was solltest du deiner Mutter sagen?"
+        },
+        {
+          "tag": "Chlorrechnung",
+          "text": "Die Wittmanns listen vier Monate Chemie auf, plus den Posten „Ohrstöpsel“.",
+          "ask": "Was wollten sie nicht hören?"
+        },
+        {
+          "tag": "Badehose",
+          "text": "Im Filter hing eine Badehose mit gezeichneten Chiliflaschen.",
+          "ask": "Wessen Hose ist das, und wie kam man damit nach Hause?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Wittmanns vermissen euch. Sie wollen euch samstags zurück, mit ihnen im Becken.",
+          "ask": "Welche Ausrede habt ihr für diesen Samstag genannt?"
+        },
+        {
+          "text": "Herr Wittmann hat eure Gespräche notiert und will wissen, wie eines ausging.",
+          "ask": "Wie ging die Geschichte aus?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-005",
+      "title": "Zugabe im Seniorenstift",
+      "charge": "Ihr habt den Stripper vom Junggesellinnenabschied ins Seniorenheim geschickt, und dort hat man ihn neu gebucht.",
+      "brief": "„Wachtmeister Donner“ traf um 14 Uhr mit Musikanlage im Stift Abendrot ein. Ihn erwarteten 26 Bewohner und eine Warteliste. Die Braut wartet noch.",
+      "place": "Stift Abendrot, Gemeinschaftsraum",
+      "time": "Samstag, 14:00 Uhr",
+      "known": [
+        "Als Adresse steht im Formular die Zimmernummer von jemandes Oma.",
+        "Eine Bewohnerin namens Trude wollte den Ausweis sehen und ein zweites Lied.",
+        "Im Wochenplan steht jetzt: „Donner, donnerstags“."
+      ],
+      "questions": [
+        "Wer hat die Adresse eingetippt?",
+        "Was habt ihr bezahlt, und mit wessen Karte?",
+        "Was habt ihr der Braut erzählt?",
+        "Was war das erste Lied?",
+        "Wo habt ihr während des Auftritts gesessen?",
+        "Was hat Oma ihm als Trinkgeld zugesteckt?"
+      ],
+      "followUps": [
+        "Wer unter den Bewohnern hat mitgemacht?",
+        "Was hat die Pflegekraft zum Blutdruck gesagt?",
+        "Was habt ihr der Braut als Ersatz angeboten?",
+        "Was wollte Donner hinterher von euch?"
+      ],
+      "evidence": [
+        {
+          "tag": "Rechnung",
+          "text": "„Wachtmeister Donner, 90 Minuten, mit Zugabe“ wurde zweimal von deinem Handy freigegeben.",
+          "ask": "Warum hast du zweimal freigegeben?"
+        },
+        {
+          "tag": "Bingokarte",
+          "text": "In deinem Portemonnaie steckt eine Bingokarte, auf dem Freifeld ist ein Fünfeuroschein festgetackert.",
+          "ask": "Wie kam es, dass du mitgespielt hast?"
+        },
+        {
+          "tag": "Bewertung",
+          "text": "Ein Bewohner: „Besser als der Akkordeonmann. Die zwei Besteller wirkten nervös und dann sehr entspannt.“",
+          "ask": "Was hat euch entspannt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Braut steht jetzt im Stift, und Trude will nicht teilen.",
+          "ask": "Welchen Kompromiss habt ihr ausgehandelt?"
+        },
+        {
+          "text": "Donner sagt, er sei nun fest angestellt und will euch als Management.",
+          "ask": "Wie heißt er als Künstler für Senioren?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-006",
+      "title": "Das eigene Fenster",
+      "charge": "Ihr seid im Morgengrauen aus dem Fenster gestiegen, um einen peinlichen Abschied zu vermeiden, aus der eigenen Wohnung.",
+      "brief": "Ein Nachbar sah, wie jemand von euch um 6:10 Uhr in die Hortensien fiel, Schuhe in der Hand. Die andere Person war noch drinnen und machte zwei Kaffee.",
+      "place": "Wohnung 2C, das hintere Fenster",
+      "time": "Sonntag, 6:10 Uhr",
+      "known": [
+        "Der Mietvertrag läuft auf die Person, die geklettert ist.",
+        "Auf dem Kissen lag ein Zettel: „War schön. Zieh die Tür zu.“",
+        "Die kletternde Person hat zwei Stunden an einer Tankstelle gewartet."
+      ],
+      "questions": [
+        "Wer von euch ist aus dem Fenster gestiegen?",
+        "Womit habt ihr den Zettel geschrieben?",
+        "Was habt ihr am Abend davor gemacht?",
+        "Was habt ihr der Person an der Tankstelle erzählt?",
+        "Was habt ihr liegen lassen, das alles verriet?",
+        "Wie seid ihr wieder reingekommen?"
+      ],
+      "followUps": [
+        "Was habt ihr beim Wiedersehen gesagt?",
+        "Was habt ihr an der Tankstelle gekauft?",
+        "Welcher Schuh hat es nicht geschafft?",
+        "Für wen war der zweite Kaffee wirklich?"
+      ],
+      "evidence": [
+        {
+          "tag": "Hortensienschaden",
+          "text": "Die Vermieterin fand im Beet einen Abdruck in Menschenform und eine Socke mit Dönern drauf.",
+          "ask": "Wessen Socke ist das?"
+        },
+        {
+          "tag": "Taxiquittung",
+          "text": "Eine Fahrt von der eigenen Adresse zur eigenen Adresse, mit zwei Stunden Zwischenstopp.",
+          "ask": "Was habt ihr beim Zwischenstopp gemacht?"
+        },
+        {
+          "tag": "Sprachassistent",
+          "text": "Im Protokoll: „Auf die Liste: die gute Sahne, falls wer bleibt.“",
+          "ask": "Wer hat das gesagt, und was heißt da bleiben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die andere Person ist durch ein anderes Fenster raus, und ihr habt euch an der Tankstelle getroffen.",
+          "ask": "Was habt ihr an der Zapfsäule gesagt?"
+        },
+        {
+          "text": "Die Vermieterin hat Fensterausstiege per Vertragszusatz verboten und will die Gründe hören.",
+          "ask": "Was ist eure offizielle Begründung?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-007",
+      "title": "Vierzig Mal Jan",
+      "charge": "Ihr habt ein Schein-Speeddating veranstaltet, um einen ganz bestimmten Jan wiederzufinden.",
+      "brief": "Auf dem Aushang stand: „Nur Jans. Ihr wisst, warum.“ Vierzig Jans kamen in den „Blauen Reiher“. Mehrere sagen, sie wussten es nicht und kamen trotzdem.",
+      "place": "„Zum Blauen Reiher“, Hinterzimmer",
+      "time": "Donnerstag, 19 bis 23 Uhr",
+      "known": [
+        "Ihr wusstet über ihn nur: „gute Unterarme, besitzt eine Leiter“.",
+        "Jeder Jan bekam einen Aufkleber mit Nummer.",
+        "Jemand von euch hat alle vier Minuten gepfiffen."
+      ],
+      "questions": [
+        "Was ist an dem Abend passiert, an dem ihr Jan getroffen habt?",
+        "Wer von euch sucht ihn?",
+        "Welche Frage habt ihr jedem Jan gestellt?",
+        "Welche Nummer war die beste?",
+        "Was habt ihr den Jans als Anlass genannt?",
+        "Was habt ihr getrunken, um das durchzustehen?"
+      ],
+      "followUps": [
+        "Was hat Jan Nummer 17 als Geschenk mitgebracht?",
+        "In wen hat sich die andere Person von euch verguckt?",
+        "Welches Detail über Jan habt ihr falsch im Kopf gehabt?",
+        "Was habt ihr Eintritt verlangt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Wertungsbogen",
+          "text": "Unterarme von eins bis zehn. Jan 23 hat eine Zehn, einen Kringel und eine Nummer in Lippenstift.",
+          "ask": "Wessen Lippenstift ist das?"
+        },
+        {
+          "tag": "Leiterfoto",
+          "text": "Ein Jan schickte ein Foto von sich auf der Leiter: „meintet ihr das so?“",
+          "ask": "Was habt ihr geantwortet?"
+        },
+        {
+          "tag": "Jacke",
+          "text": "Ihr schleppt eine Männerjeansjacke in L mit euch rum, darin ein Bon für Laubschutzgitter.",
+          "ask": "Woher kommt die Jacke?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der echte Jan heißt Janosch und saß die ganze Zeit an der Theke.",
+          "ask": "Was hat er euch sagen hören?"
+        },
+        {
+          "text": "Die Jans haben eine Chatgruppe gegründet und planen ein Wiedersehen, mit euch als Gastgeber.",
+          "ask": "Wie lautet das Motto?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-008",
+      "title": "Schlüssel verzogen",
+      "charge": "Ihr seid auf einer Party mit Handschellen aneinandergekettet worden, und der Schlüssel ging mit dem Zauberer heim.",
+      "brief": "Der Große Vincenzo hat euch um 22 Uhr für einen Trick zusammengeschlossen, hatte einen Anschlusstermin und fuhr nach Hannover. Das ist 39 Stunden her.",
+      "place": "Eine Geburtstagsfeier, dann überall",
+      "time": "Seit Samstag, 22:00 Uhr",
+      "known": [
+        "Am Montag seid ihr gemeinsam zur Arbeit gegangen.",
+        "Ein Pullover wurde zu einem Kleidungsstück für zwei umgeschnitten.",
+        "Die Klo-Regelung beinhaltet Gesang."
+      ],
+      "questions": [
+        "Welche Handgelenke sind aneinander?",
+        "Was singt ihr auf dem Klo?",
+        "Wer hat im Bett außen gelegen?",
+        "Was habt ihr im Büro erzählt?",
+        "Womit wolltet ihr die Kette durchtrennen?",
+        "Was habt ihr mit je einer Hand gegessen?"
+      ],
+      "followUps": [
+        "Wer von euch hatte an dem Abend ein Date, und wie lief es?",
+        "Was weißt du jetzt über deinen Komplizen und willst es nicht wissen?",
+        "Wie habt ihr das mit den Hosen gelöst?",
+        "Was hat der Schlüsseldienst bei eurem Anblick gesagt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Baumarktbon",
+          "text": "In einem Rutsch gekauft: Bolzenschneider, Duschvorhang und ein zweites Kopfkissen.",
+          "ask": "Wozu der Vorhang?"
+        },
+        {
+          "tag": "Nachricht vom Date",
+          "text": "„Ich habe gesagt, bring mit, wen du willst. Ich dachte nicht, dass die Person angewachsen ist.“",
+          "ask": "Wie lief das Essen zu dritt?"
+        },
+        {
+          "tag": "Mailbox",
+          "text": "Vincenzo, von einer Raststätte: „Sag das Wort, das ich dir beigebracht habe. Du weißt es noch, ja?“",
+          "ask": "Wie lautet das Wort?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Handschellen sind ein Spielzeug mit Entriegelungsknopf, und den hatten sie die ganze Zeit.",
+          "ask": "Wer von euch wusste von dem Knopf?"
+        },
+        {
+          "text": "Vincenzo kommt erst zum Klassentreffen deines Komplizen zurück, diesen Freitag.",
+          "ask": "Wie stellt ihr euch dort gegenseitig vor?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-009",
+      "title": "Offizielles Spiegelselfie",
+      "charge": "Ihr habt ein sehr vorteilhaftes Spiegelselfie auf der offiziellen Seite eurer Firma gepostet.",
+      "brief": "Um 0:14 Uhr erschien bei Dachrinnen Zinnert ein glutvolles Badezimmerfoto mit „na, noch wach?“. Es wurde 6000 Mal geteilt, einmal von der Mutter des Chefs.",
+      "place": "Ein Bad mit gutem Licht",
+      "time": "Freitag, 0:14 Uhr",
+      "known": [
+        "Ihr seid beide als Verwalter der Seite eingetragen.",
+        "Auf dem Foto dient ein Firmenkuli als Requisite.",
+        "Es stand fünfzig Minuten online."
+      ],
+      "questions": [
+        "Wer ist auf dem Foto?",
+        "Für wen war es gedacht?",
+        "Wer hat abgedrückt?",
+        "Welchen Text habt ihr vor dem Posten ausprobiert?",
+        "Wer hat es zuerst bemerkt?",
+        "Was habt ihr zur Ablenkung gepostet?"
+      ],
+      "followUps": [
+        "Wie viele Anläufe hat es gebraucht?",
+        "Was hing über der Duschstange?",
+        "Welche Kundschaft hat es gelikt, und mit welchem Kommentar?",
+        "Was habt ihr um 8 Uhr dem Chef gesagt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fotoordner",
+          "text": "47 Fehlversuche liegen auf dem Firmenlaufwerk. Nummer 31 zeigt ein Fallrohr.",
+          "ask": "Wozu war das Fallrohr da?"
+        },
+        {
+          "tag": "Verkaufsbericht",
+          "text": "Die Anfragen für Dachrinnen stiegen um 300 Prozent. Neun Anrufer wollten „die Person im Spiegel“.",
+          "ask": "Was habt ihr den Anrufern gesagt?"
+        },
+        {
+          "tag": "Personalbogen",
+          "text": "Im Vorfallbogen, ausgefüllt von einem von euch, heißt das Ganze „Lichtprobe“.",
+          "ask": "Wofür habt ihr das Licht geprobt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Chef will dasselbe Foto auf dem Firmenwagen, sehr groß.",
+          "ask": "Auf welche Wagenseite, und was steht dabei?"
+        },
+        {
+          "text": "Die gemeinte Person hat es eben in den Nachrichten gesehen und ein Wort geschrieben.",
+          "ask": "Welches Wort war es?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-010",
+      "title": "In stillem Gedenken",
+      "charge": "Ihr habt für eine lockere Sache ohne Namen eine Trauerfeier veranstaltet, mit Catering.",
+      "brief": "Dreißig Trauergäste in Schwarz gedachten „dessen, was Tobi und ich waren“. Es dauerte vier Monate. Es gab eine Diashow, eine Garnelenplatte und Tobi.",
+      "place": "Gemeinschaftsraum der Wohnanlage",
+      "time": "Sonntag, 17:00 Uhr",
+      "known": [
+        "Im Programmheft steht: „gegangen, bevor es einen Namen hatte“.",
+        "Tobi kam, weil er Gratisessen gesehen hat.",
+        "In einer Urne lag ein Ladekabel."
+      ],
+      "questions": [
+        "Wer von euch hatte was mit Tobi?",
+        "Was war auf dem letzten Dia?",
+        "Wer hat die Trauerrede gehalten?",
+        "Was stand in Tobis letzter Nachricht?",
+        "Was habt ihr verbrannt oder beerdigt?",
+        "Welches Lied lief beim Hinausgehen?"
+      ],
+      "followUps": [
+        "Was hat Tobi ins offene Mikrofon gesagt?",
+        "Wer von euch hat die Garnelen bestellt, und wie viele?",
+        "Wer ist mit Tobi gegangen?",
+        "Welche seiner Angewohnheiten wurde eigens gewürdigt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Kranzschleife",
+          "text": "„Er war noch nicht bereit für etwas Festes“, in Rechnung gestellt an euch je zur Hälfte.",
+          "ask": "Wer hat den Spruch geschrieben?"
+        },
+        {
+          "tag": "Kapuzenpulli",
+          "text": "Der Männerpulli von der Staffelei lag später auf eurem Sofa, sichtlich darin geschlafen.",
+          "ask": "Wer hat in dem Pulli geschlafen?"
+        },
+        {
+          "tag": "Kondolenzbuch",
+          "text": "Tobi schrieb hinein: „Starke Beteiligung. Steht Freitag noch?“",
+          "ask": "Was ist am Freitag?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Tobi war so gerührt, dass er vor allen um eine echte Beziehung gebeten hat.",
+          "ask": "Was habt ihr geantwortet?"
+        },
+        {
+          "text": "Die Gäste wünschen jetzt eine Feier für deine eigene lockere Sache. Du weißt, welche.",
+          "ask": "Welche ist gemeint?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-011",
+      "title": "Gespendet",
+      "charge": "Ihr wart um Mitternacht baden, und eure Kleidung wurde an die Kleiderkammer gespendet.",
+      "brief": "Eine Ehrenamtliche der Altkleidersammlung nahm zwei herrenlose Haufen am See mit. Ihr beide seid in je einer Bootsplane nach Hause gegangen.",
+      "place": "Baggersee, der öffentliche Steg",
+      "time": "Samstag, 0:35 Uhr",
+      "known": [
+        "Die Autoschlüssel gingen mit den Hosen.",
+        "Eine Streife bot euch eine Mitfahrt an und zog das Angebot zurück.",
+        "Mittags hing deine Jeans für 3 Euro auf der Stange."
+      ],
+      "questions": [
+        "Wessen Idee war das Baden, und was war die Mutprobe?",
+        "Wer hat gemerkt, dass die Sachen weg sind?",
+        "Womit hat jede Person von euch ihre Plane festgehalten?",
+        "Durch welche Straßen seid ihr heim?",
+        "Wen habt ihr unterwegs getroffen?",
+        "Was hat der Rückkauf eurer Sachen gekostet?"
+      ],
+      "followUps": [
+        "Was hat der Polizist durchs Fenster gesagt?",
+        "Wer von euch hat wegen eines Fisches geschrien?",
+        "Was habt ihr dem Nachbarn zugerufen?",
+        "Welches Teil fehlt noch, und wer hat es?"
+      ],
+      "evidence": [
+        {
+          "tag": "Preisschild",
+          "text": "Auf dem Schild: „Zwei Garnituren, seefeucht, starker Barschgeruch. Nur zusammen.“",
+          "ask": "Was war noch in den Taschen?"
+        },
+        {
+          "tag": "Türkamera",
+          "text": "Man sieht zwei Planen vorbeischlurfen, und eine bleibt stehen, um sich die Haare zu richten.",
+          "ask": "Wer hat sich die Haare gerichtet?"
+        },
+        {
+          "tag": "Küsterzettel",
+          "text": "Der Küster schreibt: „Wir haben das Portemonnaie. Das Kärtchen darin haben wir auch gelesen.“",
+          "ask": "Was steht auf dem Kärtchen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Dein Chef hat dein Hemd gekauft und trägt es in der Montagsrunde.",
+          "ask": "Wie holt ihr es zurück?"
+        },
+        {
+          "text": "Die Kleiderkammer will euch als Models für ihre nächste Modenschau.",
+          "ask": "Welches Outfit habt ihr zugesagt?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-012",
+      "title": "Einzeln aufgeführt",
+      "charge": "Ihr habt beim Strippoker gegen einen Tisch Steuerberater verloren, und die haben alles einzeln aufgelistet.",
+      "brief": "Das Team der Kanzlei Farber und Lund kassierte Socken, Gürtel, Uhr und eine Zahnspange, jeweils mit Abschreibung. Ihr gingt in einer Tischdecke, mit Quittung.",
+      "place": "Tagungshotel, Suite 410",
+      "time": "31. Juli, 1:00 Uhr",
+      "known": [
+        "Eure Quittung hat zwölf Posten und eine Zwischensumme.",
+        "Ein Steuerberater hat nicht mal die Brille abgelegt.",
+        "Ihr hattet behauptet, „sehr gut im Kartenspielen“ zu sein."
+      ],
+      "questions": [
+        "Wer hat das Spiel vorgeschlagen?",
+        "Was habt ihr zuerst verloren?",
+        "Was war euer schlechtestes Blatt?",
+        "Wer aus der Kanzlei war der Zocker?",
+        "Was wolltet ihr von der Steuer absetzen?",
+        "Was hattet ihr unter der Tischdecke noch an?"
+      ],
+      "followUps": [
+        "Auf wie viel wurde eure Unterwäsche geschätzt?",
+        "Wer von euch hat mit den Schuhen geblufft?",
+        "Wofür war der Posten beim Zimmerservice?",
+        "Was wollten sie stattdessen prüfen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Kontoblatt",
+          "text": "Verbucht: „Scherzboxershorts, Motiv Hummer, Zeitwert 40 Cent“.",
+          "ask": "Wessen Shorts haben das Hummermotiv?"
+        },
+        {
+          "tag": "Aufzugkamera",
+          "text": "Im Aufzug zur Lobby fahrt ihr mit einer Topfpflanze, strategisch zwischen euch gehalten.",
+          "ask": "Wo seid ihr ausgestiegen?"
+        },
+        {
+          "tag": "Steuerbescheid",
+          "text": "Eure Socken sind als Einkünfte eines Herrn Gerald erfasst.",
+          "ask": "Was hat Gerald damit vor?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ihr bekommt alles zurück, wenn ihr auf der Steuermesse ihren Stand betreut.",
+          "ask": "Was ist euer Standkostüm?"
+        },
+        {
+          "text": "Das Hotel vermisst die Tischdecke und meldet die Zahnspange in der Bowle.",
+          "ask": "Wessen Spange war das, und wie kam sie da rein?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-013",
+      "title": "Dasselbe Match",
+      "charge": "Ihr hattet ein Match mit derselben Person und seid beide beim Date erschienen.",
+      "brief": "Jona, 31, „liebt Wandern und Ehrlichkeit“, hatte um 20 Uhr im Olivenhain zwei bestätigte Essen. Das Personal brachte einen Tisch, eine Kerze und einen dritten Stuhl.",
+      "place": "Restaurant Olivenhain, Ecknische",
+      "time": "Freitag, 20:00 Uhr",
+      "known": [
+        "In beiden Profilen steht „spricht fließend Ironie“.",
+        "Jemand von euch nahm ein Foto, aus dem die andere Person weggeschnitten war.",
+        "Der Nachtisch kam mit zwei Löffeln für drei Leute."
+      ],
+      "questions": [
+        "Wer hatte das Match zuerst?",
+        "Wie lautete jeweils die erste Nachricht?",
+        "Was habt ihr über euren Job gelogen?",
+        "Wen mochte Jona offenbar lieber?",
+        "Was habt ihr unterm Tisch gesagt?",
+        "Wer hat das Essen bezahlt?"
+      ],
+      "followUps": [
+        "Was habt ihr über die andere Person erfunden, um sie auszustechen?",
+        "Wer hat ein zweites Date bekommen?",
+        "Was hat Jona auf dem Weg zum Klo gesagt?",
+        "Wer hat vom Parkplatz heimlich Gute Nacht geschrieben?"
+      ],
+      "evidence": [
+        {
+          "tag": "Geteilter Entwurf",
+          "text": "Auf euren Handys liegt ein gemeinsam bearbeiteter Text: „Na du, kein Stress, falls nicht, haha.“",
+          "ask": "Wer hat das „haha“ ergänzt?"
+        },
+        {
+          "tag": "Kellneraussage",
+          "text": "Laut Kellner hat jemand von euch so fest getreten, dass die Kerze ausging.",
+          "ask": "Was war gerade gesagt worden?"
+        },
+        {
+          "tag": "Parfümprobe",
+          "text": "Auf dem Klo wurde ein ganzes Probefläschchen geleert. Der Handtrockner riecht noch danach.",
+          "ask": "Wer hat gesprüht, und wohin?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Jona schreibt: „Ihr zwei seid ja wohl zusammen. Ich bin dabei, wenn ihr wollt.“",
+          "ask": "Was habt ihr zurückgeschrieben?"
+        },
+        {
+          "text": "Jona schreibt eine Datingkolumne, und heute kommen darin „schwitzige Hände“ vor.",
+          "ask": "Wer von euch ist gemeint, und warum?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-014",
+      "title": "Die besondere Bowle",
+      "charge": "Ihr habt dem Elternbeirat Früchtebowle serviert, mit einem versiegelten Orakelspruch unter jedem Becher.",
+      "brief": "Die Sitzung zum Kuchenbasar dauerte sechs Stunden, nachdem die Kassenwartung ihren Spruch vorgelesen und dem Sportlehrer einen Antrag gemacht hatte. Zwei Stehblues stehen im Protokoll.",
+      "place": "Bücherei der Grundschule Lindenhof",
+      "time": "Dienstag, 18 bis 24 Uhr",
+      "known": [
+        "An der Bowle klebte ein Schild: „Vor dem Nachschenken Zettel lesen.“",
+        "Der Vorsitz hielt eine Rede mit nur einem Schuh.",
+        "Jedes Mitglied des Förderkreises hat ein Geheimnis verraten."
+      ],
+      "questions": [
+        "Was ist laut eurer Auskunft in der Bowle gewesen?",
+        "In wessen Becher lag der Spruch mit dem Antrag?",
+        "Was war das erste Geheimnis, das jemand erzählte?",
+        "Was hat der Vorsitz mit dem Schuh gemacht?",
+        "Für welchen Antrag habt ihr gestimmt?",
+        "Wen habt ihr nach Hause gefahren?"
+      ],
+      "followUps": [
+        "Welches Elternteil hat welches auf die Wange geküsst?",
+        "Was habt ihr selbst gebeichtet?",
+        "Was hat der Sportlehrer geantwortet?",
+        "Was habt ihr ins Protokoll geschrieben?"
+      ],
+      "evidence": [
+        {
+          "tag": "Protokoll",
+          "text": "„Linda beantragte um 22:40 Uhr Schluss. Ihr Spruch riet, noch eine Stunde dranzuhängen.“",
+          "ask": "Wann ist Linda wirklich gegangen?"
+        },
+        {
+          "tag": "Einkaufstüte",
+          "text": "In eurem Kofferraum: Kirschsaft und ein Blatt Übungssprüche, alle an dieselbe Person gerichtet.",
+          "ask": "An wen waren die Übungssprüche gerichtet?"
+        },
+        {
+          "tag": "Videokonferenz",
+          "text": "Die Rektorin war zugeschaltet und filmte jemanden von euch beim Stehblues zum Probealarm.",
+          "ask": "Mit wem hast du getanzt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Elternbeirat nennt es seine beste Sitzung und bestellt euch dauerhaft fürs Catering.",
+          "ask": "Was steht nächsten Monat auf der Karte?"
+        },
+        {
+          "text": "Die Kassenwartung will die Liebeserklärung zurücknehmen und braucht euer Wort, dass nichts war.",
+          "ask": "Welche Geschichte liefert ihr?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-015",
+      "title": "Ungenehmigte Hitze",
+      "charge": "Ihr habt einen Feuerwehrkalender fotografiert, ohne der Feuerwehr Bescheid zu sagen.",
+      "brief": "„Wache 9 nach Dienstschluss“ war in zwei Tagen ausverkauft. Die Wache 9 hat nie davon gehört. Der Mann im März leitet einen Reifenhandel und trägt einen geliehenen Helm.",
+      "place": "Eine Mietgarage mit Leiter",
+      "time": "Ein langer Sonntag im Oktober",
+      "known": [
+        "Unterschrieben wurde auf einem Pizzakarton. November nahm Bleistift.",
+        "Ein Gartenschlauch stammt aus eurem eigenen Garten.",
+        "November sieht nach einem von euch aus."
+      ],
+      "questions": [
+        "Wer ist der November?",
+        "Womit habt ihr Rauch erzeugt?",
+        "Was hält der Februar in der Hand?",
+        "Woher kamen die Uniformen?",
+        "Wie habt ihr das Öl von den Uniformen ferngehalten?",
+        "Womit habt ihr die Models bezahlt?"
+      ],
+      "followUps": [
+        "Welcher Monat ist euer Onkel?",
+        "Wer wollte das Hemd nicht ausziehen?",
+        "Wofür ist der Kalender laut eurer Auskunft an die Models?",
+        "Welches Foto habt ihr für euch behalten?"
+      ],
+      "evidence": [
+        {
+          "tag": "Babyöl",
+          "text": "Ein Karton Babyöl und eine Nebelmaschine wurden an die Adresse deiner Mutter geliefert.",
+          "ask": "Was hast du deiner Mutter erzählt?"
+        },
+        {
+          "tag": "Dalmatiner",
+          "text": "Im Juli posiert ein Hund, dessen Flecken auf die Brust des Models abgefärbt haben.",
+          "ask": "Womit habt ihr die Flecken gemalt?"
+        },
+        {
+          "tag": "Mail vom Wehrführer",
+          "text": "„Meine Frau hat zwei gekauft. Wir müssen über den März reden. Sie redet dauernd über den März.“",
+          "ask": "Was sagt ihr dem Wehrführer über den März?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die echte Feuerwehr will den nächsten machen und fragt nach der künstlerischen Leitung.",
+          "ask": "Was habt ihr dem Wehrführer für Dezember versprochen?"
+        },
+        {
+          "text": "Die Druckerei braucht für den Nachdruck saubere Zusagen. Die von November ist vom Karton radiert.",
+          "ask": "Was verlangt November dafür?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-016",
+      "title": "Der Fotograf",
+      "charge": "Ihr habt als frisch Vermählte die Hochzeitssuite bezogen, mit einem Dritten als Fotografen.",
+      "brief": "Das Seehotel stellte Sekt und Rosenblätter für das glückliche Paar bereit. Dennis erschien ohne Kamera und bestellte dreimal Frühstück.",
+      "place": "Seehotel, Suite 800",
+      "time": "Freitagabend bis Sonntagmittag",
+      "known": [
+        "Euer Hochzeitsfoto am Empfang stammte vom Abiball.",
+        "Dennis hat in der Badewanne geschlafen.",
+        "Das Hotel hat ein zweites Bademantel-Set extra berechnet."
+      ],
+      "questions": [
+        "Wer ist Dennis?",
+        "Was habt ihr als Hochzeitslied genannt?",
+        "Wer hat auf welcher Seite geschlafen?",
+        "Was habt ihr Dennis als Kamera gegeben?",
+        "Womit solltet ihr am Empfang die Ehe beweisen?",
+        "Was steht auf der Rechnung vom Zimmerservice?"
+      ],
+      "followUps": [
+        "Was ist aus den Rosenblättern geworden?",
+        "Wer von euch hat für die Hotelleitung geküsst, und wie lange?",
+        "Was hat Dennis auf dem Badspiegel gelesen?",
+        "Welchen Kosenamen habt ihr beim Einchecken erfunden?"
+      ],
+      "evidence": [
+        {
+          "tag": "Frühstückszettel",
+          "text": "In Dennis' Schrift: „Eier für mich. Waffeln fürs glückliche Paar, das gerade nicht redet.“",
+          "ask": "Warum habt ihr nicht geredet?"
+        },
+        {
+          "tag": "Zimmerbericht",
+          "text": "Gemeldet wird eine Kissenmauer quer durchs Bett, mit einem Fähnchen darauf.",
+          "ask": "Wer hat die Mauer überwunden?"
+        },
+        {
+          "tag": "Jubiläumsangebot",
+          "text": "Das Hotel schickte einen Gutschein zum ersten Hochzeitstag, an euch beide und Dennis.",
+          "ask": "Was macht jede Person von euch am Hochzeitstag?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Eure echten Familien haben den Glückwunsch-Beitrag des Hotels gesehen und planen ein Fest.",
+          "ask": "Was habt ihr euren Müttern gesagt?"
+        },
+        {
+          "text": "Dennis hat eine Rechnung für Fotografie geschickt und ein Foto beigelegt.",
+          "ask": "Was ist auf dem Foto?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-017",
+      "title": "Ein Kapuzenpulli",
+      "charge": "Ihr seid bei der alten Flamme eingestiegen, um einen Pulli zu holen, und mit dem Sofa gegangen.",
+      "brief": "Marcel kam heim zu Druckstellen im Teppich und zwei Kissenetiketten. Der Pulli hing noch am Haken neben der Tür, wo er die ganze Zeit war.",
+      "place": "Marcels Wohnung, dritter Stock",
+      "time": "Mittwoch, 21:00 Uhr",
+      "known": [
+        "Ein Nachbar hielt die Tür auf und bekam einen Müsliriegel angeboten.",
+        "Ein Sofa fuhr auf einem Kleinwagen davon, einer von euch obendrauf.",
+        "Um 21:04 Uhr schriebt ihr Marcel: „bist du daheim, nur so“."
+      ],
+      "questions": [
+        "Wessen alte Flamme ist Marcel?",
+        "Wie habt ihr das Sofa runtergekriegt?",
+        "Warum habt ihr den Pulli nicht mitgenommen?",
+        "An welchem Kissen hing noch das Etikett vom Laden?",
+        "Wo ist das Sofa jetzt?",
+        "Was hat der Nachbar euch gefragt?"
+      ],
+      "followUps": [
+        "Was habt ihr auf dem Sofa gesagt, bevor ihr es angehoben habt?",
+        "Wer von euch hat sich hingesetzt und geweint, und wie lange?",
+        "Was kam aus der Wohnung sonst noch mit?",
+        "Was habt ihr stattdessen dagelassen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Schlüsselkopie",
+          "text": "Ein Schlüsseldienst hat dir einen nachgemacht, Anhänger: „bei M., Notfälle und auch nur so“.",
+          "ask": "Was zählt als „nur so“?"
+        },
+        {
+          "tag": "Sofaritze",
+          "text": "Zwischen den Kissen lag ein Damenohrring. Er gehört weder Marcel noch euch, hofft ihr.",
+          "ask": "Wessen Ohrring ist das?"
+        },
+        {
+          "tag": "Kleinanzeige",
+          "text": "Um 22 Uhr online: „Sofa zu verschenken. Viel Vergangenheit. Keine Marcels.“",
+          "ask": "Wer hat die Anzeige geschrieben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Marcel sagt, er hat das Sofa gehasst, und zahlt dafür, dass ihr auch den Sessel holt.",
+          "ask": "Was ist euer Preis?"
+        },
+        {
+          "text": "Marcels neuer Schwarm sagt, das Sofa sei seins, und ist auf dem Weg zu euch.",
+          "ask": "Was sagt ihr an der Tür über das Sofa?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-018",
+      "title": "Buch für den Lesekreis",
+      "charge": "Ihr habt einen heißen Roman über eure Nachbarn veröffentlicht, und sie besprechen ihn im Lesekreis.",
+      "brief": "In „Glut im Birkenweg“ spielen Gregor und Sabine die Hauptrollen, umbenannt in Georg und Sabrina. Die echten bitten euch, Kapitel elf zu moderieren.",
+      "place": "Wintergarten der Familie Pruß",
+      "time": "Erster Donnerstag, 19 Uhr",
+      "known": [
+        "Der Held besitzt denselben Laubbläser wie Gregor.",
+        "Euer Autorenname ist das erste Haustier plus die Straße.",
+        "Sabine hat sehr viel unterstrichen."
+      ],
+      "questions": [
+        "Wie lautet euer Autorenname?",
+        "Mit welcher Hausarbeit beginnt Kapitel elf?",
+        "Wer von euch hat die Szenen in der Garage geschrieben?",
+        "Was ist Georgs Standardspruch?",
+        "Wie fandet ihr das Buch, laut euch im Lesekreis?",
+        "Was habt ihr zum Treffen mitgebracht?"
+      ],
+      "followUps": [
+        "Was habt ihr erfunden, das sich als wahr herausstellte?",
+        "Welche Person aus der Nachbarschaft ist der Bösewicht?",
+        "Welches Wort habt ihr viel zu oft benutzt?",
+        "Was habt ihr vom Honorar gekauft?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fernglas",
+          "text": "Auf eurer Fensterbank liegt ein Fernglas mit Zettel: „Recherche. Nicht urteilen.“",
+          "ask": "Was habt ihr gesehen, das im Buch gelandet ist?"
+        },
+        {
+          "tag": "Lektorat",
+          "text": "Die Lektorin notiert: „So begeistert ist niemand von Rindenmulch.“ Jemand von euch schrieb: „Er schon.“",
+          "ask": "Wer hat die Mulchszene verteidigt?"
+        },
+        {
+          "tag": "Gregors Brief",
+          "text": "„Rasenmähen ohne Hemd stört mich nicht. Mich stört, dass ich einen Pferdeschwanz habe.“",
+          "ask": "Warum der Pferdeschwanz?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Eine Filmfirma will die Rechte, und Gregor und Sabine wollen sich selbst spielen.",
+          "ask": "Mit welcher Szene lasst ihr sie vorsprechen?"
+        },
+        {
+          "text": "Eine andere Nachbarin hat eine Fortsetzung veröffentlicht. Sie handelt von euch.",
+          "ask": "Was steht vermutlich in Kapitel eins?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-019",
+      "title": "Mit beiden Händen",
+      "charge": "Ihr habt ohne jede Ausbildung Paarmassage unterrichtet, und vier Paare haben sich verlobt.",
+      "brief": "„Berührung des Schicksals“ traf sich nach Feierabend im Yogastudio. Für 60 Euro lernte man eine Technik, die ihr „die langsame Lasagne“ nennt. Vier Ringe, eine Beschwerde.",
+      "place": "Yogastudio Lotus, der hintere Raum",
+      "time": "Drei Sonntage, 19 Uhr",
+      "known": [
+        "Ihr habt Speiseöl aus dem Großmarkt benutzt.",
+        "Auf eurem Zertifikat klebt ein Goldsticker vom Zahnarzt.",
+        "Jemand von euch hat an einem Sack Reis vorgeführt."
+      ],
+      "questions": [
+        "Aus welchen Schritten besteht die langsame Lasagne?",
+        "Was habt ihr angeblich wo gelernt?",
+        "Welche Musik habt ihr gespielt?",
+        "Wer von euch war das Vorführmodell?",
+        "Mit welchen Worten habt ihr den Kurs eröffnet?",
+        "Was stand in der Beschwerde?"
+      ],
+      "followUps": [
+        "Was habt ihr getan, als jemand nach dem Ischiasnerv fragte?",
+        "Welches Paar fing an zu streiten, und über wessen Ellbogen?",
+        "Was habt ihr verschüttet, und über wen?",
+        "Wie sah der vierte Antrag aus?"
+      ],
+      "evidence": [
+        {
+          "tag": "Unterrichtsplan",
+          "text": "Woche zwei: „Vorher fragen, wo es wehtut. Bei der Antwort ‚überall‘ noch ein Kissen holen.“",
+          "ask": "Wie viele Kissen brauchte die Person an Matte drei?"
+        },
+        {
+          "tag": "Handtücher",
+          "text": "Die Studioleitung meldet vierzig Handtücher, die stark nach Rosmarin und Knoblauch riechen.",
+          "ask": "Warum riecht das Öl nach Knoblauch?"
+        },
+        {
+          "tag": "Einladung",
+          "text": "Ein verlobtes Paar möchte, dass ihr am Altar „mit den Händen segnet“.",
+          "ask": "Was macht ihr am Altar?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Eine Wellnesskette will eure Methode übernehmen und schickt eine gelernte Masseurin zum Zuschauen.",
+          "ask": "Was führt ihr vor, und an wem?"
+        },
+        {
+          "text": "Eines der vier Paare ist getrennt, und jede Hälfte beschuldigt eine andere Person von euch.",
+          "ask": "Was habt ihr denen unter vier Augen gesagt?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-020",
+      "title": "Stimme durch die Wand",
+      "charge": "Ihr habt das Date eures Nachbarn per Babyfon belauscht und dann darüber Ratschläge erteilt.",
+      "brief": "Um 21:15 Uhr flüsterte ein Babyfon auf Kais Kühlschrank: „Frag nach ihrer Schwester.“ Er fragte. Das Date dauerte fünf Stunden, mit zwei Stimmen als Trainerteam.",
+      "place": "Kais Küche, durch eure Wand",
+      "time": "Samstag, 20 bis 1 Uhr",
+      "known": [
+        "Ihr habt keine Kinder.",
+        "Kai hält es für sein Gewissen.",
+        "Der Rat „mach das mit der Kerze“ wurde befolgt."
+      ],
+      "questions": [
+        "Wie kam das Babyfon in Kais Küche?",
+        "Was war euer erster Rat?",
+        "Wer hat geflüstert?",
+        "Was habt ihr beim Lauschen gegessen?",
+        "Wer von euch war gegen die Kerze?",
+        "Bei welchem Satz vom Date habt ihr nach Luft geschnappt?"
+      ],
+      "followUps": [
+        "Was sollte er laut euch über seinen Job sagen?",
+        "Mit welcher Stimme habt ihr gesprochen?",
+        "Wann habt ihr abgeschaltet, und warum nicht früher?",
+        "Was hat das Date zum Babyfon gesagt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Popcornschüssel",
+          "text": "An der gemeinsamen Wand lagen eine große Schüssel, zwei Kissen und ein Trinkglas.",
+          "ask": "Wer hatte Dienst am Glas?"
+        },
+        {
+          "tag": "Geschenkkorb",
+          "text": "Kai schickte „ans Universum, bei Wohnung 4B“ einen Korb mit Duftkerze.",
+          "ask": "Warum glaubt Kai, dass das Universum hier wohnt?"
+        },
+        {
+          "tag": "Wertungszettel",
+          "text": "Ein Zettel bewertet das Date nach „Blickkontakt“, „Snackwahl“ und „Ehrlichkeit zum Klogang“.",
+          "ask": "Wie stand Kai um Mitternacht?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Das Date wusste von der ersten Minute an Bescheid und hat mitgespielt, um eure Tipps zu hören.",
+          "ask": "Was hat sie euch direkt gefragt?"
+        },
+        {
+          "text": "Kai will beim zweiten Date wieder Hilfe vom Universum, persönlich, unterm Tisch versteckt.",
+          "ask": "Wer kriecht unter den Tisch?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-021",
+      "title": "Alle beide",
+      "charge": "Ihr seid in Las Vegas verheiratet aufgewacht, mit derselben Person, alle beide.",
+      "brief": "Die Behörde hat zwei Urkunden, eine Stunde auseinander, beide mit einem Menschen namens Sam Richter. Sam hat Sonnenbrand, zwei Ringe und keine Pläne zu gehen.",
+      "place": "Kleine Kapelle „Zur Wüstenrose“",
+      "time": "Samstag, 2 Uhr und noch mal 3 Uhr",
+      "known": [
+        "Beide Male unterschrieb derselbe Trauzeuge, eingetragen als „Barkeeper Dave“.",
+        "Einmal traute jemand im Strassumhang, einmal jemand mit Schild „AZUBI“.",
+        "Sams Brautstrauß war die Petersiliendeko vom Frühstücksbuffet."
+      ],
+      "questions": [
+        "Wer hat Sam zuerst geheiratet?",
+        "Wer war bei der zweiten Hochzeit Trauzeuge?",
+        "Woraus ist dein Ring?",
+        "Wo habt ihr die Hochzeitsnacht verbracht?",
+        "Was hat Sam beim Gelübde gesagt?",
+        "Womit habt ihr die Kapelle bezahlt?"
+      ],
+      "followUps": [
+        "Was habt ihr euch tätowieren lassen, und auf wessen Arm?",
+        "Wer von euch hat bei der anderen Trauung Einspruch erhoben?",
+        "Was hat Sam über die jeweils andere Person gesagt?",
+        "Was ist mit deinem linken Schuh passiert?"
+      ],
+      "evidence": [
+        {
+          "tag": "Kapellenfoto",
+          "text": "Auf dem Foto der zweiten Trauung wirft die zuerst vermählte Person weinend Reis, noch im Schleier.",
+          "ask": "Warum habt ihr geweint?"
+        },
+        {
+          "tag": "Buffetrechnung",
+          "text": "Um 4 Uhr berechnet: „drei Flitterwöchner“ und ein Aufschlag für „den Hummerstreit“.",
+          "ask": "Worum ging der Hummerstreit?"
+        },
+        {
+          "tag": "Mailbox",
+          "text": "Sams Mutter freut sich sehr und fragt, wer von euch echt ist, sie hat nur ein Service zu vergeben.",
+          "ask": "Was habt ihr Sams Mutter gesagt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die zweite Urkunde ist gültig, die erste ist ein Vertrag für Ferienwohnrechte.",
+          "ask": "Wer hat die Ferienwohnrechte gekauft?"
+        },
+        {
+          "text": "Sam will mit der Person verheiratet bleiben, die Sams Lieblingsessen nennen kann.",
+          "ask": "Was ist Sams Lieblingsessen?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "mature"
+    }
+  ]
+}

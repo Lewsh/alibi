@@ -1,0 +1,1241 @@
+{
+ "schema": 1,
+ "version": 1,
+ "lang": "en",
+ "category": "absurd",
+ "pack": "absurd",
+ "cases": [
+  {
+   "id": "absurd-001",
+   "title": "The Penguin Job",
+   "charge": "You stole a penguin from the city zoo and walked him out the front gate.",
+   "brief": "At closing time a guard held the door for two adults and what he took to be a very quiet toddler. The toddler was a penguin named Harold.",
+   "place": "Mill Creek Zoo, main gate",
+   "time": "Sunday, 5:52 p.m.",
+   "known": [
+    "Harold was wearing a yellow child's raincoat and one mitten.",
+    "Someone bought three admission tickets, one of them half price.",
+    "The guard says one of you called him 'sport.'"
+   ],
+   "questions": [
+    "Who carried the penguin?",
+    "What did you tell the guard at the gate?",
+    "What did you drive home, and where did the penguin sit?",
+    "What did you feed him that night?",
+    "What name did you give him before you knew he was Harold?",
+    "Where in the house did he sleep?"
+   ],
+   "followUps": [
+    "Where did the raincoat come from?",
+    "Which hand was the mitten on, and where is the other one?",
+    "What did the penguin break first?",
+    "Who had to be talked into this, and what changed their mind?"
+   ],
+   "evidence": [
+    {
+     "tag": "Grocery receipt",
+     "text": "Eleven pounds of sardines and one birthday candle, paid in cash forty minutes after closing.",
+     "ask": "Whose birthday was it?"
+    },
+    {
+     "tag": "Noise complaint",
+     "text": "Your downstairs neighbor reported 'slapping sounds, like wet slippers' until 3 a.m.",
+     "ask": "What did you tell the neighbor it was?"
+    },
+    {
+     "tag": "Gift shop photo",
+     "text": "The souvenir camera caught all three of you on the log flume. Harold is the only one looking at the lens.",
+     "ask": "Whose idea was the log flume, and where was everyone sitting?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The zoo has recounted. They are missing two penguins.",
+     "ask": "Where is the second penguin right now?"
+    },
+    {
+     "text": "Harold has been returned by mail, in good health, with a thank-you note.",
+     "ask": "What did the note say?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "absurd-002",
+   "title": "Elevator Sold Separately",
+   "charge": "You sold the Eiffel Tower to a tourist. He came back the next day to buy the elevator.",
+   "brief": "A visitor from Dayton, a Mr. Gerald Fitch, paid you for one iron tower. He returned at nine the following morning with his checkbook and a tape measure.",
+   "place": "A folding table at the foot of the tower",
+   "time": "Tuesday and Wednesday, 9 a.m.",
+   "known": [
+    "Mr. Fitch holds a deed written on the back of a crepe menu.",
+    "One of you was wearing a lanyard from a regional dental conference.",
+    "The elevator was priced higher than the tower."
+   ],
+   "questions": [
+    "How much did Mr. Fitch pay for the tower?",
+    "What job title did you give yourselves?",
+    "What did Mr. Fitch say he planned to do with it?",
+    "What did you use as an official stamp?",
+    "Who did the talking about the elevator?",
+    "Where did you eat that night, and who paid?"
+   ],
+   "followUps": [
+    "What color was Mr. Fitch's hat?",
+    "What did the deed say the tower could not be used for?",
+    "Which floor did you tell him was not included?",
+    "What did you throw in for free to close the sale?"
+   ],
+   "evidence": [
+    {
+     "tag": "Carbon copy",
+     "text": "A handwritten warranty promising the tower against rust, squeaks and 'large birds' for ninety days.",
+     "ask": "Which of you insisted on the part about birds?"
+    },
+    {
+     "tag": "Voicemail",
+     "text": "Mr. Fitch called to ask whether the gift shop conveys with the property. He sounded very happy.",
+     "ask": "What did you tell him when you called back?"
+    },
+    {
+     "tag": "Luggage tag",
+     "text": "A tag reading 'Property of G. Fitch' is now wired to the second floor railing.",
+     "ask": "Who walked up there with him to attach it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Mr. Fitch has found a buyer. He is prepared to sell the tower back to you at a markup.",
+     "ask": "What is your counteroffer?"
+    },
+    {
+     "text": "Mr. Fitch's wife has landed. She has read the warranty and has one complaint.",
+     "ask": "What is her complaint, and how did you settle it?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "absurd-003",
+   "title": "Acting Mayor",
+   "charge": "You convinced an entire town that one of you was the mayor, for eleven days.",
+   "brief": "Pickett Falls has a mayor. It was not either of you. The town did not notice until the real one came home from Tampa, and several residents have asked to keep the new one.",
+   "place": "Pickett Falls Town Hall",
+   "time": "June 4 through June 14",
+   "known": [
+    "Approval ratings rose nineteen points.",
+    "A ribbon was cut at a car wash using hedge clippers.",
+    "The town now observes a half day on alternate Fridays."
+   ],
+   "questions": [
+    "Which one of you was the mayor?",
+    "What was the other one's official title?",
+    "What was the first thing the mayor signed?",
+    "What did you wear around the mayor's neck?",
+    "Which resident asked the most questions?",
+    "What did you promise the town about the pothole on Elm?"
+   ],
+   "followUps": [
+    "What name did the mayor go by?",
+    "What is in the mayor's top desk drawer now?",
+    "Who did you appoint to a position they did not want?",
+    "What did the mayor say to end every meeting?"
+   ],
+   "evidence": [
+    {
+     "tag": "Proclamation",
+     "text": "A framed document declaring June 9 to be 'Darlene Day,' signed with a flourish.",
+     "ask": "Who is Darlene, and what did she do to earn it?"
+    },
+    {
+     "tag": "Parking sign",
+     "text": "A new sign outside Town Hall reads 'RESERVED: MAYOR AND MAYOR'S FRIEND.'",
+     "ask": "What car has been parked there?"
+    },
+    {
+     "tag": "Church bulletin",
+     "text": "The mayor is listed as judge of Sunday's chili cook-off, having accepted 'two bribes, both cornbread.'",
+     "ask": "Who won the cook-off, and why?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The real mayor wants to stay on as your deputy. He has brought a resume.",
+     "ask": "What job do you give him?"
+    },
+    {
+     "text": "The town has circulated a petition to make your term permanent. It has 1,400 names.",
+     "ask": "What is your statement to the newspaper?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "absurd-004",
+   "title": "The Third Guest",
+   "charge": "You hid a llama in a hotel room and registered him as a tall cousin.",
+   "brief": "The Bayview Suites checked in three guests to room 214. Housekeeping describes the third as 'very tall, does not tip, stood the whole time.'",
+   "place": "Bayview Suites, room 214",
+   "time": "Friday night through Monday checkout",
+   "known": [
+    "The cousin was wearing a men's cardigan, size 2XL.",
+    "Room service delivered six side salads and nothing else.",
+    "He rode the elevator to the pool deck twice."
+   ],
+   "questions": [
+    "What name did you sign for the cousin?",
+    "What did you tell the front desk about why he does not talk?",
+    "Which bed did he get?",
+    "How did you get him past the lobby?",
+    "What did he do in the bathroom?",
+    "What did you watch on the hotel TV with him in the room?"
+   ],
+   "followUps": [
+    "Where did the cardigan come from?",
+    "What did he spit on?",
+    "What did you say when the night manager knocked?",
+    "Which of you claimed to be related to him by blood?"
+   ],
+   "evidence": [
+    {
+     "tag": "Room service slip",
+     "text": "A second order, placed at 2 a.m., for one bowl of oats 'and whatever he wants,' charged to the room.",
+     "ask": "What did he want?"
+    },
+    {
+     "tag": "Comment card",
+     "text": "Room 216 wrote that your cousin hummed through the wall for most of Saturday.",
+     "ask": "What was he humming along to?"
+    },
+    {
+     "tag": "Pool towel",
+     "text": "A hotel towel with two large hoof prints and a smell the manager calls 'county fair.'",
+     "ask": "Did your cousin swim, and who went in after him?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A farm two miles away reports a missing llama. They say his name is Pudding and he hates stairs.",
+     "ask": "How did you learn about the stairs?"
+    },
+    {
+     "text": "The hotel is hosting a wedding Saturday and the bride says your cousin is in all the photos.",
+     "ask": "Which photo is he front and center in, and why?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "absurd-005",
+   "title": "Prime Rib",
+   "charge": "You stole the fourteen-foot fiberglass cow off the roof of a steakhouse.",
+   "brief": "The cow, known to regulars as Loretta, stood on the roof of the Branding Iron for twenty-nine years. On Thursday morning there were four bolts and a folded lawn chair.",
+   "place": "The Branding Iron Steakhouse, Route 9",
+   "time": "Thursday, 3:40 a.m.",
+   "known": [
+    "A flatbed was rented under the name 'Mr. Dairy.'",
+    "A witness saw a cow 'going through the car wash, upright.'",
+    "The owner found forty dollars under a rock by the door."
+   ],
+   "questions": [
+    "How did you get her down off the roof?",
+    "What tool did you bring that turned out to be useless?",
+    "Who drove the flatbed?",
+    "What did you cover her with, if anything?",
+    "Where is Loretta standing now?",
+    "What song was on the radio when you pulled out?"
+   ],
+   "followUps": [
+    "Which part of the cow broke off?",
+    "What did you say to the man at the weigh station?",
+    "Who sat in the lawn chair, and why was it up there?",
+    "What was the forty dollars for?"
+   ],
+   "evidence": [
+    {
+     "tag": "Toll photo",
+     "text": "The camera shows the cab of a flatbed. One driver is holding a large pink udder in their lap.",
+     "ask": "Why was that part riding up front?"
+    },
+    {
+     "tag": "Hardware bag",
+     "text": "Two hundred feet of clothesline, a pool noodle and one bottle of dish soap, bought at 1:15 a.m.",
+     "ask": "What was the pool noodle for?"
+    },
+    {
+     "tag": "Postcard",
+     "text": "A card to the steakhouse signed 'Love, Loretta,' postmarked from two towns over.",
+     "ask": "What does Loretta say she is doing?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The owner says Loretta was hollow, and his late uncle kept something inside her.",
+     "ask": "What did you find inside?"
+    },
+    {
+     "text": "A second steakhouse has offered to buy her. The first owner will match it in gift cards.",
+     "ask": "Who gets the cow, and at what price?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "absurd-006",
+   "title": "Directors' Commentary",
+   "charge": "You swapped a museum's audio guides for your own commentary.",
+   "brief": "Since April, visitors to the Aldridge Art Museum have heard two unidentified voices discuss the collection. Attendance has doubled. The curator has not recovered.",
+   "place": "Aldridge Art Museum, East Wing",
+   "time": "April 3 to the present",
+   "known": [
+    "Stop 12 is eight minutes about one of your aunts.",
+    "A crowd now gathers at a painting of a plain bowl of pears.",
+    "Someone can be heard eating chips during the Renaissance."
+   ],
+   "questions": [
+    "Which painting did you say was a self-portrait of a horse?",
+    "Where did you record it?",
+    "What fact did you make up about the pears?",
+    "Whose voice welcomes the visitors?",
+    "What background music did you use?",
+    "How did you get the players back into the rack?"
+   ],
+   "followUps": [
+    "What did you say about the aunt?",
+    "Which statue did you give a first name, and what was it?",
+    "Where did you disagree on the recording?",
+    "What did you tell people to do in front of the big landscape?"
+   ],
+   "evidence": [
+    {
+     "tag": "Guest book",
+     "text": "A visitor wrote: 'I cried at Stop 7 and I am sixty-one years old.'",
+     "ask": "What did you say at Stop 7?"
+    },
+    {
+     "tag": "Sales tally",
+     "text": "The museum has sold 340 postcards of a minor painting it could not give away last year.",
+     "ask": "Which painting, and what did you call it?"
+    },
+    {
+     "tag": "Blooper file",
+     "text": "An outtake left on player 19 features a doorbell, a small dog and one of you saying 'start over.'",
+     "ask": "Who rang the doorbell, and what did they want?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The museum wants a second season, covering the sculpture garden.",
+     "ask": "What is your first stop, and who narrates it?"
+    },
+    {
+     "text": "A man says he painted one of the works, and he has heard what you said about his clouds.",
+     "ask": "What did you say about his clouds?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "absurd-007",
+   "title": "Long Overdue",
+   "charge": "You returned a library book 47 years late and then sued the library for emotional distress.",
+   "brief": "The book was due in 1979. You brought it back in a freezer bag, declined to pay the fine, and filed a nine-page complaint about how the whole thing has weighed on you.",
+   "place": "Cedar Bluff Public Library",
+   "time": "Monday, 10:05 a.m.",
+   "known": [
+    "Neither of you was born when it was checked out.",
+    "The complaint asks for $12,000 and a comfortable chair.",
+    "The book is about keeping bees."
+   ],
+   "questions": [
+    "Whose library card was it checked out on?",
+    "Where has the book been for 47 years?",
+    "What did you use as a bookmark?",
+    "What exactly did the book do to your family?",
+    "What did the librarian say when you set it down?",
+    "Which page is damaged, and by what?"
+   ],
+   "followUps": [
+    "What is your lawyer's name, and where is their office?",
+    "Who in the family would not speak of the book?",
+    "What color is the chair you have in mind?",
+    "How did you arrive at twelve thousand dollars?"
+   ],
+   "evidence": [
+    {
+     "tag": "Picnic snapshot",
+     "text": "A family picnic from long ago. The book is visible under a plate of deviled eggs.",
+     "ask": "Who in the photo is holding the eggs?"
+    },
+    {
+     "tag": "Margin note",
+     "text": "Page 84 has a note in pencil: 'Do NOT tell Ray.'",
+     "ask": "Who is Ray, and what was he not to be told?"
+    },
+    {
+     "tag": "Story time report",
+     "text": "A four-year-old at story time says one of you practiced crying in the children's section beforehand.",
+     "ask": "What were you thinking about to make yourself cry?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The librarian who lent it out is 91, still working on Fridays, and countersuing.",
+     "ask": "What does she remember about your family?"
+    },
+    {
+     "text": "A collector says that copy is worth $30,000. The library would like it very much.",
+     "ask": "What deal do you offer the library?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "absurd-008",
+   "title": "A Man Named Gary",
+   "charge": "You replaced the statue of the town founder with a statue of a man named Gary.",
+   "brief": "Colonel Josiah Harmon stood in the square since 1891. He has been succeeded by a life-size man in cargo shorts, holding a garden hose. The plaque says only GARY.",
+   "place": "Harmon Square fountain",
+   "time": "Night of July 2",
+   "known": [
+    "Gary's shorts have eleven sculpted pockets.",
+    "Residents have begun leaving cans of soda at his feet.",
+    "The Colonel was found seated in a booth at the pancake house."
+   ],
+   "questions": [
+    "Who is Gary to you?",
+    "What is Gary's last name?",
+    "What did you use to mold Gary's pockets?",
+    "How did you get the Colonel to the pancake house?",
+    "What does Gary have in his front left pocket?",
+    "Who did the face, and what did they use for reference?"
+   ],
+   "followUps": [
+    "What did Gary do that earned him a statue?",
+    "What did the Colonel order?",
+    "What is written on the back of the plaque?",
+    "Where did you hide Gary while he was drying?"
+   ],
+   "evidence": [
+    {
+     "tag": "Answering machine",
+     "text": "A man calling himself Gary says he is flattered but the left ear is all wrong.",
+     "ask": "How did you get the ear wrong?"
+    },
+    {
+     "tag": "Plaster order",
+     "text": "Ninety pounds of plaster, a garden hose and one pair of men's sandals, size 13.",
+     "ask": "Who wore the sandals first?"
+    },
+    {
+     "tag": "Security still",
+     "text": "A pharmacy camera shows two people hauling a man under a fitted bedsheet on a furniture dolly.",
+     "ask": "Whose bed did the sheet come off of?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The town council has voted to keep Gary if you can deliver a speech about him on Saturday.",
+     "ask": "What is the first line of the speech?"
+    },
+    {
+     "text": "A descendant of Colonel Harmon arrives. She agrees Gary is an improvement but wants one change.",
+     "ask": "What change does she want?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "absurd-009",
+   "title": "Best in Show",
+   "charge": "You entered a very well groomed sheep in a dog show, and it took second place.",
+   "brief": "The Tri-County Kennel Club has awarded a red ribbon to an entry listed as a 'Norwegian Cloud Terrier.' The judge praised its calm. It is a sheep.",
+   "place": "Tri-County Fairgrounds, Hall B",
+   "time": "Saturday, 11:20 a.m.",
+   "known": [
+    "The sheep's hooves had been painted to look like paws.",
+    "The handler wore a pantsuit borrowed from someone's mother.",
+    "First place went to a beagle with whom the sheep has no quarrel."
+   ],
+   "questions": [
+    "What is the sheep's show name?",
+    "Who held the leash?",
+    "What did you tell the judge when the dog said 'baa'?",
+    "What hairstyle did the sheep have?",
+    "What did you use as treats in the ring?",
+    "Where is the ribbon now?"
+   ],
+   "followUps": [
+    "What did you say the breed was bred to do?",
+    "Which product did you use to get that shine?",
+    "Who bit whom backstage?",
+    "How did the sheep get to the fairgrounds?"
+   ],
+   "evidence": [
+    {
+     "tag": "Salon invoice",
+     "text": "A wash, blowout and ear trim for a client named 'Mrs. Pemberton,' with a 40 dollar hazard fee.",
+     "ask": "What happened at the salon to earn the fee?"
+    },
+    {
+     "tag": "Entry form",
+     "text": "Under 'commands obeyed' someone wrote 'Stands.' Under 'hobbies' someone wrote a full paragraph.",
+     "ask": "What hobbies did you list?"
+    },
+    {
+     "tag": "Show program",
+     "text": "A rival exhibitor scrawled on page 3: 'That dog ate my corsage.'",
+     "ask": "What flower was it, and what did you say to her?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The regional finals have invited your terrier. Judges there will check teeth.",
+     "ask": "What is your plan for the teeth?"
+    },
+    {
+     "text": "A family wants to buy two puppies and has left a deposit.",
+     "ask": "What did you promise about delivery?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "absurd-010",
+   "title": "The Fourth Step",
+   "charge": "You stole one stair from a public staircase. Just the one.",
+   "brief": "The courthouse annex has twenty-six steps. As of Wednesday it has twenty-five and a gap. Nine people have already tripped, one of them the judge.",
+   "place": "Courthouse annex, front steps",
+   "time": "Wednesday, sometime before 7 a.m.",
+   "known": [
+    "It was the fourth step from the bottom.",
+    "Orange cones were placed neatly around the gap.",
+    "The railing was left with a sticky note that said 'sorry.'"
+   ],
+   "questions": [
+    "How much does the step weigh?",
+    "Which tool actually got it loose?",
+    "Where did you put it in the car?",
+    "What is the step being used for now?",
+    "What was on the underside of it?",
+    "Who kept lookout, and what was the signal?"
+   ],
+   "followUps": [
+    "What was wrong with the third step?",
+    "Where did the cones come from?",
+    "What did the man walking his dog ask you?",
+    "Whose handwriting is on the sticky note?"
+   ],
+   "evidence": [
+    {
+     "tag": "Chiropractor visit",
+     "text": "Both of you booked back-to-back appointments Wednesday at 9 a.m. and gave the same excuse.",
+     "ask": "What excuse did you give the chiropractor?"
+    },
+    {
+     "tag": "Stonemason's note",
+     "text": "A local mason reports a customer asking whether 'a single step can be refinished, hypothetically.'",
+     "ask": "What finish did you ask about?"
+    },
+    {
+     "tag": "Family photo",
+     "text": "A card photo from your living room shows a child seated on a slab of courthouse granite.",
+     "ask": "Whose child is that, and what are they holding?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The county says the step has great historical value. A president once sat on it.",
+     "ask": "What have you done to it since?"
+    },
+    {
+     "text": "A replacement step was installed overnight. It is not from the county. It is made of wood.",
+     "ask": "Who built it?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "family"
+  },
+  {
+   "id": "absurd-011",
+   "title": "Gate B, Near the Pretzels",
+   "charge": "You ran an unlicensed airport out of a mall parking lot for a three-day weekend.",
+   "brief": "Shoppers at Hollow Oak Mall report boarding passes, a security line and a paging system. Fourteen small planes landed. One pilot has not left and is living near the food court.",
+   "place": "Hollow Oak Mall, Lot C",
+   "time": "Memorial Day weekend",
+   "known": [
+    "The control tower was a lifeguard chair.",
+    "Passengers were asked to remove their shoes on the asphalt.",
+    "A small plane is still parked in a fire lane."
+   ],
+   "questions": [
+    "Your airport had a three-letter code. What was it?",
+    "Which of you was in the tower?",
+    "Which store's receipt paper did you print boarding passes on?",
+    "What did security confiscate most?",
+    "Where did the runway end?",
+    "Who was on the megaphone, and how did they say 'delayed'?"
+   ],
+   "followUps": [
+    "What did your uniforms consist of?",
+    "What did you sell at the duty free table?",
+    "Which store complained first, and about what?",
+    "Where was the lost luggage kept?"
+   ],
+   "evidence": [
+    {
+     "tag": "Lost bag claim",
+     "text": "A traveler is still missing a blue suitcase containing a wedding cake topper and a clarinet.",
+     "ask": "Where did the suitcase end up?"
+    },
+    {
+     "tag": "Frequent flyer card",
+     "text": "A punch card reading '9th flight free, ask for Captain Deb' has been found with eight punches.",
+     "ask": "Who is Captain Deb?"
+    },
+    {
+     "tag": "Glow stick",
+     "text": "Thirty cracked glow sticks and two ping pong paddles were bagged near the cart return.",
+     "ask": "How did you learn to signal a plane?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A commercial airline has added your lot to its schedule. A jet is due at 4:15.",
+     "ask": "Where do you intend to put it?"
+    },
+    {
+     "text": "The mall has asked to take half the profits and keep the airport open through Christmas.",
+     "ask": "What terms do you agree to?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "absurd-012",
+   "title": "Space 14B",
+   "charge": "You painted an extra parking space on Main Street and rented it out for two years.",
+   "brief": "City maps show fourteen spaces on the block. There are fifteen. The fifteenth is eleven inches wide at one end and has a monthly tenant.",
+   "place": "Main Street, outside the taffy shop",
+   "time": "May 2024 to last Thursday",
+   "known": [
+    "The tenant pays eighty-five dollars a month by check.",
+    "A parking meter was installed. It is a kitchen timer on a pole.",
+    "The city has ticketed the space twice without questioning it."
+   ],
+   "questions": [
+    "What is the tenant's name?",
+    "What color paint did you use?",
+    "What time of night did you paint it?",
+    "What did you tell the man who watched you paint?",
+    "What does the rental agreement forbid?",
+    "What did you spend the first month's rent on?"
+   ],
+   "followUps": [
+    "What does the tenant drive?",
+    "Who did you hire to paint over the old curb?",
+    "What did you tell the meter maid?",
+    "What happens to the space during the Founders Day parade?"
+   ],
+   "evidence": [
+    {
+     "tag": "Season's greetings",
+     "text": "Your tenant sent a card: 'Best landlords I ever had. Sorry about the oil.'",
+     "ask": "What did you do about the oil?"
+    },
+    {
+     "tag": "Wait list",
+     "text": "A spiral notebook lists thirty-two people hoping to rent the space. One name is circled twice.",
+     "ask": "Whose name is circled, and why?"
+    },
+    {
+     "tag": "Traffic cone",
+     "text": "A cone with a laminated sign: 'RESERVED. Violators will be spoken to.'",
+     "ask": "Who does the speaking, and what do they say?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The city wants to honor the block's new space with a ribbon cutting. You are invited.",
+     "ask": "What do you say in your remarks?"
+    },
+    {
+     "text": "Your tenant has sublet the space to a hot dog vendor and is making double what you are.",
+     "ask": "How do you confront your tenant?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "absurd-013",
+   "title": "Gains Behind Bars",
+   "charge": "You broke into a prison to use the gym.",
+   "brief": "Guards at Granite Ridge Correctional counted two more men and women than they had on paper. Both were on the leg press. Both asked for a day pass on the way out.",
+   "place": "Granite Ridge Correctional, rec yard",
+   "time": "Mondays and Thursdays, 6 a.m.",
+   "known": [
+    "You entered in the back of the bread truck.",
+    "The inmates say one of you never re-racks the weights.",
+    "A protein shaker was found on the warden's windowsill."
+   ],
+   "questions": [
+    "What was your first exercise?",
+    "How did you get back out?",
+    "What nickname did the inmates give you?",
+    "Which inmate spotted you?",
+    "What did you wear to blend in?",
+    "What was your excuse to the guard with the mustache?"
+   ],
+   "followUps": [
+    "What did you bring to trade?",
+    "How much can your partner bench?",
+    "What did the warden say about your form?",
+    "Why is it better than the gym near your house?"
+   ],
+   "evidence": [
+    {
+     "tag": "Sign-in sheet",
+     "text": "The weight room log has your initials 23 times, each next to the words 'just visiting.'",
+     "ask": "Who first told you to sign it?"
+    },
+    {
+     "tag": "Letter",
+     "text": "An inmate named Tiny writes to ask why you skipped last Thursday. He says he was worried.",
+     "ask": "Where were you last Thursday?"
+    },
+    {
+     "tag": "Wet sock",
+     "text": "One argyle sock, soaked through, recovered from the laundry chute.",
+     "ask": "How did that sock get left behind?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The warden offers you a membership at thirty dollars a month, with one condition.",
+     "ask": "What is the condition, and do you take it?"
+    },
+    {
+     "text": "The inmates have voted you out of the Thursday group.",
+     "ask": "What did you do to get voted out?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "absurd-014",
+   "title": "No Refunds, No Geese",
+   "charge": "You held a goose for ransom, and the owner told you to keep it.",
+   "brief": "Mr. Orville Pratt received your demand for five hundred dollars on Sunday. He replied within four minutes. You have now had the goose for three weeks.",
+   "place": "Your garage, mostly",
+   "time": "Sunday, April 7, onward",
+   "known": [
+    "The ransom note was made of letters cut from a seed catalog.",
+    "Mr. Pratt's reply read, in full, 'God bless.'",
+    "Both of you now have bruises on your shins."
+   ],
+   "questions": [
+    "What is the goose's name?",
+    "What was your second, lower offer?",
+    "Where does the goose sleep?",
+    "What did the goose take from you?",
+    "How did you catch it in the first place?",
+    "What did you do to make Mr. Pratt take it back?"
+   ],
+   "followUps": [
+    "What time does the goose wake you up?",
+    "Which of you does the goose prefer?",
+    "What did the goose do at the drive-through?",
+    "What did you leave on Mr. Pratt's porch?"
+   ],
+   "evidence": [
+    {
+     "tag": "Vet bill",
+     "text": "The vet charged ninety dollars for a checkup. Under 'owner's concerns' someone wrote 'keeps opening the freezer.'",
+     "ask": "What did the goose take out of the freezer?"
+    },
+    {
+     "tag": "Proof-of-life photo",
+     "text": "The goose holding today's newspaper, in a bathtub, with what looks like a birthday hat.",
+     "ask": "Why the hat?"
+    },
+    {
+     "tag": "Smell report",
+     "text": "The homeowners association describes an odor from your garage as 'pond, concentrated.'",
+     "ask": "What did you tell the HOA lady?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Mr. Pratt has mailed you a check for two hundred dollars, conditional on never seeing the bird again.",
+     "ask": "Do you cash it, and what do you buy?"
+    },
+    {
+     "text": "The goose has laid an egg in Mr. Pratt's old hat, which you also have.",
+     "ask": "Where is the egg, and who is sitting on it?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "absurd-015",
+   "title": "Return to Sender",
+   "charge": "You renamed a street after yourselves and got mail delivered to it.",
+   "brief": "Birch Lane now appears on two signs, one GPS app and a water bill as something else. The new name contains both of yours and the word 'Parkway.'",
+   "place": "Formerly Birch Lane",
+   "time": "Signs went up March 30",
+   "known": [
+    "The mail carrier has delivered 212 pieces without objection.",
+    "A neighbor has had new stationery printed.",
+    "The street is one block long and is not a parkway."
+   ],
+   "questions": [
+    "What is the full new name of the street?",
+    "Whose name comes first, and who decided?",
+    "How did you attach the signs?",
+    "Which rubber stamp or seal did you put on the letter to the post office?",
+    "What was the first thing delivered there?",
+    "What did the man at number 6 shout from his porch?"
+   ],
+   "followUps": [
+    "What font did you use on the signs?",
+    "What did you cut instead of a ribbon at the dedication?",
+    "Who did you bribe, and with what baked good?",
+    "What is the Parkway's official motto?"
+   ],
+   "evidence": [
+    {
+     "tag": "Certified letter",
+     "text": "Addressed to 'The Founders' at your new street. The sender is a resident with a complaint about trees.",
+     "ask": "What did you do about the trees?"
+    },
+    {
+     "tag": "Magnetic calendar",
+     "text": "A local realtor's fridge magnet advertises homes 'on prestigious' your street.",
+     "ask": "What did the realtor give you for this?"
+    },
+    {
+     "tag": "Rented ladder",
+     "text": "A twelve-foot ladder, rented for four hours, returned with green paint on the top rung.",
+     "ask": "What got painted green?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A man from the next block has renamed his street after himself too, and it is nicer.",
+     "ask": "What is your response?"
+    },
+    {
+     "text": "The county tax office has noted that Parkway frontage is assessed at triple the rate.",
+     "ask": "How do you explain this to the neighbors?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "absurd-016",
+   "title": "Push Comes to Shove",
+   "charge": "You switched the PUSH and PULL signs on 61 doors downtown in one night.",
+   "brief": "By noon Friday, 61 doors had been reversed. Injuries are limited to noses and pride. One man stood outside the bank for twenty minutes and then went home.",
+   "place": "Downtown Millbrook, six blocks",
+   "time": "Friday, between 1 and 5 a.m.",
+   "known": [
+    "The work was done with a butter knife and tape.",
+    "One door now says PUSH on both sides.",
+    "The bakery's sign was replaced with one that says LIFT."
+   ],
+   "questions": [
+    "Which door did you start with?",
+    "Where did you hide the signs while you worked?",
+    "Who went left and who went right?",
+    "What did you eat on the job?",
+    "Which business did you skip, and why?",
+    "What did you say to the man sweeping outside the diner?"
+   ],
+   "followUps": [
+    "What did the man at the bank do with his deposit envelope?",
+    "Where did the LIFT sign come from?",
+    "What did you wear so nobody would look twice?",
+    "Who was the first person you watched get it wrong?"
+   ],
+   "evidence": [
+    {
+     "tag": "Loyalty stamp card",
+     "text": "A coffee card with ten stamps, all dated Friday before 6 a.m.",
+     "ask": "Where do you get coffee at that hour?"
+    },
+    {
+     "tag": "Urgent care form",
+     "text": "A patient writes: 'Walked into the pharmacy at full speed. Two young people applauded.'",
+     "ask": "Where were you standing when you saw it?"
+    },
+    {
+     "tag": "Library printout",
+     "text": "A hand-drawn map of downtown with every door rated from one to five stars.",
+     "ask": "Which door got five stars?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The chamber of commerce says foot traffic is up and wants it done again at Christmas.",
+     "ask": "What would you switch at Christmas?"
+    },
+    {
+     "text": "A locksmith reports that one door is now stuck for good with the dentist inside.",
+     "ask": "How are you getting the dentist out?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "absurd-017",
+   "title": "Waning Gibbous",
+   "charge": "You stole the moon from the planetarium.",
+   "brief": "The Gorman Planetarium's eight-foot model moon was present for the 4 o'clock show and absent for the 5 o'clock. The presenter carried on and pointed at the space.",
+   "place": "Gorman Planetarium, main dome",
+   "time": "Saturday, 4:48 p.m.",
+   "known": [
+    "The moon does not fit through any door in the building.",
+    "A trail of gray powder leads to the loading dock.",
+    "Two adults bought tickets for the show about Saturn and never sat down."
+   ],
+   "questions": [
+    "How did you get it out of the building?",
+    "What did you transport it on?",
+    "What did you throw over it?",
+    "Where is the moon right now?",
+    "Which crater did you damage?",
+    "What did you say to the man at the loading dock?"
+   ],
+   "followUps": [
+    "How did you turn it off?",
+    "Who sneezed, and when?",
+    "What did you leave in the moon's place?",
+    "Which of you said it would be lighter than it was?"
+   ],
+   "evidence": [
+    {
+     "tag": "Carpool app review",
+     "text": "A driver gave you one star: 'Said it was a yoga ball.'",
+     "ask": "What did you say when it did not fit?"
+    },
+    {
+     "tag": "Stargazer's log",
+     "text": "A retired man reports a second moon in your backyard, 'very low and a little dented.'",
+     "ask": "What did you tell him when he knocked?"
+    },
+    {
+     "tag": "Extension cord",
+     "text": "Three hundred feet of orange cord, knotted at both ends, running over your fence.",
+     "ask": "Why does the moon need power in your yard?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A school group of forty is due Monday to see the moon. The planetarium will drop charges if they do.",
+     "ask": "How are the children going to see it?"
+    },
+    {
+     "text": "A collector has offered to trade you Jupiter.",
+     "ask": "Do you take the trade, and where would Jupiter go?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "absurd-018",
+   "title": "Found and Improved",
+   "charge": "You ran a fake lost-and-found that gave people nicer things than they had lost.",
+   "brief": "A booth at the bus station returned 140 items. A woman who lost a plastic umbrella left with a silk one. A man who lost one glove now owns a watch.",
+   "place": "Westside bus depot, a card table",
+   "time": "Weekdays in October, 4 to 7 p.m.",
+   "known": [
+    "The booth had a brass bell and a hand-painted sign.",
+    "No one has asked for their real item back.",
+    "Your own apartment is now noticeably emptier."
+   ],
+   "questions": [
+    "What was written on the sign?",
+    "What was the best thing you gave away, and whose was it?",
+    "Where did you get the stock?",
+    "What question did you ask people to prove ownership?",
+    "What did you do with the things actually turned in?",
+    "What did your partner refuse to part with?"
+   ],
+   "followUps": [
+    "Who came back a second time?",
+    "What did the bus station manager walk away with?",
+    "Who got your grandmother's lamp?",
+    "What did you turn someone down for?"
+   ],
+   "evidence": [
+    {
+     "tag": "Thank-you card",
+     "text": "A rider writes: 'I lost a sandwich. I did not expect a whole rotisserie oven.'",
+     "ask": "Where did you get a rotisserie oven?"
+    },
+    {
+     "tag": "Pawn ticket",
+     "text": "A ticket for a television and two bar stools, both yours, dated mid-October.",
+     "ask": "What was the money for?"
+    },
+    {
+     "tag": "Inventory ledger",
+     "text": "Entry 77 reads 'one retainer' and, beside it, 'upgraded to kayak.'",
+     "ask": "Who received the kayak, and how did they get it on the bus?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A man says the coat you handed him belongs to the mayor, and there was something in the pocket.",
+     "ask": "What was in the pocket?"
+    },
+    {
+     "text": "Riders have started losing things on purpose. The line goes around the block.",
+     "ask": "What is your new policy?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "absurd-019",
+   "title": "Three Still Inside",
+   "charge": "You built a corn maze so good that three people are still in it.",
+   "brief": "The maze opened Saturday. It is now Wednesday. The three guests are in good spirits and have elected a leader, according to notes thrown over the stalks.",
+   "place": "Hubbard family farm, back forty",
+   "time": "Since Saturday, 2:15 p.m.",
+   "known": [
+    "The admission sign says 'allow forty-five minutes.'",
+    "There is no exit marked anywhere on your drawing.",
+    "A pizza was delivered into the maze by drone."
+   ],
+   "questions": [
+    "What shape is the maze from above?",
+    "What did you use to cut it?",
+    "What are the three people's names, as you know them?",
+    "What is in the very center?",
+    "What clue did you post at the first fork?",
+    "What did you shout to them yesterday?"
+   ],
+   "followUps": [
+    "Where is the map now?",
+    "Which of you has gone in after them, and how far?",
+    "What did they ask you to send in?",
+    "What did you tell the families?"
+   ],
+   "evidence": [
+    {
+     "tag": "Paper airplane",
+     "text": "A note from inside: 'We have a system now. Please tell Kyle's job he is not coming.'",
+     "ask": "Where does Kyle work, and did you call?"
+    },
+    {
+     "tag": "Napkin sketch",
+     "text": "The only design for the maze, drawn at a diner, with a coffee ring over the middle third.",
+     "ask": "What did you guess was under the coffee ring?"
+    },
+    {
+     "tag": "Waiver form",
+     "text": "A clause at the bottom reads: 'Guest understands the corn may be kept for some time.'",
+     "ask": "Who wrote that clause in, and after what incident?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The three have announced they do not wish to leave. They are building a shed.",
+     "ask": "What do you charge them for rent?"
+    },
+    {
+     "text": "Harvest is scheduled for Friday at dawn and the combine driver cannot be reached.",
+     "ask": "What is your rescue plan?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "absurd-020",
+   "title": "Zero Percent Financing",
+   "charge": "You landed a hot-air balloon on a car dealership and then tried to negotiate.",
+   "brief": "A striped balloon came to rest among the sedans at Big Ron's Auto Mall. Before anyone could ask if you were hurt, one of you asked what the sticker price was.",
+   "place": "Big Ron's Auto Mall, front lot",
+   "time": "Sunday, 12:12 p.m.",
+   "known": [
+    "The balloon basket is now sitting on the roof of a minivan.",
+    "You offered the balloon as a trade-in.",
+    "A salesman named Todd has not left your side since."
+   ],
+   "questions": [
+    "Where were you trying to land?",
+    "What car did you try to buy?",
+    "What value did you put on the balloon?",
+    "What did you offer Todd to sweeten the deal?",
+    "What did you throw overboard on the way down?",
+    "What did the dealership serve you while you waited?"
+   ],
+   "followUps": [
+    "What did you pretend to walk out over?",
+    "What broke on impact?",
+    "Which of you was steering, and what did the other say?",
+    "What color did you insist on?"
+   ],
+   "evidence": [
+    {
+     "tag": "Credit application",
+     "text": "Under 'current vehicle' someone wrote 'balloon, one owner, mostly air.'",
+     "ask": "What did you list as your employer?"
+    },
+    {
+     "tag": "Picnic basket",
+     "text": "Recovered from the gravel: cold fried chicken, one ring box, still closed.",
+     "ask": "Who was the ring for?"
+    },
+    {
+     "tag": "Car lot camera",
+     "text": "Footage shows one of you kicking a tire while still wearing a climbing harness.",
+     "ask": "What did you say was wrong with the tire?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Big Ron has accepted the trade. The balloon now belongs to the dealership and you have no ride home.",
+     "ask": "What are you driving off the lot?"
+    },
+    {
+     "text": "The balloon's actual owner has arrived by bicycle.",
+     "ask": "How did you end up with their balloon?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "absurd-021",
+   "title": "Decoy Season",
+   "charge": "You replaced the ducks in the park with remote-controlled ducks.",
+   "brief": "Bread sales near Lantern Pond are down. Retirees report that the ducks no longer eat, travel in perfect formation and, on one occasion, honked a car horn.",
+   "place": "Lantern Pond, Elm Park",
+   "time": "Since the second week of April",
+   "known": [
+    "There are twelve ducks. The pond used to hold nine.",
+    "One duck spins in circles when the baseball game is on the radio.",
+    "Two people are on the same bench every day with coats over their laps."
+   ],
+   "questions": [
+    "Where are the real ducks?",
+    "Who is the lead duck named after?",
+    "Where in the apartment do twelve ducks charge at night?",
+    "Which duck does your partner drive, and which is yours?",
+    "One duck sank in front of a toddler. Which one, and who waded in?",
+    "What did you tell the lady with the bread?"
+   ],
+   "followUps": [
+    "What does the red button do?",
+    "How did you make them quack?",
+    "Whose bathtub did you test them in, and who was in it?",
+    "What did the swan do about all this?"
+   ],
+   "evidence": [
+    {
+     "tag": "Boat motor box",
+     "text": "Twelve toy boat motors, a tube of bathtub sealant and one child's walkie-talkie.",
+     "ask": "Who has the other walkie-talkie?"
+    },
+    {
+     "tag": "Bird club newsletter",
+     "text": "A member records the first sighting in county history of 'a duck with a blinking light.'",
+     "ask": "What was the light for?"
+    },
+    {
+     "tag": "Bathtub ring",
+     "text": "Your landlord reports green paint in the tub and a small orange bill in the drain.",
+     "ask": "What did you tell your landlord you were making?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A real duck has returned and is courting one of yours.",
+     "ask": "Which duck, and how are you handling it?"
+    },
+    {
+     "text": "The parks department wants to order fifty swans by June.",
+     "ask": "What price and what delivery plan do you quote?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "absurd-022",
+   "title": "The Long Coat",
+   "charge": "You won a hot dog eating contest as one person, and there were two of you in the coat.",
+   "brief": "A seven-foot entrant calling himself 'Big Lou' ate 58 hot dogs at the county fair. Halfway through, witnesses say, his stomach asked for mustard.",
+   "place": "County fairgrounds, food pavilion",
+   "time": "Saturday, 3:00 p.m.",
+   "known": [
+    "Big Lou wore an overcoat in ninety-six degree heat.",
+    "He has four shoes registered at coat check.",
+    "The prize was a chest freezer and a sash."
+   ],
+   "questions": [
+    "Who was on top?",
+    "What was on Big Lou's face?",
+    "Who actually ate the hot dogs?",
+    "What did you say was Big Lou's hometown?",
+    "What signal meant 'stop feeding me'?",
+    "Where is the freezer now?"
+   ],
+   "followUps": [
+    "What did Big Lou say when he accepted the sash?",
+    "What did your partner smell like afterward?",
+    "What fell out of the coat?",
+    "What did you tell the judge who tried to shake your hand?"
+   ],
+   "evidence": [
+    {
+     "tag": "Newspaper clipping",
+     "text": "Big Lou tells the county paper he trains by 'thinking about my ex-wife.'",
+     "ask": "What is the ex-wife's name?"
+    },
+    {
+     "tag": "Thrift store tag",
+     "text": "One man's trench coat, extra long, and one fedora, purchased Friday for eleven dollars.",
+     "ask": "Who tried it on in the store, and what did the clerk say?"
+    },
+    {
+     "tag": "Medical tent note",
+     "text": "The nurse treated 'a man with two separate pulses' and advised him to lie down, both halves.",
+     "ask": "What did you tell the nurse?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The national hot dog league wants Big Lou in New York next month, shirtless for the weigh-in.",
+     "ask": "How are you getting through the weigh-in?"
+    },
+    {
+     "text": "Another contestant has filed a protest. She says Big Lou proposed to her behind the funnel cakes.",
+     "ask": "What exactly did Big Lou promise her?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  }
+ ]
+}

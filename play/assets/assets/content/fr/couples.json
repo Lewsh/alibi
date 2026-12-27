@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "fr",
+  "category": "couples",
+  "pack": "couples",
+  "cases": [
+    {
+      "id": "couples-001",
+      "title": "L'Album",
+      "charge": "Vous avez remplacé toutes les photos de l'album de mariage de vos amis par des selfies de vous deux.",
+      "brief": "Les Kowalski ont ouvert leur album au brunch de leurs dix ans de mariage. Les 212 pages vous montrent tous les deux, souvent vus d'en dessous, dans leur salle de bains d'amis.",
+      "place": "Salon des Kowalski, étagère du bas",
+      "time": "Samedi, entre le kir et la quiche",
+      "known": [
+        "Les photos d'origine sont dans un sachet de congélation étiqueté, classées par tante.",
+        "Sur le selfie de la page un, l'un de vous tient le bouquet de la mariée, désormais sec.",
+        "Un labo photo de supermarché a tiré 212 clichés brillants au nom de « Mme Kowalski »."
+      ],
+      "questions": [
+        "Que faites-vous tous les deux sur le selfie de couverture ?",
+        "Où se trouvait l'album quand vous l'avez ouvert la première fois ?",
+        "Que fait la mariée sur la photo que vous avez remplacée en dernier ?",
+        "Qui de vous tenait le téléphone ?",
+        "Qu'avez-vous dit faire si longtemps dans la salle de bains ?",
+        "De quelle couleur sont les pages de l'album ?"
+      ],
+      "followUps": [
+        "Quelle tête faites-vous tous les deux à la page cinquante ?",
+        "Quelle photo d'origine avez-vous gardée pour vous ?",
+        "Qui a payé les tirages, et comment ?",
+        "Avec quoi avez-vous retiré les anciennes photos sans les déchirer ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bâton de colle",
+          "text": "Dans la poche d'un de vos manteaux : un bâton de colle violet usé jusqu'au bout, avec un long cheveu gris dessus.",
+          "ask": "À qui est ce cheveu gris ?"
+        },
+        {
+          "tag": "Coupon-réponse",
+          "text": "En bas de votre réponse au brunch, on lit : « arrivons 40 minutes en avance, ne vous levez pas ».",
+          "ask": "Pour quoi avez-vous dit avoir besoin de ce temps ?"
+        },
+        {
+          "tag": "Page 88",
+          "text": "Sur un selfie, le miroir montre une troisième personne en peignoir qui lève le pouce.",
+          "ask": "Qui est dans le peignoir ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Mme Kowalski préfère le nouvel album et a commandé un second volume.",
+          "ask": "Quel thème a-t-elle demandé pour le volume deux ?"
+        },
+        {
+          "text": "Le sachet de congélation a dégelé. Il manque une photo de la grand-mère du marié.",
+          "ask": "Où est la grand-mère à présent ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-002",
+      "title": "Vingt-trois fois oui",
+      "charge": "Vous vous êtes fiancés dans vingt-trois restaurants pour avoir le dessert offert.",
+      "brief": "De janvier à mai, un même couple a demandé, pleuré et dit oui dans vingt-trois salles du département. Les serveurs ont un groupe de discussion. Ils ont comparé les photos.",
+      "place": "Grills et brasseries, nationale 7",
+      "time": "En semaine, vers 19 h 40",
+      "known": [
+        "La même bague figure sur toutes les photos, et un doigt commence à verdir.",
+        "Dans un restaurant, tout le personnel a chanté et l'un de vous a demandé de recommencer.",
+        "Les trois derniers desserts ont été emportés dans des boîtes."
+      ],
+      "questions": [
+        "Qui de vous mettait le plus souvent un genou à terre ?",
+        "D'où venait la bague, et combien a-t-elle coûté ?",
+        "Quel était le meilleur dessert, et à quel endroit ?",
+        "Quels étaient les premiers mots de la demande ?",
+        "Où la bague était-elle cachée avant d'apparaître ?",
+        "Dans quel restaurant ne retournerez-vous jamais ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous fait le soir où une connaissance dînait à côté ?",
+        "Quel genou est abîmé, maintenant ?",
+        "Quels faux noms vous êtes-vous donnés à l'accueil ?",
+        "Combien de fois la personne qui demandait a-t-elle vraiment pleuré ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Mur des amoureux",
+          "text": "Un routier vous a affichés sur son Mur de l'amour, cœur et date. Un grill a publié la même pose deux jours après.",
+          "ask": "Que portait l'un de vous sur les deux photos ?"
+        },
+        {
+          "tag": "Chèque-cadeau",
+          "text": "Un gérant ému vous a envoyé 50 euros pour le repas de répétition. Ils ont été dépensés le lendemain.",
+          "ask": "Qu'avez-vous acheté avec ?"
+        },
+        {
+          "tag": "Mot sur l'addition",
+          "text": "Sur l'addition, une serveuse, Maryline : « Troisième fois, mes chéris. La glace est quand même pour moi. »",
+          "ask": "Qu'avez-vous dit à Maryline ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un des restaurants propose d'accueillir le vrai mariage, gratuitement, ce samedi.",
+          "ask": "Qu'avez-vous choisi au menu ?"
+        },
+        {
+          "text": "Un bijoutier confirme que la bague est vraie et vaut 9 000 euros.",
+          "ask": "Comment une bague pareille a-t-elle atterri dans votre poche ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-003",
+      "title": "Appartement témoin",
+      "charge": "Vous avez habité quatre jours dans un magasin de meubles.",
+      "brief": "Les vendeurs de Canapés Gros Dédé ont trouvé une brosse à dents dans la chambre Toscane et une cocotte-minute sur la table d'exposition. Ils vous prenaient pour des clients très sérieux.",
+      "place": "Canapés Gros Dédé, le fond du magasin",
+      "time": "Du lundi à l'ouverture au vendredi, 9 h 14",
+      "known": [
+        "Une photo encadrée de vous deux trône sur une table de nuit d'exposition.",
+        "Le vigile dit que l'un de vous lui a souhaité bonne nuit par son prénom.",
+        "Quelqu'un a réaménagé le salon, qui s'est vendu le jour même."
+      ],
+      "questions": [
+        "Dans quel lit avez-vous dormi, et qui a pris le côté gauche ?",
+        "Où vous douchiez-vous ?",
+        "Qu'avez-vous cuisiné dans la cocotte ?",
+        "Où alliez-vous quand le magasin ouvrait le matin ?",
+        "Comment s'appelle le vigile ?",
+        "À propos de quoi vous êtes-vous disputés la deuxième nuit ?"
+      ],
+      "followUps": [
+        "Qu'y avait-il à la télé, sachant qu'elle est en carton ?",
+        "Quelle étiquette de prix avez-vous portée sans le vouloir ?",
+        "Qui vous a rendu visite, et où s'est-il assis ?",
+        "Qu'avez-vous cassé, et quel coussin le cache ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Livraison de pizza",
+          "text": "Un livreur a apporté une grande reine « au canapé d'angle bleu » et dit avoir reçu une poire décorative en pourboire.",
+          "ask": "Qui a ouvert la porte, et y avait-il une porte ?"
+        },
+        {
+          "tag": "Fiche de satisfaction",
+          "text": "Fiche du magasin, votre écriture : « Matelas excellent. Merci d'éteindre les lampadaires du parking à 22 h. »",
+          "ask": "De quoi d'autre vous êtes-vous plaints ?"
+        },
+        {
+          "tag": "Ticket de laverie",
+          "text": "La laverie d'en face détaille votre commande : deux peignoirs et une nappe portant encore l'étiquette du magasin.",
+          "ask": "Qu'a-t-on renversé sur la nappe ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Gros Dédé veut vous embaucher comme mannequins à demeure, dès les soldes.",
+          "ask": "Quelle est votre unique condition ?"
+        },
+        {
+          "text": "Un autre couple dit occuper le rayon des fauteuils relax depuis août.",
+          "ask": "Quel accord avez-vous passé avec ce couple ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-004",
+      "title": "Séance numéro neuf",
+      "charge": "On vous a priés de quitter une thérapie de couple, après quoi la thérapeute a pris sa retraite.",
+      "brief": "La docteure Ferrand exerçait depuis vingt-six ans. Elle a écourté votre neuvième séance, annulé son après-midi et vend désormais des nichoirs à deux départements de là.",
+      "place": "Cabinet Ferrand, porte 2B",
+      "time": "Mardi, 16 h 23",
+      "known": [
+        "Un panneau avec un camembert en couleurs est resté dans le cabinet.",
+        "La secrétaire a entendu l'un de vous dire : « Montre-lui les diapos. »",
+        "La docteure a laissé ses lunettes, son diplôme et un yaourt à moitié mangé."
+      ],
+      "questions": [
+        "Qu'est-ce que l'un de vous a mis au lave-vaisselle et qui a tout déclenché ?",
+        "Qu'y avait-il sur la plus grosse part du camembert ?",
+        "Où étiez-vous assis chacun ?",
+        "Quelle est la dernière chose que la docteure vous a dite ?",
+        "Qu'avez-vous apporté à la séance dans un sac ?",
+        "De quel côté s'est-elle rangée en premier ?"
+      ],
+      "followUps": [
+        "Quel membre de la famille avez-vous appelé sur haut-parleur ?",
+        "Avec quel objet l'un de vous a-t-il imité l'autre ?",
+        "À quelle heure s'est-elle mise à pleurer, et pourquoi à ce moment ?",
+        "Où êtes-vous allés manger juste après ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Notes de séance",
+          "text": "Ses notes de la séance neuf tiennent en une ligne, soulignée trois fois : « Le lave-vaisselle. Encore. Avec témoins. »",
+          "ask": "Qui étaient les témoins ?"
+        },
+        {
+          "tag": "Nichoir",
+          "text": "Un nichoir a été déposé devant votre porte. Il a deux entrées séparées et une cloison au milieu.",
+          "ask": "Qu'avez-vous répondu ?"
+        },
+        {
+          "tag": "Caméra du parking",
+          "text": "On y voit la docteure partir au petit trot, suivie de l'un de vous brandissant une grande cuillère.",
+          "ask": "À qui est la cuillère, et à quoi devait-elle servir ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La docteure sortira de sa retraite pour une dernière heure si vous tombez d'accord sur une chose.",
+          "ask": "Sur quelle chose êtes-vous d'accord ?"
+        },
+        {
+          "text": "Elle a écrit un livre. Le chapitre neuf parle d'un couple appelé « D. et R. »",
+          "ask": "Quel est le titre du chapitre neuf ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-005",
+      "title": "Le Dernier Étage",
+      "charge": "Vous êtes partis d'un mariage d'inconnus avec l'étage du haut de la pièce montée.",
+      "brief": "Chez les Delgado, il manquait un étage au gâteau au moment de la découpe. Deux invités que personne ne connaissait ont filé par la porte de côté avec un carton à chapeau tenu bien droit.",
+      "place": "Salle des Genévriers, porte de côté",
+      "time": "Samedi, 20 h 51",
+      "known": [
+        "L'oncle de la mariée dit que vous vous êtes présentés comme « les gens du gâteau ».",
+        "Les petits mariés en plastique sont restés, debout dans le beurrier.",
+        "Il y a une traînée de crème au beurre sur la ceinture côté passager."
+      ],
+      "questions": [
+        "Quel était le parfum ?",
+        "Qui l'a porté jusqu'à la voiture ?",
+        "D'où venait le carton à chapeau ?",
+        "Qu'avez-vous dit à la personne qui vous a tenu la porte ?",
+        "Où l'avez-vous mangé, et avec quels couverts ?",
+        "De quelle couleur étaient les fleurs du dessus ?"
+      ],
+      "followUps": [
+        "De quel nom avez-vous signé le livre d'or ?",
+        "Qui de vous a attrapé le bouquet en sortant ?",
+        "Qu'est devenu le gâteau au premier coup de frein ?",
+        "Combien en reste-t-il, et dans le frigo de qui ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Appareil jetable",
+          "text": "L'appareil de table contient une photo de vous à la table neuf, aux marque-places « Thierry » et « L'invité de Thierry ».",
+          "ask": "Qui de vous était Thierry ?"
+        },
+        {
+          "tag": "Remerciements",
+          "text": "Les mariés vous remercient pour la mijoteuse et ajoutent : « Nous avons trouvé le mot dedans. » Vous n'aviez rien offert.",
+          "ask": "Qu'y avait-il d'écrit sur le mot dans la mijoteuse ?"
+        },
+        {
+          "tag": "Bon de pâtisserie",
+          "text": "Ce soir-là, un pâtissier a pris une commande urgente d'un petit étage. La personne l'a dessiné de mémoire.",
+          "ask": "Qu'avez-vous raté sur le dessin ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Les mariés gardaient cet étage pour leur premier anniversaire de mariage, dans onze mois.",
+          "ask": "Quel est votre plan pour cet anniversaire ?"
+        },
+        {
+          "text": "Une bague gravée était cuite dans cet étage. La mère du marié aimerait la récupérer.",
+          "ask": "Que dit la gravure ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-006",
+      "title": "Diplôme en cours",
+      "charge": "Vous vous êtes fait passer pour des conseillers conjugaux dans un village-club et avez pris des rendez-vous.",
+      "brief": "Des vacanciers des Palmiers disent avoir consulté, à la paillote 6, un couple aux tours de cou assortis. Les honoraires se réglaient en tickets boisson.",
+      "place": "Village-club Les Palmiers, paillote 6",
+      "time": "Toute la semaine, de 10 h à l'apéro",
+      "known": [
+        "À l'accueil plage, une liste compte quatorze couples et une liste d'attente.",
+        "Les tours de cou portent des cartes de salle de sport plastifiées.",
+        "Un mari termine désormais chaque phrase par « et je t'entends »."
+      ],
+      "questions": [
+        "Comment s'appelait votre cabinet ?",
+        "Qui de vous faisait le docteur, et docteur en quoi ?",
+        "Quel était votre exercice vedette ?",
+        "Quel conseil avez-vous donné aux Hamon ?",
+        "Combien de tickets boisson coûtait une séance ?",
+        "Qu'est-ce qui vous servait de porte-bloc ?"
+      ],
+      "followUps": [
+        "À quel couple avez-vous conseillé de rompre ?",
+        "À propos de quoi vous êtes-vous disputés devant un client ?",
+        "Où avez-vous dit avoir fait vos études ?",
+        "Que voulait dire votre signe de la main ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Schéma sur serviette",
+          "text": "Une serviette du bar montre un triangle aux sommets « Confiance », « Apéro » et « Qui conduit ».",
+          "ask": "Qu'y a-t-il au milieu du triangle ?"
+        },
+        {
+          "tag": "Registre des sorties",
+          "text": "Vous avez emmené six couples en « paddle réparateur ». Cinq planches sont revenues.",
+          "ask": "Que s'est-il passé au large ?"
+        },
+        {
+          "tag": "Témoignage filmé",
+          "text": "Une retraitée dit face caméra que vos conseils ont sauvé son mariage. Elle désigne un homme qui n'est pas son mari.",
+          "ask": "Qui est cet homme ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le village-club vous veut en juin comme conférenciers vedettes. Il lui faut un sujet aujourd'hui.",
+          "ask": "Quel est le titre de votre conférence ?"
+        },
+        {
+          "text": "Une de vos clientes est en réalité conseillère conjugale. Elle a pris des notes.",
+          "ask": "Sur quoi vous a-t-elle corrigés ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-007",
+      "title": "Pas le bon couple",
+      "charge": "Vous avez lancé quarante danseurs en demande en mariage sur le mauvais couple, et ce couple a dit oui.",
+      "brief": "Un client avait payé une surprise près de la fontaine de la galerie. Les danseurs ont encerclé un autre couple, au deuxième rendez-vous. Deux familles réclament des acomptes.",
+      "place": "Galerie des Crêtes, la fontaine",
+      "time": "Samedi, 13 h 15",
+      "known": [
+        "La banderole disait « Jessica, ça a toujours été toi ». La femme s'appelle Nadège.",
+        "Un homme en coupe-vent jaune attendait à côté, un écrin à la main.",
+        "L'un de vous a levé le pouce qui a lancé la musique."
+      ],
+      "questions": [
+        "Sur quelle chanson ont-ils dansé ?",
+        "Que portiez-vous tous les deux comme signe de reconnaissance ?",
+        "À quoi ressemblait le client ?",
+        "Qui a levé le pouce ?",
+        "Qu'a dit Nadège juste après oui ?",
+        "Où étiez-vous quand vous avez compris ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous offert à l'homme au coupe-vent ?",
+        "Quel danseur a démissionné sur-le-champ ?",
+        "Que vous a soufflé l'homme du deuxième rendez-vous ?",
+        "Où est le reste de la banderole ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fil de messages",
+          "text": "De votre téléphone, à 13 h 02 : « Trouvés. Chemise bleue. Quasi sûr. 70 pour cent. »",
+          "ask": "Qui l'a envoyé, et les 30 pour cent restants, c'était quoi ?"
+        },
+        {
+          "tag": "Ticket de gaufres",
+          "text": "Deux gaufres et une limonade achetées à 13 h 09, à quelques pas du repère du client.",
+          "ask": "Qui de vous a eu l'idée de la pause gaufre ?"
+        },
+        {
+          "tag": "Faire-part",
+          "text": "Nadège vous a envoyé un « Réservez la date ». Sous vos noms, on lit : « Sans qui rien ».",
+          "ask": "Quel cadeau apportez-vous ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Jessica a vu la vidéo. Elle demande qui était l'homme au coupe-vent.",
+          "ask": "Qu'avez-vous dit à Jessica ?"
+        },
+        {
+          "text": "La galerie vous a facturé la réparation d'une fontaine.",
+          "ask": "Qu'est-ce qui est tombé dans la fontaine ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-008",
+      "title": "Cale sèche",
+      "charge": "Vous avez acheté un bateau et l'avez caché dans l'allée du voisin, à l'insu de vos familles.",
+      "brief": "M. Tran a retrouvé, après trois semaines à La Baule, un bateau de six mètres sous un drap à fleurs taille king. Vous lui avez assuré qu'il avait toujours été là.",
+      "place": "14, allée des Bouleaux, côté voisin",
+      "time": "Le 3 juin, après minuit",
+      "known": [
+        "Le nom du bateau n'est peint qu'à moitié sur la coque.",
+        "Une belle-mère a demandé ce qu'il y avait sous le drap : « une voiture haute ».",
+        "Vous n'êtes jamais allés ensemble sur un lac."
+      ],
+      "questions": [
+        "Quel nom étiez-vous en train de peindre sur le bateau ?",
+        "Combien a-t-il coûté, et sur quel compte a-t-il été payé ?",
+        "Qui l'avait garé là, selon vous ?",
+        "Qui a fait la marche arrière dans l'allée ?",
+        "Qu'est-ce qui est rangé dans le bateau en ce moment ?",
+        "Quel membre de la famille a failli tout découvrir ?"
+      ],
+      "followUps": [
+        "De quelle couleur est la plus grosse fleur du drap ?",
+        "Qui de vous sort en douce pour aller s'asseoir dedans ?",
+        "Qu'est-ce que le vendeur a offert en prime ?",
+        "Comment expliquez-vous les gilets de sauvetage dans le placard ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Casquette",
+          "text": "Une casquette de capitaine avec l'un de vos prénoms cousu dedans a été trouvée sur votre oreiller.",
+          "ask": "Qui appelle qui « capitaine » ?"
+        },
+        {
+          "tag": "Lettre du syndic",
+          "text": "Le syndic inflige 40 euros par jour à M. Tran. Une enveloppe de billets réapparaît sous son paillasson.",
+          "ask": "Combien y a-t-il dans l'enveloppe ?"
+        },
+        {
+          "tag": "Glacière",
+          "text": "À bord, une glacière : des briques de jus, un bocal d'olives et une liste « Quoi dire si on se fait prendre ».",
+          "ask": "Quel est le point numéro un de la liste ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "M. Tran a sorti le bateau. Il dit qu'il se manie bien et qu'il garde les week-ends.",
+          "ask": "Quel calendrier avez-vous accepté ?"
+        },
+        {
+          "text": "Les deux familles viennent dimanche pour un barbecue. L'allée est en pleine vue.",
+          "ask": "Avec quoi allez-vous le couvrir cette fois ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-009",
+      "title": "Noces d'or",
+      "charge": "Vous vous êtes invités au dîner de croisière des noces d'or en déclarant cinquante ans de mariage.",
+      "brief": "Le dîner était réservé aux couples mariés depuis un demi-siècle. Vous avez trente ans. Vous portiez une laque grise et avez confié au commandant que le secret, c'est deux couettes.",
+      "place": "Pont 9, paquebot La Brise",
+      "time": "Quatrième soir, second service",
+      "known": [
+        "Rencontre au bowling selon la table deux, dans un abri antitempête selon la table six.",
+        "L'un de vous marchait avec une raquette de tennis en guise de canne.",
+        "Vous avez gagné une pendule en cristal pour le slow le plus long."
+      ],
+      "questions": [
+        "Où vous êtes-vous rencontrés, selon vous ?",
+        "En quelle année vous êtes-vous mariés ?",
+        "Combien avez-vous de petits-enfants, et comment s'appelle l'aîné ?",
+        "Qu'est-ce que l'un de vous a mis pour se vieillir ?",
+        "Sur quelle chanson avez-vous dansé le slow ?",
+        "Quelle dispute du dimanche avez-vous racontée au commandant ?"
+      ],
+      "followUps": [
+        "Comment était votre premier appartement ?",
+        "Quel petit-enfant est la grande déception ?",
+        "Qu'est-ce que l'un de vous a fait en Mai 68, avez-vous raconté ?",
+        "Qui de vous a failli partir vivre en Belgique en 1988 ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Taie tachée",
+          "text": "La taie d'oreiller de votre cabine est entièrement grise. Le steward a laissé un mot : « Félicitations aux deux. »",
+          "ask": "Avec quoi vous êtes-vous teint les cheveux, et acheté où ?"
+        },
+        {
+          "tag": "Gazette du bord",
+          "text": "La gazette cite l'un de vous : « À l'époque, on n'avait rien, à part l'un l'autre et un jambon. »",
+          "ask": "C'est quoi, l'histoire du jambon ?"
+        },
+        {
+          "tag": "Invitation à dîner",
+          "text": "Un vrai couple marié depuis 54 ans vous invite dimanche pour vous présenter sa fille.",
+          "ask": "Qu'apportez-vous, et en tant que qui ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le commandant propose de renouveler vos vœux à l'aube. Il lui faut la date du mariage.",
+          "ask": "Quelle date lui avez-vous donnée ?"
+        },
+        {
+          "text": "Une photo de vous figure sur la brochure de la compagnie. Votre patron collectionne les brochures.",
+          "ask": "Que direz-vous lundi ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-010",
+      "title": "Deux mixeurs",
+      "charge": "Vous avez déposé une liste pour un mariage qui n'aurait jamais lieu, et gardé deux mixeurs.",
+      "brief": "Soixante et un invités ont pioché dans votre liste pour un mariage en juin. Aucune salle n'était réservée. Il y a un mixeur dans la cuisine et un autre, inexpliqué, dans la chambre.",
+      "place": "Votre appartement, surtout le placard",
+      "time": "De février au « grand jour »",
+      "known": [
+        "Votre site de mariage indique comme lieu « une grange, détails à venir ».",
+        "Une grand-tante a envoyé une saucière et a déjà acheté sa robe.",
+        "La liste de mariage comportait un kayak."
+      ],
+      "questions": [
+        "Quelle date avez-vous mise sur les invitations ?",
+        "Quel est le cadeau le plus cher qu'on vous ait offert ?",
+        "Pourquoi y a-t-il un mixeur dans la chambre ?",
+        "Comment avez-vous justifié l'annulation ?",
+        "Qui devait être le témoin principal ?",
+        "Quel magasin tenait la liste ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous préparé dans le premier mixeur ?",
+        "Quel cadeau l'un de vous a-t-il rapporté en cachette ?",
+        "Qu'avez-vous fait du kayak dans un appartement au deuxième étage ?",
+        "Qui n'a envoyé qu'une carte, et que disait-elle ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bon de retouches",
+          "text": "Une boutique de mariage attend l'un de vous la semaine prochaine pour un second essayage, payé par une maman.",
+          "ask": "Qui va aller à ce rendez-vous ?"
+        },
+        {
+          "tag": "Gaufrier",
+          "text": "Un gaufrier gravé à vos initiales est arrivé. La gravure comporte une troisième lettre.",
+          "ask": "De qui est cette initiale ?"
+        },
+        {
+          "tag": "Discours du témoin",
+          "text": "Votre ami Fabrice envoie un brouillon de onze minutes et vous demande de confirmer l'histoire du ferry.",
+          "ask": "Que s'est-il passé sur le ferry ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Les familles se sont cotisées et ont réservé une vraie grange, en surprise. C'est dans neuf jours.",
+          "ask": "Que faites-vous dans neuf jours ?"
+        },
+        {
+          "text": "La grand-tante Odette veut récupérer sa saucière et a indiqué le cadeau de remplacement qu'elle accepte.",
+          "ask": "Qu'a demandé la tante Odette ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-011",
+      "title": "Vol pour Lisbonne",
+      "charge": "Vous avez dit à chaque famille que l'autre recevait pour Pâques, puis vous avez quitté le pays.",
+      "brief": "À 14 h, des parents attendaient sur un perron et les autres sur l'autre, chacun avec un gratin. Vous mangiez des sardines grillées à 1 500 kilomètres de là.",
+      "place": "Deux perrons à Cholet, un café au Portugal",
+      "time": "Dimanche de Pâques, 14 h",
+      "known": [
+        "Les deux familles ont reçu le même message, à un prénom près.",
+        "Un gigot a été livré à une adresse qui est celle d'un dentiste.",
+        "Vos vacances étaient réservées depuis août."
+      ],
+      "questions": [
+        "Que disait le message, mot pour mot ?",
+        "Qui a appuyé sur envoyer, et d'où ?",
+        "Qu'avez-vous publié qui vous a trahis ?",
+        "Qu'avez-vous commandé avec les sardines ?",
+        "Quel parent a appelé en premier ?",
+        "Quelle excuse avez-vous donnée en décrochant ?"
+      ],
+      "followUps": [
+        "Pour quoi avez-vous fait passer le bruit de l'océan ?",
+        "De quel gratin avez-vous le plus entendu parler ?",
+        "Quel souvenir avez-vous rapporté à chaque mère ?",
+        "Qui arrose vos plantes, et cette personne sait-elle ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Sonnette vidéo",
+          "text": "La sonnette enregistre une mère : « Eh ben, on m'a DIT que c'était chez vous », puis quarante secondes de silence.",
+          "ask": "Que s'est-il passé après le silence ?"
+        },
+        {
+          "tag": "Carte postale",
+          "text": "Une carte « On pense à vous » a été postée aux deux couples de parents avant même votre embarquement.",
+          "ask": "Qu'y a-t-il en photo au recto ?"
+        },
+        {
+          "tag": "Ticket d'excédent",
+          "text": "Au retour, votre ticket d'excédent mentionne une meule de fromage et « un cadeau d'excuses, volumineux ».",
+          "ask": "C'est quoi, ce volumineux cadeau d'excuses ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Les deux familles ont déjeuné ensemble dans un routier, ont adoré, et ne vous invitent pas à Noël.",
+          "ask": "Comment allez-vous vous faire réinviter à Noël ?"
+        },
+        {
+          "text": "Une grand-mère a pris un billet pour Lisbonne. Elle atterrit ce soir.",
+          "ask": "Où va dormir Mamie ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-012",
+      "title": "Soirée jeux sur écoute",
+      "charge": "Vous avez triché à la soirée jeux entre couples avec des oreillettes.",
+      "brief": "Après trois ans de défaites, vous avez gagné samedi avec quarante points d'avance. Puis le chien des Nguyen a avalé un petit objet sur le tapis, et il continue de parler.",
+      "place": "La salle de jeux des Nguyen",
+      "time": "Premier samedi, 21 h 37",
+      "known": [
+        "L'un de vous a deviné « le traité de Westphalie » devant le dessin d'une botte.",
+        "Une troisième voix était en ligne et lisait depuis un endroit calme.",
+        "Vous portiez tous les deux un bonnet, à l'intérieur, en juillet."
+      ],
+      "questions": [
+        "Qui était à l'autre bout de l'oreillette ?",
+        "Comment payiez-vous cette personne ?",
+        "Quel était votre mot de code en cas de problème ?",
+        "À quel jeu jouiez-vous ?",
+        "Où avez-vous acheté les oreillettes ?",
+        "Quelle réponse vous a trahis ?"
+      ],
+      "followUps": [
+        "Qu'a dit le chien, exactement ?",
+        "Qui de vous s'est entraîné devant le miroir de la salle de bains ?",
+        "Quel était le prix, et où est-il maintenant ?",
+        "Qu'est-ce que votre complice de l'ombre a commandé à manger en service ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Note du vétérinaire",
+          "text": "Les Nguyen vous transmettent une facture de 610 euros pour « objet électronique, bavard, un sur deux ».",
+          "ask": "Qui paie, et en combien de fois ?"
+        },
+        {
+          "tag": "Fiches de révision",
+          "text": "Quatre-vingts fiches dans votre boîte à gants. L'une dit : « Si on dessine une botte, dire un truc savant. »",
+          "ask": "Que dit la fiche numéro un ?"
+        },
+        {
+          "tag": "Registre médiathèque",
+          "text": "Votre souffleur a réservé une salle d'étude de 19 h à 23 h pour « urgence conjugale ».",
+          "ask": "Qu'avez-vous dit à votre souffleur qui était en jeu ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Les Nguyen avouent utiliser un miroir derrière votre chaise depuis le printemps dernier.",
+          "ask": "Quel accord avez-vous passé avec eux ?"
+        },
+        {
+          "text": "La soirée jeux se déplace dans un chalet sans réseau, et le trophée est en jeu.",
+          "ask": "Quel est votre nouveau système ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-013",
+      "title": "C'est un chat",
+      "charge": "Vous avez organisé une baby shower complète pour votre chat sans le dire avant le gâteau.",
+      "brief": "Vingt-deux personnes ont apporté des grenouillères, une poussette et des conseils sur le sommeil. À 15 h 30, le gâteau est arrivé avec le portrait au glaçage de Flan, neuf ans.",
+      "place": "Votre salon, sous les guirlandes",
+      "time": "Dimanche, 15 h 30",
+      "known": [
+        "Les invitations disaient « notre bout de chou » et priaient de ne rien demander sur le prénom.",
+        "Flan a passé quatre-vingt-dix minutes sous une couverture dans un berceau.",
+        "L'un de vous a raconté une longue attente et beaucoup de paperasse."
+      ],
+      "questions": [
+        "Quelle date du terme figurait sur l'invitation ?",
+        "Qui a coupé le gâteau ?",
+        "Quel cadeau utilisez-vous vraiment ?",
+        "Qu'avez-vous répondu à qui voulait porter le bébé ?",
+        "À quels jeux les invités ont-ils joué ?",
+        "Qui est parti en premier ?"
+      ],
+      "followUps": [
+        "Quel parfum y avait-il sous la tête de Flan ?",
+        "Quelle personne avait déjà tricoté quelque chose à la main ?",
+        "Qu'a dit une de vos mères dans la cuisine ?",
+        "Qui de vous portait l'écharpe de future maman ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bocal à pronostics",
+          "text": "Les invités ont noté le poids de naissance. Un papier dit : « six kilos, j'ai vu la queue ».",
+          "ask": "Qui a écrit ça, et depuis quand cette personne avait compris ?"
+        },
+        {
+          "tag": "Carton de poussette",
+          "text": "Une poussette à 300 euros est montée dans le couloir. Flan n'y monte que de nuit, à reculons.",
+          "ask": "Qui promène Flan, et où allez-vous ?"
+        },
+        {
+          "tag": "Enveloppe de Papi",
+          "text": "L'enveloppe de Papi contient un livret de 500 euros au nom d'un enfant qui porterait son prénom.",
+          "ask": "Quel prénom avez-vous annoncé à Papi ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Vos collègues n'étaient pas à la fête. L'entreprise vient de planifier votre congé parental.",
+          "ask": "Comment allez-vous occuper les six semaines ?"
+        },
+        {
+          "text": "Les invités ont décidé de fêter les un an de Flan et vous envoient la facture.",
+          "ask": "Quel thème ont-ils choisi ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-014",
+      "title": "Les Clés",
+      "charge": "Vous avez cambriolé votre propre maison pendant quarante minutes plutôt que d'avouer qui avait perdu les clés.",
+      "brief": "Des voisins ont signalé deux personnes en tenue de soirée s'attaquant au soupirail avec une spatule. Chacun de vous a dit à la police que l'autre « gère la situation ».",
+      "place": "Votre propre jardin, sur le côté",
+      "time": "Vendredi, 23 h 06",
+      "known": [
+        "Une échelle a été empruntée à un voisin qui dormait.",
+        "L'un de vous a perdu le fond d'un beau pantalon.",
+        "Le double des clés était depuis le début dans votre voiture, sous un macaron de parking."
+      ],
+      "questions": [
+        "Où aviez-vous passé la soirée ?",
+        "Qui avait les clés en dernier ?",
+        "Qu'avez-vous essayé en premier ?",
+        "Qui est passé par la fenêtre ?",
+        "Sur quoi cette personne a-t-elle atterri à l'intérieur ?",
+        "Quel métier avez-vous déclaré au policier ?"
+      ],
+      "followUps": [
+        "Où les clés ont-elles fini par réapparaître ?",
+        "Quels ont été les mots exacts prononcés à la fenêtre ?",
+        "Qui de vous a proposé d'appeler quelqu'un et s'est fait rembarrer ?",
+        "À quoi ressemblait la spatule après ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Chatière",
+          "text": "Une boucle de ceinture est coincée dans votre chatière. Vous n'avez pas de chat.",
+          "ask": "Pourquoi avez-vous une chatière, et à qui est la boucle ?"
+        },
+        {
+          "tag": "Carnet de police",
+          "text": "Le brigadier Morel a noté : « Le couple soutient que c'est une activité en amoureux. L'un d'eux pleure un peu. »",
+          "ask": "Qui pleurait, et à propos de quoi ?"
+        },
+        {
+          "tag": "Ticket de vestiaire",
+          "text": "Un restaurant garde un manteau non réclamé, ticket numéro 17, qui fait un bruit de clochettes.",
+          "ask": "À qui est ce manteau, et qu'y a-t-il d'autre dans la poche ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La porte d'entrée n'avait jamais été fermée à clé.",
+          "ask": "Qui devait vérifier la porte d'entrée ?"
+        },
+        {
+          "text": "La fenêtre que vous avez forcée est celle de la maison identique d'à côté.",
+          "ask": "Qu'avez-vous mangé avant de vous en apercevoir ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-015",
+      "title": "Location de courte durée",
+      "charge": "Vous avez loué la maison de vos beaux-parents pendant qu'ils dînaient dehors.",
+      "brief": "Monique et Gérard sont partis à 18 h pour le couscous du mercredi. À 18 h 20, une famille danoise de cinq déballait dans la chambre d'amis. L'annonce disait « Chic mamie ».",
+      "place": "Le pavillon de Monique et Gérard",
+      "time": "Mercredi, de 18 h 20 à 20 h 45",
+      "known": [
+        "L'annonce montrait la salle de bains de Monique avec les belles serviettes.",
+        "Une boîte à clés en forme de grenouille est apparue sur le perron.",
+        "Gérard a trouvé un inconnu dans son fauteuil, qui l'a prié de se déchausser."
+      ],
+      "questions": [
+        "Combien demandiez-vous par nuit ?",
+        "Quel règlement intérieur avez-vous affiché ?",
+        "Qu'avez-vous dit aux locataires sur Monique et Gérard ?",
+        "Comment comptiez-vous les faire repartir ?",
+        "Quelle pièce avez-vous fermée à clé, et pourquoi celle-là ?",
+        "Qu'avez-vous acheté pour embellir les lieux ?"
+      ],
+      "followUps": [
+        "Qu'a cuisiné le père danois ?",
+        "Quelle note les locataires vous ont-ils donnée ?",
+        "Qui de vous a retenu les beaux-parents à coups de dessert ?",
+        "Comment avez-vous appelé le fauteuil de Gérard dans l'annonce ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Panier d'accueil",
+          "text": "Sur le plan de travail, un panier contient les boules de pétanque de Gérard, enrubannées : « spécialités locales ».",
+          "ask": "Qu'y avait-il d'autre à Gérard dans le panier ?"
+        },
+        {
+          "tag": "Appel au restaurant",
+          "text": "Un serveur dit qu'une voix jeune a commandé pour Monique et Gérard trois plats de plus, « servis lentement ».",
+          "ask": "Que leur avez-vous commandé ?"
+        },
+        {
+          "tag": "Avis de locataire",
+          "text": "Cinq étoiles : « Charmante maison. Le vieux couple venu le soir ajoutait de l'authenticité. »",
+          "ask": "Qu'a fait Monique qui a tant plu ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Monique veut continuer à louer. Elle a augmenté le prix et vous laisse dix pour cent.",
+          "ask": "Quelle nouvelle règle Monique a-t-elle ajoutée ?"
+        },
+        {
+          "text": "La famille est restée. Le petit dernier est désormais inscrit à l'école du quartier.",
+          "ask": "Où dorment Monique et Gérard ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-016",
+      "title": "Neuf services",
+      "charge": "Vous avez introduit un poulet rôti dans un menu dégustation en neuf services.",
+      "brief": "Au quatrième service, annoncé sur la carte comme « souvenir d'un petit pois », le personnel de la Maison Verdure a senti monter de sous votre table une odeur de thym et de peau grillée.",
+      "place": "Maison Verdure, table près de la vitre",
+      "time": "Soir d'anniversaire de couple, 20 h 58",
+      "known": [
+        "Le dîner coûtait 410 euros et c'était un cadeau.",
+        "L'un de vous portait un sac de soirée anormalement grand et tiède.",
+        "Un os de pilon a été retrouvé plié dans une serviette en lin."
+      ],
+      "questions": [
+        "Où avez-vous acheté le poulet ?",
+        "Qui gardait le sac sous sa chaise ?",
+        "Qui a eu le premier morceau, et lequel ?",
+        "Qu'avez-vous dit au serveur à propos de l'odeur ?",
+        "Qui vous avait offert le dîner ?",
+        "Quel service vous a fait craquer ?"
+      ],
+      "followUps": [
+        "Sur quoi vous êtes-vous essuyé les mains ?",
+        "Quelle autre table en a réclamé ?",
+        "Quels accompagnements aviez-vous apportés ?",
+        "Qu'a dit le chef en sortant de sa cuisine ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Vestiaire",
+          "text": "La préposée note votre manteau « gras, lourd, sent très bon » et a trouvé dans la doublure deux fourchettes de chez vous.",
+          "ask": "Pourquoi avoir apporté vos propres fourchettes ?"
+        },
+        {
+          "tag": "Croquis du chef",
+          "text": "Le chef a dessiné un nouveau service inspiré de ce qu'il a vu sous votre table. La cloche en plastique y figure.",
+          "ask": "Comment va-t-il l'appeler ?"
+        },
+        {
+          "tag": "Texto de merci",
+          "text": "Message à la personne qui régalait : « Très copieux, impossible d'avaler une bouchée de plus. » Envoyé à 20 h 12, avant le repas.",
+          "ask": "Quel plat lui avez-vous désigné comme le meilleur ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un critique gastronomique dînait à côté et encense la maison pour son poulet.",
+          "ask": "Que direz-vous au chef de faire, puisqu'il ne sait pas le préparer ?"
+        },
+        {
+          "text": "La personne qui a offert le dîner veut vous y ramener vendredi prochain, avec elle.",
+          "ask": "Qu'allez-vous introduire cette fois ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-017",
+      "title": "Parlons-en",
+      "charge": "Vous avez lancé un podcast sur le couple, et six couples qui l'écoutent se sont séparés.",
+      "brief": "« Nous, on parle » s'enregistre dans un placard tapissé de serviettes de plage. Il a 900 auditeurs. Six couples parmi eux ont porté plainte, séparément, depuis des adresses séparées.",
+      "place": "Le studio-placard de l'entrée",
+      "time": "Le jeudi, 21 h pile ou à peu près",
+      "known": [
+        "L'épisode 12 s'intitule « Avec de l'amour, on devine ».",
+        "Un épisode s'arrête au milieu d'une phrase, sur un bruit de porte de placard.",
+        "Votre sponsor, un marchand de matelas local, vend maintenant du une place."
+      ],
+      "questions": [
+        "Par quelle phrase commence chaque épisode ?",
+        "Quelle est votre règle d'or la plus célèbre pour les couples ?",
+        "Que s'est-il passé juste avant que la porte du placard claque ?",
+        "Comment appelez-vous vos auditeurs ?",
+        "Quel surnom a échappé à l'antenne, et déplaît à l'un de vous ?",
+        "Combien de serviettes de plage y a-t-il sur les murs ?"
+      ],
+      "followUps": [
+        "Le problème de quel ami avez-vous raconté sans changer le prénom ?",
+        "Quelle note vous donne votre pire avis ?",
+        "De quel bruitage abusez-vous ?",
+        "Quel épisode avez-vous supprimé, et que contenait-il ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Rushes audio",
+          "text": "Un fichier brut laisse entendre l'un de vous chuchoter : « Dis que tu aimes ma mère ou je garde ça au montage. »",
+          "ask": "Qu'est-ce qui a été coupé ensuite ?"
+        },
+        {
+          "tag": "Courrier d'auditeur",
+          "text": "Un certain Cyril écrit que votre « heure hebdomadaire des reproches » a rompu ses fiançailles. L'écrin est joint.",
+          "ask": "Qu'avez-vous conseillé à Cyril de faire ?"
+        },
+        {
+          "tag": "Commande de mugs",
+          "text": "Deux cents mugs « Nous, on parle » sont arrivés, avec l'un de vos visages gratté sur chacun.",
+          "ask": "Quel visage, et qui l'a gratté ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Une plateforme offre 80 000 euros si vous tenez ensemble deux saisons de plus. Elle exige un serment.",
+          "ask": "Qu'est-ce que vous jurez chacun d'arrêter de faire ?"
+        },
+        {
+          "text": "Les six couples ont lancé leur propre podcast sur vous. L'épisode un est en ligne.",
+          "ask": "Comment s'appelle leur émission ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-018",
+      "title": "Coup de façade",
+      "charge": "Vous avez saboté l'émission de rénovation des voisins pour que votre maison fasse mieux.",
+      "brief": "L'équipe de « Cabane ou château » venait dévoiler le nouveau jardin des Aubert. Il contenait quarante-quatre flamants en plastique et une cuvette de WC plantée de pétunias.",
+      "place": "Allée des Érables, numéros 22 et 24",
+      "time": "Jour de la révélation, 4 h 50",
+      "known": [
+        "Votre pelouse avait été tondue la veille en bandes diagonales.",
+        "L'animatrice a reçu un mauvais itinéraire et a fini sur votre perron avec une caméra.",
+        "Du terreau frais a été trouvé dans votre baignoire."
+      ],
+      "questions": [
+        "Qu'avez-vous ajouté en premier à leur jardin ?",
+        "D'où venait la cuvette ?",
+        "Qu'avez-vous dit à l'animatrice sur votre perron ?",
+        "À quelle heure avez-vous mis le réveil ?",
+        "Qui faisait le guet, et depuis quelle fenêtre ?",
+        "Qu'est-ce que les Aubert vous avaient fait pour mériter ça ?"
+      ],
+      "followUps": [
+        "Comment avez-vous rapporté quarante-quatre flamants sans être vus ?",
+        "Comment vous appeliez-vous au talkie-walkie ?",
+        "Qui de vous a mis le pied dans le bassin à carpes ?",
+        "Qu'avez-vous offert au paysagiste pour qu'il regarde ailleurs ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Nain de jardin",
+          "text": "Un nain à caméra cachée a filmé deux silhouettes en peignoirs assortis, dont une mangeait des céréales en creusant.",
+          "ask": "Qui a apporté les céréales ?"
+        },
+        {
+          "tag": "Petite annonce",
+          "text": "« Donne WC, à prendre ce soir » : la réponse est partie d'une adresse qui contient votre date de mariage.",
+          "ask": "Qu'avez-vous dit vouloir en faire ?"
+        },
+        {
+          "tag": "Bande-annonce",
+          "text": "On y voit l'un de vous en larmes face à la caméra : « Les pauvres gens. Qui peut faire une chose pareille ? »",
+          "ask": "Les larmes de qui, et obtenues comment ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le public adore le jardin aux flamants. La chaîne veut savoir qui l'a conçu.",
+          "ask": "Comment s'appelle votre agence de paysagistes ?"
+        },
+        {
+          "text": "Les Aubert ont inscrit votre maison pour la saison deux. Vous avez signé un papier sur le perron.",
+          "ask": "Qu'ont-ils le droit de changer ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-019",
+      "title": "Dernier couple debout",
+      "charge": "Vous avez gagné un concours de danse de couple, et nul ne peut prouver que vous avez blessé quelqu'un.",
+      "brief": "Quatorze couples se sont présentés au Bal des vendanges. Douze ont abandonné en une chanson, pour de petites entorses. Aucun juge n'a vu de contact. Vous avez eu 6 et la coupe.",
+      "place": "Salle des Aulnes, la moitié cirée",
+      "time": "Samedi, pendant la seconde rumba",
+      "known": [
+        "Un paquet de lentilles ouvert a été trouvé près de la table du punch.",
+        "L'un de vous portait des chaussures à claquettes à un bal de salon.",
+        "Votre chorégraphie comportait une figure nommée au programme « le Grand Coude »."
+      ],
+      "questions": [
+        "Comment s'appelait votre numéro ?",
+        "De quelle couleur était la tenue de la personne qui menait ?",
+        "Qui est tombé en premier ?",
+        "Comment les lentilles sont-elles arrivées sur le parquet ?",
+        "Où avez-vous appris le Grand Coude ?",
+        "Qu'avez-vous dit aux tenants du titre avant la musique ?"
+      ],
+      "followUps": [
+        "Qu'ont écrit les juges sur votre fiche ?",
+        "Qui de vous a répété avec un lampadaire ?",
+        "Sur quelle chanson le troisième couple est-il tombé ?",
+        "Où est la coupe, et qu'y a-t-il dedans ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cours de danse",
+          "text": "Vous avez pris une leçon. Le professeur a écrit « ne revenez pas, par pitié » et souligné votre nom.",
+          "ask": "Que s'est-il passé à la leçon ?"
+        },
+        {
+          "tag": "Poche de glace",
+          "text": "Les champions, les Vidal, vous ont posté une poche de glace fondue avec ce mot : « Aux régionales. On y sera. »",
+          "ask": "Qu'avez-vous répondu ?"
+        },
+        {
+          "tag": "Vidéo d'un petit-fils",
+          "text": "On y voit l'un de vous articuler « maintenant » juste avant un virage très sec.",
+          "ask": "Que voulait dire « maintenant » ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Aux régionales, un commissaire de piste n'a qu'une mission : surveiller vos pieds.",
+          "ask": "Quelle est votre nouvelle stratégie ?"
+        },
+        {
+          "text": "Les douze couples blessés sont à votre porte avec un grand gâteau et des questions.",
+          "ask": "Qu'y a-t-il d'écrit sur le gâteau ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-020",
+      "title": "Amis de location",
+      "charge": "Vous avez engagé des comédiens pour jouer vos amis à votre propre pendaison de crémaillère.",
+      "brief": "Une de vos mères a rencontré six amis proches aux souvenirs communs très détaillés. Tous six sont dans la même troupe de théâtre amateur. L'un d'eux n'a jamais quitté son accent anglais.",
+      "place": "Votre nouvelle maison, l'îlot de cuisine",
+      "time": "Samedi, de 18 h à 21 h selon contrat",
+      "known": [
+        "Au dos d'un carton de déménagement : « 22 euros de l'heure plus grignotage ».",
+        "Deux des amis ont rompu bruyamment, ce qui n'était pas au texte.",
+        "À 21 h précises, tous les six ont remis leur manteau au milieu d'une phrase."
+      ],
+      "questions": [
+        "Comment s'appelait l'ami anglais ?",
+        "Où vous êtes-vous tous « rencontrés », d'après le texte ?",
+        "Quel ami était censé avoir été témoin à votre mariage ?",
+        "Quelle plaisanterie entre vous aviez-vous écrite ?",
+        "Quelle question d'une mère est restée sans réponse ?",
+        "Comment les avez-vous payés ?"
+      ],
+      "followUps": [
+        "Avec quel comédien a-t-on voulu marier un cousin ?",
+        "À quoi un des amis dit-il avoir survécu avec vous ?",
+        "Qu'avez-vous coupé dans le texte faute de budget ?",
+        "Qui a fait des heures en plus, et combien cela vous a-t-il coûté ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Classeur du texte",
+          "text": "Un classeur à l'onglet « Souvenirs de brunch » porte en rouge : « Kévin est allergique aux crevettes. Tenez bon. »",
+          "ask": "Que s'est-il passé quand les crevettes sont arrivées ?"
+        },
+        {
+          "tag": "Affiche de théâtre",
+          "text": "Une de vos mères a pris des places au premier rang. Le premier rôle est votre « copain de fac de médecine ».",
+          "ask": "Comment expliquerez-vous la reconversion du médecin ?"
+        },
+        {
+          "tag": "Livre d'or",
+          "text": "Un ami a signé : « Super séjour. S'il vous faut un grand-père à Pâques, j'ai le registre. »",
+          "ask": "Pour quoi avez-vous encore besoin d'eux ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Une de vos mères les a invités tous les six à Noël et a brodé des chaussettes à leurs noms de rôle.",
+          "ask": "Quels noms sont brodés sur les chaussettes ?"
+        },
+        {
+          "text": "Les comédiens ont augmenté leur tarif et disent qu'ils en savent long sur vous, maintenant.",
+          "ask": "Que savent-ils, exactement ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "couples-021",
+      "title": "Guichet des retours",
+      "charge": "Chacun de vous a rapporté le cadeau d'anniversaire de mariage de l'autre, et vous vous êtes croisés dans la file.",
+      "brief": "À 9 h 05, au lendemain de vos cinq ans de mariage, vous faisiez la queue l'un derrière l'autre dans un grand magasin, chacun avec un carton et un merci encore tout frais.",
+      "place": "Grands Magasins Dumas, caisse 3",
+      "time": "Le lendemain, 9 h 05",
+      "known": [
+        "La veille, les deux cadeaux ont été qualifiés de « parfaits » en vidéo.",
+        "Un des cartons était réemballé comme cadeau « pour ma mère ».",
+        "La vendeuse, Nadine, dix-neuf ans de maison, a appelé un responsable."
+      ],
+      "questions": [
+        "Qu'avez-vous offert chacun ?",
+        "Qu'avez-vous dit chacun en ouvrant le vôtre ?",
+        "Qui de vous est arrivé en premier dans la file ?",
+        "Quelle excuse avez-vous donnée pour être au magasin ?",
+        "Qu'alliez-vous acheter avec le remboursement ?",
+        "Où avez-vous dîné hier soir ?"
+      ],
+      "followUps": [
+        "Que disait la carte ?",
+        "Qu'a dit Nadine au responsable ?",
+        "Quel cadeau a coûté le plus cher, et de combien ?",
+        "Qui a vu l'autre en premier, et a tenté de se cacher où ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Micro du guichet",
+          "text": "On entend l'un de vous dire : « Moi, j'en rapporte un autre qui lui ressemble exactement. »",
+          "ask": "Qu'a répondu l'autre ?"
+        },
+        {
+          "tag": "Relevé bancaire",
+          "text": "Les deux cadeaux ont été payés avec la carte du compte joint, à neuf minutes d'écart, à la même caisse.",
+          "ask": "Comment vous êtes-vous ratés la première fois ?"
+        },
+        {
+          "tag": "Vidéo du soir",
+          "text": "On y voit l'un de vous porter le cadeau à l'envers en assurant que « ça se porte comme ça en Italie ».",
+          "ask": "À quoi le cadeau était-il censé servir ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le magasin ne fait que des échanges. Vous devez repartir avec un seul article commun de même valeur.",
+          "ask": "Avec quoi êtes-vous repartis ?"
+        },
+        {
+          "text": "Vos familles viennent ce soir voir les cadeaux auxquels elles ont participé.",
+          "ask": "Qu'allez-vous leur montrer ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    }
+  ]
+}

@@ -1,0 +1,1185 @@
+{
+ "schema": 1,
+ "version": 1,
+ "lang": "en",
+ "category": "afterdark",
+ "pack": "afterdark",
+ "cases": [
+  {
+   "id": "afterdark-001",
+   "title": "Overdressed",
+   "charge": "You got thrown out of a nudist resort for overdressing.",
+   "brief": "Management at Sunny Acres reports two guests in parkas, ski pants and one balaclava. Other members felt stared at by the sheer amount of fabric.",
+   "place": "Sunny Acres, shuffleboard court",
+   "time": "Saturday, 12:40 p.m., 91 degrees",
+   "known": [
+    "You signed the membership waiver without reading it.",
+    "One of you kept a scarf on in the hot tub area.",
+    "The front desk offered you a towel and you asked for another."
+   ],
+   "questions": [
+    "What made you sign up?",
+    "How many layers were you each wearing?",
+    "Which item did you refuse to take off?",
+    "What did the manager say to you?",
+    "What did you talk about with the shuffleboard couple?",
+    "Where did you eat lunch?"
+   ],
+   "followUps": [
+    "What did you think the brochure was advertising?",
+    "Which of you nearly gave in?",
+    "Who fainted from the heat, and onto whom?",
+    "What did you bring in your beach bag?"
+   ],
+   "evidence": [
+    {
+     "tag": "Membership card",
+     "text": "Your membership card photo shows one of you in a turtleneck, with the word 'PENDING' stamped hard.",
+     "ask": "What happened at photo time?"
+    },
+    {
+     "tag": "Gear receipt",
+     "text": "A thermal base layer set and hand warmers were bought on the way, in July.",
+     "ask": "Who insisted on hand warmers?"
+    },
+    {
+     "tag": "Member letter",
+     "text": "A retiree named Walt writes: 'Nobody has made eye contact that intense with a zipper in years.'",
+     "ask": "What did Walt ask you about your zipper?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The resort will let you back if you attend the potluck in the spirit of the place.",
+     "ask": "What are you bringing, and where will it sit?"
+    },
+    {
+     "text": "Your boss is a member and recognized your voice through the balaclava.",
+     "ask": "What is your cover for Monday?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-002",
+   "title": "The Toast",
+   "charge": "You crashed your ex's wedding and gave a toast that got a standing ovation.",
+   "brief": "Guests describe the speech as moving, specific and far too informed. The groom asked for a copy. The bride has not stopped looking at her new husband.",
+   "place": "Riverside Barn, head table",
+   "time": "Saturday, 7:30 p.m.",
+   "known": [
+    "Your invitation was addressed to a different person.",
+    "The toast mentioned a birthmark and then moved on quickly.",
+    "One of you cried into the bread basket."
+   ],
+   "questions": [
+    "Whose ex is it?",
+    "How did the toast begin?",
+    "What private detail did you almost say out loud?",
+    "Who held the microphone?",
+    "What did the ex mouth at you?",
+    "Which table did you sit at?"
+   ],
+   "followUps": [
+    "What was the nickname you let slip?",
+    "Which of you got asked to dance, and by whom?",
+    "What did the groom's mother whisper?",
+    "What did you take home from the gift table?"
+   ],
+   "evidence": [
+    {
+     "tag": "Note cards",
+     "text": "Your index cards include 'do NOT bring up Cabo' underlined, followed by a long account of Cabo.",
+     "ask": "What happened in Cabo?"
+    },
+    {
+     "tag": "Bar tab",
+     "text": "Six glasses of liquid courage on one tab, under the name 'Best Man's Friend, Allegedly.'",
+     "ask": "Who said you were the best man's friend?"
+    },
+    {
+     "tag": "Videographer's cut",
+     "text": "The wedding video lingers for nine seconds on the ex's face during your phrase 'and those hands.'",
+     "ask": "What were you saying about the hands?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The couple wants you to give the same toast at their first anniversary.",
+     "ask": "What will you leave out this time?"
+    },
+    {
+     "text": "The groom says he has heard that story before, and his version has you crying.",
+     "ask": "What really happened in the groom's version?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-003",
+   "title": "Wrong Chat",
+   "charge": "You sent the group chat a screenshot of you two talking about the group chat.",
+   "brief": "At 11:52 p.m. 'BRUNCH LEGENDS' received a screenshot ranking all seven members. Three have left. One has changed the group photo to a rank.",
+   "place": "Your couch, one phone",
+   "time": "Tuesday, 11:52 p.m.",
+   "known": [
+    "The screenshot shows a battery at 4 percent.",
+    "One member is ranked 'sweet but a lot.'",
+    "The message was deleted after nine people had seen it, in a chat of seven."
+   ],
+   "questions": [
+    "Who was ranked last?",
+    "Who sent it, and from whose phone?",
+    "What was the first reply?",
+    "What did you claim it was for?",
+    "What did you call Priya in the screenshot?",
+    "What did you eat while waiting for reactions?"
+   ],
+   "followUps": [
+    "Which of you wrote the harshest line?",
+    "Who are the two extra readers?",
+    "What did you send next to fix it?",
+    "What was the criteria for the ranking?"
+   ],
+   "evidence": [
+    {
+     "tag": "Typing bubbles",
+     "text": "One member's typing bubbles ran for forty-one minutes and then sent only 'wow ok.'",
+     "ask": "Who was it, and what did you text them privately?"
+    },
+    {
+     "tag": "Spa voucher",
+     "text": "You bought an apology massage voucher for the lowest-ranked friend. It is for one person, for thirty minutes.",
+     "ask": "Who did you give it to, and what did they say?"
+    },
+    {
+     "tag": "Notes app",
+     "text": "A draft in your notes is titled 'Explanation v6 (the hacking one).'",
+     "ask": "What does version six claim?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The group has made a new chat without you, and somebody added you by mistake.",
+     "ask": "What did you read before they noticed?"
+    },
+    {
+     "text": "Brunch is Sunday, seating is assigned, and you are both at a table with the person ranked last.",
+     "ask": "What do you say first?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-004",
+   "title": "Occupied",
+   "charge": "You used your neighbors' hot tub for four months, and the house was not empty.",
+   "brief": "The Whitmores were believed to be in Scottsdale since January. They were upstairs with the lights off, too polite to say anything, with a good view.",
+   "place": "The Whitmores' back deck",
+   "time": "Wednesdays and Saturdays, 10 p.m.",
+   "known": [
+    "Your robes are on a hook by their sliding door.",
+    "A candle and a speaker were found under the cover.",
+    "Mrs. Whitmore knows your pet names for each other."
+   ],
+   "questions": [
+    "What made you think they were gone?",
+    "What did you play on the speaker?",
+    "What do you call each other out there?",
+    "What did you say about the Whitmores while soaking?",
+    "What snack did you bring?",
+    "How did you get over the fence?"
+   ],
+   "followUps": [
+    "Which of you did karaoke, and what song?",
+    "What did you borrow from their fridge?",
+    "What argument did they hear twice?",
+    "What did you do when an upstairs light came on?"
+   ],
+   "evidence": [
+    {
+     "tag": "Thank-you card",
+     "text": "A card under your door reads: 'We think you should tell your mother. You know about what.' Signed, the Whitmores.",
+     "ask": "What should you tell your mother?"
+    },
+    {
+     "tag": "Chlorine bill",
+     "text": "The Whitmores have itemized four months of chemicals, plus a line for 'earplugs.'",
+     "ask": "What were they trying not to hear?"
+    },
+    {
+     "tag": "Swim trunks",
+     "text": "A pair of trunks with a cartoon hot sauce bottle was found in their filter.",
+     "ask": "Whose trunks are those, and how did you get home?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The Whitmores miss you. They want you back on Saturdays, with them in it.",
+     "ask": "What excuse did you give for this Saturday?"
+    },
+    {
+     "text": "Mr. Whitmore has a journal of your conversations and wants to know how one of them ended.",
+     "ask": "How did that story end?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-005",
+   "title": "Encore at Sunset Manor",
+   "charge": "You sent a bachelorette party dancer to a retirement home, and they rebooked.",
+   "brief": "'Officer Thunder' arrived at Sunset Manor with a boombox at 2 p.m. He was greeted by twenty-six residents and a waiting list. The bride-to-be is still waiting.",
+   "place": "Sunset Manor, activity room",
+   "time": "Saturday, 2:00 p.m.",
+   "known": [
+    "The booking form lists the address by someone's grandmother's room number.",
+    "A resident named Dot asked for his license and a second song.",
+    "The activity calendar now says 'Thunder, Thursdays.'"
+   ],
+   "questions": [
+    "Who typed in the address?",
+    "What did you pay, and with whose card?",
+    "What did you tell the bride?",
+    "What was the first song?",
+    "Where were you sitting during the performance?",
+    "What did Grandma tip him with?"
+   ],
+   "followUps": [
+    "Which resident joined in?",
+    "What did the nurse say about blood pressure?",
+    "What did you offer the bride instead?",
+    "What did Thunder ask you for afterward?"
+   ],
+   "evidence": [
+    {
+     "tag": "Booking invoice",
+     "text": "A charge for 'Officer Thunder, 90 min, with encore' has been approved twice from your phone.",
+     "ask": "Why did you approve it twice?"
+    },
+    {
+     "tag": "Bingo card",
+     "text": "A bingo card with one dollar bill stapled in the free space was found in your purse or wallet.",
+     "ask": "How did you end up playing?"
+    },
+    {
+     "tag": "Resident review",
+     "text": "A resident writes: 'Better than the accordion man. The two who booked him seemed nervous and then very relaxed.'",
+     "ask": "What made you relax?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The bride has shown up at Sunset Manor and Dot will not share.",
+     "ask": "What deal did you make between them?"
+    },
+    {
+     "text": "Officer Thunder says he has been hired full time and wants you as his managers.",
+     "ask": "What is his new stage name for seniors?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-006",
+   "title": "Your Own Window",
+   "charge": "You climbed out a window at dawn to avoid an awkward goodbye, from your own apartment.",
+   "brief": "A neighbor watched one of you drop into the hydrangeas at 6:10, shoes in hand. The other was still inside making two coffees.",
+   "place": "Apartment 2C, the back window",
+   "time": "Sunday, 6:10 a.m.",
+   "known": [
+    "The lease is in the climber's name.",
+    "A note on the pillow read 'Had fun. Lock up.'",
+    "The climber waited two hours at a gas station."
+   ],
+   "questions": [
+    "Which of you climbed out?",
+    "What did you use to write the note?",
+    "What did you do the night before?",
+    "What did you tell the person at the gas station?",
+    "What did you leave behind that gave you away?",
+    "How did you get back in?"
+   ],
+   "followUps": [
+    "What did you say when you saw each other again?",
+    "What did you buy at the gas station?",
+    "Which shoe did not make it?",
+    "Who was the second coffee for, really?"
+   ],
+   "evidence": [
+    {
+     "tag": "Hydrangea report",
+     "text": "The landlord found a person-shaped dent in the bushes and a sock with cartoon tacos.",
+     "ask": "Whose sock is it?"
+    },
+    {
+     "tag": "Rideshare history",
+     "text": "A ride was ordered from your own address to your own address, with a two-hour stop.",
+     "ask": "What did you do on the stop?"
+    },
+    {
+     "tag": "Coffee order",
+     "text": "A voice assistant log: 'Add to list: the good creamer, they might stay.'",
+     "ask": "Who said it, and what did they mean by stay?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The other person also left by a different window, and you met at the gas station.",
+     "ask": "What did you say at the pump?"
+    },
+    {
+     "text": "Your landlord has added a clause banning window exits and wants to hear why.",
+     "ask": "What is your official reason?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-007",
+   "title": "Forty Joshes",
+   "charge": "You held a fake speed-dating night to find one specific guy named Josh.",
+   "brief": "The flyer read 'Joshes Only. You Know Why.' Forty Joshes arrived at The Tipsy Heron. Several say they did not know why and came anyway.",
+   "place": "The Tipsy Heron, back room",
+   "time": "Thursday, 7 to 11 p.m.",
+   "known": [
+    "All you knew about him was 'good forearms, owns a ladder.'",
+    "Each Josh was given a numbered sticker.",
+    "One of you blew a whistle every four minutes."
+   ],
+   "questions": [
+    "What happened the night you first met Josh?",
+    "Which of you is looking for him?",
+    "What question did you ask every Josh?",
+    "What number was the best one?",
+    "What did you tell the Joshes this was about?",
+    "What did you drink to get through it?"
+   ],
+   "followUps": [
+    "What did Josh number 17 bring as a gift?",
+    "Who did the other one of you fall for?",
+    "What detail about Josh did you misremember?",
+    "What did you charge at the door?"
+   ],
+   "evidence": [
+    {
+     "tag": "Score sheet",
+     "text": "Your sheet ranks forearms from one to ten. Josh 23 has a ten, a circle and a phone number in lipstick.",
+     "ask": "Whose lipstick?"
+    },
+    {
+     "tag": "Ladder photo",
+     "text": "A Josh sent a photo of himself on a ladder with the caption 'is this what you meant.'",
+     "ask": "What did you reply?"
+    },
+    {
+     "tag": "Jacket",
+     "text": "You have been carrying a man's denim jacket, size large, with a receipt for gutter guards.",
+     "ask": "Where did the jacket come from?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The real Josh is named Josiah and has been at the bar the whole time.",
+     "ask": "What did he hear you say?"
+    },
+    {
+     "text": "The Joshes have formed a group chat and are planning a reunion with you as hosts.",
+     "ask": "What is the theme?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-008",
+   "title": "The Key Left",
+   "charge": "You got handcuffed together at a party, and the key left with a magician.",
+   "brief": "The Great Vincenzo locked you together at 10 p.m. for a trick, took another booking and drove to Tulsa. It has been thirty-nine hours.",
+   "place": "A birthday party, then everywhere",
+   "time": "Since Saturday, 10:00 p.m.",
+   "known": [
+    "You went to work together on Monday.",
+    "A sweater was cut into a two-person garment.",
+    "The bathroom arrangement involves singing."
+   ],
+   "questions": [
+    "Which wrists are cuffed?",
+    "What do you sing in the bathroom?",
+    "Who slept on the outside of the bed?",
+    "What did you tell your boss?",
+    "What did you try to cut the chain with?",
+    "What did you eat with one hand each?"
+   ],
+   "followUps": [
+    "Which of you had a date that night, and what happened?",
+    "What did you learn about your partner that you regret?",
+    "How did you handle pants?",
+    "What did the locksmith say when he saw them?"
+   ],
+   "evidence": [
+    {
+     "tag": "Hardware purchase",
+     "text": "You bought bolt cutters, a shower curtain and a second pillow, all at once.",
+     "ask": "What was the curtain for?"
+    },
+    {
+     "tag": "Date's text",
+     "text": "A dinner date texted: 'I said bring whoever. I did not think whoever would be attached.'",
+     "ask": "How did dinner for three go?"
+    },
+    {
+     "tag": "Magician voicemail",
+     "text": "Vincenzo, from a diner: 'Say the word I taught you. You remember the word, right?'",
+     "ask": "What is the word?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The cuffs are a toy with a release button, and they have had one the whole time.",
+     "ask": "Which of you knew about the button?"
+    },
+    {
+     "text": "Vincenzo's return trip is delayed until your partner's high school reunion, this Friday.",
+     "ask": "How are you introducing each other?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-009",
+   "title": "Official Mirror Selfie",
+   "charge": "You posted a very flattering mirror selfie to your company's official page.",
+   "brief": "At 12:14 a.m. the Pinnacle Gutter Solutions page published a smoldering bathroom photo captioned 'you up.' It has 6,000 shares and one from the owner's mother.",
+   "place": "A bathroom with good lighting",
+   "time": "Friday, 12:14 a.m.",
+   "known": [
+    "Both of you are listed as page administrators.",
+    "The photo includes a company pen used as a prop.",
+    "It stayed up for fifty minutes."
+   ],
+   "questions": [
+    "Who is in the photo?",
+    "Who was it meant for?",
+    "Who took the shot?",
+    "What caption did you try before you posted it?",
+    "Who noticed first?",
+    "What did you post to cover it?"
+   ],
+   "followUps": [
+    "How many takes did it take?",
+    "What was draped over the shower rod?",
+    "Which client liked it, and what did they comment?",
+    "What did you say to your boss at 8 a.m.?"
+   ],
+   "evidence": [
+    {
+     "tag": "Camera roll",
+     "text": "Forty-seven outtakes are synced to the company drive. Number 31 features a gutter downspout.",
+     "ask": "What was the downspout for?"
+    },
+    {
+     "tag": "Sales report",
+     "text": "Gutter quote requests rose 300 percent. Nine callers asked for 'the one in the mirror.'",
+     "ask": "What did you tell the callers?"
+    },
+    {
+     "tag": "Incident form",
+     "text": "An HR form filled out by one of you describes the event as 'a lighting test.'",
+     "ask": "What were you testing the lighting for?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The owner wants the same photo on the company truck, very large.",
+     "ask": "Which side of the truck, and what will it say?"
+    },
+    {
+     "text": "The intended recipient just saw it on the news and has texted one word.",
+     "ask": "What was the word?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-010",
+   "title": "In Loving Memory",
+   "charge": "You held a memorial service for a situationship, with catering.",
+   "brief": "Thirty mourners in black gathered to honor 'Whatever Me and Tyler Were.' It lasted four months. There was a slideshow, a shrimp platter and Tyler.",
+   "place": "Community room, The Palms Apartments",
+   "time": "Sunday, 5:00 p.m.",
+   "known": [
+    "The program calls it 'gone before it had a label.'",
+    "Tyler attended because he saw free food.",
+    "An urn held one phone charger."
+   ],
+   "questions": [
+    "Which of you had been seeing Tyler?",
+    "What was on the final slide?",
+    "Who gave the eulogy?",
+    "What was Tyler's last text?",
+    "What did you burn or bury?",
+    "What song played as people left?"
+   ],
+   "followUps": [
+    "What did Tyler say at the open microphone?",
+    "Which of you ordered the shrimp, and how much?",
+    "Who left with Tyler?",
+    "What habit of his got its own tribute?"
+   ],
+   "evidence": [
+    {
+     "tag": "Florist card",
+     "text": "A wreath reads 'He Was Not Ready For Anything Serious,' billed to you in two halves.",
+     "ask": "Who wrote that line?"
+    },
+    {
+     "tag": "Hoodie",
+     "text": "A man's hoodie displayed on an easel was later found, slept in, on your couch.",
+     "ask": "Who slept in the hoodie?"
+    },
+    {
+     "tag": "Guest book",
+     "text": "Tyler signed it: 'Great turnout. Are we still on for Friday?'",
+     "ask": "What happens on Friday?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Tyler was so moved he has asked for a real relationship, in front of everyone.",
+     "ask": "What did you answer?"
+    },
+    {
+     "text": "Guests have requested a memorial for your own situationship. You know which one.",
+     "ask": "Which one is it?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-011",
+   "title": "Donated",
+   "charge": "You went for a midnight swim, and your clothes were donated to charity.",
+   "brief": "A clothing-drive volunteer tagged two unattended piles by the lake for donation. The two of you walked home in separate canoe tarps.",
+   "place": "Loon Lake, the public dock",
+   "time": "Saturday, 12:35 a.m.",
+   "known": [
+    "Your car keys went with the pants.",
+    "A patrol officer offered you a ride and then withdrew it.",
+    "By noon your jeans were on a rack for $3."
+   ],
+   "questions": [
+    "Whose idea was the swim, and what was the dare?",
+    "Who noticed the clothes were gone?",
+    "What did each of you use to keep your tarp from slipping?",
+    "Which streets did you take home?",
+    "Who did you run into on the way?",
+    "What did it cost to buy your clothes back?"
+   ],
+   "followUps": [
+    "What did the officer say through the window?",
+    "Which of you screamed at the fish?",
+    "What did you shout to the neighbor?",
+    "Which item is still missing, and who has it?"
+   ],
+   "evidence": [
+    {
+     "tag": "Rack tag",
+     "text": "A thrift tag reads 'Two outfits, lake damp, strong perch. Sold as a set.'",
+     "ask": "What else was in the pockets?"
+    },
+    {
+     "tag": "Door camera",
+     "text": "A neighbor's footage shows two tarps shuffling past and one tarp stopping to fix its hair.",
+     "ask": "Who stopped to fix their hair?"
+    },
+    {
+     "tag": "Deacon's note",
+     "text": "The deacon left a note: 'We have your wallet. We have also read the little card in it.'",
+     "ask": "What does the little card say?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Your boss bought your shirt and is wearing it to the Monday meeting.",
+     "ask": "How will you get it back?"
+    },
+    {
+     "text": "The church asks you to model the next clothing drive fashion show.",
+     "ask": "What outfit did you agree to?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-012",
+   "title": "Itemized Losses",
+   "charge": "You lost a game of strip poker to a table of accountants, and they itemized.",
+   "brief": "The Farber and Lund tax team collected your socks, belt, watch and one retainer, each with depreciation. You left in a tablecloth with a receipt.",
+   "place": "Hotel conference suite 410",
+   "time": "April 16, 1:00 a.m.",
+   "known": [
+    "Your receipt has twelve line items and a subtotal.",
+    "One accountant did not remove so much as his glasses.",
+    "You claimed to be 'very good at cards.'"
+   ],
+   "questions": [
+    "Who suggested the game?",
+    "What did you lose first?",
+    "What was your worst hand?",
+    "Which accountant was the shark?",
+    "What did you try to write off?",
+    "What were you still wearing under the tablecloth?"
+   ],
+   "followUps": [
+    "What did they appraise your underwear at?",
+    "Which of you bluffed with your shoes?",
+    "What was the room service charge for?",
+    "What did they offer to audit instead?"
+   ],
+   "evidence": [
+    {
+     "tag": "Ledger page",
+     "text": "A ledger lists 'novelty boxers, lobster print, fair market value 40 cents.'",
+     "ask": "Whose boxers are lobster print?"
+    },
+    {
+     "tag": "Elevator camera",
+     "text": "The lobby elevator shows you riding with a potted plant held strategically between you.",
+     "ask": "Where did you get out?"
+    },
+    {
+     "tag": "1099 form",
+     "text": "A tax form reports your socks as income to a man named Gerald.",
+     "ask": "What is Gerald planning to do with them?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "They will return everything if you work their booth at the county tax fair.",
+     "ask": "What is your booth costume?"
+    },
+    {
+     "text": "The hotel reports the tablecloth missing and the retainer in the punch bowl.",
+     "ask": "Whose retainer was it, and how did it get there?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-013",
+   "title": "Same Match",
+   "charge": "You matched with the same person and both showed up to the date.",
+   "brief": "Jordan, 31, 'loves hiking and honesty,' had two confirmed dinners at Olive and Oak at 8 p.m. Staff brought one table, one candle and a third chair.",
+   "place": "Olive and Oak, corner booth",
+   "time": "Friday, 8:00 p.m.",
+   "known": [
+    "Both profiles list 'fluent in sarcasm.'",
+    "One of you used a photo where the other had been cropped out.",
+    "The dessert arrived with two spoons and three people."
+   ],
+   "questions": [
+    "Who matched first?",
+    "What was each opening line?",
+    "What lie did you tell about your job?",
+    "Who did Jordan seem to like more?",
+    "What did you say under the table?",
+    "Who paid for dinner?"
+   ],
+   "followUps": [
+    "What did you claim about your partner to sabotage them?",
+    "Who got a second date?",
+    "What did Jordan say going to the restroom?",
+    "Who snuck a goodnight text from the parking lot?"
+   ],
+   "evidence": [
+    {
+     "tag": "Shared draft",
+     "text": "A note on your phones shows a jointly edited text: 'Hey you, no worries if not, ha ha.'",
+     "ask": "Who added 'ha ha'?"
+    },
+    {
+     "tag": "Waiter's account",
+     "text": "A waiter says one of you kicked the other so hard the candle went out.",
+     "ask": "What had just been said?"
+    },
+    {
+     "tag": "Cologne",
+     "text": "An entire sample bottle of cologne was emptied in the restroom. The hand dryer still smells of it.",
+     "ask": "Who was spraying, and where?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Jordan messaged: 'You two are obviously together. I'm in, if you are.'",
+     "ask": "What did you write back?"
+    },
+    {
+     "text": "Jordan is a dating columnist and tonight's column mentions a person with 'clammy hands.'",
+     "ask": "Which of you is it, and why?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-014",
+   "title": "The Special Punch",
+   "charge": "You served the PTA fruit punch with a sealed fortune under every cup.",
+   "brief": "The bake sale meeting ran six hours after a treasurer read a fortune aloud and proposed to the gym teacher. Two slow dances entered the minutes.",
+   "place": "Jefferson Elementary library",
+   "time": "Tuesday, 6 p.m. to midnight",
+   "known": [
+    "The punch bowl had a sign taped to it: 'Read the slip before you refill.'",
+    "The president gave a speech with one shoe.",
+    "A secret was told by every member of the fundraising committee."
+   ],
+   "questions": [
+    "What did you say was in the punch?",
+    "Whose cup got the fortune about a proposal?",
+    "What was the first secret anyone told?",
+    "What did the president do with the shoe?",
+    "Which motion did you vote for?",
+    "Who did you drive home?"
+   ],
+   "followUps": [
+    "Which parent kissed which parent, on the cheek?",
+    "What did you confess yourselves?",
+    "What did the gym teacher say back?",
+    "What did you put in the meeting minutes?"
+   ],
+   "evidence": [
+    {
+     "tag": "Meeting minutes",
+     "text": "The minutes read: 'Linda moved to adjourn at 10:40. Her fortune said to give it another hour.'",
+     "ask": "What time did Linda finally leave?"
+    },
+    {
+     "tag": "Grocery bag",
+     "text": "A grocery bag in your trunk held cranberry juice and a sheet of practice fortunes, all addressed to the same person.",
+     "ask": "Who were the practice fortunes addressed to?"
+    },
+    {
+     "tag": "Video call",
+     "text": "A principal joined remotely and recorded one of you leading a slow dance to the fire alarm test tone.",
+     "ask": "Who was your dance partner?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The PTA says it was their best meeting ever and has voted you permanent caterers.",
+     "ask": "What is on next month's menu?"
+    },
+    {
+     "text": "The treasurer wants to take back the declaration and needs you to say it never happened.",
+     "ask": "What story are you giving them?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-015",
+   "title": "Unsanctioned Heat",
+   "charge": "You shot a firefighter calendar without telling the fire department.",
+   "brief": "'Station 9 After Hours' sold out in two days. Station 9 has not heard of it. The man on March is the manager of a tire store wearing a borrowed helmet.",
+   "place": "A rented garage with a ladder",
+   "time": "One long Sunday in October",
+   "known": [
+    "The releases were signed on a pizza box. November signed in pencil.",
+    "A hose was borrowed from your own yard.",
+    "November appears to be one of you."
+   ],
+   "questions": [
+    "Who is November?",
+    "What did you use for smoke?",
+    "What is February holding?",
+    "Where did the uniforms come from?",
+    "What did you use to keep the oil off the uniforms?",
+    "What did you pay them in?"
+   ],
+   "followUps": [
+    "Which month is your uncle?",
+    "Who refused to take his shirt off?",
+    "What did you tell them the calendar was for?",
+    "Which photo did you keep for yourselves?"
+   ],
+   "evidence": [
+    {
+     "tag": "Baby oil order",
+     "text": "A case of baby oil and a fog machine were delivered to your mother's address.",
+     "ask": "What did you tell your mother?"
+    },
+    {
+     "tag": "Dalmatian",
+     "text": "July features a dog whose spots rubbed off on the model's chest.",
+     "ask": "What did you paint the spots with?"
+    },
+    {
+     "tag": "Fire chief's email",
+     "text": "The chief writes: 'My wife bought two. We need to discuss March. She keeps discussing March.'",
+     "ask": "What will you tell the chief about March?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The real firefighters want to do next year's and have asked who the creative director is.",
+     "ask": "What did you promise the chief for December?"
+    },
+    {
+     "text": "The printer needs clean copies of the releases for the reprint. November's signature has been erased from the pizza box.",
+     "ask": "What does November want in return?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-016",
+   "title": "The Photographer",
+   "charge": "You checked into the honeymoon suite as newlyweds, with a third guest as photographer.",
+   "brief": "The Grand Lakeside put out champagne and rose petals for the happy couple. Dennis showed up without a camera and ordered three breakfasts.",
+   "place": "Grand Lakeside, suite 800",
+   "time": "Friday night to Sunday noon",
+   "known": [
+    "Your wedding photo at the desk was a picture from a prom.",
+    "Dennis slept in the bathtub.",
+    "The hotel charged extra for a second robe set."
+   ],
+   "questions": [
+    "Who is Dennis?",
+    "What did you say your wedding song was?",
+    "Who slept on which side?",
+    "What did you use as Dennis's camera?",
+    "What did the desk clerk ask you to prove it?",
+    "What went on the room service tab?"
+   ],
+   "followUps": [
+    "What happened to the rose petals?",
+    "Which of you kissed for the manager, and how long?",
+    "What did Dennis find written on the bathroom mirror?",
+    "What pet name did you invent at check-in?"
+   ],
+   "evidence": [
+    {
+     "tag": "Breakfast slip",
+     "text": "A slip in Dennis's writing: 'Eggs for me. Waffles for the happy couple, who are not speaking.'",
+     "ask": "Why weren't you speaking?"
+    },
+    {
+     "tag": "Maid's report",
+     "text": "Housekeeping notes a pillow wall built down the middle of the bed, with a small flag on it.",
+     "ask": "Who breached the wall?"
+    },
+    {
+     "tag": "Anniversary offer",
+     "text": "The hotel mailed a coupon for your first anniversary, addressed to both of you and Dennis.",
+     "ask": "What will you each do for the anniversary?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Your actual families saw the hotel's post congratulating you and are planning a reception.",
+     "ask": "What did you tell your mother?"
+    },
+    {
+     "text": "Dennis has submitted an invoice for photography and attached one photo.",
+     "ask": "What is in the photo?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-017",
+   "title": "One Hoodie",
+   "charge": "You broke into your ex's place to get a hoodie back and left with the couch.",
+   "brief": "Brandon came home to an indented rug and two cushion tags. The hoodie was still on the hook by the door, where it has been all along.",
+   "place": "Brandon's apartment, third floor",
+   "time": "Wednesday, 9:00 p.m.",
+   "known": [
+    "A neighbor held the door and was offered a granola bar.",
+    "A sofa was seen riding on a hatchback with one of you on it.",
+    "Your texts to Brandon at 9:04 say 'are you home, no reason.'"
+   ],
+   "questions": [
+    "Whose ex is Brandon?",
+    "How did you get the couch downstairs?",
+    "Why didn't you take the hoodie?",
+    "Which cushion still had the store tag on it?",
+    "Where is the couch now?",
+    "What did the neighbor ask you?"
+   ],
+   "followUps": [
+    "What did you say on the couch before lifting it?",
+    "Which of you sat down and cried, and for how long?",
+    "What else from the apartment came along?",
+    "What did you leave in its place?"
+   ],
+   "evidence": [
+    {
+     "tag": "Key copy",
+     "text": "A hardware store copied a key for you with a tag reading 'B's place, emergencies and also just in case.'",
+     "ask": "What counts as 'just in case'?"
+    },
+    {
+     "tag": "Cushion find",
+     "text": "A woman's earring was found between cushions. It belongs to neither Brandon nor you, you hope.",
+     "ask": "Whose earring is it?"
+    },
+    {
+     "tag": "Listing",
+     "text": "A couch listed online at 10 p.m.: 'Free. Comes with a lot of history. No Brandons.'",
+     "ask": "Who wrote the listing?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Brandon says he hated that couch and will pay you to take the recliner too.",
+     "ask": "What is your price?"
+    },
+    {
+     "text": "Brandon's new partner says the couch was theirs, and they are coming over.",
+     "ask": "What do you tell them about the couch?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-018",
+   "title": "Book Club Pick",
+   "charge": "You published a steamy novel about your neighbors, and they are doing a book club on it.",
+   "brief": "'Heat on Birchwood Lane' stars Greg and Sheila, renamed Craig and Shayla. The real ones have invited you to lead the discussion on chapter eleven.",
+   "place": "The Pruitts' sunroom",
+   "time": "First Thursday, 7 p.m.",
+   "known": [
+    "The hero owns the same leaf blower as Greg.",
+    "Your pen name is your first pet plus your street.",
+    "Sheila has underlined a great deal."
+   ],
+   "questions": [
+    "What is your pen name?",
+    "What household chore opens chapter eleven?",
+    "Which of you wrote the scenes in the garage?",
+    "What is Craig's catchphrase?",
+    "What did you say you thought of the book?",
+    "What did you bring to the club?"
+   ],
+   "followUps": [
+    "What did you invent that turned out to be true?",
+    "Which neighbor is the villain?",
+    "What word did you use far too often?",
+    "What did your royalties buy?"
+   ],
+   "evidence": [
+    {
+     "tag": "Binoculars",
+     "text": "A pair of binoculars on your sill has a sticky note: 'Research. Do not judge.'",
+     "ask": "What did you see that made it into the book?"
+    },
+    {
+     "tag": "Manuscript edit",
+     "text": "An editor's comment reads 'Nobody is this excited about mulch.' One of you replied 'He is.'",
+     "ask": "Who defended the mulch scene?"
+    },
+    {
+     "tag": "Greg's letter",
+     "text": "Greg writes: 'I don't mind the shirtless lawn work. I mind that you gave me a ponytail.'",
+     "ask": "Why the ponytail?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A studio wants the film rights, and Greg and Sheila want to play themselves.",
+     "ask": "What scene will you let them audition with?"
+    },
+    {
+     "text": "Another neighbor has published a sequel. It is about the two of you.",
+     "ask": "What do you think is in chapter one?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-019",
+   "title": "Hands On",
+   "charge": "You taught a couples massage class with no training, and four couples got engaged.",
+   "brief": "'Touch of Destiny' met in a yoga studio after hours. Students paid $60 to learn a technique you call the Slow Lasagna. Four rings, one complaint.",
+   "place": "Lotus Loft, the back studio",
+   "time": "Three Sundays, 7 p.m.",
+   "known": [
+    "You used cooking oil from a warehouse store.",
+    "Your certificate has a gold sticker from a dentist.",
+    "One of you demonstrated on a sack of rice."
+   ],
+   "questions": [
+    "What are the steps of the Slow Lasagna?",
+    "What did you say you trained in, and where?",
+    "What music did you play?",
+    "Which of you was the demonstration model?",
+    "What did you say to start the class?",
+    "What did the complaint say?"
+   ],
+   "followUps": [
+    "What did you do when someone asked about the sciatic nerve?",
+    "Which couple started arguing, and about whose elbows?",
+    "What did you spill, and on whom?",
+    "What did the fourth proposal look like?"
+   ],
+   "evidence": [
+    {
+     "tag": "Lesson plan",
+     "text": "Week two of your notes reads: 'Before you start, ask where it hurts. If they say everywhere, bring another pillow.'",
+     "ask": "How many pillows did the student at table three need?"
+    },
+    {
+     "tag": "Towel count",
+     "text": "The studio owner reports forty towels that smell strongly of rosemary and garlic.",
+     "ask": "Why does the oil smell like garlic?"
+    },
+    {
+     "tag": "Wedding invite",
+     "text": "An engaged couple wants you to give a 'blessing with your hands' at the altar.",
+     "ask": "What will you do at the altar?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A spa wants to franchise your method and is sending a licensed therapist to observe.",
+     "ask": "What will you demonstrate, and on whom?"
+    },
+    {
+     "text": "One of the four couples has broken up and each blames a different one of you.",
+     "ask": "What did you tell them in private?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-020",
+   "title": "Voice Through the Wall",
+   "charge": "You listened to your neighbor's date on a baby monitor and then gave advice through it.",
+   "brief": "At 9:15 a baby monitor on top of Kyle's refrigerator whispered 'ask about her sister.' He asked. The date lasted five hours, with two voices coaching.",
+   "place": "Kyle's kitchen, through your wall",
+   "time": "Saturday, 8 p.m. to 1 a.m.",
+   "known": [
+    "You have no children.",
+    "Kyle believes it was his conscience.",
+    "The advice 'do the thing with the candle' was followed."
+   ],
+   "questions": [
+    "How did the monitor get into Kyle's kitchen?",
+    "What was your first piece of advice?",
+    "Who did the whispering?",
+    "What did you eat while listening?",
+    "Which of you disagreed with the candle?",
+    "What did the date say that made you gasp?"
+   ],
+   "followUps": [
+    "What did you tell him to say about his job?",
+    "What voice did you use?",
+    "When did you switch it off, and why not sooner?",
+    "What did the date say to the monitor?"
+   ],
+   "evidence": [
+    {
+     "tag": "Popcorn bowl",
+     "text": "A large bowl and two cushions were found pressed against your shared wall, with a glass.",
+     "ask": "Who was on glass duty?"
+    },
+    {
+     "tag": "Gift basket",
+     "text": "Kyle sent a basket to 'the universe, care of apartment 4B' with a scented candle in it.",
+     "ask": "Why does Kyle think the universe lives here?"
+    },
+    {
+     "tag": "Scorecard",
+     "text": "A scorecard rates the date on 'eye contact,' 'snack choice' and 'bathroom honesty.'",
+     "ask": "What did Kyle score at midnight?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The date knew from minute one and has been playing along to hear your advice.",
+     "ask": "What did she ask you directly?"
+    },
+    {
+     "text": "Kyle wants the universe's help with the second date, in person, hidden under the table.",
+     "ask": "Who is going under the table?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "mature"
+  },
+  {
+   "id": "afterdark-021",
+   "title": "Both of You",
+   "charge": "You woke up married in Reno, to the same person, both of you.",
+   "brief": "The county has two certificates, one hour apart, both naming someone called Sam Ruiz. Sam has a sunburn, two rings and no plans to leave.",
+   "place": "Little Chapel of the Sierra",
+   "time": "Saturday, 2 a.m. and again at 3 a.m.",
+   "known": [
+    "The same witness signed both, listed as 'Bartender Dave.'",
+    "One officiant wore a rhinestone cape. The other wore a name tag that said 'TRAINEE.'",
+    "Sam's bouquet was a breakfast buffet parsley garnish."
+   ],
+   "questions": [
+    "Who married Sam first?",
+    "Who was the best man at the second wedding?",
+    "What is your ring made of?",
+    "Where did you spend the wedding night?",
+    "What did Sam say in the vows?",
+    "What did you pay the chapel with?"
+   ],
+   "followUps": [
+    "What did you get tattooed, and on whose arm?",
+    "Which of you objected at the other's wedding?",
+    "What has Sam said about the other one of you?",
+    "What happened to your left shoe?"
+   ],
+   "evidence": [
+    {
+     "tag": "Chapel photo",
+     "text": "In the second wedding photo, the first spouse is throwing rice, weeping and still in a veil.",
+     "ask": "Why were you weeping?"
+    },
+    {
+     "tag": "Buffet receipt",
+     "text": "A 4 a.m. buffet bill lists 'three honeymooners' and a surcharge for 'the lobster argument.'",
+     "ask": "What was the lobster argument?"
+    },
+    {
+     "tag": "Thank-you voicemail",
+     "text": "Sam's mother says she is thrilled and asks which of you is the real one, since she only has one china set.",
+     "ask": "What did you tell Sam's mother?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The second certificate is valid and the first is for a timeshare.",
+     "ask": "Who bought the timeshare?"
+    },
+    {
+     "text": "Sam has filed to stay married to whichever of you can name Sam's favorite food.",
+     "ask": "What is Sam's favorite food?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "mature"
+  }
+ ]
+}

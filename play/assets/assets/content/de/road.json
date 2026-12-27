@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "de",
+  "category": "road",
+  "pack": "road",
+  "cases": [
+    {
+      "id": "road-001",
+      "title": "Dreht sich noch",
+      "charge": "Ihr seid mit dem Würstchengrill einer Tankstelle davongefahren, während sich die Würstchen noch gedreht haben.",
+      "brief": "Der Kassierer einer Nachttankstelle an der A7 schaute auf und sah ein sauberes Viereck auf dem Tresen. Ein Kleinwagen fuhr davon, hinten hing ein oranges Kabel raus.",
+      "place": "Autohof Hasenwinkel, Ausfahrt 92",
+      "time": "Sonntag, 2:17 Uhr",
+      "known": [
+        "Auf dem Grill lagen sieben Würstchen und eine Frühlingsrolle.",
+        "Dem Kassierer wurden zwanzig Euro und eine Kassette angeboten.",
+        "Zehn Minuten vorher wurde dort ein Spannungswandler gekauft."
+      ],
+      "questions": [
+        "Wo im Auto ist der Grill mitgefahren?",
+        "Was habt ihr sonst ausgestöpselt, damit der Grill weiterläuft?",
+        "Wer von euch hat ihn rausgetragen?",
+        "Was habt ihr dem Kassierer im Gehen gesagt?",
+        "Wer hat die Frühlingsrolle gegessen?",
+        "Wo ist der Grill jetzt?"
+      ],
+      "followUps": [
+        "Welche Soßen habt ihr mitgenommen?",
+        "Was hat der Grill angekokelt?",
+        "Wie weit ist das Kabel mitgeschleift, bis ihr es gemerkt habt?",
+        "Wie habt ihr den Grill unterwegs genannt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Angesengte Matte",
+          "text": "Am Geländer einer Pension lüftet die Fußmatte der Fahrerseite, mit sieben gleichmäßigen Fettstreifen.",
+          "ask": "Was ist in der Kurve passiert?"
+        },
+        {
+          "tag": "Fernfahrer-Bericht",
+          "text": "Ein Fernfahrer meldet einen „rollenden Imbiss“, der an einem Aussichtspunkt Würstchen aus dem Fenster verkauft.",
+          "ask": "Was habt ihr dem Fernfahrer berechnet?"
+        },
+        {
+          "tag": "Kassette",
+          "text": "Lied eins ist beschriftet mit „Für Detlef, tut uns leid wegen deiner Maschine“.",
+          "ask": "Wer ist Detlef für euch, und was ist Lied zwei?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Tankstelle hat einen neuen Grill. Detlef sagt, ihr dürft den alten behalten, wenn ihr ihn anlernt.",
+          "ask": "Was bringt ihr Detlef bei?"
+        },
+        {
+          "text": "Die Lebensmittelkontrolle hat euer Auto gefunden und will die Gaststättenerlaubnis sehen.",
+          "ask": "Was zeigt ihr dem Kontrolleur?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-002",
+      "title": "Der lose Faden",
+      "charge": "Ihr habt das größte Wollknäuel der Welt abgewickelt, weil ihr das Ende gesucht habt.",
+      "brief": "Die Sehenswürdigkeit in Wollbach wog am Montagmorgen vier Tonnen. Am Abend bedeckte Garn zwei Lieferwagen und das Verkaufsfenster der Eisdiele.",
+      "place": "Wollbach, Pavillon am Dorfplatz",
+      "time": "Montag, 7 Uhr bis zur Dämmerung",
+      "known": [
+        "Jemand von euch wurde schlafend in einer Schlaufe gefunden.",
+        "Das Ende wurde nie entdeckt.",
+        "Der einzige Strickkreis des Ortes redet nicht mehr mit euch."
+      ],
+      "questions": [
+        "Wer hat am ersten Faden gezogen?",
+        "Welche Farbe hatte die Wolle in der Mitte?",
+        "Was habt ihr im Knäuel gefunden?",
+        "Womit habt ihr wieder aufgewickelt?",
+        "Wie lange habt ihr geschuftet, bis die andere Person aufgab?",
+        "Was habt ihr zu der Frau mit den Stricknadeln gesagt?"
+      ],
+      "followUps": [
+        "Welches Gebäude war als Erstes eingewickelt?",
+        "Wer von euch hat sich verheddert, und wo?",
+        "Was habt ihr in die Spendenbox gesteckt?",
+        "Was habt ihr getan, als Wind aufkam?"
+      ],
+      "evidence": [
+        {
+          "tag": "Zeitkapsel",
+          "text": "Im Kern des Knäuels steckte eine Kaffeedose von 1968 mit dem Zettel: „Wer auch immer du bist, schäm dich.“",
+          "ask": "Was war noch in der Dose?"
+        },
+        {
+          "tag": "Stumpfe Schere",
+          "text": "An der Gemeindegrenze lag eine Kinderschere mit Zahnabdrücken am Griff.",
+          "ask": "Wessen Zähne, und was wurde da geschnitten?"
+        },
+        {
+          "tag": "Katzen-Tracker",
+          "text": "Laut GPS am Halsband ist die Nachbarskatze an dem Nachmittag sechs Kilometer gelaufen, spiralförmig.",
+          "ask": "Was habt ihr wegen der Katze unternommen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Ort will daraus den längsten Schal der Welt machen, und ihr seid dafür gewählt.",
+          "ask": "Wer soll den Schal tragen?"
+        },
+        {
+          "text": "Ein Nachbardorf bietet Geld für die Wolle, Lieferung bis Freitag.",
+          "ask": "Wie bekommt ihr die Wolle dorthin?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-003",
+      "title": "Mitfahrer Nummer drei",
+      "charge": "Ihr habt an der Raststätte eine Freundin stehen lassen und es drei Bundesländer lang nicht gemerkt.",
+      "brief": "Eure Freundin Tascha stieg am Snackautomaten aus. Ein bärtiger Mann in ihrem Kapuzenpulli stieg ein. Von Kassel bis München habt ihr mit ihm ihr Privatleben besprochen.",
+      "place": "Raststätte Hasselberg, A7",
+      "time": "Freitag, 1:30 bis 10 Uhr",
+      "known": [
+        "Der Mann sagt, er heiße Gerd und habe auch auf eine Mitfahrt gewartet.",
+        "Ihr habt „Tascha“ ein Frühstück gekauft, das sie nach eigener Aussage hasst.",
+        "Die echte Tascha hat 31 Prozent Akku und ein gutes Gedächtnis."
+      ],
+      "questions": [
+        "Wer saß am Steuer, als Tascha ausgestiegen ist?",
+        "Was habt ihr verstanden, als „sie“ wieder einstieg?",
+        "Worüber habt ihr am längsten geredet?",
+        "Was habt ihr ihr zum Frühstück bestellt?",
+        "In welchem Ort habt ihr es endlich gemerkt?",
+        "Was habt ihr mit Gerd gemacht?"
+      ],
+      "followUps": [
+        "Welches Geheimnis über Tascha habt ihr Gerd verraten?",
+        "Welchen Rat hat Gerd gegeben?",
+        "Was war die letzte Nachricht von Tascha?",
+        "Was habt ihr ihr zur Entschuldigung gekauft, und wo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Freundschaftsband",
+          "text": "Gerd trägt jetzt ein geflochtenes Band, passend zu zwei anderen. Eines hängt an eurem Rückspiegel.",
+          "ask": "Wer von euch hat ihm Taschas Platz gegeben?"
+        },
+        {
+          "tag": "Raststätten-Lyrik",
+          "text": "Ein Fernfahrer sah eine Frau auf die Infotafel schreiben: „SIE KENNEN MEINEN NAMEN. SIE NAHMEN IHN.“",
+          "ask": "Was habt ihr Tascha erzählt, was eurer Meinung nach passiert war?"
+        },
+        {
+          "tag": "Mitsing-Video",
+          "text": "Die Armaturenbrettkamera zeigt euch alle drei bei Sonnenaufgang, mehrstimmig, mit einer Rockballade.",
+          "ask": "Wer hat die hohe Stimme übernommen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Tascha war vor euch in München, im Auto von Gerds Bruder. Die beiden sind verlobt.",
+          "ask": "Was sagt ihr in eurer Rede?"
+        },
+        {
+          "text": "Gerd sagt, er steigt nicht aus. Ihr seid jetzt eine Gruppe, und er hat das Tanken durch drei geteilt.",
+          "ask": "Worauf lasst ihr euch ein?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-004",
+      "title": "Bester Motivwagen",
+      "charge": "Ihr seid aus Versehen in einen Dorfumzug abgebogen und habt den Preis für den besten Wagen gewonnen.",
+      "brief": "Ein Kleinwagen, Baujahr 2011, mit Matratze auf dem Dach, fuhr beim Erntefest zwischen Feuerwehr und Tubagruppe ein. Die Jury gab ihm den ersten Preis.",
+      "place": "Dorfstraße in Niederhasel",
+      "time": "Samstag, 10:12 Uhr",
+      "known": [
+        "Jemand von euch stand im Schiebedach und hat gewunken.",
+        "Ein Kind hat euch einen Strauß Ähren überreicht.",
+        "Der Ortsvorsteher glaubt, euer Motto war „Die Ruhe“."
+      ],
+      "questions": [
+        "Was war laut eurer Erklärung das Motto eures Wagens?",
+        "Was habt ihr in die Menge geworfen?",
+        "Wer hat gewunken und wer ist gefahren?",
+        "Welchen Preis habt ihr bekommen?",
+        "Wohin sollte die Matratze eigentlich?",
+        "Was habt ihr in eurer Dankesrede gesagt?"
+      ],
+      "followUps": [
+        "Was hat der Tubaspieler zu euch gesagt?",
+        "Was lag auf dem Armaturenbrett, als die Jury reinschaute?",
+        "Durch welche Straße wolltet ihr abhauen?",
+        "Wer hat ein Baby geküsst?"
+      ],
+      "evidence": [
+        {
+          "tag": "Siegerplakette",
+          "text": "Eine Holztafel mit der Gravur „BESTER WAGEN: DIE TRÄUMER“ und eurem Kennzeichen.",
+          "ask": "Wer hat sich „Die Träumer“ ausgedacht?"
+        },
+        {
+          "tag": "Wäschesack",
+          "text": "Sechzig Paar gerollte Socken, größtenteils weg, zuletzt beim Fliegen ins Publikum gesehen.",
+          "ask": "Wessen Socken waren in dem Sack?"
+        },
+        {
+          "tag": "Lokalradio",
+          "text": "Der Sprecher verliest euer Interview: „Wir arbeiten seit Februar daran.“",
+          "ask": "Womit habt ihr laut eigener Aussage im Februar angefangen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Sieger müssen den Wagen fürs nächste Jahr bauen. Ihr habt 300 Euro Budget.",
+          "ask": "Was baut ihr?"
+        },
+        {
+          "text": "Die Landfrauen wurden Zweite und legen wegen eurer Matratzenetiketten Protest ein.",
+          "ask": "Wie beweist ihr, dass sie handgemacht ist?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-005",
+      "title": "Beifahrerin auf Kur",
+      "charge": "Ihr seid 900 Kilometer mit einer Schaufensterpuppe auf der Fahrgemeinschaftsspur gefahren.",
+      "brief": "Kameras von Flensburg bis zum Brenner zeigen dieselbe Beifahrerin, reglos. Später trägt sie Sonnenbrille, Nackenkissen und eine Stempelkarte.",
+      "place": "A7 Richtung Süden, Sonderspur",
+      "time": "Mittwoch bis Freitag",
+      "known": [
+        "Die Puppe hat eine Kundenkarte mit neun Stempeln.",
+        "Ihr habt am Drive-in drei Menüs bestellt.",
+        "Ein Polizist hat ihr einen schönen Tag gewünscht."
+      ],
+      "questions": [
+        "Wie habt ihr sie genannt?",
+        "Woher habt ihr sie?",
+        "Was hatte sie an, als ihr über die Grenze zu Bayern seid?",
+        "Was habt ihr gemacht, als der Polizist ans Auto kam?",
+        "Wer hat ihre Stimme gemacht?",
+        "Wo schläft sie in der Pension?"
+      ],
+      "followUps": [
+        "Was hat sie am Drive-in bestellt?",
+        "Wer von euch war eifersüchtig, und warum?",
+        "Was hat sie unterwegs verloren?",
+        "Welchen Beruf hat sie laut euch?"
+      ],
+      "evidence": [
+        {
+          "tag": "Abschiedsbrief",
+          "text": "Ein Brief an das Kaufhaus, mit Lippenstift unterschrieben: „Ich komme nicht wieder.“",
+          "ask": "Wer hat ihn geschrieben, und wessen Lippenstift war das?"
+        },
+        {
+          "tag": "Sonnenmilch",
+          "text": "Eine leere Flasche, Lichtschutzfaktor 50, und ein verschmierter Handabdruck auf einer Plastikschulter.",
+          "ask": "Wozu brauchte sie Sonnenschutz?"
+        },
+        {
+          "tag": "Schmuckschachtel",
+          "text": "Eine Freundschaftskette aus zwei Hälften: Eine hängt an der Beifahrerin, die andere fehlt.",
+          "ask": "Wer von euch hat die zweite Hälfte?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Unter dem Namen, den ihr ihr gegeben habt, wurde der Puppe eine Kreditkarte bewilligt.",
+          "ask": "Was kauft sie als Erstes?"
+        },
+        {
+          "text": "Ein Polizeianwärter möchte eure Beifahrerin zum Essen einladen.",
+          "ask": "Was erzählt ihr dem Anwärter über sie?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-006",
+      "title": "Kostenloses Upgrade",
+      "charge": "Ihr habt am Mietwagenschalter ein anderes Auto zurückgegeben, und es war besser.",
+      "brief": "Ausgeliehen habt ihr einen grauen Kleinwagen mit gesprungenem Getränkehalter. Zurück kam eine cremefarbene Limousine mit Sitzheizung und Monogrammschirm. Ihr bekamt Rabatt.",
+      "place": "Autovermietung Flinkmobil, Parkplatz 2",
+      "time": "Montag, 6:30 Uhr",
+      "known": [
+        "Das neue Auto hat das Wunschkennzeichen GOLF-PA.",
+        "Der Kilometerstand war niedriger als bei der Abholung.",
+        "Der Angestellte vermerkt, dass ihr beide auffällig gegrinst habt."
+      ],
+      "questions": [
+        "Wo habt ihr das ursprüngliche Auto gelassen?",
+        "Wer hat die Schlüssel zum neuen bekommen?",
+        "Was war im Kofferraum?",
+        "Welcher Radiosender lag auf Taste eins?",
+        "Was habt ihr dem Angestellten zur Farbe gesagt?",
+        "Wonach hat das Auto gerochen?"
+      ],
+      "followUps": [
+        "Was war im Handschuhfach?",
+        "Welchen Knopf habt ihr nie verstanden?",
+        "Wer ist GOLF-PA, soweit ihr wisst?",
+        "Wer von euch hat den Tausch zuerst bemerkt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Parkservice-Marke",
+          "text": "Ein Abschnitt vom Golfclub, Samstagabend: „zwei Gäste, einer davon in Badelatschen“.",
+          "ask": "Was habt ihr im Golfclub gemacht?"
+        },
+        {
+          "tag": "Golfhandschuh",
+          "text": "In eurer Reisetasche lag ein linker Handschuh mit einer Handynummer auf der Handfläche.",
+          "ask": "Wessen Nummer ist das, und habt ihr angerufen?"
+        },
+        {
+          "tag": "Rückgabeprotokoll",
+          "text": "Unter „Schäden“ steht: „keine. Eher weniger als vorher.“",
+          "ask": "Was habt ihr repariert, während ihr ihn hattet?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "GOLF-PA hat euren Kleinwagen und sagt, er liebt ihn. Seine Frau sieht das anders.",
+          "ask": "Was sagt ihr seiner Frau?"
+        },
+        {
+          "text": "Die Vermietung will, dass ihr nächste Woche noch ein Auto nehmt, um zu sehen, was zurückkommt.",
+          "ask": "Was wollt ihr diesmal zurückbringen?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-007",
+      "title": "Passend herausgegeben",
+      "charge": "Ihr habt auf einer Landstraße eine eigene Mautstation eröffnet, und das Wechselgeld stimmte.",
+      "brief": "Auf der Kreisstraße 12 stand quer über einer Spur ein Gartenhaus mit einem Besen als Schranke. Einnahmen: 1190 Euro. Autofahrer nennen das Personal höflich.",
+      "place": "Kreisstraße 12, Kilometer 6",
+      "time": "Am langen Wochenende im Mai",
+      "known": [
+        "Die Maut betrug drei Euro für Autos und einen Kuchen für Laster.",
+        "Ihr trugt gleiche Warnwesten.",
+        "Ein Schulbus wurde kostenlos durchgewunken."
+      ],
+      "questions": [
+        "Was stand auf dem Schild an eurer Station?",
+        "Wie habt ihr die Schranke hochgemacht?",
+        "Was war in der Wechselgeldkasse?",
+        "Was habt ihr mit den Kuchen gemacht?",
+        "Wer hatte die Nachtschicht?",
+        "Wofür ist das Geld laut euch?"
+      ],
+      "followUps": [
+        "Wer wollte nicht zahlen, und was habt ihr dann getan?",
+        "Was habt ihr auf die Quittungen gedruckt?",
+        "Wer von euch war die Schichtleitung?",
+        "Was habt ihr gemacht, als die Streife angehalten hat?"
+      ],
+      "evidence": [
+        {
+          "tag": "Kartoffelstempel",
+          "text": "Ein aus einer Kartoffel geschnitzter Stempel mit dem Wort AMTLICH, spiegelverkehrt.",
+          "ask": "Was habt ihr damit gestempelt, bevor ihr es bemerkt habt?"
+        },
+        {
+          "tag": "Pendlerzettel",
+          "text": "Ein Stammkunde schreibt: „Danke, dass ihr nach meiner Mutter gefragt habt. Es geht ihr besser.“",
+          "ask": "Was hat die Mutter des Pendlers?"
+        },
+        {
+          "tag": "Thermoskanne",
+          "text": "Eine verbeulte karierte Kanne mit kalter Erbsensuppe und drei Rollen Münzen.",
+          "ask": "Wer hat das Essen gepackt, und was gab es noch?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Landrat will euch einstellen, für weniger, als ihr bisher eingenommen habt.",
+          "ask": "Welches Gehalt verlangt ihr?"
+        },
+        {
+          "text": "Drei Kilometer weiter hat eine zweite Mautstation eröffnet, und sie hat eine Heizung.",
+          "ask": "Wie geht ihr mit der Konkurrenz um?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-008",
+      "title": "Kaltfront",
+      "charge": "Ihr habt zwischen Hannover und Ulm jede Eismaschine an der Autobahn leergeräumt.",
+      "brief": "Neunzehn Motels auf 520 Kilometern melden für dieselbe Nacht leere Eisbehälter. Ein Nachtportier in Fulda beschreibt zwei Personen mit einem Planschbecken.",
+      "place": "A7, neunzehn Motels",
+      "time": "Nacht des 9. August",
+      "known": [
+        "Euer Auto hing hinten fünfzehn Zentimeter tiefer.",
+        "Ihr habt nirgends ein Zimmer gebucht.",
+        "Ein Raststättengast sagt, auf eurer Rückbank habe etwas gegen die Scheibe geklatscht."
+      ],
+      "questions": [
+        "Was war im Planschbecken?",
+        "Wer von euch hat Eimer geschleppt, und wer hat die Tür beobachtet?",
+        "Welches Motel hat am meisten Ärger gemacht?",
+        "Was habt ihr dem Portier in Fulda erzählt?",
+        "Auf welchen Namen hört das Ding im Becken?",
+        "Wohin mit dem Schmelzwasser?"
+      ],
+      "followUps": [
+        "Was war auf dem Badehandtuch gedruckt?",
+        "Was habt ihr gesagt, als sich das Ding im Becken bewegt hat?",
+        "Was habt ihr um 4 Uhr morgens gekauft?",
+        "Wer hat sich an welchem Finger Frostbeulen geholt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Angelschein",
+          "text": "Ein Tagesschein aus Göttingen. Unter „Zielfisch“ steht: „ein großer“.",
+          "ask": "Wie lang ist der große, in Autositzen gemessen?"
+        },
+        {
+          "tag": "Nasse Karte",
+          "text": "Eine Straßenkarte mit eingekreisten Motels und der Notiz: „SCHMILZT SCHNELLER. LOS.“",
+          "ask": "Was ist passiert, als ihr beim letzten ankamt?"
+        },
+        {
+          "tag": "Tiefkühlerbsen",
+          "text": "Neun Beutel Tiefkühlerbsen und ein Thermometer von einem Autohof bei Kassel.",
+          "ask": "Bei wem habt ihr Fieber gemessen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ein Eisverkäufer sagt, ihr schuldet ihm was. Er habe zugesehen, wie ihr sein Eis genommen habt.",
+          "ask": "Was bietet ihr ihm an?"
+        },
+        {
+          "text": "Die Motelkette schickt eine Rechnung über zwei Tonnen Eis und bittet um den Grund.",
+          "ask": "Welchen Grund gebt ihr schriftlich an?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "road-009",
+      "title": "Fremder Leute Großeltern",
+      "charge": "Ihr seid mit dem falschen Wohnmobil losgefahren, und hinten haben fremde Großeltern geschlafen.",
+      "brief": "Am Müllersee standen zwei fast gleiche Wohnmobile. Ihr habt das mit Rudi und Erika genommen. Rudi wachte in Dänemark auf und fragte, ob ihr die neuen Neffen seid.",
+      "place": "Campingplatz Müllersee, Reihe C",
+      "time": "Samstag, 5:45 Uhr",
+      "known": [
+        "Euer eigenes Wohnmobil blieb offen zurück, mit einem Schlafsack drin.",
+        "Erika hat einer Person von euch inzwischen das Häkeln beigebracht.",
+        "Die einzige Beschwerde kommt von einer Enkelin."
+      ],
+      "questions": [
+        "Wann habt ihr gemerkt, dass die beiden an Bord sind?",
+        "Was habt ihr Rudi gesagt, wer ihr seid?",
+        "Wohin seid ihr mit ihnen gefahren?",
+        "Was hat Erika gekocht?",
+        "Was hat Rudi euch machen lassen, was er nicht hätte erlauben sollen?",
+        "Wen habt ihr zuerst angerufen?"
+      ],
+      "followUps": [
+        "Wie heißt der Hund?",
+        "Wen von euch hat Erika lieber gemocht?",
+        "Was hat Rudi im Radio eingestellt?",
+        "Was habt ihr der Enkelin versprochen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Häkelarbeit",
+          "text": "Eine halbfertige orange Decke, in einer Ecke sehr schief eure Anfangsbuchstaben.",
+          "ask": "Für wen war die Decke?"
+        },
+        {
+          "tag": "Tablettendose",
+          "text": "Eine Wochendose mit handschriftlichem Zettel: „Kinder, die blaue kriegt er mittags.“",
+          "ask": "Was war an dem Tag, an dem ihr sie vergessen habt?"
+        },
+        {
+          "tag": "Souvenirtassen",
+          "text": "Drei Tassen aus einem Saurierpark: RUDI, ERIKA und EHRENENKEL.",
+          "ask": "Wer von euch hat keine Tasse bekommen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Rudi und Erika wollen nicht nach Hause. Sie wollen ans Nordkap.",
+          "ask": "Wie bringt ihr das der Enkelin bei?"
+        },
+        {
+          "text": "Rudi hat euch beide ins Testament aufgenommen, anstelle eines Neffen namens Torben.",
+          "ask": "Was habt ihr getan, das Torben nie getan hat?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-010",
+      "title": "Jetzt fest im Programm",
+      "charge": "Ihr habt einer Führung erzählt, ihr wärt die Burggeister, und jetzt steht ihr im Programm.",
+      "brief": "Elf Touristen trafen auf Burg Rabenfels zwei Gestalten in alter Tracht neben dem Brunnen. Sie berichten von einem sehr ausführlichen Todesfall. Die Führung läuft jetzt um 14 und 16 Uhr.",
+      "place": "Burgruine Rabenfels, Innenhof",
+      "time": "Täglich seit dem 22. Mai",
+      "known": [
+        "Eure Kostüme sind eine Gardine und ein geliehener Bademantel.",
+        "Der Souvenirstand verkauft eine Tasse mit euren Geisternamen.",
+        "Eine pensionierte Lehrerin kommt jede Woche mit Nachfragen."
+      ],
+      "questions": [
+        "Wie lauten eure Geisternamen?",
+        "In welchem Jahr seid ihr gestorben?",
+        "Woran seid ihr jeweils gestorben?",
+        "Wer hat damals wem Geld geschuldet?",
+        "Wo esst ihr zwischen den Auftritten zu Mittag?",
+        "Was macht ihr, wenn beim Spuken das Handy klingelt?"
+      ],
+      "followUps": [
+        "Was genau habt ihr heimgesucht?",
+        "Was habt ihr laut der Lehrerin falsch dargestellt?",
+        "Wer bekommt mehr Trinkgeld?",
+        "Was hat dein Geist unerledigt gelassen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Trinkgeldhut",
+          "text": "Ein Filzhut mit 83 Euro, einem Pokerchip und dem Zettel: „Für eure ewige Ruhe.“",
+          "ask": "Wofür habt ihr das Geld ausgegeben?"
+        },
+        {
+          "tag": "Kreisarchiv",
+          "text": "Laut Kreisarchivar hat niemand mit euren Geisternamen je dort gelebt, oder sonstwo.",
+          "ask": "Wie erklärt ihr die fehlenden Urkunden?"
+        },
+        {
+          "tag": "Stechkarte",
+          "text": "Eine Stechkarte, täglich unter „Verstorbene“ gestempelt, mit einem Vermerk zu Überstunden.",
+          "ask": "Wer hat die Überstunden ausgehandelt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Morgen kommt eine Geisterjäger-Sendung mit Wärmebildkameras.",
+          "ask": "Wie sorgt ihr dafür, dass ihr kalt ausseht?"
+        },
+        {
+          "text": "In der 16-Uhr-Führung taucht ein dritter Geist auf, den niemand eingestellt hat.",
+          "ask": "Was sagt ihr ihm hinter den Kulissen?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-011",
+      "title": "Zwölf Meter",
+      "charge": "Ihr habt das Grenzschild um zwölf Meter versetzt, und Bayern hätte es gern zurück.",
+      "brief": "Das Schild FREISTAAT BAYERN steht jetzt jenseits einer Tankstelle in Baden-Württemberg. Deren Besitzer bekommt seitdem andere Lottoscheine.",
+      "place": "Landesgrenze an der B312",
+      "time": "Donnerstag, 3 Uhr",
+      "known": [
+        "Die Löcher wurden mit Schöpfkelle und Radkreuz gegraben.",
+        "Der Briefkasten eines Rentners wechselte das Land, er hat sich schon umgemeldet.",
+        "Das Schild wurde vor dem Aufstellen poliert."
+      ],
+      "questions": [
+        "In welche Richtung habt ihr es versetzt?",
+        "Wer hat das Schild gehalten und wer gegraben?",
+        "Womit habt ihr es getragen?",
+        "Wessen Kneipenwette war das, und worum ging es?",
+        "Welche Lottozahlen hat der Tankwart an dem Morgen gespielt?",
+        "Was habt ihr gesagt, als Scheinwerfer auftauchten?"
+      ],
+      "followUps": [
+        "Womit habt ihr die alten Löcher gefüllt?",
+        "Was hat euch der Tankwart gegeben?",
+        "Wobei ist die Schöpfkelle kaputtgegangen?",
+        "Zu welchem Bundesland haltet ihr jetzt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Vermessungspflöcke",
+          "text": "Pflöcke mit rosa Fähnchen wurden neben den Zapfsäulen zu einem Herz umgesteckt.",
+          "ask": "Für wen war das Herz?"
+        },
+        {
+          "tag": "Amtsschreiben",
+          "text": "Das Straßenbauamt fordert das Schild zurück, „samt allen zwölf Metern“.",
+          "ask": "Wie wollt ihr die Meter zurückgeben?"
+        },
+        {
+          "tag": "Lehmstiefel",
+          "text": "Auf dem Balkon der Pension stehen zwei Paar Stiefel mit Lehm aus beiden Ländern.",
+          "ask": "Wessen Stiefel sind größer, und warum ist das wichtig?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Baden-Württemberg will das Land nicht zurück und bietet euch dort das Amt der Ehrenlandräte an.",
+          "ask": "Was ist euer erstes Gesetz?"
+        },
+        {
+          "text": "Ein Paar hat gestern auf der Grenze geheiratet und weiß jetzt nicht, in welchem Land.",
+          "ask": "Was sagt ihr dem Paar?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-012",
+      "title": "Fairer Tausch",
+      "charge": "Ihr habt mitten in der Heide das Auto gegen ein Kanu getauscht.",
+      "brief": "Ein Mann namens Manni mit einem Trockenwurststand fährt jetzt eure Limousine. Ihr wurdet auf der Landstraße gefunden, ein grünes Kanu über dem Kopf, 40 Kilometer vom Wasser.",
+      "place": "B3, bei Mannis Wurststand",
+      "time": "Dienstag, 13 Uhr, 36 Grad",
+      "known": [
+        "Beim Auto fehlten noch zwei Raten.",
+        "Ihr habt außerdem ein Paddel und ein Glas Gurken bekommen.",
+        "Manni sagt, ihr hättet begeistert gewirkt."
+      ],
+      "questions": [
+        "Wer hat Manni die Hand gegeben?",
+        "Mit welchem Argument hat Manni euch das Kanu verkauft?",
+        "Wohin mit dem Paddel, während ihr das Kanu getragen habt?",
+        "Wer hat vorne getragen?",
+        "Wohin wolltet ihr damit?",
+        "Was habt ihr im Handschuhfach gelassen?"
+      ],
+      "followUps": [
+        "Wer hat zuerst geweint, und wo?",
+        "Wie habt ihr das Kanu getauft?",
+        "Wie haben die Gurken geschmeckt?",
+        "Was habt ihr versucht, bevor ihr losgelaufen seid?"
+      ],
+      "evidence": [
+        {
+          "tag": "Kaufvertrag",
+          "text": "Auf eine Wursttüte geschrieben: „Eine Limousine gegen ein Boot. Kein Rückzieher.“ Zwei Unterschriften.",
+          "ask": "Wer hat „Kein Rückzieher“ ergänzt?"
+        },
+        {
+          "tag": "Sonnenbrand",
+          "text": "Eine Praxis vermerkt bei euch beiden identische helle Streifen quer über den Kopf.",
+          "ask": "Was habt ihr in der Praxis gesagt, was ihr gemacht habt?"
+        },
+        {
+          "tag": "Postkarte",
+          "text": "Eine Karte an deine Mutter, vom Kanu aus: „Die Seefahrt läuft gut. Schick Sonnencreme.“",
+          "ask": "Wer hat sie eingeworfen, und wo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Für heute Nachmittag gilt eine Unwetterwarnung mit Überflutung der B3.",
+          "ask": "Was ist euer Plan fürs Kanu?"
+        },
+        {
+          "text": "Manni würde zurücktauschen, will jetzt aber das Kanu und fünfzig Euro.",
+          "ask": "Wie lautet euer Gegenangebot?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-013",
+      "title": "Der kleine Böller",
+      "charge": "Ihr habt eine Kiste Feuerwerk, als Baby verkleidet, über die Grenze geschmuggelt.",
+      "brief": "Am Zoll schaute ein Beamter in die Babyschale und sagte, das Kind habe einen sehr eckigen Kopf. Ihr habt ihm zugestimmt. Er hat euch durchgewunken.",
+      "place": "Zollkontrolle an der tschechischen Grenze",
+      "time": "29. Dezember, 18 Uhr",
+      "known": [
+        "Das Baby trug eine Haube und einen Babyschuh.",
+        "Im Schnuller steckte eine Zündschnur.",
+        "Ihr habt den Beamten gebeten, leiser zu sprechen."
+      ],
+      "questions": [
+        "Wie heißt das Baby?",
+        "Wie viele Wochen alt ist es laut eurer Angabe?",
+        "Wer saß hinten daneben?",
+        "Was habt ihr gesummt, damit es ruhig bleibt?",
+        "Wo habt ihr die Kiste gekauft?",
+        "Was habt ihr zum eckigen Kopf gesagt?"
+      ],
+      "followUps": [
+        "Welche Windelmarke hatte es an?",
+        "Was hat der Zöllner dem Baby angeboten?",
+        "Wo habt ihr das Baby gewickelt?",
+        "Nach wem kommt das Baby?"
+      ],
+      "evidence": [
+        {
+          "tag": "Wickeltasche",
+          "text": "In der Tasche stecken vier Wunderkerzen, ein Feuerzeug im Fäustling und eine Flasche Traubenlimo.",
+          "ask": "Wer hat die Tasche gepackt?"
+        },
+        {
+          "tag": "Geburtsanzeige",
+          "text": "Gedruckte Karten verkünden: „Unser kleiner Böller, 6400 Gramm.“",
+          "ask": "An wen habt ihr sie verschickt?"
+        },
+        {
+          "tag": "Rastplatzkamera",
+          "text": "Man sieht euch auf einem Rastplatz die Kiste wiegen, während eine fremde Frau „duziduzi“ macht.",
+          "ask": "Was habt ihr der Frau über die Entbindung erzählt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Deine Mutter hat die Anzeige gesehen und fährt los, um ihr Enkelkind kennenzulernen.",
+          "ask": "Was zeigt ihr ihr?"
+        },
+        {
+          "text": "Der Zöllner zeltet auf demselben Platz und will das Baby beim Feuerwerk halten.",
+          "ask": "Wie kommt ihr da raus?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "road-014",
+      "title": "Die Experten",
+      "charge": "Ihr habt ein Yeti-Foto gefälscht und seid dann als Fachleute fürs Fernsehen gebucht worden.",
+      "brief": "Ein unscharfes Bild einer großen Gestalt an einem Autohof im Harz landete bei einem Privatsender. Ihr firmiert jetzt als „Feldforschung“ und wurdet für zwei Folgen bezahlt.",
+      "place": "Pension Tannenblick und Drehort",
+      "time": "Dreh immer mittwochs bis März",
+      "known": [
+        "Die Gestalt auf dem Foto trägt eine Armbanduhr.",
+        "Auf euren Visitenkarten steht Yeti in zwei Schreibweisen.",
+        "Eine Redakteurin will ständig euren Fußabdruck aus Gips sehen."
+      ],
+      "questions": [
+        "Wer steckte im Kostüm?",
+        "Woraus war das Kostüm?",
+        "Wie heißt euer Forschungsinstitut?",
+        "Was frisst der Yeti laut euch?",
+        "Welchen Lockruf macht ihr für die Kamera?",
+        "Von wo aus wurde das Foto gemacht?"
+      ],
+      "followUps": [
+        "Wie habt ihr den Gipsabdruck hergestellt?",
+        "Welche Uhrzeit zeigte die Uhr, und warum war sie dran?",
+        "Was war eure schlimmste Begegnung, laut Sendung?",
+        "In welchem Fach habt ihr angeblich studiert?"
+      ],
+      "evidence": [
+        {
+          "tag": "Kostümverleih",
+          "text": "Ein Gorillakostüm und Gummifüße in Größe 52, für einen Tag geliehen, nie zurückgebracht.",
+          "ask": "Wo sind die Füße jetzt?"
+        },
+        {
+          "tag": "Rohmaterial",
+          "text": "Jemand von euch flüstert „sag einfach Losung“, kurz vor einer ernsten Antwort.",
+          "ask": "Was habt ihr über die Losung erzählt?"
+        },
+        {
+          "tag": "Zuschauerpost",
+          "text": "Ein Mann aus Goslar sagt, euer Lockruf sei der Klingelton seiner vermissten Frau.",
+          "ask": "Was antwortet ihr ihm?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Redakteurin will am Freitag live eine Nachtsuche, mit Wärmebilddrohne.",
+          "ask": "Was lasst ihr die Drohne finden?"
+        },
+        {
+          "text": "Auf eurem eigenen Foto steht hinter eurem Yeti eine zweite, größere Gestalt.",
+          "ask": "Was sagt ihr dazu vor der Kamera?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-015",
+      "title": "Freund und Helfer",
+      "charge": "Ihr habt einen Autobahnpolizisten in seinem eigenen Wagen eingesperrt, beim Helfen.",
+      "brief": "Polizeimeister Albrecht hielt an, um bei eurem Platten zu helfen. Zehn Minuten später saß er auf seiner Rückbank, der Schlüssel steckte, und ihr habt ihm Kekse angeboten.",
+      "place": "B27, Haltebucht",
+      "time": "Sonntag, 16:05 Uhr",
+      "known": [
+        "Im Autoradio lief weiter ein Schlagersender.",
+        "Das Fenster ist zwei Fingerbreit offen.",
+        "Jemand von euch trägt die Mütze des Polizisten."
+      ],
+      "questions": [
+        "Wobei habt ihr gerade geholfen, als die Tür zufiel?",
+        "Wer hat die Tür zugedrückt?",
+        "Was hat der Polizist durchs Fenster gesagt?",
+        "Was habt ihr ihm durch den Spalt gereicht?",
+        "Wie habt ihr ihn am Ende rausbekommen?",
+        "Wie lange saß er drin?"
+      ],
+      "followUps": [
+        "Was habt ihr in sein Funkgerät gesagt?",
+        "Warum habt ihr die Mütze auf?",
+        "Was sollt ihr laut Polizist niemals erzählen?",
+        "Welches Werkzeug habt ihr zuerst am Schloss probiert?"
+      ],
+      "evidence": [
+        {
+          "tag": "Kleiderbügel",
+          "text": "Im Schotter lag ein Drahtbügel, zurechtgebogen zu etwas, das an einen Schwan erinnert.",
+          "ask": "Warum sieht er aus wie ein Schwan?"
+        },
+        {
+          "tag": "Funkprotokoll",
+          "text": "Um 16:19 Uhr meldet eine Stimme namens „Wachtmeister Helfer“: „Alles gut, größtenteils.“",
+          "ask": "Was hat Wachtmeister Helfer noch gemeldet?"
+        },
+        {
+          "tag": "Kekspackung",
+          "text": "Eine Rolle Butterkekse, halb durchs Fenster verfüttert, mit Krümeln auf der Mütze.",
+          "ask": "Wer hat gefüttert, und wer hat Ausschau gehalten?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Sein Dienststellenleiter ist in fünf Minuten da. Albrecht will eine Geschichte, die nicht seine ist.",
+          "ask": "Auf welche Version einigt ihr euch zu dritt?"
+        },
+        {
+          "text": "Ihr hattet außerdem seine Motorhaube offen und ein Teil ausgebaut.",
+          "ask": "Was dachtet ihr, was ihr da repariert?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-016",
+      "title": "Safari im Sitzen",
+      "charge": "Ihr seid mit dem Elektro-Einkaufsmobil eines Supermarkts durch den Safaripark gefahren.",
+      "brief": "Ein roter Elektrowagen mit Korb und zwei Insassen passierte Tor 1. Er durchquerte das Paviangehege mit acht Kilometern pro Stunde.",
+      "place": "Safaripark Wilde Heide",
+      "time": "Sonntag, 11:30 Uhr",
+      "known": [
+        "Eine Giraffe hat die Fahrradhupe des Wagens.",
+        "Ein Pavian saß fast das ganze Zebragebiet über im Korb.",
+        "Der Wagen gehört einem Kaufmann, der ihn beim Batteriewechsel glaubt."
+      ],
+      "questions": [
+        "Wem gehört das Gefährt?",
+        "Wer saß auf dem Sitz und wer stand?",
+        "Welches Tier hat euch am meisten aufgehalten?",
+        "Wie habt ihr den Pavian genannt?",
+        "Wo war die Batterie leer?",
+        "Was hat der Wildhüter durch den Lautsprecher gesagt?"
+      ],
+      "followUps": [
+        "Was hat euch der Strauß abgenommen?",
+        "Womit habt ihr das Bison gefüttert?",
+        "Wie ist die Giraffe an die Hupe gekommen?",
+        "Was habt ihr dem Besitzer hinterher erzählt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Eintrittskarte",
+          "text": "Eine Karte mit Vermerk „Fahrzeug: großer Golfwagen“, zwei Daumenabdrücken und Erdnussbutter.",
+          "ask": "Was habt ihr an der Kasse erzählt?"
+        },
+        {
+          "tag": "Besuchervideo",
+          "text": "Eine Familie im Van hat gefilmt, wie jemand von euch mit einem Emu um einen Hut ringt.",
+          "ask": "Wer hat den Hut gewonnen?"
+        },
+        {
+          "tag": "Plüschsouvenir",
+          "text": "Ein Plüschpavian wurde mit der Bankkarte des Wagenbesitzers bezahlt.",
+          "ask": "Wem habt ihr ihn geschenkt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Park meldet: Der Pavian ist nicht im Park. In eurem Auto fehlt ein Müsliriegel.",
+          "ask": "Wo ist der Pavian jetzt?"
+        },
+        {
+          "text": "Der Besitzer hat das Video gesehen und will noch einmal hin, als Team.",
+          "ask": "Welche Aufgabe bekommt der Besitzer?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-017",
+      "title": "Route wird neu berechnet",
+      "charge": "Ihr habt euch selbst als Navistimme in eine komplette Mietwagenflotte eingesprochen.",
+      "brief": "Dreihundert Mietwagen am Flughafen sagen jetzt in zwei unbekannten Stimmen den Weg an. Fahrer werden angeblich gebeten, links abzubiegen, sich zu entschuldigen und Mama anzurufen.",
+      "place": "Autovermietung Rollfeld, Parkhaus",
+      "time": "Entdeckt am Montag, läuft noch",
+      "known": [
+        "Die Stimmen streiten vierzig Sekunden lang über die Route.",
+        "Bei Ankunft erklingt jetzt ein kurzes Lied.",
+        "Ein Fahrer hat geschrieben, um sich zu bedanken."
+      ],
+      "questions": [
+        "Wie seid ihr in die Autos gekommen?",
+        "Was sagt ihr statt „Route wird neu berechnet“?",
+        "Was sagt ihr, wenn jemand die Abfahrt verpasst?",
+        "Welche Stimme läuft in den Autos für Österreich?",
+        "Welches Lied kommt bei Ankunft?",
+        "Was war euer Tonstudio?"
+      ],
+      "followUps": [
+        "Was sagt ihr über die nächste Raststätte?",
+        "Welcher Streit ist in der Endfassung gelandet?",
+        "Welchen Namen habt ihr der Stimme gegeben?",
+        "Was sagt ihr auf der Mautstrecke?"
+      ],
+      "evidence": [
+        {
+          "tag": "USB-Stick",
+          "text": "Beschriftet mit „ENDFASSUNG FINAL (ohne Gebrüll)“, darauf vierzig Minuten Gebrüll.",
+          "ask": "Was hat das Gebrüll ausgelöst?"
+        },
+        {
+          "tag": "Kundenbeschwerde",
+          "text": "Ein Mann sagt, das Auto habe verlangt: „Fahr rechts ran und denk nach, was du zu Linda gesagt hast.“",
+          "ask": "Was wusstet ihr über Linda?"
+        },
+        {
+          "tag": "Schrankdecke",
+          "text": "Eine Bettdecke, über die Schranktür gesteckt, riecht nach Pommes und Hustenbonbons.",
+          "ask": "Wessen Schrank, und wer hat darin gegessen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Vermietung will eure Stimmen an eine Werft für Sportboote weiterverkaufen.",
+          "ask": "Wie würdet ihr „Eisberg voraus“ sagen?"
+        },
+        {
+          "text": "Ein Fahrer sagt, die Stimme habe zum Heiratsantrag geraten. Er hat gefragt, sie hat Ja gesagt.",
+          "ask": "Was genau hat die Stimme gesagt?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-018",
+      "title": "Jetzt anrufen",
+      "charge": "Ihr habt eure eigenen Gesichter auf die Werbetafel eines Anwalts für Unfallschäden geklebt.",
+      "brief": "Die Tafel von Rechtsanwalt Rico Sander an der B6 zeigt jetzt euch beide, auf den Verkehr deutend. Die Anrufe sind um vierzig Prozent gestiegen. Er weiß nicht, wohin damit.",
+      "place": "Werbetafel an der B6, Kilometer 44",
+      "time": "In der Nacht zum 2. April",
+      "known": [
+        "Das neue Foto entstand in einem Badezimmer.",
+        "Jemand von euch trägt Sanders berühmte Hosenträger.",
+        "Die Telefonnummer blieb, der Werbespruch nicht."
+      ],
+      "questions": [
+        "Wie lautet der neue Werbespruch?",
+        "Woher hattet ihr die Hosenträger?",
+        "Wie seid ihr zur Tafel hochgekommen?",
+        "Wer deutet mit welcher Hand?",
+        "Was habt ihr als Pinsel oder Kleber benutzt?",
+        "Was habt ihr Sanders Sekretariat erzählt?"
+      ],
+      "followUps": [
+        "Wer hatte Höhenangst?",
+        "In welchem Badezimmer entstand das Foto?",
+        "Wer hat am Telefon nach deinem Gesicht verlangt?",
+        "Was habt ihr für ein Autogramm genommen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Kleistereimer",
+          "text": "Ein Eimer Tapetenkleister mit zwei Handabdrücken und einer Brotkante am Rand.",
+          "ask": "Wer hat auf der Leiter gegessen?"
+        },
+        {
+          "tag": "Mandantenbrief",
+          "text": "Eine Frau schreibt, eure Gesichter sähen aus, „als wüssten sie, was ein Sturz auf dem Parkplatz ist“.",
+          "ask": "Was habt ihr ihr am Telefon gesagt?"
+        },
+        {
+          "tag": "Probedruck",
+          "text": "Auf dem Probedruck klebt ein Zettel: „Meine Stirn kleiner. Nein, größer. Ehrlich.“",
+          "ask": "Wer wollte die Stirn ändern, und in welche Richtung?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Sander will euch als Kanzleigesichter behalten, wenn ihr vor der Kamera eine Verletzung schildert.",
+          "ask": "Was ist euch passiert?"
+        },
+        {
+          "text": "Eine konkurrierende Anwältin lässt euch auf der Tafel Schnurrbärte ankleben.",
+          "ask": "Wie reagiert ihr?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-019",
+      "title": "Stuhlbeine kürzen",
+      "charge": "Ihr habt den größten Stuhl der Welt gebaut, indem ihr dem bisherigen heimlich die Beine abgesägt habt.",
+      "brief": "Der Riesenstuhl eines Möbelhauses ist jetzt 35 Zentimeter kürzer. Euer Stuhl hinter einer Tankstelle hat vier neue Verlängerungen. Am Freitag kommt jemand vom Rekordbuch.",
+      "place": "Möbelhaus Duttmann, an der B1",
+      "time": "Fünf Nächte im September",
+      "known": [
+        "In eurem Kofferraum lagen Sägespäne.",
+        "Euer Stuhl knarrt bei Westwind.",
+        "Der Chef vom Möbelhaus glaubt, der Boden sackt ab."
+      ],
+      "questions": [
+        "Mit was für einer Säge habt ihr gearbeitet?",
+        "Wie viel habt ihr pro Nacht abgesägt?",
+        "Womit habt ihr die Stücke befestigt?",
+        "Wo lagen die Stücke tagsüber?",
+        "Mit welchem Fachwort habt ihr Duttmann das Absacken erklärt?",
+        "Wer saß zuerst auf eurem Stuhl, und was wurde da oben gegessen?"
+      ],
+      "followUps": [
+        "In welcher Farbe habt ihr die Sitzfläche gestrichen?",
+        "Was war in eines der Beine geritzt?",
+        "Welches Bein ist das schiefe?",
+        "Wie habt ihr euren Stuhl getauft?"
+      ],
+      "evidence": [
+        {
+          "tag": "Maßband",
+          "text": "Auf einem 30-Meter-Band steht mit Bleistift bei 35 Zentimetern: „Mama nichts sagen.“",
+          "ask": "Warum darf Mama das nicht wissen?"
+        },
+        {
+          "tag": "Arztbrief",
+          "text": "Behandelt wurde ein Splitter „in Essstäbchengröße“ in einem Daumen.",
+          "ask": "Wessen Daumen, und wie ist das passiert?"
+        },
+        {
+          "tag": "Gipfelfoto",
+          "text": "Ihr beide oben auf eurem Stuhl bei Sonnenuntergang, mit dem Banner: WIR HABEN ES SELBST GESCHAFFT.",
+          "ask": "Was war sonst noch mit da oben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Herr Duttmann sägt jetzt zurück. Er hat schon fünf Zentimeter von eurem Stuhl.",
+          "ask": "Wie verteidigt ihr euch?"
+        },
+        {
+          "text": "Laut Rekordprüfer zählt der Stuhl nur, wenn jemand darauf eine vollständige Mahlzeit isst.",
+          "ask": "Was gibt es, und wie serviert ihr es?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-020",
+      "title": "Diesel und Treue",
+      "charge": "Ihr habt auf einem Autohof ohne jede Befugnis elf Paare getraut.",
+      "brief": "Am Autohof Brummiland standen Paare neben den Duschen Schlange. Jedes bekam ein Gelübde, eine Urkunde auf Kassenpapier und einen Gratiskaffee.",
+      "place": "Autohof Brummiland, Zapfinsel 3",
+      "time": "Samstag, 12 bis 21 Uhr",
+      "known": [
+        "Der Talar war ein Duschvorhang.",
+        "Als Ringe dienten Sechskantmuttern aus dem Regal.",
+        "Zwei Paare hatten sich erst an dem Morgen kennengelernt."
+      ],
+      "questions": [
+        "Welchen Titel habt ihr euch gegeben?",
+        "Was hat eine Trauung gekostet?",
+        "Was diente als Altar?",
+        "Was habt ihr statt „Sie dürfen sich küssen“ gesagt?",
+        "Welches Paar hättet ihr fast abgewiesen?",
+        "Wer hat die Musik gemacht, und womit?"
+      ],
+      "followUps": [
+        "Wie ging das Gelübde?",
+        "Wer hat bei der fünften Trauung Einspruch erhoben?",
+        "Was wollte die Pächterin von euch?",
+        "Welches Paar kam zurück, um sich zu beschweren?"
+      ],
+      "evidence": [
+        {
+          "tag": "Zapfsäulen-Urkunde",
+          "text": "Auf der Urkunde steht „Echt verheiratet“, dazu eine Säulennummer und ein Waschstraßencode.",
+          "ask": "Wessen Auto hat die Wäsche bekommen?"
+        },
+        {
+          "tag": "Sechskantmutter",
+          "text": "Ein für jeden Finger zu großer Ring hängt am Schalthebel eines Lasters Richtung Rostock.",
+          "ask": "Wessen Ring war das, und wo ist diese Person?"
+        },
+        {
+          "tag": "Gästebuch",
+          "text": "Ein Fernfahrer schreibt: „Schönste Trauung. Die Frau hat geweint. Der Pfarrer auch, laut.“",
+          "ask": "Warum hat der Pfarrer geweint?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ein Bräutigam meldet, er sei schon verheiratet, in Sachsen, und möchte sein Geld zurück.",
+          "ask": "Wie lautet eure Erstattungsregel?"
+        },
+        {
+          "text": "Das Standesamt sagt, eure Trauungen gelten doch. Ihr seid jetzt auch für Scheidungen zuständig.",
+          "ask": "Wie läuft eure Scheidungszeremonie ab?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-021",
+      "title": "Gekaufter Kuchen",
+      "charge": "Ihr habt auf der Durchreise einen Backwettbewerb gewonnen, mit einem Kuchen, den ihr dort gekauft habt.",
+      "brief": "Beitrag 17 holte beim Dorffest Mühlfeld den ersten Preis. In der Jury sitzt die Frau, die ihn gebacken hat. Sie führt die Bäckerei an der Ecke und hat es gemerkt.",
+      "place": "Festwiese Mühlfeld, Kuchenzelt",
+      "time": "Samstag, 14:30 Uhr",
+      "known": [
+        "Das Preisschild klebte unter der Form.",
+        "Ihr habt ausführlich das Verfahren eurer Oma erläutert.",
+        "Der Preis ist ein Jahr Gratiskuchen aus genau dieser Bäckerei."
+      ],
+      "questions": [
+        "Was für ein Kuchen war es?",
+        "Was ist laut euch die geheime Zutat?",
+        "Unter welchem Namen habt ihr ihn angemeldet?",
+        "Wie habt ihr den Boden getarnt?",
+        "Was habt ihr dafür bezahlt?",
+        "Wohin wart ihr vor dem Wettbewerb unterwegs?"
+      ],
+      "followUps": [
+        "Wie habt ihr eure Oma in der Geschichte genannt?",
+        "Was lag außer den Schleifen auf dem Siegertisch?",
+        "Wer hat die Rede gehalten?",
+        "Was hat die Bäckerin an der Kasse zu euch gesagt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bäckereibon",
+          "text": "Gedruckt um 9:04 Uhr, mit einem zweiten Posten: „Puderzucker, ein Streuer“.",
+          "ask": "Wozu habt ihr den Zucker gebraucht?"
+        },
+        {
+          "tag": "Rezeptkarte",
+          "text": "Eine Karte in deiner Schrift nennt „Liebe“ und „eine Dose von irgendwas“.",
+          "ask": "Was war in der Dose?"
+        },
+        {
+          "tag": "Festzeitung",
+          "text": "Ein Zitat: „Wir kommen jedes Jahr extra dafür.“ Im Ort hat euch noch nie jemand gesehen.",
+          "ask": "Warum habt ihr „jedes Jahr“ gesagt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Bäckerin behält euer Geheimnis für sich, wenn ihr eine Woche lang an der Theke steht.",
+          "ask": "Wie passt das in eure Reise?"
+        },
+        {
+          "text": "Das Regionalfernsehen will, dass ihr ihn am Samstag live nachbackt, in einem Elektroofen.",
+          "ask": "Was ist euer Plan für den Ofen?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    }
+  ]
+}

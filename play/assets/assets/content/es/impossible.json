@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "es",
+  "category": "impossible",
+  "pack": "impossible",
+  "cases": [
+    {
+      "id": "impossible-001",
+      "title": "Martes perdido",
+      "charge": "Robaron el martes y todo el país pasó del lunes al miércoles.",
+      "brief": "Los calendarios tienen un hueco. Nadie se pone de acuerdo sobre cuándo recoger la basura. Cuarenta mil citas con el dentista quedaron en nada. Los vieron el lunes por la noche con una maleta grande de tela.",
+      "place": "En todo el país, pero sobre todo su garaje",
+      "time": "Lunes, 11:59 p. m.",
+      "known": [
+        "Uno de ustedes tenía una cita con el dentista ese martes.",
+        "Su garaje ahora está tibio y huele a café.",
+        "Un hombre llamado Estuardo dice que era su cumpleaños."
+      ],
+      "questions": [
+        "¿Dónde está el martes ahora?",
+        "¿En qué clase de maleta metieron el martes?",
+        "¿Cuánto pesaba?",
+        "¿Quién tenía la cita que estaban evadiendo?",
+        "¿Qué hicieron con el cumpleaños de Estuardo?",
+        "¿Cómo sonó el martes al cerrar la tapa?"
+      ],
+      "followUps": [
+        "¿De qué color era?",
+        "¿Qué hora se cayó en el camino?",
+        "¿Qué le dieron de comer?",
+        "¿Qué les dijeron a los recolectores de basura?"
+      ],
+      "evidence": [
+        {
+          "tag": "Calendario de escritorio",
+          "text": "Una página etiquetada MARTES, arrancada y doblada como un sombrerito, apareció sobre una lámpara.",
+          "ask": "¿Quién usó el sombrerito?"
+        },
+        {
+          "tag": "Mensaje de Estuardo",
+          "text": "Estuardo dice que los perdonará si recupera el martes con el pastel todavía adentro.",
+          "ask": "¿Qué pasó con el pastel?"
+        },
+        {
+          "tag": "Multa en el parabrisas",
+          "text": "Una multa escrita para un auto estacionado del lunes al miércoles sin permiso.",
+          "ask": "¿Por qué no movieron el auto?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El Congreso les ofreció un segundo sábado a cambio de que devuelvan el martes.",
+          "ask": "¿Qué condiciones exigen?"
+        },
+        {
+          "text": "El martes escapó y ahora solo ocurre en la sala de su vecino.",
+          "ask": "¿Qué hace su vecino en él?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-002",
+      "title": "En dos lugares a la vez",
+      "charge": "Robaron el mismo banco en el mismo minuto en dos ciudades distintas.",
+      "brief": "Las cámaras de Tacoma y Tampa los muestran a los dos, vestidos igual, en ambas ciudades a las 2:11 de la tarde. En los dos bancos pidieron lo mismo y se lo dieron.",
+      "place": "Union Trust, Tacoma y Tampa",
+      "time": "Jueves, 2:11 p. m. en ambos lugares",
+      "known": [
+        "La pareja de Tacoma dijo «por favor» con más frecuencia.",
+        "Ninguna de las dos parejas tocó los dulces con palito del mostrador.",
+        "Tienen un solo recibo de biblioteca para ese día."
+      ],
+      "questions": [
+        "¿En qué ciudad estaban ustedes?",
+        "¿Qué le pidieron al cajero?",
+        "¿Qué decía su nota?",
+        "¿Quién manejaba y qué tipo de auto?",
+        "¿Qué hicieron en el minuto siguiente?",
+        "¿Qué desayunaron esa mañana?"
+      ],
+      "followUps": [
+        "¿Qué hicieron mejor sus dobles?",
+        "¿A quién llamaron esa tarde?",
+        "¿Qué había en la bolsa además del dinero?",
+        "¿Cómo los llamó el cajero de Tampa?"
+      ],
+      "evidence": [
+        {
+          "tag": "Retrato del cajero",
+          "text": "Dos retratos policiales dibujados a 4.800 kilómetros de distancia, cada uno con la misma mancha de café en su camisa.",
+          "ask": "¿Cómo se hicieron esa mancha?"
+        },
+        {
+          "tag": "Comprobante de autobús",
+          "text": "No aparece ningún vuelo de ustedes, pero se compró un boleto de autobús a ninguna parte a las 2:10 p. m.",
+          "ask": "¿Hacia dónde iban?"
+        },
+        {
+          "tag": "Ficha de depósito",
+          "text": "En cada mostrador quedó un comprobante de depósito con «Para mamá» escrito con su letra.",
+          "ask": "¿Qué necesitaba mamá?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un tercer banco, en Toledo, también los denunció. Todas las pruebas indican que fueron muy amables.",
+          "ask": "¿Quién de ustedes estaba en Toledo?"
+        },
+        {
+          "text": "Arrestaron a la otra pareja y dicen que ustedes son las copias.",
+          "ask": "¿Cómo demuestran que ustedes son los originales?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-003",
+      "title": "Lectura obligatoria",
+      "charge": "Le enseñaron a leer a un tiburón y ahora él ha revisado su expediente.",
+      "brief": "El tiburón del Acuario Bahía Coral terminó una novela de bolsillo el martes y pidió otra. Ya dejó notas en el documento de la acusación: no está de acuerdo con dos puntos.",
+      "place": "Acuario Bahía Coral, tanque 4",
+      "time": "Lecciones nocturnas desde junio",
+      "known": [
+        "El tiburón prefiere letra grande.",
+        "El vidrio del tanque está lleno de anotaciones hechas con marcador borrable.",
+        "Uno de ustedes usa traje de neopreno con una credencial de biblioteca."
+      ],
+      "questions": [
+        "¿Cuál fue la primera palabra que aprendió?",
+        "¿Cómo se llama el tiburón?",
+        "¿Qué libro usaron?",
+        "¿Cómo pasa las páginas?",
+        "¿Con qué lo premian?",
+        "¿Quién de ustedes hace las voces?"
+      ],
+      "followUps": [
+        "¿En qué los corrigió?",
+        "¿Qué dijo el tiburón de tu cómplice?",
+        "¿Qué palabra se niega a decir?",
+        "¿Dónde guardan su credencial de biblioteca?"
+      ],
+      "evidence": [
+        {
+          "tag": "Notas al margen",
+          "text": "Una novela de misterio mojada con «el mayordomo es inocente, obviamente» subrayado dos veces.",
+          "ask": "¿De quién sospecha el tiburón?"
+        },
+        {
+          "tag": "Tarjetas de práctica",
+          "text": "Entre cuarenta tarjetas impermeables hay una con una foto de ustedes y una sola palabra: «APERITIVO».",
+          "ask": "¿Por qué dice «APERITIVO»?"
+        },
+        {
+          "tag": "Informe de un niño",
+          "text": "Un niño escribe que el tiburón levantó un cartel que decía «POR FAVOR, MÁS VOCALES».",
+          "ask": "¿Qué hicieron para conseguirle más vocales?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El tiburón escribió su propio relato de los hechos. No coincide con el de ustedes.",
+          "ask": "¿Qué creen que dejó fuera?"
+        },
+        {
+          "text": "Una editorial quiere publicar las memorias del tiburón. Él necesita a alguien que lo represente.",
+          "ask": "¿Cuánto le van a cobrar por representarlo?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-004",
+      "title": "Hay que armarlo",
+      "charge": "Vendieron Nebraska y la compradora quiere saber dónde pasar a buscar el estado.",
+      "brief": "La señora Ingrid Vos, de los Países Bajos, ya pagó por un estado en su estado actual. Contrató un servicio de mudanzas para el viernes. Nadie le preguntó a Nebraska.",
+      "place": "Un puesto en la feria de camiones de Lincoln",
+      "time": "Sábado, 2:40 p. m.",
+      "known": [
+        "El anuncio decía «Poco uso. Casi todo plano».",
+        "Incluyeron Omaha gratis.",
+        "El recibo está escrito sobre un mapa de campos de maíz."
+      ],
+      "questions": [
+        "¿En qué precio quedaron?",
+        "¿Qué prometieron que incluye?",
+        "¿Cómo describieron el clima?",
+        "¿En qué lo van a enviar?",
+        "¿Qué pidió la señora Vos ver primero?",
+        "¿Qué compraron con el adelanto?"
+      ],
+      "followUps": [
+        "¿Qué pueblo se quedaron para ustedes?",
+        "¿Qué dijeron sobre las vacas?",
+        "¿Qué le dijeron a la oficina del gobernador?",
+        "¿Cuál es la política de devolución?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lista de empaque",
+          "text": "La lista de empaque termina así: «Un molino de viento, algo de lodo y dos silos de grano muy bonitos».",
+          "ask": "¿Qué dejaron fuera de la lista?"
+        },
+        {
+          "tag": "Postal neerlandesa",
+          "text": "La señora Vos escribe que despejó espacio en su garaje y midió dos veces.",
+          "ask": "¿Cómo va a caber en el garaje?"
+        },
+        {
+          "tag": "Muestra de carretera",
+          "text": "Una caja de zapatos con tierra etiquetada «MUESTRA, NO AGITAR» entregada al mensajero de la compradora.",
+          "ask": "¿De dónde la sacaron?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Antes de que la señora Vos se lleve Nebraska, Iowa ofrece el doble de lo que ella pagó. El equipo de mudanza ya está contratado.",
+          "ask": "¿Qué le ofrecieron a la señora Vos para cancelar la venta?"
+        },
+        {
+          "text": "La señora Vos llegó y quisiera llevarse una esquina a casa hoy.",
+          "ask": "¿Qué esquina le dan?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-005",
+      "title": "Perro equivocado, año correcto",
+      "charge": "Viajaron a 1987 y volvieron con el perro equivocado.",
+      "brief": "Salieron con un beagle llamado Galleta y volvieron con un perro lanudo con pañuelo de neón que solo responde a «Rocco». En algún lugar de 1987, una familia está molesta.",
+      "place": "Su entrada y, brevemente, 1987",
+      "time": "Esta noche, 9:05 p. m.",
+      "known": [
+        "El perro lleva un disquete en el collar.",
+        "Todavía tienen una moneda de 25 centavos de 1987.",
+        "Galleta no volvió con ustedes."
+      ],
+      "questions": [
+        "¿En qué viajaron?",
+        "¿A quién conocieron primero allá?",
+        "¿Qué comieron en 1987?",
+        "¿Dónde perdieron a Galleta?",
+        "¿De qué le advirtieron a alguien?",
+        "¿Qué canción sonaba cuando se fueron?"
+      ],
+      "followUps": [
+        "¿Qué hay en el disquete?",
+        "¿Quién en 1987 preguntó por sus zapatos?",
+        "¿Quién de ustedes agarró la correa equivocada?",
+        "¿Qué dejaron atrás por accidente?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tira de cabina de fotos",
+          "text": "En una tira de fotos tomada en un centro comercial en 1987, los dos llevan el pelo con mucho volumen. El perro que sale con ustedes no es Galleta.",
+          "ask": "¿Quién les arregló el pelo?"
+        },
+        {
+          "tag": "Comprobante del videoclub",
+          "text": "Un recibo de alquiler de video a nombre de tu cómplice indica que la cinta debía devolverse en junio de 1987.",
+          "ask": "¿Qué alquilaron?"
+        },
+        {
+          "tag": "Carta vieja",
+          "text": "Una carta enviada en 1987 llegó hoy: «Quédense con Rocco. Nosotros tenemos a Galleta. Está bien».",
+          "ask": "¿Quién escribió la carta?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Una mujer mayor está en su puerta con una foto de un Rocco joven.",
+          "ask": "¿Qué le dicen?"
+        },
+        {
+          "text": "Sus propios abuelos recuerdan a una pareja extraña con un beagle en 1987.",
+          "ask": "¿Qué les dijeron en aquel entonces?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-006",
+      "title": "Nueve minutos sin peso",
+      "charge": "Apagaron la gravedad en Cleveland durante nueve minutos.",
+      "brief": "A las 3:04 de la tarde, todo lo que no estaba sujeto se elevó unos dos metros y medio. Eso incluyó personas, autos y cazuelas. A las 3:13 todo volvió a bajar. La compañía eléctrica rastreó el problema hasta su sótano.",
+      "place": "Cleveland, sobre todo su sótano",
+      "time": "Domingo, de 3:04 a 3:13 p. m.",
+      "known": [
+        "En su tablero eléctrico hay un interruptor marcado «ABAJO».",
+        "Una boda en la calle Olmo se terminó en el aire.",
+        "La tía de alguien sigue en el techo de una biblioteca."
+      ],
+      "questions": [
+        "¿Quién movió el interruptor?",
+        "¿Qué intentaban apagar?",
+        "¿A qué se agarraron?",
+        "¿Qué flotó frente a su ventana?",
+        "¿Qué hicieron durante esos nueve minutos?",
+        "¿Quién los llamó durante eso?"
+      ],
+      "followUps": [
+        "¿Qué aterrizó en su patio?",
+        "¿Qué comieron en el aire?",
+        "¿Cómo volvieron a activar la gravedad?",
+        "¿Qué encontraron en el techo después?"
+      ],
+      "evidence": [
+        {
+          "tag": "Huellas en el techo",
+          "text": "Dos juegos de huellas embarradas que cruzan el techo de su cocina hasta el refrigerador.",
+          "ask": "¿Qué sacaron del refrigerador?"
+        },
+        {
+          "tag": "Aviso de la compañía",
+          "text": "Una factura de 48 dólares por «restablecimiento de la gravedad». Trae una nota: «NO TOQUEN EL INTERRUPTOR MARCADO ABAJO».",
+          "ask": "¿Quién les había advertido que no lo tocaran?"
+        },
+        {
+          "tag": "Pecera",
+          "text": "Un pez dorado en una cacerola, junto con una alfombra del pasillo muy mojada.",
+          "ask": "¿Quién atrapó al pez y cómo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Los corredores del maratón de Cleveland quieren otros nueve minutos para la carrera.",
+          "ask": "¿Cuánto cobran por esos nueve minutos y cuál es la condición?"
+        },
+        {
+          "text": "Un hombre no bajó y está saludando desde 600 metros de altura.",
+          "ask": "¿Cómo lo bajan?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-007",
+      "title": "Siéntese un rato",
+      "charge": "Lograron que una estatua de bronce colosal del puerto se sentara.",
+      "brief": "La Dama del Buen Puerto, de 55 metros de altura, llevaba un siglo de pie. Al amanecer la encontraron sentada sobre el edificio de la aduana, con los pies en la bahía. Parece descansada.",
+      "place": "Puerto de Ellis",
+      "time": "De la noche a la mañana, hasta las 6:05 a. m.",
+      "known": [
+        "A uno de sus tobillos estaba amarrado un bote con dos remos.",
+        "Entregaron un masajeador de pies del tamaño de un autobús.",
+        "Un rumor dice que suspiró."
+      ],
+      "questions": [
+        "¿Qué le dijeron para que se sentara?",
+        "¿Qué le llevaron?",
+        "¿Cómo subieron hasta su oreja?",
+        "¿Qué dijo primero?",
+        "¿Qué edificio casi aplasta?",
+        "¿Qué hicieron con su antorcha?"
+      ],
+      "followUps": [
+        "¿Desde cuándo le duele la espalda, según les contó?",
+        "¿Qué les preguntó sobre la ciudad?",
+        "¿Qué tararearon?",
+        "¿Quién los vio desde el transbordador?"
+      ],
+      "evidence": [
+        {
+          "tag": "Factura de crema",
+          "text": "Facturaron a nombre de ustedes 150 litros de crema para pies. La entrega se firmó en el muelle a las dos de la madrugada.",
+          "ask": "¿Quién hizo el masaje y dónde?"
+        },
+        {
+          "tag": "Bitácora del transbordador",
+          "text": "El capitán dice que una voz desde arriba preguntó «¿me puedo tomar cinco minutos?».",
+          "ask": "¿Qué respondieron?"
+        },
+        {
+          "tag": "Pantufla gigante",
+          "text": "Una pantufla hecha de colchones y cinta adhesiva resistente apareció flotando junto al faro.",
+          "ask": "¿De quién eran los colchones?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La estatua no piensa levantarse hasta que el alcalde se disculpe. Le ha dicho exactamente por qué.",
+          "ask": "¿De qué debe disculparse el alcalde?"
+        },
+        {
+          "text": "Ella les pidió que ocupen su lugar una hora mientras ella camina.",
+          "ask": "¿Qué sostienen y cómo posan?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-008",
+      "title": "Sin la Q",
+      "charge": "Robaron la letra Q y el alfabeto presentó una denuncia.",
+      "brief": "Los teclados tienen una tecla en blanco y un pueblo de Ohio ahora se llama Uincy. La P, en representación del alfabeto, declaró que siempre había sido muy cercana a la Q.",
+      "place": "Un museo de imprenta, fuera de horario",
+      "time": "Miércoles, 1:26 a. m.",
+      "known": [
+        "Su noche de juegos había terminado en una disputa por la palabra «qi».",
+        "Un bloque de madera se arrancó de la vitrina del museo.",
+        "El menú del día ahora ofrece «uesadillas»."
+      ],
+      "questions": [
+        "¿Dónde está la letra Q ahora mismo?",
+        "¿En qué la llevaron?",
+        "¿Qué dijeron que significaba «qi» durante el juego?",
+        "¿Quién vigilaba?",
+        "¿Qué pusieron en su lugar?",
+        "¿Qué les dijo la letra P?"
+      ],
+      "followUps": [
+        "¿Qué casi se llevan en su lugar?",
+        "¿Qué le pasa a la colita de la Q cuando se sienta?",
+        "¿Qué palabra extrañan más?",
+        "¿A quién le contaron primero?"
+      ],
+      "evidence": [
+        {
+          "tag": "Hoja de puntaje",
+          "text": "Una hoja de puntaje con «CERO» escrito junto al nombre de su pareja en rojo.",
+          "ask": "¿Qué pasó después de eso?"
+        },
+        {
+          "tag": "Imán del refrigerador",
+          "text": "En el refrigerador está todo el abecedario en imanes. Donde iba la Q solo queda un cuadrado limpio.",
+          "ask": "¿Por qué guardan las demás?"
+        },
+        {
+          "tag": "Pergamino de rescate",
+          "text": "Una nota con letras recortadas exige «un juego justo y una disculpa a la u».",
+          "ask": "¿Qué le hicieron a la u?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El alfabeto retirará los cargos si devuelven la Q y se llevan la X en su lugar.",
+          "ask": "¿Aceptan y por qué vale la pena la equis?"
+        },
+        {
+          "text": "La Q pidió quedarse con ustedes. Dice que nadie la valoraba.",
+          "ask": "¿Dónde vive ahora?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-009",
+      "title": "Todo lo que puedan comer",
+      "charge": "Se comieron un puente, entero, de una sola sentada.",
+      "brief": "El sábado por la noche, el puente de la Ruta 16 medía 104 metros. El domingo por la mañana solo había una servilleta junto al río y dos personas que volvían a casa muy despacio.",
+      "place": "Ruta 16 sobre el río Coldwater",
+      "time": "Sábado por la noche, una sentada",
+      "known": [
+        "Sirvieron los barriles naranjas de la carretera como aperitivo.",
+        "Pidieron que les llevaran cajas enteras de salsa picante.",
+        "El ingeniero del condado encontró marcas de dientes en un soporte."
+      ],
+      "questions": [
+        "¿Por qué extremo empezó cada uno?",
+        "¿Qué parte sabía mejor y a qué sabía?",
+        "¿Qué tomaron con el puente?",
+        "¿Quién de ustedes comió más?",
+        "¿Qué guardaron para después?",
+        "¿Qué le dijeron al hombre del remolque de caballos que esperaba para cruzar?"
+      ],
+      "followUps": [
+        "¿Qué les dio indigestión?",
+        "¿Qué cubiertos usaron?",
+        "¿Qué había en la servilleta?",
+        "¿Qué pidieron de postre?"
+      ],
+      "evidence": [
+        {
+          "tag": "Babero con asfalto",
+          "text": "Dos baberos de los que se usan para comer langosta. Uno está cubierto de asfalto. El otro está limpio y bien doblado.",
+          "ask": "¿Por qué uno está limpio?"
+        },
+        {
+          "tag": "Caja de antiácidos",
+          "text": "Sesenta rollos de antiácido comprados en la gasolinera antes del amanecer.",
+          "ask": "¿Quién tomó más y qué le dijeron al cajero?"
+        },
+        {
+          "tag": "Tarjeta de receta",
+          "text": "Una receta escrita con letra de abuela: «Ponle sal al barandal. Deja reposar los remaches».",
+          "ask": "¿Qué abuela lo escribió?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El condado quiere el puente de vuelta en funcionamiento para el viernes.",
+          "ask": "¿Cómo se lo devuelven?"
+        },
+        {
+          "text": "Un crítico gastronómico publicó una reseña de su comida. Les recomienda probar el túnel la próxima vez.",
+          "ask": "¿Cuál es su respuesta?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-010",
+      "title": "Turno nocturno",
+      "charge": "Intercambiaron el día y la noche sobre Denver.",
+      "brief": "Desde el lunes el sol sale sobre Denver a la hora de la cena y se pone a la hora del desayuno. Los gallos están presentando quejas. Una panadería se adaptó. A ustedes dos los vieron en un techo con una manivela.",
+      "place": "Techo, calle 16, Denver",
+      "time": "Lunes al mediodía, ya de noche",
+      "known": [
+        "Uno de ustedes trabaja de noche y se había quejado de eso.",
+        "Una manivela del tamaño de una canoa estaba atornillada al techo.",
+        "Un aspersor de césped ahora funciona hacia atrás."
+      ],
+      "questions": [
+        "¿Quién de ustedes giró la manivela?",
+        "¿Cuántas vueltas hicieron falta?",
+        "¿De quién era la ventana del dormitorio que originó todo esto y qué problema tenía?",
+        "¿Qué comida cocinaron la primera mañana que estuvo oscuro?",
+        "¿Qué les dio el panadero de la esquina por esto?",
+        "¿Dónde está ahora el mango de la manivela?"
+      ],
+      "followUps": [
+        "¿Qué le pasó a la luna durante el cambio?",
+        "¿Quién se despertó enojado con ustedes?",
+        "¿Qué usaron como grasa?",
+        "¿Qué le hizo el gallo a tu cómplice?"
+      ],
+      "evidence": [
+        {
+          "tag": "Recibo de farmacia",
+          "text": "Un recibo por dos tubos de protector solar a las 2 a. m. y una linterna al mediodía.",
+          "ask": "¿Qué intentaban encontrar al mediodía con una linterna?"
+        },
+        {
+          "tag": "Pluma de búho",
+          "text": "En la entrada de su casa hay un búho con antifaz para dormir. Les deja piedritas.",
+          "ask": "¿Qué quiere el búho?"
+        },
+        {
+          "tag": "Grabación del clima",
+          "text": "El pronóstico de la noche muestra a dos figuras en pijama saludando al helicóptero.",
+          "ask": "¿Por qué en pijama?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Los trabajadores del turno nocturno votaron por dejar el horario como está. Ahora quieren que hagan lo mismo en Boulder.",
+          "ask": "¿Cómo mueven la manivela a Boulder?"
+        },
+        {
+          "text": "La manivela está atorada a la mitad. Ahora es un crepúsculo permanente.",
+          "ask": "¿Con qué le pegan?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-011",
+      "title": "Quién es quién",
+      "charge": "Sacaron una copia de uno de ustedes y ya no saben cuál es el original.",
+      "brief": "Una fotocopiadora doméstica con una bandeja bien amplia sacó a una persona idéntica a uno de ustedes. Desde entonces pusieron a una de las dos a firmar un contrato de alquiler y a la otra a lavar los platos.",
+      "place": "Habitación de invitados",
+      "time": "Sábado, 4:44 p. m.",
+      "known": [
+        "Uno de ellos tiene el tóner un poco más claro.",
+        "Los dos saben la contraseña de la cuenta que comparten para ver series.",
+        "Los platos quedaron impecables."
+      ],
+      "questions": [
+        "¿A cuál de ustedes copiaron?",
+        "¿En qué configuración estaba la fotocopiadora?",
+        "¿Qué dijo primero el nuevo?",
+        "¿Qué prueba usaron para distinguirlos?",
+        "¿Cómo llamaron al otro?",
+        "¿Dónde duerme el otro?"
+      ],
+      "followUps": [
+        "¿Qué hizo la copia mejor que el original?",
+        "¿Qué secreto pidieron verificar?",
+        "¿Quién se quedó con el auto?",
+        "¿Qué se imprimió mal?"
+      ],
+      "evidence": [
+        {
+          "tag": "Atasco de papel",
+          "text": "Una página arrugada que muestra una oreja izquierda, atascada en la bandeja de salida.",
+          "ask": "¿A quién le falta la oreja izquierda y cómo se la arreglaron?"
+        },
+        {
+          "tag": "Foto de los tres",
+          "text": "En una foto de los tres, dos personas levantan el pulgar en la misma pose.",
+          "ask": "¿Quién tomó la foto?"
+        },
+        {
+          "tag": "Etiqueta adhesiva",
+          "text": "Una etiqueta que dice «ORIGINAL» apareció en el refrigerador, despegada y vuelta a pegar dos veces.",
+          "ask": "¿Quién movió la etiqueta?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La mamá de tu cómplice distingue al original de inmediato. Se queda con la copia.",
+          "ask": "¿Cómo lo supo?"
+        },
+        {
+          "text": "La copia dice que también hizo una copia.",
+          "ask": "¿Dónde está el tercero y qué está haciendo?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-012",
+      "title": "Batería baja",
+      "charge": "Rompieron el internet al desconectarlo para cargar un teléfono.",
+      "brief": "Detrás de un lavadero de autos apareció un cable amarillo marcado «INTERNET», tirado bajo un cargador de celular enchufado. Desde entonces el mundo entero tiene la ruedita de carga dando vueltas.",
+      "place": "Cuarto de servicios, lavadero Rey de la Espuma",
+      "time": "Jueves, 8:17 p. m.",
+      "known": [
+        "El teléfono llegó al 34 por ciento.",
+        "Una nota escrita a mano sobre el enchufe decía «no».",
+        "A los bibliotecarios les han hecho preguntas todo el día."
+      ],
+      "questions": [
+        "¿De quién era el teléfono?",
+        "¿En qué porcentaje estaba la batería al inicio?",
+        "¿Qué estaba pegado alrededor del enchufe amarillo grande?",
+        "¿De quién esperaban una llamada?",
+        "¿A quién vieron al salir?",
+        "¿Cuántas veces intentaron enchufar el cable de nuevo y a quién se le ocurrió soplarle?"
+      ],
+      "followUps": [
+        "¿Qué extrañaron más durante eso?",
+        "¿Qué dijo el gerente del lavadero?",
+        "¿Qué intentaron buscar?",
+        "¿Cómo leyeron la nota después?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cable de carga",
+          "text": "Un cable rosado gastado con un dije con forma de taco todavía colgando de la pared.",
+          "ask": "¿De quién es el dije?"
+        },
+        {
+          "tag": "Memes en papel",
+          "text": "Durante el apagón de internet, armaron un álbum con fotos impresas de gatos y les escribieron los textos a mano.",
+          "ask": "¿Qué decía su mejor leyenda?"
+        },
+        {
+          "tag": "Recibo del lavadero",
+          "text": "A las 8:02 de la noche pagaron por la «cera de lujo» para poder entrar al cuarto del fondo.",
+          "ask": "¿Para qué le dijeron al cajero que querían la cera?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El internet volvió, pero solo muestra sus fotos de vacaciones antiguas.",
+          "ask": "¿Qué foto aparece en todas las pantallas?"
+        },
+        {
+          "text": "Un hombre de una universidad dice que ustedes dos son los únicos que saben dónde está el enchufe.",
+          "ask": "¿Cómo negocian?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-013",
+      "title": "Magma irreconciliable",
+      "charge": "Se casaron con un volcán y ahora quieren una anulación.",
+      "brief": "El registro indica que hubo una boda en la ladera del Monte Ceniza en abril. Uno de ustedes dijo «Sí, acepto». El volcán retumbó. Desde entonces viven separados.",
+      "place": "Plataforma de observación de lava, Parque de la Isla",
+      "time": "12 de abril, al atardecer",
+      "known": [
+        "Arrojaron el anillo de bodas al cráter y no lo recuperaron.",
+        "El volcán envió ceniza a su dirección de trabajo.",
+        "Una roca de lava está en su mesa de noche."
+      ],
+      "questions": [
+        "¿Quién de ustedes se casó con el volcán?",
+        "¿Quién ofició?",
+        "¿Qué intercambiaron como votos?",
+        "¿Sobre qué fue su primera pelea?",
+        "¿Quién se queda con la casa?",
+        "¿A qué dijeron que olía el volcán?"
+      ],
+      "followUps": [
+        "¿Qué opinó la familia del volcán?",
+        "¿Cómo llamaron a la luna de miel?",
+        "¿Qué les hizo darse cuenta de que había terminado?",
+        "¿Qué les debe el volcán?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carta de ceniza",
+          "text": "Una carta escrita con hollín dice: «Llevo todo este tiempo sin entrar en erupción por ti. Vuelve a casa».",
+          "ask": "¿Le responden y qué le dicen?"
+        },
+        {
+          "tag": "Extintor",
+          "text": "Un recibo por cuatro extintores y una tarjeta a prueba de calor con un corazón.",
+          "ask": "¿Por qué cuatro extintores?"
+        },
+        {
+          "tag": "Brindis de boda",
+          "text": "En la tarjeta de un invitado estaba anotado el brindis: «Por la pareja. Que nunca se enfríe lo suyo».",
+          "ask": "¿Quién hizo el brindis y qué pasó después?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El volcán empezó a salir con un glaciar y quiere que lo conozcan.",
+          "ask": "¿Cómo va la cena?"
+        },
+        {
+          "text": "El volcán acepta firmar la anulación si le devuelven el ramo.",
+          "ask": "¿Dónde está el ramo?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-014",
+      "title": "Su alteza real",
+      "charge": "Firmaron un tratado de paz con las abejas y uno de ustedes puso «Reina» en la firma.",
+      "brief": "Las hostilidades que empezaron con una podadora en mayo terminaron el domingo bajo una mesa de picnic. El documento tiene un sello hexagonal y una cláusula que les da a las abejas su porche.",
+      "place": "Mesa de picnic, patio trasero",
+      "time": "Domingo, 6 a. m.",
+      "known": [
+        "Uno de ustedes usaba una bata amarilla y negra.",
+        "Se ofreció miel como gesto de buena fe.",
+        "Una avispa pidió ser incluida y fue rechazada."
+      ],
+      "questions": [
+        "¿Quién de ustedes firmó como Reina?",
+        "¿Qué sostenía el otro?",
+        "¿Qué exigieron primero las abejas?",
+        "¿Qué cedieron además del porche?",
+        "¿Quién tradujo?",
+        "¿A quién picaron durante las negociaciones?"
+      ],
+      "followUps": [
+        "¿Con qué firmaron?",
+        "¿Qué empezó la guerra, exactamente?",
+        "¿Qué les deben a las abejas los viernes?",
+        "¿Cómo rechazaron a la avispa?"
+      ],
+      "evidence": [
+        {
+          "tag": "Corona de papel",
+          "text": "Una corona hecha de una caja de cereal y cinta amarilla, pegajosa por dentro.",
+          "ask": "¿Quién hizo la corona?"
+        },
+        {
+          "tag": "Borrador del tratado",
+          "text": "El artículo 4 tiene «NO CORTAR EL CÉSPED LOS MIÉRCOLES» añadido con otra letra.",
+          "ask": "¿Quién añadió el artículo 4?"
+        },
+        {
+          "tag": "Ahumador",
+          "text": "Un ahumador de apicultor, alquilado el día antes de las negociaciones de paz, nunca devuelto.",
+          "ask": "¿Qué planeaban hacer con él?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Las abejas han proclamado reina a la persona que firmó como tal. Ya vienen a buscarla.",
+          "ask": "¿Qué hacen con 40.000 súbditas?"
+        },
+        {
+          "text": "Las avispas presentaron una contrademanda. Dicen que tu cómplice les prometió el cobertizo.",
+          "ask": "¿Qué les prometió tu cómplice a las avispas?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-015",
+      "title": "Máximo dos horas",
+      "charge": "Estacionaron un transatlántico en un lugar con un límite de dos horas.",
+      "brief": "Un crucero de 275 metros está estacionado junto al parquímetro de la calle Chestnut, a 64 kilómetros del mar. Debajo del ancla hay una sola multa. Los pasajeros siguen a bordo.",
+      "place": "Calle Chestnut, centro",
+      "time": "Martes, desde las 9:10 a. m.",
+      "known": [
+        "Pusieron dos monedas de 25 centavos en el parquímetro.",
+        "El buffet a bordo sigue abierto.",
+        "En el registro del vehículo figura «sedán»."
+      ],
+      "questions": [
+        "¿Cómo lo llevaron al centro?",
+        "¿A dónde dijeron que iban?",
+        "¿Quién lo dirigió?",
+        "¿Qué les dijeron a los pasajeros?",
+        "¿Qué hicieron cuando se acabó el tiempo del parquímetro?",
+        "¿Qué compraron mientras estaban estacionados?"
+      ],
+      "followUps": [
+        "¿Qué rasparon al entrar?",
+        "¿Quién tiene la gorra del capitán?",
+        "¿Qué quería el alcalde de ustedes?",
+        "¿Hasta qué punto de la cuadra llega?"
+      ],
+      "evidence": [
+        {
+          "tag": "Multa de estacionamiento",
+          "text": "Una infracción de 75 dólares con una nota del oficial: «Por favor, muevan su embarcación».",
+          "ask": "¿Qué le dijeron al oficial?"
+        },
+        {
+          "tag": "Disco de tejo",
+          "text": "Sacaron un disco de tejo por la ventana de una zapatería después de que acabara ahí.",
+          "ask": "¿Quién jugaba y quién hizo el punto?"
+        },
+        {
+          "tag": "Encuesta de pasajero",
+          "text": "Un huésped califica la calle Chestnut con cuatro estrellas y pregunta cuándo zarpan a Bermudas.",
+          "ask": "¿Qué prometieron sobre Bermudas?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Llegó un conductor de grúa y está midiendo el barco con mucha confianza.",
+          "ask": "¿Cómo lo detienen?"
+        },
+        {
+          "text": "Los pasajeros votaron quedarse y elegir a uno de ustedes como capitán del puerto.",
+          "ask": "¿A cuál y cuál es su primera regla?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-016",
+      "title": "Subiendo",
+      "charge": "Tuvieron un elefante en el ascensor de un hotel durante tres semanas.",
+      "brief": "Los huéspedes del Gran Marlow dicen que el ascensor 2 solo para en el sexto piso y huele a maní. Dentro hay una elefanta llamada Bernarda, vestida con una bata.",
+      "place": "Hotel Gran Marlow, ascensor 2",
+      "time": "Tres semanas, solo el piso seis",
+      "known": [
+        "El hotel facturó a la habitación 612 por 408 kilos de heno.",
+        "Bernarda solo presiona el botón del seis.",
+        "Le han estado pagando a un botones para que no diga nada."
+      ],
+      "questions": [
+        "¿Cómo la subieron al ascensor?",
+        "¿Por qué se detiene en el seis?",
+        "¿Con qué la alimentan?",
+        "¿Qué les dicen a los huéspedes que se suben?",
+        "¿Dónde se baña?",
+        "¿Cuánto le pagaron al botones?"
+      ],
+      "followUps": [
+        "¿Qué música le gusta ahí dentro?",
+        "¿A qué huésped le quitó un sombrero?",
+        "¿Qué vio el gerente en la cámara?",
+        "¿Cómo llamaron al piso?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bata",
+          "text": "Cosieron cuatro batas del hotel para hacer una sola y le bordaron una «B» a la altura del pecho.",
+          "ask": "¿Quién hizo la costura?"
+        },
+        {
+          "tag": "Marca de trompa",
+          "text": "Hay una marca larga de trompa en el botón del sexto piso y en el menú del carrito del servicio a la habitación.",
+          "ask": "¿Qué pidió ella?"
+        },
+        {
+          "tag": "Queja de un huésped",
+          "text": "Una huésped de la habitación 603 dice que alguien le repitió a trompetazos la canción de cuna que había cantado. Así estuvieron toda la noche.",
+          "ask": "¿Quién cantó primero?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Bernarda por fin pulsó el botón de la planta baja. En el vestíbulo esperan los novios y su cortejo.",
+          "ask": "¿Qué pasa cuando se abren las puertas?"
+        },
+        {
+          "text": "El circo dice que ella nunca fue suya y tiene una nota con sus nombres.",
+          "ask": "¿Qué dice la nota?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-017",
+      "title": "Con todo al pozo",
+      "charge": "Perdieron el Gran Cañón en un juego de cartas.",
+      "brief": "Un ortodoncista jubilado llamado doctor Pim ahora tiene la escritura de 446 kilómetros de cañón. Lo ganó con un par de cuatros. Los guardaparques preguntan cuándo piensan recuperarlo.",
+      "place": "Una mesa de cocina en Flagstaff",
+      "time": "Viernes, 11:30 p. m.",
+      "known": [
+        "También perdieron una silla de jardín y una mula.",
+        "Escribieron el título de propiedad en un mantel individual de papel.",
+        "Uno de ustedes lo apostó mientras el otro estaba en el baño."
+      ],
+      "questions": [
+        "¿Quién apostó el cañón?",
+        "¿Qué juego jugaban?",
+        "¿Qué mano tenían?",
+        "¿Quién estaba en el baño y cuánto tiempo?",
+        "¿Qué dijo el doctor Pim al cobrar?",
+        "¿De dónde sacaron la escritura en primer lugar?"
+      ],
+      "followUps": [
+        "¿Qué había en el pozo antes del cañón?",
+        "¿Qué sirvió el doctor Pim como bocadillo?",
+        "¿Cómo se llama la mula?",
+        "¿Qué gritaron?"
+      ],
+      "evidence": [
+        {
+          "tag": "As de picas",
+          "text": "Encontraron el as de picas, un poco doblado, pegado con cinta a la parte de abajo de la mesa del doctor Pim.",
+          "ask": "¿Quién lo pegó ahí?"
+        },
+        {
+          "tag": "Título de propiedad",
+          "text": "En el mantel de papel hay una mancha de salsa de tomate sobre las palabras «Sujeto a revancha».",
+          "ask": "¿Quién añadió la cláusula de revancha?"
+        },
+        {
+          "tag": "Nota del guardaparques",
+          "text": "Un guardaparque reporta un cartel en el Borde Sur que dice «PARQUE PIM. NO GRITAR».",
+          "ask": "¿Qué les ayudaron a poner?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El doctor Pim jugará de nuevo si ponen en juego algo igual de grande.",
+          "ask": "¿Qué ponen sobre la mesa?"
+        },
+        {
+          "text": "El doctor Pim perdió el cañón ante su hermana en una partida de damas.",
+          "ask": "¿Qué le van a proponer a la hermana del doctor Pim?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-018",
+      "title": "Empleado del milenio",
+      "charge": "Despertaron a una momia y le consiguieron un empleo en ventas.",
+      "brief": "En el sótano del museo le quitaron con cuidado las vendas a Ankhet, un hombre de 3.000 años. Ahora es el mejor vendedor de una tienda regional de colchones y tiene auto de la empresa.",
+      "place": "Colchones del Condado Drowse",
+      "time": "Contratado el 3 de marzo",
+      "known": [
+        "En su currículum figura «Corte del faraón: 40 años».",
+        "Ustedes figuran como sus dos referencias.",
+        "Vende colchones acostándose en ellos y sin moverse."
+      ],
+      "questions": [
+        "¿Cómo lo despertaron?",
+        "¿Qué pidió primero?",
+        "¿Con qué lo vistieron para la entrevista?",
+        "¿Cuál es su discurso de ventas?",
+        "¿Qué nombre hay en su tarjeta de presentación?",
+        "¿Por qué venta se quedaron ustedes con una comisión?"
+      ],
+      "followUps": [
+        "¿Qué lo ofendió más del mundo moderno?",
+        "¿Qué compañero de trabajo no le cae bien?",
+        "¿Qué llevó al almuerzo?",
+        "¿Qué maldición ha mencionado?"
+      ],
+      "evidence": [
+        {
+          "tag": "Colchón con trofeo",
+          "text": "Un colchón matrimonial con una placa que dice «Vendedor del trimestre». Tiene una tira de lino pegada.",
+          "ask": "¿De quién es ese lino?"
+        },
+        {
+          "tag": "Guía de ventas",
+          "text": "Una hoja con su letra: «Sonríe. Nada de plagas. Nunca menciones la tumba».",
+          "ask": "¿Qué regla rompió él?"
+        },
+        {
+          "tag": "Cheque de la empresa",
+          "text": "Un cheque a nombre de «A. Khet», con una deducción por «Vendas: gasto recurrente».",
+          "ask": "¿Quién le lava la ropa a Ankhet?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ascendieron a Ankhet a gerente regional. Ahora es el jefe de los dos.",
+          "ask": "¿De qué trata su primera evaluación de desempeño?"
+        },
+        {
+          "text": "El museo reclama a Ankhet. El tribunal ya fijó la fecha de la audiencia.",
+          "ask": "¿Cuál es su argumento para quedarse con él?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-019",
+      "title": "Todo recto",
+      "charge": "Robaron el horizonte y les han dicho a los barcos que esperen.",
+      "brief": "Desde el muelle de Ensenada Arena, el mar y el cielo se ven unidos, sin una línea que los separe. Los marineros están confundidos. Alguien se fue en bicicleta con un rollo azul muy largo.",
+      "place": "Muelle de Ensenada Arena",
+      "time": "Domingo, 6:30 a. m.",
+      "known": [
+        "Habían discutido sobre dónde termina el mar.",
+        "Dejaron una cinta métrica en el muelle.",
+        "El sol tiene hora para ponerse, pero ya no tiene por dónde."
+      ],
+      "questions": [
+        "¿Cómo lo desengancharon?",
+        "¿Alrededor de qué lo enrollaron?",
+        "¿Dónde está guardado?",
+        "¿Qué tan largo es?",
+        "¿Quién manejó la bicicleta?",
+        "¿Qué le dijeron al farero?"
+      ],
+      "followUps": [
+        "¿Qué lado era más cálido?",
+        "¿Qué hicieron las gaviotas?",
+        "¿Dónde lo cortaron?",
+        "¿En qué lo colgaron en casa?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tubo de alfombra",
+          "text": "Un tubo de cartón de cinco metros con pelusa azul y una nota: «mantener nivelado».",
+          "ask": "¿Quién les dijo que lo mantuvieran nivelado?"
+        },
+        {
+          "tag": "Nivel de carpintero",
+          "text": "Le pidieron prestado un nivel a un vecino. Se lo devolvieron con sal y un pez pequeño adentro.",
+          "ask": "¿Qué le dijeron al vecino?"
+        },
+        {
+          "tag": "Radio del capitán",
+          "text": "Un capitán dice que alguien le avisó por radio: «Mantengan la posición, ya casi terminamos».",
+          "ask": "¿Qué estaba haciendo quien habló por radio?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La armada aceptará un horizonte de reemplazo si lo entregan antes del anochecer.",
+          "ask": "¿Qué usarán para eso?"
+        },
+        {
+          "text": "Una empresa de cruceros quiere alquilar el antiguo para la cubierta de su barco.",
+          "ask": "¿Cuál es su precio por hora?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-020",
+      "title": "Un pequeño paso de utilería",
+      "charge": "Fingieron un alunizaje en la luna de verdad.",
+      "brief": "Los analistas confirman que estuvieron en la luna. También confirman que la bandera era una toalla de playa, las huellas se sellaron a mano y sus trajes de astronauta eran tazones de ensalada.",
+      "place": "Mar de la Tranquilidad, más o menos",
+      "time": "Sábado, tarde lunar",
+      "known": [
+        "Iluminaron el decorado con una sola lámpara de escritorio.",
+        "Llevaron una hielera con dos sándwiches.",
+        "Un discurso dramático se leyó de una tarjeta."
+      ],
+      "questions": [
+        "¿Cómo llegaron a la luna?",
+        "¿Qué había en la bandera?",
+        "¿Qué decía el discurso?",
+        "¿Quién sostuvo la cámara?",
+        "¿Qué había en cada sándwich que empacaron?",
+        "¿Qué hicieron cuando se apagó la lámpara?"
+      ],
+      "followUps": [
+        "¿Qué parte del alunizaje fingieron si ya estaban en la Luna?",
+        "¿Qué dejaron atrás?",
+        "¿Quién hizo los saltos?",
+        "¿Qué trajeron de recuerdo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Guion gráfico",
+          "text": "En una servilleta dibujaron seis tomas. En la cuarta aparece un «CRÁTER FALSO» al lado de uno de verdad.",
+          "ask": "¿Por qué necesitaban un cráter falso?"
+        },
+        {
+          "tag": "Huella de sandalia",
+          "text": "En el polvo quedó una huella de sandalia, talla siete, orientada hacia el lado equivocado.",
+          "ask": "¿Quién perdió una sandalia?"
+        },
+        {
+          "tag": "Cuenta de teléfono",
+          "text": "Una llamada de 4 minutos a su mamá desde la luna. Ella dice que sonaba a un garaje.",
+          "ask": "¿Qué le dijeron a su mamá?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Una agencia espacial quiere su material y está dispuesta a decir que es auténtico.",
+          "ask": "¿Qué cambios exigen que hagan en la grabación?"
+        },
+        {
+          "text": "Un astronauta de verdad vio las cortezas de sus sándwiches y viene a hablar.",
+          "ask": "¿Qué le dicen al astronauta?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-021",
+      "title": "Devolución sin recibo",
+      "charge": "Devolvieron el océano sin recibo y la tienda les dio una tarjeta de regalo.",
+      "brief": "Llegaron al mostrador de devoluciones de Marlow con el Atlántico repartido en 40.000 cubetas. El empleado consultó al gerente. Ustedes salieron con una tarjeta de regalo.",
+      "place": "Marlow's Home Goods, mostrador de devoluciones",
+      "time": "Viernes, 4:50 p. m.",
+      "known": [
+        "Dijeron que era un regalo que no les quedaba.",
+        "Una ballena sigue en el estacionamiento.",
+        "La tarjeta es por 34 dólares y 12 centavos."
+      ],
+      "questions": [
+        "¿Por qué querían devolverlo?",
+        "¿Quién se los regaló, según ustedes?",
+        "¿Sobre qué apilaron las cubetas para alcanzar el mostrador?",
+        "¿Qué dijo el gerente?",
+        "¿Qué compraron con el crédito?",
+        "¿Qué se reservaron para ustedes?"
+      ],
+      "followUps": [
+        "¿Qué le pasaba?",
+        "¿Qué salió de las cubetas en el mostrador?",
+        "¿Qué hicieron con la ballena?",
+        "¿Quién de ustedes discutió el precio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Etiqueta de precio mojada",
+          "text": "Una estrella de mar llevaba una etiqueta: «40 % de descuento. Se vende en el estado en que está».",
+          "ask": "¿Quién le puso la etiqueta a la estrella de mar?"
+        },
+        {
+          "tag": "Cámara de la tienda",
+          "text": "Se les ve discutiendo con un gerente mientras sostienen un cangrejo grande por los lados.",
+          "ask": "¿Para qué dijeron que era el cangrejo?"
+        },
+        {
+          "tag": "Cuenta de trapeadores",
+          "text": "Marlow's les cobra por 60 trapeadores, 12 toallas y los calcetines secos de un empleado.",
+          "ask": "¿Quién le debe los calcetines al empleado?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Florida quisiera recuperar su playa y encontró el recibo que perdieron.",
+          "ask": "¿Qué está escrito en el recibo?"
+        },
+        {
+          "text": "Marlow's revendió el océano a un hombre de Arizona. Él quiere que ustedes hagan la entrega.",
+          "ask": "¿Cuánto cobran por la entrega?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    }
+  ]
+}

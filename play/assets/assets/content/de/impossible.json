@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "de",
+  "category": "impossible",
+  "pack": "impossible",
+  "cases": [
+    {
+      "id": "impossible-001",
+      "title": "Der fehlende Dienstag",
+      "charge": "Ihr habt den Dienstag gestohlen, und das ganze Land ist von Montag direkt zu Mittwoch übergegangen.",
+      "brief": "In den Kalendern klafft eine Lücke. Um die Müllabfuhr wird gestritten. 40.000 Zahnarzttermine haben nicht stattgefunden. Man sah euch Montagnacht mit einem großen, weichen Koffer.",
+      "place": "Bundesweit, vor allem eure Garage",
+      "time": "Montag, 23:59 Uhr",
+      "known": [
+        "Jemand von euch hatte an jenem Dienstag einen Zahnarzttermin.",
+        "In eurer Garage ist es jetzt warm, und es riecht nach Kaffee.",
+        "Ein Mann namens Stefan sagt, er hätte Geburtstag gehabt."
+      ],
+      "questions": [
+        "Wo ist der Dienstag jetzt?",
+        "In was für einen Koffer habt ihr ihn gesteckt?",
+        "Wie viel hat er gewogen?",
+        "Wessen Termin wolltet ihr loswerden?",
+        "Was habt ihr mit Stefans Geburtstag gemacht?",
+        "Wie klang der Dienstag, als ihr den Deckel zugemacht habt?"
+      ],
+      "followUps": [
+        "Welche Farbe hatte er?",
+        "Welche Stunde ist unterwegs rausgefallen?",
+        "Womit habt ihr ihn gefüttert?",
+        "Was habt ihr der Müllabfuhr gesagt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Abreißkalender",
+          "text": "Auf einer Lampe lag das Blatt „DIENSTAG“, abgerissen und zu einem kleinen Hut gefaltet.",
+          "ask": "Wer hatte den Hut auf?"
+        },
+        {
+          "tag": "Stefans Mailbox",
+          "text": "Stefan sagt, er verzeiht euch, wenn er den Dienstag zurückbekommt, mit der Torte noch drin.",
+          "ask": "Was ist aus der Torte geworden?"
+        },
+        {
+          "tag": "Knöllchen",
+          "text": "Ein Knöllchen für ein Auto, das ohne Parkausweis von Montag bis Mittwoch dort stand.",
+          "ask": "Warum habt ihr das Auto nicht weggefahren?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Bundestag will den Dienstag zurückkaufen und bietet einen zweiten Samstag.",
+          "ask": "Welche Bedingungen stellt ihr?"
+        },
+        {
+          "text": "Der Dienstag ist entwischt und findet jetzt nur noch im Wohnzimmer eures Nachbarn statt.",
+          "ask": "Was macht euer Nachbar darin?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-002",
+      "title": "An zwei Orten",
+      "charge": "Ihr habt in zwei verschiedenen Städten zur selben Minute dieselbe Bank ausgeraubt.",
+      "brief": "Kameras in Flensburg und Passau zeigen zwei identische Paare in eurer Kleidung, jeweils um 14:11 Uhr. In beiden Städten habt ihr dasselbe verlangt und bekommen.",
+      "place": "Volksbank, Flensburg und Passau",
+      "time": "Donnerstag, 14:11 Uhr, beide Orte",
+      "known": [
+        "Das Paar in Flensburg sagte öfter „bitte“.",
+        "Beide Paare ließen die Lutscher in der Schale liegen.",
+        "Ihr habt von dem Tag nur einen einzigen Büchereibeleg."
+      ],
+      "questions": [
+        "In welcher Stadt wart ihr?",
+        "Was habt ihr am Schalter verlangt?",
+        "Was stand auf eurem Zettel?",
+        "Wer ist gefahren, und was für ein Auto?",
+        "Was habt ihr in der Minute danach gemacht?",
+        "Was gab es an dem Morgen zum Frühstück?"
+      ],
+      "followUps": [
+        "Was haben eure anderen Ausgaben besser gemacht?",
+        "Wen habt ihr am Nachmittag angerufen?",
+        "Was war außer Geld in der Tasche?",
+        "Wie hat euch die Kassiererin in Passau genannt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Phantombilder",
+          "text": "Zwei Zeichnungen, 900 Kilometer voneinander entfernt, beide mit demselben Kaffeefleck auf deinem Hemd.",
+          "ask": "Woher kommt der Fleck?"
+        },
+        {
+          "tag": "Busfahrkarte",
+          "text": "Ein Flug ist nirgends verzeichnet, aber um 14:10 Uhr wurde eine Busfahrkarte ins Nirgendwo gekauft.",
+          "ask": "Wohin wolltet ihr?"
+        },
+        {
+          "tag": "Einzahlschein",
+          "text": "An beiden Schaltern lag in deiner Handschrift ein Schein: „für Mama“.",
+          "ask": "Was hat Mama gebraucht?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Eine dritte Bank in Görlitz meldet euch auch. Ihr wart nach allem, was man weiß, sehr höflich.",
+          "ask": "Wer von euch war in Görlitz?"
+        },
+        {
+          "text": "Das andere Paar wurde festgenommen und sagt, ihr wärt die Kopien.",
+          "ask": "Wie beweist ihr, dass ihr die Originale seid?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-003",
+      "title": "Pflichtlektüre",
+      "charge": "Ihr habt einem Hai das Lesen beigebracht, und er hat jetzt eure Akte geprüft.",
+      "brief": "Der Hai im Aquarium Meeresblick hat am Dienstag ein Taschenbuch ausgelesen und ein neues verlangt. Eure Anklageschrift hat er kommentiert und an zwei Stellen widersprochen.",
+      "place": "Aquarium Meeresblick, Becken 4",
+      "time": "Jede Nacht Unterricht seit Juni",
+      "known": [
+        "Der Hai bevorzugt Großdruck.",
+        "Die Beckenscheibe ist voller Folienstift.",
+        "Jemand von euch trägt einen Neoprenanzug mit Büchereiausweis dran."
+      ],
+      "questions": [
+        "Was war sein erstes Wort?",
+        "Wie heißt der Hai?",
+        "Mit welchem Buch habt ihr angefangen?",
+        "Wie blättert er um?",
+        "Womit belohnt ihr ihn?",
+        "Wer von euch liest mit verstellten Stimmen?"
+      ],
+      "followUps": [
+        "In welchem Punkt hat er euch verbessert?",
+        "Was hat er über deinen Komplizen gesagt?",
+        "Welches Wort weigert er sich zu sagen?",
+        "Wo bewahrt ihr seinen Büchereiausweis auf?"
+      ],
+      "evidence": [
+        {
+          "tag": "Randnotizen",
+          "text": "In einem durchweichten Krimi ist „der Butler ist unschuldig, offensichtlich“ zweimal unterstrichen.",
+          "ask": "Wen verdächtigt der Hai?"
+        },
+        {
+          "tag": "Lernkarten",
+          "text": "Vierzig wasserfeste Karten, eine zeigt ein Bild von euch und das Wort „HAPPEN“.",
+          "ask": "Warum steht da „Happen“?"
+        },
+        {
+          "tag": "Schulbericht",
+          "text": "Ein Kind schreibt, der Hai habe ein Schild hochgehalten: „BITTE MEHR SELBSTLAUTE.“",
+          "ask": "Wie habt ihr ihm mehr Selbstlaute besorgt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Hai hat seine eigene Darstellung aufgeschrieben. Sie passt nicht zu eurer.",
+          "ask": "Was hat er eurer Meinung nach weggelassen?"
+        },
+        {
+          "text": "Ein Verlag bietet dem Hai einen Memoirenvertrag an, und er braucht eine Agentur.",
+          "ask": "Was verlangt ihr als seine Agentur?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-004",
+      "title": "Selbstabholung",
+      "charge": "Ihr habt Brandenburg verkauft, und die Käuferin wüsste gern, wo man es abholen kann.",
+      "brief": "Frau de Vries aus den Niederlanden hat ein Bundesland bezahlt, wie gesehen. Die Umzugsfirma ist für Freitag bestellt. Brandenburg wurde nicht gefragt.",
+      "place": "Ein Stand auf der Landwirtschaftsmesse",
+      "time": "Samstag, 14:40 Uhr",
+      "known": [
+        "In der Anzeige stand „leichte Gebrauchsspuren, überwiegend flach“.",
+        "Potsdam habt ihr gratis dazugegeben.",
+        "Die Quittung steht auf der Wanderkarte eines Maisfelds."
+      ],
+      "questions": [
+        "Auf welchen Preis habt ihr euch geeinigt?",
+        "Was ist laut eurer Zusage alles dabei?",
+        "Wie habt ihr das Wetter beschrieben?",
+        "Worin wollt ihr es verschicken?",
+        "Was wollte Frau de Vries zuerst sehen?",
+        "Was habt ihr von der Anzahlung gekauft?"
+      ],
+      "followUps": [
+        "Welchen Ort habt ihr für euch behalten?",
+        "Was habt ihr über die Kühe gesagt?",
+        "Was habt ihr der Staatskanzlei erzählt?",
+        "Wie sind die Rückgabebedingungen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Packliste",
+          "text": "Die Liste endet mit „eine Windmühle, etwas Matsch, zwei sehr schöne Getreidesilos“.",
+          "ask": "Was habt ihr auf der Liste weggelassen?"
+        },
+        {
+          "tag": "Postkarte",
+          "text": "Frau de Vries schreibt, sie habe in der Garage Platz geschaffen und zweimal nachgemessen.",
+          "ask": "Wie passt es in die Garage?"
+        },
+        {
+          "tag": "Bodenprobe",
+          "text": "Der Kurier der Käuferin bekam einen Schuhkarton Erde: „MUSTER, NICHT SCHÜTTELN“.",
+          "ask": "Wo habt ihr gegraben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Niedersachsen bietet euch das Doppelte. Frau de Vries hat die Möbelpacker aber schon bestellt.",
+          "ask": "Was bietet ihr Frau de Vries für den Rücktritt?"
+        },
+        {
+          "text": "Frau de Vries ist da und möchte heute schon eine Ecke mitnehmen.",
+          "ask": "Welche Ecke gebt ihr ihr?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-005",
+      "title": "Falscher Hund, richtiges Jahr",
+      "charge": "Ihr seid ins Jahr 1987 gereist und mit dem falschen Hund zurückgekommen.",
+      "brief": "Ihr seid mit dem Beagle Keks losgezogen und mit einem Zottelhund mit Neonhalstuch zurückgekehrt, der nur auf „Rocky“ hört. Irgendwo im Jahr 1987 ist eine Familie verärgert.",
+      "place": "Eure Einfahrt und kurz auch 1987",
+      "time": "Heute Abend, 21:05 Uhr",
+      "known": [
+        "Der Hund trägt eine Diskette am Halsband.",
+        "Ihr habt noch eine Mark mit Prägejahr 1987.",
+        "Keks ist nicht zurückgekommen."
+      ],
+      "questions": [
+        "Womit seid ihr gereist?",
+        "Wen habt ihr dort zuerst getroffen?",
+        "Was habt ihr 1987 gegessen?",
+        "Wo habt ihr Keks verloren?",
+        "Wovor habt ihr jemanden gewarnt?",
+        "Welches Lied lief, als ihr zurückgereist seid?"
+      ],
+      "followUps": [
+        "Was ist auf der Diskette?",
+        "Wer hat 1987 nach euren Schuhen gefragt?",
+        "Wer von euch hat die falsche Leine gegriffen?",
+        "Was habt ihr aus Versehen dort gelassen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fotoautomat",
+          "text": "Ein Streifen aus dem Jahr 1987 zeigt dich mit toupierten Haaren und einen Hund, der eindeutig nicht Keks ist.",
+          "ask": "Wer hat dir die Haare gemacht?"
+        },
+        {
+          "tag": "Videothekenzettel",
+          "text": "Ein Leihzettel für eine Kassette, „Rückgabe bis Juni 1987“, auf den Namen deines Komplizen.",
+          "ask": "Was habt ihr ausgeliehen?"
+        },
+        {
+          "tag": "Alter Brief",
+          "text": "1987 aufgegeben, heute zugestellt: „Behaltet Rocky. Wir haben Keks. Es geht ihm gut.“",
+          "ask": "Wer hat den Brief geschrieben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Eine ältere Frau steht mit einem Foto vom jungen Rocky vor eurer Tür.",
+          "ask": "Was sagt ihr ihr?"
+        },
+        {
+          "text": "Eure eigenen Großeltern erinnern sich an ein seltsames Paar mit Beagle, damals 1987.",
+          "ask": "Was habt ihr damals zu ihnen gesagt?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-006",
+      "title": "Neun Minuten schwerelos",
+      "charge": "Ihr habt in Wuppertal für neun Minuten die Schwerkraft abgestellt.",
+      "brief": "Um 15:04 Uhr stiegen alle ungesicherten Menschen, Autos und Aufläufe zweieinhalb Meter hoch. Um 15:13 kam alles wieder runter. Die Stadtwerke haben die Spur in euren Keller verfolgt.",
+      "place": "Wuppertal, vor allem euer Keller",
+      "time": "Sonntag, 15:04 bis 15:13 Uhr",
+      "known": [
+        "In eurem Sicherungskasten gibt es einen Schalter „UNTEN“.",
+        "Eine Trauung in der Ulmenstraße wurde in der Luft zu Ende geführt.",
+        "Irgendjemandes Tante sitzt noch auf dem Dach der Bücherei."
+      ],
+      "questions": [
+        "Wer hat den Schalter umgelegt?",
+        "Was wolltet ihr eigentlich ausschalten?",
+        "Woran habt ihr euch festgehalten?",
+        "Was ist an eurem Fenster vorbeigeschwebt?",
+        "Was habt ihr in den neun Minuten gemacht?",
+        "Wer hat euch währenddessen angerufen?"
+      ],
+      "followUps": [
+        "Was ist in eurem Garten gelandet?",
+        "Was habt ihr in der Luft gegessen?",
+        "Wie habt ihr den Schalter wieder umgelegt?",
+        "Was habt ihr hinterher an der Decke gefunden?"
+      ],
+      "evidence": [
+        {
+          "tag": "Deckenabdrücke",
+          "text": "Zwei Paar Matschspuren laufen quer über eure Küchendecke zum Kühlschrank.",
+          "ask": "Was habt ihr aus dem Kühlschrank geholt?"
+        },
+        {
+          "tag": "Stadtwerke-Rechnung",
+          "text": "48 Euro für „Wiederherstellung Schwerkraft“, Vermerk: „SCHALTER UNTEN NICHT ANFASSEN.“",
+          "ask": "Hat euch vorher schon mal jemand gewarnt?"
+        },
+        {
+          "tag": "Goldfisch",
+          "text": "Ein Goldfisch in einem Kochtopf, dazu ein sehr nasser Läufer im Flur.",
+          "ask": "Wer hat den Fisch gefangen, und wie?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Marathonleute wollen für ihren Lauf noch einmal neun Minuten.",
+          "ask": "Was verlangt ihr, und wo ist der Haken?"
+        },
+        {
+          "text": "Ein Mann ist nicht wieder runtergekommen und winkt aus 600 Metern Höhe.",
+          "ask": "Wie holt ihr ihn runter?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-007",
+      "title": "Mal kurz setzen",
+      "charge": "Ihr habt eine riesige Bronzestatue im Hafen dazu gebracht, sich hinzusetzen.",
+      "brief": "Die Dame vom Guten Hafen stand hundert Jahre lang 55 Meter hoch. Im Morgengrauen saß sie auf dem Zollamt, die Füße im Hafenbecken. Sie wirkt erholt.",
+      "place": "Hafen von Elmsiel",
+      "time": "Über Nacht, Ende 6:05 Uhr",
+      "known": [
+        "An ihrem Knöchel war ein Ruderboot mit zwei Rudern festgemacht.",
+        "Geliefert wurde ein Fußmassagegerät in Busgröße.",
+        "Es geht das Gerücht, sie habe geseufzt."
+      ],
+      "questions": [
+        "Was habt ihr gesagt, damit sie sich setzt?",
+        "Was habt ihr ihr mitgebracht?",
+        "Wie seid ihr an ihr Ohr gekommen?",
+        "Was hat sie als Erstes gesagt?",
+        "Welches Gebäude hätte sie fast zerdrückt?",
+        "Was habt ihr mit ihrer Fackel gemacht?"
+      ],
+      "followUps": [
+        "Seit wann hat sie laut eigener Aussage Rücken?",
+        "Was wollte sie über die Stadt wissen?",
+        "Was habt ihr ihr vorgesummt?",
+        "Wer hat euch von der Fähre aus gesehen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lotionrechnung",
+          "text": "150 Liter Fußbalsam auf eure Namen, um 2 Uhr am Kai entgegengenommen.",
+          "ask": "Wer hat eingecremt, und wo?"
+        },
+        {
+          "tag": "Fährprotokoll",
+          "text": "Der Kapitän hörte eine Stimme von oben: „Ist es in Ordnung, wenn ich fünf Minuten mache?“",
+          "ask": "Was habt ihr geantwortet?"
+        },
+        {
+          "tag": "Riesenpantoffel",
+          "text": "Beim Leuchtturm trieb ein Pantoffel aus Matratzen und Klebeband.",
+          "ask": "Wessen Matratzen waren das?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Statue steht erst wieder auf, wenn der Bürgermeister sich entschuldigt. Sie weiß genau, wofür.",
+          "ask": "Wofür muss er sich entschuldigen?"
+        },
+        {
+          "text": "Sie bittet euch, sie eine Stunde zu vertreten, während sie spazieren geht.",
+          "ask": "Was haltet ihr hoch, und wie posiert ihr?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-008",
+      "title": "Ganz ohne Q",
+      "charge": "Ihr habt den Buchstaben Q gestohlen, und das Alphabet hat Anzeige erstattet.",
+      "brief": "Auf Tastaturen ist eine Taste leer. Ein Ort bei Hamburg heißt jetzt Uickborn. Das Alphabet, vertreten durch den Buchstaben P, erklärt, man habe dem Q immer nahegestanden.",
+      "place": "Ein Druckereimuseum, nach Feierabend",
+      "time": "Mittwoch, 1:26 Uhr",
+      "known": [
+        "Euer Spieleabend endete im Streit um das Wort „Qi“.",
+        "Aus der Museumsvitrine wurde ein Holzstempel herausgehebelt.",
+        "Jede Qualle ist zurzeit eine ualle."
+      ],
+      "questions": [
+        "Wo ist das Q jetzt?",
+        "Worin habt ihr es getragen?",
+        "Was bedeutet „Qi“ laut eurer Auskunft beim Spiel?",
+        "Wer hat Schmiere gestanden?",
+        "Was habt ihr an seine Stelle gelegt?",
+        "Was hat das P zu euch gesagt?"
+      ],
+      "followUps": [
+        "Was hättet ihr beinahe stattdessen mitgenommen?",
+        "Was macht das Q mit seinem Schwänzchen, wenn es sitzt?",
+        "Welches Wort fehlt euch am meisten?",
+        "Wem habt ihr es zuerst erzählt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Punktezettel",
+          "text": "Auf einem Spielblock steht neben dem Namen deines Komplizen in Rot „NULL“.",
+          "ask": "Was ist danach passiert?"
+        },
+        {
+          "tag": "Kühlschrankmagnete",
+          "text": "An eurem Kühlschrank hängen alle Buchstaben außer Q. Dort ist ein sauberes Quadrat.",
+          "ask": "Warum habt ihr die anderen behalten?"
+        },
+        {
+          "tag": "Erpresserbrief",
+          "text": "Ein Brief aus ausgeschnittenen Buchstaben fordert „ein faires Spiel und eine Entschuldigung beim U“.",
+          "ask": "Was habt ihr dem U angetan?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Das Alphabet zieht die Anzeige zurück, wenn ihr das Q zurückgebt und dafür das X nehmt.",
+          "ask": "Macht ihr das, und warum lohnt sich das X?"
+        },
+        {
+          "text": "Das Q möchte bei euch bleiben. Es sagt, man habe es nie geschätzt.",
+          "ask": "Wo wohnt es jetzt?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-009",
+      "title": "All you can eat",
+      "charge": "Ihr habt eine Brücke aufgegessen, und zwar ganz, in einer Sitzung.",
+      "brief": "Die Brücke der Bundesstraße 16 war am Samstagabend 100 Meter lang. Am Sonntagmorgen gab es am Fluss keine Brücke, eine Serviette und zwei sehr langsam heimgehende Leute.",
+      "place": "Bundesstraße 16 über die Kaltach",
+      "time": "Samstagnacht, eine Sitzung",
+      "known": [
+        "Als Vorspeise wurden Warnbaken aufgestellt.",
+        "Ihr habt Currysoße kistenweise liefern lassen.",
+        "Der Bauingenieur des Kreises fand Zahnabdrücke an einem Pfeiler."
+      ],
+      "questions": [
+        "An welchem Ende hat jede Person von euch angefangen?",
+        "Welcher Teil war am leckersten, und wonach schmeckte er?",
+        "Was habt ihr dazu getrunken?",
+        "Wer von euch hat mehr gegessen?",
+        "Was habt ihr für später aufgehoben?",
+        "Was habt ihr dem Mann mit Pferdeanhänger gesagt, der rüber wollte?"
+      ],
+      "followUps": [
+        "Was lag euch schwer im Magen?",
+        "Welches Besteck habt ihr benutzt?",
+        "Was war auf der Serviette?",
+        "Was habt ihr zum Nachtisch bestellt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lätzchen",
+          "text": "Zwei Lätzchen aus dem Fischlokal, eins voller Asphalt, eins ordentlich gefaltet und sauber.",
+          "ask": "Warum ist eins sauber?"
+        },
+        {
+          "tag": "Magentabletten",
+          "text": "Vor dem Morgengrauen wurden an der Tankstelle sechzig Rollen Magentabletten gekauft.",
+          "ask": "Wer hat die meisten genommen, und was habt ihr an der Kasse erzählt?"
+        },
+        {
+          "tag": "Rezeptkarte",
+          "text": "In Omaschrift steht da: „Geländer salzen. Nieten ruhen lassen.“",
+          "ask": "Wessen Oma hat das geschrieben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Landkreis will die Brücke bis Freitag funktionstüchtig zurück.",
+          "ask": "Wie gebt ihr sie zurück?"
+        },
+        {
+          "text": "Ein Gastrokritiker hat euer Essen besprochen und empfiehlt als Nächstes den Tunnel.",
+          "ask": "Wie reagiert ihr darauf?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-010",
+      "title": "Nachtschicht",
+      "charge": "Ihr habt über Bielefeld Tag und Nacht vertauscht.",
+      "brief": "Seit Montag geht die Sonne über Bielefeld zum Abendbrot auf und zum Frühstück unter. Die Hähne beschweren sich. Eine Bäckerei hat sich angepasst. Man sah euch mit einer Kurbel auf einem Dach.",
+      "place": "Ein Dach in der Bahnhofstraße",
+      "time": "Montag, 12 Uhr, stockdunkel",
+      "known": [
+        "Jemand von euch arbeitet nachts und hat sich darüber beschwert.",
+        "Auf dem Dach war eine Kurbel in Kanugröße festgeschraubt.",
+        "Ein Rasensprenger läuft jetzt rückwärts."
+      ],
+      "questions": [
+        "Wer von euch hat gekurbelt?",
+        "Wie viele Umdrehungen waren nötig?",
+        "Wessen Schlafzimmerfenster war schuld, und was fehlte ihm?",
+        "Was habt ihr am ersten dunklen Morgen gekocht?",
+        "Was hat euch der Bäcker an der Ecke dafür gegeben?",
+        "Wo ist der Kurbelgriff jetzt?"
+      ],
+      "followUps": [
+        "Was ist beim Tausch mit dem Mond passiert?",
+        "Wer ist wütend auf euch aufgewacht?",
+        "Womit habt ihr geschmiert?",
+        "Was hat der Hahn mit deinem Komplizen gemacht?"
+      ],
+      "evidence": [
+        {
+          "tag": "Drogeriebon",
+          "text": "Ein Bon über zwei Tuben Sonnencreme um 2 Uhr und eine Taschenlampe um 12 Uhr mittags.",
+          "ask": "Was habt ihr mittags mit der Taschenlampe gesucht?"
+        },
+        {
+          "tag": "Eulenfeder",
+          "text": "Auf eurer Veranda sitzt eine Eule mit Schlafmaske und legt kleine Kiesel ab.",
+          "ask": "Was will die Eule?"
+        },
+        {
+          "tag": "Wetterbericht",
+          "text": "Die Abendnachrichten zeigen zwei Gestalten im Schlafanzug, die dem Hubschrauber winken.",
+          "ask": "Warum im Schlafanzug?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Nachtschichtler haben abgestimmt: Es bleibt so, und Gütersloh ist als Nächstes dran.",
+          "ask": "Wie bekommt ihr die Kurbel nach Gütersloh?"
+        },
+        {
+          "text": "Die Kurbel klemmt auf halbem Weg. Jetzt ist dauerhaft Dämmerung.",
+          "ask": "Womit haut ihr drauf?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-011",
+      "title": "Wer ist wer",
+      "charge": "Ihr habt eine Person von euch kopiert und den Überblick verloren, welche welche ist.",
+      "brief": "Ein Drucker mit großzügigem Papierfach hat einen zweiten Menschen ausgegeben, identisch mit einem von euch. Einer hat seitdem einen Mietvertrag unterschrieben, der andere gespült.",
+      "place": "Euer Gästezimmer",
+      "time": "Samstag, 16:44 Uhr",
+      "known": [
+        "Eine der beiden Ausgaben hat etwas blasseren Toner.",
+        "Beide kennen euer gemeinsames Streaming-Passwort.",
+        "Der Abwasch wurde auf sehr hohem Niveau erledigt."
+      ],
+      "questions": [
+        "Wer von euch wurde kopiert?",
+        "Auf welcher Einstellung stand der Kopierer?",
+        "Was hat die neue Ausgabe als Erstes gesagt?",
+        "Mit welchem Test habt ihr sie unterschieden?",
+        "Wie habt ihr die andere Ausgabe genannt?",
+        "Wo schläft die andere Ausgabe?"
+      ],
+      "followUps": [
+        "Was konnte die Kopie besser als das Original?",
+        "Welches Geheimnis habt ihr zur Kontrolle abgefragt?",
+        "Wer hat das Sorgerecht fürs Auto bekommen?",
+        "Was wurde falsch gedruckt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Papierstau",
+          "text": "Im Ausgabefach steckte eine zerknitterte Seite mit einem linken Ohr.",
+          "ask": "Wem fehlt das Ohr, und habt ihr das repariert?"
+        },
+        {
+          "tag": "Selfie zu dritt",
+          "text": "Ein Selfie mit drei Leuten, zwei davon heben auf genau dieselbe Art den Daumen.",
+          "ask": "Wer hat das Foto gemacht?"
+        },
+        {
+          "tag": "Klebezettel",
+          "text": "Ein Zettel „ORIGINAL“ lag am Kühlschrank, zweimal abgezogen und neu geklebt.",
+          "ask": "Wer hat den Zettel umgeklebt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Mutter deines Komplizen erkennt den Unterschied sofort und mag die andere Ausgabe lieber.",
+          "ask": "Woran hat sie es gemerkt?"
+        },
+        {
+          "text": "Die Kopie sagt, sie habe auch eine Kopie gemacht.",
+          "ask": "Wo ist die dritte Ausgabe, und was macht sie?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-012",
+      "title": "Akku fast leer",
+      "charge": "Ihr habt das Internet kaputt gemacht, weil ihr den Stecker gezogen habt, um ein Handy zu laden.",
+      "brief": "Hinter einer Waschanlage lag ein gelbes Kabel mit der Aufschrift „INTERNET“ am Boden, darüber steckte ein Ladegerät. Seitdem lädt die ganze Welt.",
+      "place": "Technikraum, Waschpark Schaumkönig",
+      "time": "Donnerstag, 20:17 Uhr",
+      "known": [
+        "Das Handy hat 34 Prozent erreicht.",
+        "Am Stecker hing ein handgeschriebener Zettel: „nicht“.",
+        "Die Leute in den Büchereien werden seitdem pausenlos gefragt."
+      ],
+      "questions": [
+        "Wessen Handy war das?",
+        "Bei wie viel Prozent war der Akku am Anfang?",
+        "Was war um den großen gelben Stecker geklebt?",
+        "Auf wessen Anruf hat das Handy gewartet?",
+        "Wen habt ihr beim Rausgehen gesehen?",
+        "Wie viele Versuche brauchte das Wiedereinstecken, und wer wollte pusten?"
+      ],
+      "followUps": [
+        "Was habt ihr währenddessen am meisten vermisst?",
+        "Was hat der Chef der Waschanlage gesagt?",
+        "Wonach wolltet ihr suchen?",
+        "Wie habt ihr den Zettel hinterher gelesen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Ladekabel",
+          "text": "An der Wand hängt noch ein ausgefranstes rosa Kabel mit einem Anhänger in Dönerform.",
+          "ask": "Wessen Anhänger ist das?"
+        },
+        {
+          "tag": "Katzenalbum",
+          "text": "Während des Ausfalls habt ihr von Hand ein Album mit Katzenbildern und Sprüchen gebastelt.",
+          "ask": "Wie lautete euer bester Spruch?"
+        },
+        {
+          "tag": "Waschbon",
+          "text": "Um 20:02 Uhr wurde eine „Premiumwäsche mit Wachs“ gekauft, um in den Hinterraum zu kommen.",
+          "ask": "Wofür war das Wachs laut eurer Auskunft an der Kasse?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Das Internet geht wieder, zeigt aber nur noch eure alten Urlaubsfotos.",
+          "ask": "Welches Foto ist auf allen Bildschirmen?"
+        },
+        {
+          "text": "Ein Mann von der Uni sagt, nur ihr zwei wisst, wo der Stecker ist.",
+          "ask": "Wie verhandelt ihr?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-013",
+      "title": "Unvereinbare Lava",
+      "charge": "Ihr habt einen Vulkan geheiratet und wollt die Ehe jetzt annullieren lassen.",
+      "brief": "Laut Akten gab es im April eine Trauung am Hang des Aschkegels. Jemand von euch sagte „Ja“. Der Vulkan grummelte. Inzwischen wohnt man getrennt.",
+      "place": "Aussichtsplattform am Lavasee",
+      "time": "12. April, Sonnenuntergang",
+      "known": [
+        "Der Ehering wurde hineingeworfen und nicht zurückgegeben.",
+        "Der Vulkan hat Asche an die Büroadresse geschickt.",
+        "Auf eurem Nachttisch liegt ein Lavabrocken."
+      ],
+      "questions": [
+        "Wer von euch hat den Vulkan geheiratet?",
+        "Wer hat die Trauung geleitet?",
+        "Was habt ihr euch gelobt?",
+        "Worum ging der erste Streit?",
+        "Wer bekommt das Haus?",
+        "Wonach hat der Vulkan laut euch gerochen?"
+      ],
+      "followUps": [
+        "Was sagte die Familie des Vulkans dazu?",
+        "Wie habt ihr die Flitterwochen genannt?",
+        "Woran habt ihr gemerkt, dass es vorbei ist?",
+        "Was schuldet euch der Vulkan?"
+      ],
+      "evidence": [
+        {
+          "tag": "Aschebrief",
+          "text": "Ein Brief in Ruß: „Ich habe für dich geruht. Komm nach Hause.“",
+          "ask": "Schreibt ihr zurück, und was?"
+        },
+        {
+          "tag": "Feuerlöscher",
+          "text": "Eine Quittung über vier Feuerlöscher und eine hitzefeste Karte mit Herz.",
+          "ask": "Warum vier Feuerlöscher?"
+        },
+        {
+          "tag": "Hochzeitsrede",
+          "text": "Auf dem Redekärtchen eines Gastes steht: „Aufs Paar, mögt ihr niemals abkühlen.“",
+          "ask": "Wer hielt die Rede, und was geschah dann?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Vulkan ist jetzt mit einem Gletscher zusammen und will, dass ihr euch kennenlernt.",
+          "ask": "Wie läuft das Abendessen?"
+        },
+        {
+          "text": "Der Vulkan unterschreibt, wenn er den Brautstrauß zurückbekommt.",
+          "ask": "Wo ist der Brautstrauß?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-014",
+      "title": "Ihre Majestät",
+      "charge": "Ihr habt einen Krieg mit den Bienen per Vertrag beendet, und jemand von euch hat als Königin unterschrieben.",
+      "brief": "Die Kämpfe, die im Mai mit einem Rasenmäher begannen, endeten am Sonntag unter einem Gartentisch. Das Dokument trägt ein sechseckiges Siegel und überlässt den Bienen eure Veranda.",
+      "place": "Gartentisch, hinterm Haus",
+      "time": "Sonntag, 6 Uhr",
+      "known": [
+        "Jemand von euch trug einen gelb-schwarzen Bademantel.",
+        "Als Zeichen des guten Willens wurde Honig angeboten.",
+        "Eine Wespe wollte mit an den Tisch und wurde abgewiesen."
+      ],
+      "questions": [
+        "Wer von euch hat als Königin unterschrieben?",
+        "Was hat die andere Person gehalten?",
+        "Was haben die Bienen zuerst verlangt?",
+        "Was habt ihr außer der Veranda abgetreten?",
+        "Wer hat übersetzt?",
+        "Wer wurde bei den Gesprächen gestochen?"
+      ],
+      "followUps": [
+        "Womit habt ihr unterschrieben?",
+        "Womit genau fing der Krieg an?",
+        "Was schuldet ihr den Bienen freitags?",
+        "Wie habt ihr die Wespe abgewimmelt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Papierkrone",
+          "text": "Eine Krone aus Müslipackung und gelbem Klebeband, innen klebrig.",
+          "ask": "Wer hat die Krone gebastelt?"
+        },
+        {
+          "tag": "Vertragsentwurf",
+          "text": "In Artikel 4 wurde in anderer Schrift ergänzt: „MITTWOCHS WIRD NICHT GEMÄHT.“",
+          "ask": "Wer hat Artikel 4 ergänzt?"
+        },
+        {
+          "tag": "Smoker",
+          "text": "Ein Imker-Rauchgerät, am Tag vor den Friedensgesprächen geliehen, nie zurückgebracht.",
+          "ask": "Was hattet ihr damit vor?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Bienen haben eure Unterschrifts-Königin zur echten Königin erklärt und sind unterwegs.",
+          "ask": "Was macht ihr mit 40.000 Untertanen?"
+        },
+        {
+          "text": "Die Wespen klagen dagegen. Sie sagen, dein Komplize habe ihnen den Schuppen versprochen.",
+          "ask": "Was hat dein Komplize versprochen?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-015",
+      "title": "Höchstparkdauer",
+      "charge": "Ihr habt einen Ozeandampfer in einer Kurzparkzone mit zwei Stunden abgestellt.",
+      "brief": "Ein 270 Meter langes Kreuzfahrtschiff steht neben der Parkuhr in der Kasseler Innenstadt, 300 Kilometer vom Meer. Unterm Anker klemmt ein Knöllchen. Die Gäste sind noch an Bord.",
+      "place": "Kastanienallee, Kassel",
+      "time": "Seit Dienstag, 9:10 Uhr",
+      "known": [
+        "Ihr habt zwei Euro in den Parkscheinautomaten geworfen.",
+        "Das Buffet an Bord ist noch geöffnet.",
+        "In eurem Fahrzeugschein steht „Limousine“."
+      ],
+      "questions": [
+        "Wie habt ihr es in die Innenstadt bekommen?",
+        "Wohin wollt ihr angeblich?",
+        "Wer hat gesteuert?",
+        "Was habt ihr den Gästen gesagt?",
+        "Was habt ihr getan, als der Parkschein ablief?",
+        "Was habt ihr während des Parkens eingekauft?"
+      ],
+      "followUps": [
+        "Was habt ihr bei der Einfahrt geschrammt?",
+        "Wer hat die Kapitänsmütze?",
+        "Was wollte der Oberbürgermeister von euch?",
+        "Wie weit reicht es den Block runter?"
+      ],
+      "evidence": [
+        {
+          "tag": "Knöllchen",
+          "text": "75 Euro, dazu der Hinweis der Politesse: „Bitte entfernen Sie Ihr Wasserfahrzeug.“",
+          "ask": "Was habt ihr zur Politesse gesagt?"
+        },
+        {
+          "tag": "Shuffleboard",
+          "text": "Im Fenster eines Schuhgeschäfts wurde eine Shuffleboard-Scheibe gefunden.",
+          "ask": "Wer hat gespielt, und wer hat gepunktet?"
+        },
+        {
+          "tag": "Gästebogen",
+          "text": "Ein Gast gibt der Kastanienallee vier Sterne und fragt, wann es nach Mallorca geht.",
+          "ask": "Was habt ihr über Mallorca versprochen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ein Abschleppfahrer ist da und misst das Schiff mit großer Zuversicht aus.",
+          "ask": "Wie haltet ihr ihn auf?"
+        },
+        {
+          "text": "Die Gäste haben beschlossen zu bleiben und eine Person von euch zum Hafenmeister gewählt.",
+          "ask": "Wen von euch, und was ist die erste Regel?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-016",
+      "title": "Fahrt nach oben",
+      "charge": "Ihr habt drei Wochen lang einen Elefanten in einem Hotelaufzug gehalten.",
+      "brief": "Gäste im Grandhotel Marlen melden, dass Aufzug 2 nur im sechsten Stock hält und nach Erdnüssen riecht. Der Elefant darin heißt Bernadette und trägt Bademantel.",
+      "place": "Grandhotel Marlen, Aufzug 2",
+      "time": "Drei Wochen, nur sechster Stock",
+      "known": [
+        "Das Hotel hat Zimmer 612 eine halbe Tonne Heu berechnet.",
+        "Bernadette drückt ausschließlich die Sechs.",
+        "Ein Page steht auf der Gehaltsliste eures Schweigens."
+      ],
+      "questions": [
+        "Wie habt ihr sie in den Aufzug bekommen?",
+        "Warum hält er im sechsten Stock?",
+        "Womit füttert ihr sie?",
+        "Was sagt ihr Gästen, die einsteigen?",
+        "Wo duscht sie?",
+        "Was habt ihr dem Pagen gezahlt?"
+      ],
+      "followUps": [
+        "Welche Musik mag sie da drin?",
+        "Welchem Gast hat sie den Hut abgenommen?",
+        "Was hat die Direktion auf der Kamera gesehen?",
+        "Wie habt ihr das Stockwerk getauft?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bademantel",
+          "text": "Ein Mantel, genäht aus vier Hotelbademänteln, auf der Brust ein gesticktes „B“.",
+          "ask": "Wer hat genäht?"
+        },
+        {
+          "tag": "Rüsselabdruck",
+          "text": "Eine lange Schmierspur quer über den Knopf für die Sechs und die Karte vom Zimmerservice.",
+          "ask": "Was hat sie bestellt?"
+        },
+        {
+          "tag": "Beschwerde",
+          "text": "Zimmer 603 schreibt, jemand habe die ganze Nacht das Schlaflied zurücktrompetet.",
+          "ask": "Wer hat zuerst gesungen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Bernadette hat endlich „Erdgeschoss“ gedrückt. Unten wartet die Hochzeitsgesellschaft.",
+          "ask": "Was passiert, wenn die Tür aufgeht?"
+        },
+        {
+          "text": "Der Zirkus sagt, sie habe nie ihm gehört, und hat einen Zettel mit euren Namen.",
+          "ask": "Was steht auf dem Zettel?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-017",
+      "title": "Alles auf den Tisch",
+      "charge": "Ihr habt das Mittelrheintal beim Kartenspiel verloren.",
+      "brief": "Der Kieferorthopäde im Ruhestand Dr. Pimm hält jetzt die Urkunde für 65 Kilometer Tal. Er gewann mit zwei Vieren. Die Burgverwaltung fragt, wann ihr es zurückholt.",
+      "place": "Ein Küchentisch in Koblenz",
+      "time": "Freitag, 23:30 Uhr",
+      "known": [
+        "Ihr habt außerdem einen Liegestuhl und einen Esel verloren.",
+        "Die Urkunde steht auf einem Tischset aus Papier.",
+        "Jemand von euch hat es gesetzt, während die andere Person auf dem Klo war."
+      ],
+      "questions": [
+        "Wer hat das Tal gesetzt?",
+        "Welches Spiel habt ihr gespielt?",
+        "Was hattet ihr auf der Hand?",
+        "Wer war auf dem Klo, und wie lange?",
+        "Was hat Dr. Pimm beim Kassieren gesagt?",
+        "Woher hattet ihr die Urkunde überhaupt?"
+      ],
+      "followUps": [
+        "Was lag vor dem Tal im Pott?",
+        "Was hat Dr. Pimm zum Knabbern hingestellt?",
+        "Wie heißt der Esel?",
+        "Was habt ihr gebrüllt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Spielkarte",
+          "text": "Unter Dr. Pimms Tisch klebte ein leicht geknicktes Pik-Ass.",
+          "ask": "Wer hat es dahin geklebt?"
+        },
+        {
+          "tag": "Tischset",
+          "text": "Über den Worten „vorbehaltlich einer Revanche“ ist ein Ketchupfleck.",
+          "ask": "Wer hat die Revancheklausel ergänzt?"
+        },
+        {
+          "tag": "Aktennotiz",
+          "text": "Die Verwaltung meldet an der Loreley ein Schild: „PIMMS PARK. NICHT RUFEN.“",
+          "ask": "Was habt ihr ihm aufstellen helfen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Dr. Pimm spielt noch mal, wenn ihr etwas ähnlich Großes einsetzt.",
+          "ask": "Was legt ihr auf den Tisch?"
+        },
+        {
+          "text": "Dr. Pimm hat das Tal beim Halma an seine Schwester verloren.",
+          "ask": "Was ist euer Plan mit der Schwester?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "impossible-018",
+      "title": "Mitarbeiter des Jahrtausends",
+      "charge": "Ihr habt eine Mumie geweckt und ihr eine Stelle im Vertrieb verschafft.",
+      "brief": "Ein 3000 Jahre alter Herr namens Anchet wurde im Museumskeller leicht ausgewickelt. Jetzt führt er die Verkaufsliste beim Matratzenlager an und hat einen Firmenwagen.",
+      "place": "Matratzenlager Dösenberg",
+      "time": "Eingestellt am 3. März",
+      "known": [
+        "Im Lebenslauf steht „Hof des Pharaos, 40 Jahre“.",
+        "Ihr seid seine beiden Referenzen.",
+        "Er verkauft Matratzen, indem er darauf liegt und sich nicht rührt."
+      ],
+      "questions": [
+        "Wie habt ihr ihn geweckt?",
+        "Was hat er zuerst verlangt?",
+        "Was habt ihr ihm fürs Vorstellungsgespräch angezogen?",
+        "Wie geht sein Verkaufsspruch?",
+        "Welcher Name steht auf seiner Visitenkarte?",
+        "Woran verdient ihr mit?"
+      ],
+      "followUps": [
+        "Was hat ihn an der Gegenwart am meisten empört?",
+        "Welche Person im Büro mag er nicht?",
+        "Was hatte er mittags dabei?",
+        "Welchen Fluch hat er erwähnt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Ehrenmatratze",
+          "text": "Eine Matratze mit Plakette „Verkäufer des Quartals“, daran klebt ein Leinenstreifen.",
+          "ask": "Wessen Leinen ist das?"
+        },
+        {
+          "tag": "Spickzettel",
+          "text": "In deiner Schrift: „Lächeln. Keine Plagen. Niemals Gruft erwähnen.“",
+          "ask": "Gegen welche Regel hat er verstoßen?"
+        },
+        {
+          "tag": "Gehaltszettel",
+          "text": "Ausgestellt auf „A. Chet“, mit Abzug für „Binden, fortlaufend“.",
+          "ask": "Wer macht seine Wäsche?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Anchet wurde zum Gebietsleiter befördert. Er ist jetzt euer beider Chef.",
+          "ask": "Worum geht es in eurem ersten Personalgespräch?"
+        },
+        {
+          "text": "Das Museum will ihn zurück, und der Gerichtstermin steht.",
+          "ask": "Mit welchem Argument behaltet ihr ihn?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-019",
+      "title": "Alles flach",
+      "charge": "Ihr habt den Horizont gestohlen, und die Schiffe wurden gebeten zu warten.",
+      "brief": "Vom Steg in Sandbüll aus geht das Meer jetzt ohne Strich direkt in den Himmel über. Die Seeleute sind verwirrt. Eine lange blaue Rolle wurde auf einem Fahrrad davonfahren gesehen.",
+      "place": "Seebrücke Sandbüll",
+      "time": "Sonntag, 6:30 Uhr",
+      "known": [
+        "Ihr hattet darüber gestritten, wo das Meer aufhört.",
+        "Auf dem Steg blieb ein Maßband liegen.",
+        "Ein Sonnenuntergang ist angesetzt und weiß nicht, wohin."
+      ],
+      "questions": [
+        "Wie habt ihr ihn ausgehakt?",
+        "Worauf habt ihr ihn aufgerollt?",
+        "Wo wird er gelagert?",
+        "Wie lang ist er?",
+        "Wer ist das Fahrrad gefahren?",
+        "Was habt ihr zum Leuchtturmwärter gesagt?"
+      ],
+      "followUps": [
+        "Welche Seite davon war wärmer?",
+        "Was haben die Möwen gemacht?",
+        "Wo habt ihr ihn abgeschnitten?",
+        "Woran habt ihr ihn zu Hause aufgehängt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Teppichrolle",
+          "text": "Eine fünf Meter lange Papphülse mit blauen Fusseln und Vermerk: „waagerecht halten“.",
+          "ask": "Wer hat euch gesagt, ihn waagerecht zu halten?"
+        },
+        {
+          "tag": "Wasserwaage",
+          "text": "Eine beim Nachbarn geliehene Wasserwaage kam mit Salz und einem kleinen Fisch zurück.",
+          "ask": "Was habt ihr dem Nachbarn erzählt?"
+        },
+        {
+          "tag": "Funkspruch",
+          "text": "Ein Kapitän sagt, jemand habe gefunkt: „Position halten, wir sind gleich fertig.“",
+          "ask": "Womit war die Stimme gerade beschäftigt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Marine akzeptiert einen Ersatzhorizont, wenn er vor Dunkelheit übergeben wird.",
+          "ask": "Was nehmt ihr dafür?"
+        },
+        {
+          "text": "Eine Reederei will den alten für das Deck ihres Kreuzfahrtschiffs mieten.",
+          "ask": "Was verlangt ihr pro Stunde?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-020",
+      "title": "Kulisse mit Krater",
+      "charge": "Ihr habt eine Mondlandung gefälscht, und zwar auf dem echten Mond.",
+      "brief": "Fachleute bestätigen: Ihr wart auf dem Mond. Sie bestätigen auch, dass die Flagge ein Badetuch war, die Fußspuren von Hand gestempelt und eure Helme Salatschüsseln.",
+      "place": "Meer der Ruhe, so ungefähr",
+      "time": "Samstag, Mondnachmittag",
+      "known": [
+        "Das Set wurde von einer einzigen Schreibtischlampe beleuchtet.",
+        "Ihr hattet eine Kühlbox mit zwei Stullen dabei.",
+        "Eine dramatische Rede wurde von einer Karteikarte abgelesen."
+      ],
+      "questions": [
+        "Wie seid ihr zum Mond gekommen?",
+        "Was war auf der Flagge?",
+        "Was stand in der Rede?",
+        "Wer hat die Kamera gehalten?",
+        "Womit waren die beiden Stullen belegt?",
+        "Was habt ihr gemacht, als die Lampe ausging?"
+      ],
+      "followUps": [
+        "Was habt ihr gefälscht, obwohl das Echte da war?",
+        "Was habt ihr zurückgelassen?",
+        "Wer hat das Hüpfen übernommen?",
+        "Welches Andenken habt ihr mitgebracht?"
+      ],
+      "evidence": [
+        {
+          "tag": "Drehskizze",
+          "text": "Sechs Einstellungen auf einer Serviette. Nummer vier heißt „ERSATZKRATER“, direkt neben einem echten.",
+          "ask": "Wozu brauchtet ihr einen Ersatzkrater?"
+        },
+        {
+          "tag": "Badelatschen",
+          "text": "Im Staub ist ein Latschenabdruck, Größe 39, in die falsche Richtung.",
+          "ask": "Wer hat einen Latschen verloren?"
+        },
+        {
+          "tag": "Handyrechnung",
+          "text": "Vier Minuten vom Mond zu deiner Mama. Sie sagt, es klang nach Garage.",
+          "ask": "Was hast du deiner Mama erzählt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Eine Raumfahrtbehörde will euer Material und würde sagen, es sei echt.",
+          "ask": "Auf welchen Schnitten besteht ihr?"
+        },
+        {
+          "text": "Eine echte Astronautin hat eure Brotrinden entdeckt und will reden.",
+          "ask": "Was sagt ihr der Astronautin?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "impossible-021",
+      "title": "Nur Gutschein",
+      "charge": "Ihr habt die Nordsee ohne Kassenbon im Baumarkt umgetauscht und dafür einen Gutschein bekommen.",
+      "brief": "Ihr seid bei Bauland Marlow mit der Nordsee in 40.000 Aquarieneimern an den Umtausch gerollt. Die Kraft an der Theke fragte die Marktleitung. Ihr gingt mit einer Gutscheinkarte.",
+      "place": "Bauland Marlow, Umtauschtheke",
+      "time": "Freitag, 16:50 Uhr",
+      "known": [
+        "Ihr habt gesagt, es sei ein Geschenk, das nicht passt.",
+        "Auf dem Parkplatz steht noch ein Wal.",
+        "Der Gutschein lautet über 34 Euro und 12 Cent."
+      ],
+      "questions": [
+        "Warum wolltet ihr sie umtauschen?",
+        "Wer hat sie euch laut eurer Aussage geschenkt?",
+        "Worauf habt ihr die Eimer gestapelt, um an die Theke zu kommen?",
+        "Was hat die Marktleitung gesagt?",
+        "Was habt ihr von dem Gutschein gekauft?",
+        "Was habt ihr für euch zurückbehalten?"
+      ],
+      "followUps": [
+        "Was stimmte nicht mit ihr?",
+        "Was kam auf der Theke aus den Eimern?",
+        "Was habt ihr wegen des Wals unternommen?",
+        "Wer von euch hat um den Preis gefeilscht?"
+      ],
+      "evidence": [
+        {
+          "tag": "Preisschild",
+          "text": "Auf einem Seestern klebte ein Schild: „40 % Rabatt, wie gesehen“.",
+          "ask": "Wer hat dem Seestern das Schild aufgeklebt?"
+        },
+        {
+          "tag": "Überwachung",
+          "text": "Man sieht euch mit der Marktleitung streiten, in den Händen eine große Krabbe.",
+          "ask": "Wofür war die Krabbe laut euch?"
+        },
+        {
+          "tag": "Wischrechnung",
+          "text": "Der Markt berechnet 60 Wischmopps, 12 Handtücher und ein Paar trockene Socken fürs Personal.",
+          "ask": "Wer schuldet da jemandem Socken?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Sylt will seinen Strand zurück und hat den Kassenbon gefunden, den ihr verloren habt.",
+          "ask": "Was steht auf dem Bon?"
+        },
+        {
+          "text": "Der Baumarkt hat die Nordsee an einen Mann in Bayern weiterverkauft. Er erwartet eure Lieferung.",
+          "ask": "Was verlangt ihr für die Lieferung?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    }
+  ]
+}

@@ -1,0 +1,1241 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "pt",
+  "category": "absurd",
+  "pack": "absurd",
+  "cases": [
+    {
+      "id": "absurd-001",
+      "title": "Operação Pinguim",
+      "charge": "Vocês roubaram um pinguim do zoológico e saíram com ele andando pelo portão da frente.",
+      "brief": "Na hora de fechar, um vigia segurou o portão para dois adultos e o que lhe pareceu uma criança muito quieta. A criança era um pinguim chamado Haroldo.",
+      "place": "Zoológico Municipal, portão principal",
+      "time": "Domingo, 17h52",
+      "known": [
+        "Haroldo usava uma capa de chuva infantil amarela e uma luva só.",
+        "Alguém comprou três ingressos, um deles meia-entrada.",
+        "O vigia diz que um de vocês o chamou de “campeão”."
+      ],
+      "questions": [
+        "Quem carregou o pinguim?",
+        "O que vocês disseram ao vigia no portão?",
+        "Em que vocês foram embora, e onde o pinguim sentou?",
+        "O que vocês deram para ele comer naquela noite?",
+        "Que nome vocês deram a ele antes de saber que era Haroldo?",
+        "Em que cômodo da casa ele dormiu?"
+      ],
+      "followUps": [
+        "De onde veio a capa de chuva?",
+        "Em que mão estava a luva, e onde está a outra?",
+        "O que o pinguim quebrou primeiro?",
+        "Quem precisou ser convencido, e o que fez essa pessoa mudar de ideia?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cupom da peixaria",
+          "text": "Cinco quilos de sardinha e uma vela de aniversário, pagos em dinheiro quarenta minutos depois do fechamento.",
+          "ask": "Era aniversário de quem?"
+        },
+        {
+          "tag": "Reclamação de barulho",
+          "text": "O vizinho de baixo registrou “estalos, como chinelo molhado” até as três da manhã.",
+          "ask": "O que vocês disseram ao vizinho que era?"
+        },
+        {
+          "tag": "Foto da lojinha",
+          "text": "A câmera do brinquedo registrou vocês três na montanha-russa aquática. Só o Haroldo está olhando para a lente.",
+          "ask": "De quem foi a ideia da montanha-russa, e onde cada um sentou?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O zoológico fez a recontagem. Estão faltando dois pinguins.",
+          "ask": "Onde está o segundo pinguim agora?"
+        },
+        {
+          "text": "Haroldo foi devolvido pelo correio, em bom estado, com um bilhete de agradecimento.",
+          "ask": "O que dizia o bilhete?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-002",
+      "title": "Van vendida à parte",
+      "charge": "Vocês venderam o Cristo Redentor a um turista. Ele voltou no dia seguinte para comprar a van.",
+      "brief": "Um visitante de Cascavel, o senhor Geraldo Fontes, pagou a vocês por uma estátua. Voltou às nove da manhã seguinte com o talão de cheques e uma trena.",
+      "place": "Mesa dobrável aos pés do Cristo",
+      "time": "Terça e quarta, 9h",
+      "known": [
+        "O senhor Geraldo tem uma escritura escrita no verso de um cardápio de pastelaria.",
+        "Um de vocês usava o crachá de um congresso de odontologia.",
+        "A van custou mais caro que a estátua."
+      ],
+      "questions": [
+        "Quanto o senhor Geraldo pagou pela estátua?",
+        "Que cargo vocês disseram que ocupavam?",
+        "O que o senhor Geraldo disse que pretendia fazer com ela?",
+        "O que vocês usaram como carimbo oficial?",
+        "Quem negociou a van?",
+        "Onde vocês jantaram naquela noite, e quem pagou?"
+      ],
+      "followUps": [
+        "De que cor era o chapéu do senhor Geraldo?",
+        "Segundo a escritura, para que a estátua não podia ser usada?",
+        "Que parte da estátua vocês disseram que não estava incluída?",
+        "O que vocês deram de brinde para fechar o negócio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Via carbonada",
+          "text": "Uma garantia escrita à mão protege a estátua contra ferrugem, rangidos e “aves de grande porte” por noventa dias.",
+          "ask": "Qual de vocês fez questão da parte das aves?"
+        },
+        {
+          "tag": "Correio de voz",
+          "text": "O senhor Geraldo ligou para saber se a lojinha de lembranças vem junto com o imóvel. Parecia muito feliz.",
+          "ask": "O que vocês disseram quando ligaram de volta?"
+        },
+        {
+          "tag": "Etiqueta de mala",
+          "text": "Uma etiqueta escrito “Propriedade de G. Fontes” está amarrada com arame na grade do mirante.",
+          "ask": "Quem subiu lá com ele para amarrar?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O senhor Geraldo achou um comprador. Ele aceita vender a estátua de volta para vocês, com ágio.",
+          "ask": "Qual é a contraproposta de vocês?"
+        },
+        {
+          "text": "A esposa do senhor Geraldo desembarcou. Ela leu a garantia e tem uma reclamação.",
+          "ask": "Qual é a reclamação dela, e como vocês resolveram?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-003",
+      "title": "Prefeito em Exercício",
+      "charge": "Vocês convenceram uma cidade inteira de que um de vocês era o prefeito, por onze dias.",
+      "brief": "Pedra Mansa tem prefeito. Não era nenhum de vocês. A cidade só percebeu quando o verdadeiro voltou de Caldas Novas, e vários moradores pediram para ficar com o novo.",
+      "place": "Prefeitura de Pedra Mansa",
+      "time": "De 4 a 14 de junho",
+      "known": [
+        "A aprovação do governo subiu dezenove pontos.",
+        "A fita de um lava-jato foi cortada com tesoura de poda.",
+        "A cidade agora tem ponto facultativo sexta sim, sexta não."
+      ],
+      "questions": [
+        "Qual de vocês era o prefeito?",
+        "Qual era o cargo oficial do outro?",
+        "Qual foi a primeira coisa que o prefeito assinou?",
+        "O que vocês penduraram no pescoço do prefeito?",
+        "Que morador fez mais perguntas?",
+        "O que vocês prometeram sobre o buraco da Rua do Comércio?"
+      ],
+      "followUps": [
+        "Por que nome o prefeito atendia?",
+        "O que ficou na primeira gaveta da mesa do prefeito?",
+        "Quem vocês nomearam para um cargo que a pessoa não queria?",
+        "O que o prefeito dizia para encerrar toda reunião?"
+      ],
+      "evidence": [
+        {
+          "tag": "Decreto",
+          "text": "Um documento emoldurado declara o dia 9 de junho “Dia da Dona Creuza”, com assinatura cheia de voltas.",
+          "ask": "Quem é Dona Creuza, e o que ela fez para merecer?"
+        },
+        {
+          "tag": "Placa de vaga",
+          "text": "Uma placa nova em frente à prefeitura diz “RESERVADO: PREFEITO E AMIGO DO PREFEITO”.",
+          "ask": "Que carro andou parando ali?"
+        },
+        {
+          "tag": "Folheto da paróquia",
+          "text": "O prefeito aparece como jurado do concurso de canjica da quermesse, tendo aceitado “dois subornos, ambos com canela”.",
+          "ask": "Quem ganhou o concurso, e por quê?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O prefeito verdadeiro quer continuar como assessor de vocês. Ele trouxe um currículo.",
+          "ask": "Que cargo vocês dão a ele?"
+        },
+        {
+          "text": "A cidade fez um abaixo-assinado para tornar o mandato de vocês permanente. São 1.400 nomes.",
+          "ask": "Qual é a declaração de vocês para o jornal?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-004",
+      "title": "O Terceiro Hóspede",
+      "charge": "Vocês esconderam uma lhama num quarto de hotel e registraram como um primo alto.",
+      "brief": "O Hotel Bela Vista registrou três hóspedes no quarto 214. A camareira descreve o terceiro como “muito alto, não dá gorjeta, ficou o tempo todo de pé”.",
+      "place": "Hotel Bela Vista, quarto 214",
+      "time": "De sexta à noite até segunda",
+      "known": [
+        "O primo usava um cardigã masculino, tamanho GG.",
+        "O serviço de quarto entregou seis saladas e mais nada.",
+        "Ele subiu de elevador até a piscina duas vezes."
+      ],
+      "questions": [
+        "Que nome vocês assinaram para o primo?",
+        "Como vocês explicaram na recepção que ele não fala?",
+        "Em que cama ele ficou?",
+        "Como vocês passaram com ele pelo saguão?",
+        "O que ele fez no banheiro?",
+        "O que vocês assistiram na TV do quarto com ele junto?"
+      ],
+      "followUps": [
+        "De onde veio o cardigã?",
+        "Em que ele cuspiu?",
+        "O que vocês disseram quando o gerente da noite bateu na porta?",
+        "Qual de vocês afirmou ser parente de sangue dele?"
+      ],
+      "evidence": [
+        {
+          "tag": "Comanda do quarto",
+          "text": "Um segundo pedido, às duas da manhã: uma tigela de aveia “e o que mais ele quiser”, na conta do quarto.",
+          "ask": "O que ele quis?"
+        },
+        {
+          "tag": "Ficha de sugestões",
+          "text": "O quarto 216 escreveu que o primo de vocês ficou cantarolando através da parede quase o sábado inteiro.",
+          "ask": "Que música ele estava acompanhando?"
+        },
+        {
+          "tag": "Toalha de piscina",
+          "text": "Uma toalha do hotel com duas grandes marcas de casco e um cheiro que o gerente chama de “exposição agropecuária”.",
+          "ask": "O primo de vocês nadou, e quem entrou atrás dele?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Um sítio a três quilômetros deu falta de uma lhama. Dizem que ela se chama Pudim e odeia escada.",
+          "ask": "Como vocês descobriram a questão da escada?"
+        },
+        {
+          "text": "O hotel teve um casamento no sábado, e a noiva diz que o primo de vocês saiu em todas as fotos.",
+          "ask": "Em que foto ele aparece bem no centro, e por quê?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-005",
+      "title": "Filé de Primeira",
+      "charge": "Vocês roubaram a vaca de fibra de quatro metros do telhado de uma churrascaria.",
+      "brief": "A vaca, chamada pelos fregueses de Mimosa, ficou 29 anos no telhado da Churrascaria Boi na Brasa. Na quinta de manhã havia quatro parafusos e uma cadeira de praia.",
+      "place": "Churrascaria Boi na Brasa, BR-153",
+      "time": "Quinta-feira, 3h40",
+      "known": [
+        "Um caminhão-prancha foi alugado em nome de “senhor Leite”.",
+        "Uma testemunha viu uma vaca “passando pelo lava-jato, em pé”.",
+        "O dono achou quarenta reais debaixo de uma pedra, junto à porta."
+      ],
+      "questions": [
+        "Como vocês desceram a vaca do telhado?",
+        "Que ferramenta vocês levaram e não serviu para nada?",
+        "Quem dirigiu o caminhão?",
+        "Com o que vocês cobriram a vaca, se é que cobriram?",
+        "Onde a Mimosa está agora?",
+        "Que música tocava no rádio quando vocês saíram?"
+      ],
+      "followUps": [
+        "Que parte da vaca quebrou?",
+        "O que vocês disseram ao homem do posto de pesagem?",
+        "Quem sentou na cadeira de praia, e por que ela estava lá em cima?",
+        "Para que eram os quarenta reais?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foto do pedágio",
+          "text": "A câmera mostra a cabine do caminhão. Uma das pessoas leva no colo um grande úbere cor-de-rosa.",
+          "ask": "Por que essa peça foi na frente?"
+        },
+        {
+          "tag": "Sacola de ferragens",
+          "text": "Sessenta metros de varal, um espaguete de piscina e um frasco de detergente, comprados à 1h15.",
+          "ask": "Para que era o espaguete de piscina?"
+        },
+        {
+          "tag": "Cartão-postal",
+          "text": "Um cartão para a churrascaria assinado “Com amor, Mimosa”, postado a duas cidades de distância.",
+          "ask": "O que a Mimosa diz que anda fazendo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O dono diz que a Mimosa era oca, e o finado tio dele guardava uma coisa lá dentro.",
+          "ask": "O que vocês encontraram dentro?"
+        },
+        {
+          "text": "Outra churrascaria quer comprar a vaca. O primeiro dono cobre a oferta em vales de rodízio.",
+          "ask": "Quem fica com a vaca, e por quanto?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-006",
+      "title": "Comentários do Diretor",
+      "charge": "Vocês trocaram os audioguias de um museu por comentários gravados por vocês.",
+      "brief": "Desde abril, quem visita o Museu de Arte Almeida Prado ouve duas vozes não identificadas comentando o acervo. O público dobrou. A curadora não se recuperou.",
+      "place": "Museu Almeida Prado, ala leste",
+      "time": "De 3 de abril até hoje",
+      "known": [
+        "A faixa 12 são oito minutos sobre uma tia de vocês.",
+        "Agora junta gente diante de um quadro de uma tigela de peras.",
+        "Dá para ouvir alguém comendo salgadinho durante o Renascimento."
+      ],
+      "questions": [
+        "Que quadro vocês disseram ser o autorretrato de um cavalo?",
+        "Onde vocês gravaram?",
+        "O que vocês inventaram sobre as peras?",
+        "De quem é a voz que dá as boas-vindas?",
+        "Que música de fundo vocês usaram?",
+        "Como vocês colocaram os aparelhos de volta no suporte?"
+      ],
+      "followUps": [
+        "O que vocês disseram sobre a tia?",
+        "A que estátua vocês deram nome, e qual foi?",
+        "Em que ponto da gravação vocês discordaram?",
+        "O que vocês mandaram o público fazer diante da paisagem grande?"
+      ],
+      "evidence": [
+        {
+          "tag": "Livro de visitas",
+          "text": "Uma visitante escreveu: “Chorei na faixa 7 e tenho sessenta e um anos.”",
+          "ask": "O que vocês disseram na faixa 7?"
+        },
+        {
+          "tag": "Balanço de vendas",
+          "text": "O museu vendeu 340 postais de um quadro menor que no ano passado não saía nem de graça.",
+          "ask": "Que quadro, e como vocês o chamaram?"
+        },
+        {
+          "tag": "Erro de gravação",
+          "text": "Uma sobra esquecida no aparelho 19 tem uma campainha, um cachorro pequeno e um de vocês pedindo “do começo”.",
+          "ask": "Quem tocou a campainha, e o que queria?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O museu quer uma segunda temporada, sobre o jardim de esculturas.",
+          "ask": "Qual é a primeira parada, e quem narra?"
+        },
+        {
+          "text": "Um homem diz que pintou uma das obras e ouviu o que vocês falaram das nuvens dele.",
+          "ask": "O que vocês falaram das nuvens dele?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-007",
+      "title": "Atraso na Devolução",
+      "charge": "Vocês devolveram um livro com 47 anos de atraso e processaram a biblioteca por danos morais.",
+      "brief": "O prazo venceu em 1979. Vocês devolveram o livro num saco de freezer, não quiseram pagar a multa e protocolaram nove páginas sobre como isso tudo pesou em vocês.",
+      "place": "Biblioteca Municipal de Cedro Alto",
+      "time": "Segunda-feira, 10h05",
+      "known": [
+        "Nenhum de vocês era nascido quando o livro foi retirado.",
+        "A ação pede R$ 12.000 e uma poltrona confortável.",
+        "O livro é sobre criação de abelhas."
+      ],
+      "questions": [
+        "Na carteirinha de quem o livro foi retirado?",
+        "Onde o livro passou esses 47 anos?",
+        "O que vocês usaram como marcador de página?",
+        "O que exatamente o livro fez com a família de vocês?",
+        "O que a bibliotecária disse quando vocês puseram o livro no balcão?",
+        "Que página está estragada, e pelo quê?"
+      ],
+      "followUps": [
+        "Como se chama o advogado de vocês, e onde fica o escritório?",
+        "Quem na família se recusava a falar do livro?",
+        "De que cor é a poltrona que vocês têm em mente?",
+        "Como vocês chegaram ao valor de doze mil reais?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foto de piquenique",
+          "text": "Um piquenique de família de muitos anos atrás. O livro aparece debaixo de um prato de ovos de codorna.",
+          "ask": "Quem na foto está segurando o prato?"
+        },
+        {
+          "tag": "Anotação na margem",
+          "text": "A página 84 tem um recado a lápis: “NÃO conte para o Nivaldo.”",
+          "ask": "Quem é Nivaldo, e o que não podiam contar a ele?"
+        },
+        {
+          "tag": "Hora do conto",
+          "text": "Uma criança de quatro anos diz que um de vocês treinou o choro na seção infantil antes de ir ao balcão.",
+          "ask": "Em que vocês pensaram para conseguir chorar?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A bibliotecária que emprestou o livro tem 91 anos, ainda dá expediente às sextas e vai processar de volta.",
+          "ask": "O que ela lembra sobre a família de vocês?"
+        },
+        {
+          "text": "Um colecionador diz que esse exemplar vale R$ 30.000. A biblioteca gostaria muito de tê-lo.",
+          "ask": "Que acordo vocês propõem à biblioteca?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-008",
+      "title": "Um Homem Chamado Valdir",
+      "charge": "Vocês trocaram a estátua do fundador da cidade pela estátua de um homem chamado Valdir.",
+      "brief": "O Coronel Juvêncio Prates estava na praça desde 1891. Seu sucessor é um homem em tamanho natural, de bermuda cargo, com uma mangueira. A placa diz apenas VALDIR.",
+      "place": "Chafariz da Praça Coronel Prates",
+      "time": "Noite de 2 de julho",
+      "known": [
+        "A bermuda do Valdir tem onze bolsos esculpidos.",
+        "Moradores começaram a deixar latinhas de guaraná aos pés dele.",
+        "O Coronel foi encontrado sentado numa mesa da pastelaria."
+      ],
+      "questions": [
+        "Quem é Valdir para vocês?",
+        "Qual é o sobrenome do Valdir?",
+        "Com o que vocês moldaram os bolsos do Valdir?",
+        "Como vocês levaram o Coronel até a pastelaria?",
+        "O que o Valdir tem no bolso da frente esquerdo?",
+        "Quem fez o rosto, e o que usou de modelo?"
+      ],
+      "followUps": [
+        "O que o Valdir fez para merecer uma estátua?",
+        "O que o Coronel pediu na pastelaria?",
+        "O que está escrito no verso da placa?",
+        "Onde vocês esconderam o Valdir enquanto ele secava?"
+      ],
+      "evidence": [
+        {
+          "tag": "Áudio recebido",
+          "text": "Um homem que se identifica como Valdir diz que está lisonjeado, mas a orelha esquerda ficou toda errada.",
+          "ask": "Como vocês erraram a orelha?"
+        },
+        {
+          "tag": "Pedido de gesso",
+          "text": "Quarenta quilos de gesso, uma mangueira de jardim e um par de sandálias masculinas, número 45.",
+          "ask": "Quem calçou as sandálias primeiro?"
+        },
+        {
+          "tag": "Imagem da farmácia",
+          "text": "A câmera mostra duas pessoas empurrando num carrinho de carga um homem coberto por um lençol de elástico.",
+          "ask": "Da cama de quem saiu o lençol?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A Câmara votou para manter o Valdir, desde que vocês façam um discurso sobre ele no sábado.",
+          "ask": "Qual é a primeira frase do discurso?"
+        },
+        {
+          "text": "Uma trineta do Coronel apareceu. Ela concorda que o Valdir é uma melhora, mas quer uma mudança.",
+          "ask": "Que mudança ela quer?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-009",
+      "title": "Melhor da Raça",
+      "charge": "Vocês inscreveram uma ovelha muito bem tosada numa exposição de cães, e ela ficou em segundo lugar.",
+      "brief": "O Kennel Clube Regional deu a fita vermelha a um animal inscrito como “Terrier Nuvem da Noruega”. O jurado elogiou a calma. É uma ovelha.",
+      "place": "Parque de Exposições, Pavilhão B",
+      "time": "Sábado, 11h20",
+      "known": [
+        "Os cascos da ovelha foram pintados para parecer patas.",
+        "Quem conduzia usava um terninho emprestado da mãe de alguém.",
+        "O primeiro lugar foi de um beagle com quem a ovelha não tem nada contra."
+      ],
+      "questions": [
+        "Qual é o nome de pista da ovelha?",
+        "Quem segurou a guia?",
+        "O que vocês disseram ao jurado quando o cachorro fez “béé”?",
+        "Que penteado a ovelha usava?",
+        "O que vocês usaram de petisco na pista?",
+        "Onde está a fita agora?"
+      ],
+      "followUps": [
+        "Para que função vocês disseram que a raça foi criada?",
+        "Que produto vocês usaram para dar aquele brilho?",
+        "Quem mordeu quem nos bastidores?",
+        "Como a ovelha chegou ao parque de exposições?"
+      ],
+      "evidence": [
+        {
+          "tag": "Nota do pet shop",
+          "text": "Banho, escova e acabamento de orelhas para a cliente “Dona Filomena”, com taxa de risco de 40 reais.",
+          "ask": "O que aconteceu no pet shop para cobrarem a taxa?"
+        },
+        {
+          "tag": "Ficha de inscrição",
+          "text": "Em “comandos que obedece” alguém escreveu “Fica em pé”. Em “passatempos” há um parágrafo inteiro.",
+          "ask": "Que passatempos vocês listaram?"
+        },
+        {
+          "tag": "Programa do evento",
+          "text": "Uma concorrente rabiscou na página 3: “Aquele cachorro comeu meu arranjo de lapela.”",
+          "ask": "Que flor era, e o que vocês disseram a ela?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O terrier de vocês foi convidado para a final estadual. Lá os jurados examinam os dentes.",
+          "ask": "Qual é o plano para os dentes?"
+        },
+        {
+          "text": "Uma família quer comprar dois filhotes e já deixou um sinal.",
+          "ask": "O que vocês prometeram sobre a entrega?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-010",
+      "title": "O Quarto Degrau",
+      "charge": "Vocês roubaram um degrau de uma escadaria pública. Só um.",
+      "brief": "O anexo do fórum tem 26 degraus. Desde quarta, tem 25 e um vão. Nove pessoas já tropeçaram, uma delas a juíza.",
+      "place": "Anexo do fórum, escadaria da frente",
+      "time": "Quarta-feira, antes das 7h",
+      "known": [
+        "Era o quarto degrau de baixo para cima.",
+        "Cones laranja foram arrumados em volta do vão.",
+        "No corrimão ficou um bilhete adesivo escrito “desculpa”."
+      ],
+      "questions": [
+        "Quanto pesa o degrau?",
+        "Que ferramenta realmente soltou o degrau?",
+        "Em que parte do carro vocês puseram o degrau?",
+        "Para que o degrau está sendo usado agora?",
+        "O que havia na parte de baixo dele?",
+        "Quem ficou vigiando, e qual era o sinal?"
+      ],
+      "followUps": [
+        "O que havia de errado com o terceiro degrau?",
+        "De onde vieram os cones?",
+        "O que o homem que passeava com o cachorro perguntou a vocês?",
+        "De quem é a letra no bilhete?"
+      ],
+      "evidence": [
+        {
+          "tag": "Quiroprata",
+          "text": "Vocês marcaram dois horários seguidos na quarta, às 9h, e deram a mesma desculpa.",
+          "ask": "Que desculpa vocês deram ao quiroprata?"
+        },
+        {
+          "tag": "Recado do marmorista",
+          "text": "Um marmorista conta que um cliente perguntou se “um único degrau pode ser polido, só por curiosidade”.",
+          "ask": "Sobre que acabamento vocês perguntaram?"
+        },
+        {
+          "tag": "Foto de família",
+          "text": "Um porta-retrato da sala de vocês mostra uma criança sentada numa placa do granito do fórum.",
+          "ask": "De quem é essa criança, e o que ela está segurando?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A prefeitura diz que o degrau tem grande valor histórico. Um presidente já se sentou nele.",
+          "ask": "O que vocês fizeram com ele desde então?"
+        },
+        {
+          "text": "Um degrau novo foi instalado durante a noite. Não foi a prefeitura. É de madeira.",
+          "ask": "Quem fez o degrau novo?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-011",
+      "title": "Portão B, Perto do Pão de Queijo",
+      "charge": "Vocês operaram um aeroporto clandestino no estacionamento de um shopping por um feriado inteiro.",
+      "brief": "Clientes do Shopping Ipê Roxo relatam cartões de embarque, raio-X e avisos no alto-falante. Pousaram catorze monomotores. Um piloto ainda não foi embora e mora perto da praça de alimentação.",
+      "place": "Shopping Ipê Roxo, setor C",
+      "time": "Feriadão de Tiradentes",
+      "known": [
+        "A torre de controle era uma cadeira de salva-vidas.",
+        "Os passageiros tinham de tirar os sapatos em pleno asfalto.",
+        "Um monomotor continua parado na vaga dos bombeiros."
+      ],
+      "questions": [
+        "O aeroporto tinha um código de três letras. Qual era?",
+        "Qual de vocês ficou na torre?",
+        "Na bobina de papel de que loja vocês imprimiram os cartões de embarque?",
+        "O que a segurança mais confiscou?",
+        "Onde terminava a pista?",
+        "Quem ficou no megafone, e como dizia “atrasado”?"
+      ],
+      "followUps": [
+        "Como eram os uniformes?",
+        "O que vocês vendiam no free shop?",
+        "Que loja reclamou primeiro, e de quê?",
+        "Onde ficavam as malas extraviadas?"
+      ],
+      "evidence": [
+        {
+          "tag": "Mala extraviada",
+          "text": "Um passageiro ainda procura uma mala azul com um enfeite de bolo de casamento e um clarinete.",
+          "ask": "Onde a mala foi parar?"
+        },
+        {
+          "tag": "Cartão fidelidade",
+          "text": "Um cartão com “9º voo grátis, falar com a comandante Sueli” foi achado com oito furos.",
+          "ask": "Quem é a comandante Sueli?"
+        },
+        {
+          "tag": "Bastões de luz",
+          "text": "Trinta bastões luminosos quebrados e duas raquetes de frescobol foram recolhidos junto aos carrinhos.",
+          "ask": "Como vocês aprenderam a sinalizar para um avião?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Uma companhia aérea incluiu o estacionamento na malha. Um jato está previsto para as 16h15.",
+          "ask": "Onde vocês pretendem colocar o jato?"
+        },
+        {
+          "text": "O shopping quer metade do lucro e o aeroporto aberto até o Natal.",
+          "ask": "Que condições vocês aceitam?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-012",
+      "title": "Vaga 14B",
+      "charge": "Vocês pintaram uma vaga a mais na Rua Direita e alugaram por dois anos.",
+      "brief": "O mapa da prefeitura mostra catorze vagas no quarteirão. Há quinze. A décima quinta tem trinta centímetros de largura numa das pontas e um mensalista.",
+      "place": "Rua Direita, em frente à sorveteria",
+      "time": "De maio de 2024 à última quinta",
+      "known": [
+        "O mensalista paga oitenta e cinco reais por mês, em cheque.",
+        "Foi instalado um parquímetro. É um timer de cozinha num cano.",
+        "A prefeitura já multou carros na vaga duas vezes sem questionar nada."
+      ],
+      "questions": [
+        "Como se chama o mensalista?",
+        "De que cor era a tinta que vocês usaram?",
+        "A que horas da noite vocês pintaram?",
+        "O que vocês disseram ao homem que ficou olhando a pintura?",
+        "O que o contrato de aluguel proíbe?",
+        "Em que vocês gastaram o primeiro aluguel?"
+      ],
+      "followUps": [
+        "Que carro o mensalista tem?",
+        "Quem vocês contrataram para pintar por cima do meio-fio antigo?",
+        "O que vocês disseram ao agente de trânsito?",
+        "O que acontece com a vaga no desfile de aniversário da cidade?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cartão de Natal",
+          "text": "O mensalista mandou um cartão: “Melhores proprietários que já tive. Desculpa pelo óleo.”",
+          "ask": "O que vocês fizeram a respeito do óleo?"
+        },
+        {
+          "tag": "Lista de espera",
+          "text": "Um caderno traz 32 pessoas querendo alugar a vaga. Um nome está circulado duas vezes.",
+          "ask": "De quem é o nome circulado, e por quê?"
+        },
+        {
+          "tag": "Cone",
+          "text": "Um cone com um aviso plastificado: “RESERVADO. Infratores ouvirão poucas e boas.”",
+          "ask": "Quem vai tirar satisfação, e o que diz?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A prefeitura quer celebrar a nova vaga do quarteirão com um laço inaugural. Vocês foram convidados.",
+          "ask": "O que vocês dizem no discurso?"
+        },
+        {
+          "text": "O mensalista sublocou a vaga para um carrinho de cachorro-quente e ganha o dobro de vocês.",
+          "ask": "Como vocês vão tirar isso a limpo com ele?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-013",
+      "title": "Malhação em Regime Fechado",
+      "charge": "Vocês invadiram um presídio para usar a academia.",
+      "brief": "Os agentes da Penitenciária de Serra Parda contaram duas pessoas a mais do que constava no papel. As duas estavam no leg press. Na saída, pediram um passe diário.",
+      "place": "Penitenciária de Serra Parda, pátio",
+      "time": "Segundas e quintas, 6h",
+      "known": [
+        "Vocês entraram na traseira do caminhão do pão.",
+        "Os detentos dizem que um de vocês nunca guarda os pesos.",
+        "Uma coqueteleira de whey foi achada na janela do diretor."
+      ],
+      "questions": [
+        "Qual foi o primeiro exercício de vocês?",
+        "Como vocês saíram de lá?",
+        "Que apelido os detentos deram a vocês?",
+        "Que detento ajudou vocês no supino?",
+        "O que vocês vestiram para se misturar?",
+        "Que desculpa vocês deram ao agente de bigode?"
+      ],
+      "followUps": [
+        "O que vocês levaram para trocar?",
+        "Quanto o seu cúmplice pega no supino?",
+        "O que o diretor disse sobre a execução de vocês?",
+        "Por que é melhor que a academia perto da casa de vocês?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lista de presença",
+          "text": "No caderno da academia, as iniciais de vocês aparecem 23 vezes, sempre ao lado de “só de visita”.",
+          "ask": "Quem mandou vocês assinarem pela primeira vez?"
+        },
+        {
+          "tag": "Carta",
+          "text": "Um detento chamado Miudinho escreve perguntando por que vocês faltaram na quinta. Diz que ficou preocupado.",
+          "ask": "Onde vocês estavam na quinta passada?"
+        },
+        {
+          "tag": "Meia molhada",
+          "text": "Uma meia xadrez, encharcada, foi recuperada no duto da lavanderia.",
+          "ask": "Como essa meia ficou para trás?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O diretor oferece um plano mensal de trinta reais, com uma condição.",
+          "ask": "Qual é a condição, e vocês aceitam?"
+        },
+        {
+          "text": "Os detentos votaram pela expulsão de vocês do grupo de quinta.",
+          "ask": "O que vocês fizeram para serem expulsos?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-014",
+      "title": "Não Aceitamos Devolução",
+      "charge": "Vocês sequestraram um ganso, pediram resgate, e o dono mandou ficar com ele.",
+      "brief": "O senhor Osvaldo Prates recebeu o pedido de quinhentos reais no domingo. Respondeu em quatro minutos. Vocês já estão com o ganso há três semanas.",
+      "place": "A garagem de vocês, na maior parte",
+      "time": "Domingo, 7 de abril, em diante",
+      "known": [
+        "O pedido de resgate foi feito com letras recortadas de um catálogo de sementes.",
+        "A resposta do senhor Osvaldo dizia, na íntegra, “Deus abençoe”.",
+        "Os dois agora têm roxos nas canelas."
+      ],
+      "questions": [
+        "Como se chama o ganso?",
+        "Qual foi a segunda oferta, mais baixa, que vocês fizeram?",
+        "Onde o ganso dorme?",
+        "O que o ganso tirou de vocês?",
+        "Como vocês conseguiram pegar o ganso?",
+        "O que vocês fizeram para o senhor Osvaldo aceitar o ganso de volta?"
+      ],
+      "followUps": [
+        "A que horas o ganso acorda vocês?",
+        "Qual de vocês o ganso prefere?",
+        "O que o ganso fez no drive-thru?",
+        "O que vocês deixaram na varanda do senhor Osvaldo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Conta do veterinário",
+          "text": "Consulta de noventa reais. Em “queixa do tutor” alguém escreveu “fica abrindo o freezer”.",
+          "ask": "O que o ganso tirou do freezer?"
+        },
+        {
+          "tag": "Prova de vida",
+          "text": "O ganso segurando o jornal do dia, numa banheira, com o que parece um chapéu de aniversário.",
+          "ask": "Por que o chapéu?"
+        },
+        {
+          "tag": "Laudo de cheiro",
+          "text": "A síndica descreve o odor que vem da garagem de vocês como “lagoa, concentrada”.",
+          "ask": "O que vocês disseram à síndica?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O senhor Osvaldo mandou um cheque de duzentos reais, com a condição de nunca mais ver a ave.",
+          "ask": "Vocês descontam, e compram o quê?"
+        },
+        {
+          "text": "O ganso botou um ovo no chapéu velho do senhor Osvaldo, que também está com vocês.",
+          "ask": "Onde está o ovo, e quem está chocando?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-015",
+      "title": "Devolver ao Remetente",
+      "charge": "Vocês rebatizaram uma rua com os nomes de vocês e passaram a receber correspondência nela.",
+      "brief": "A Rua das Acácias agora consta como outra coisa em duas placas, num aplicativo de mapas e numa conta de água. O novo nome tem os dois nomes de vocês e a palavra “Boulevard”.",
+      "place": "Antiga Rua das Acácias",
+      "time": "Placas instaladas em 30 de março",
+      "known": [
+        "O carteiro entregou 212 encomendas e cartas sem reclamar.",
+        "Uma vizinha mandou fazer papel timbrado novo.",
+        "A rua tem um quarteirão e não é um boulevard."
+      ],
+      "questions": [
+        "Qual é o nome novo completo da rua?",
+        "O nome de quem vem primeiro, e quem decidiu?",
+        "Como vocês prenderam as placas?",
+        "Que carimbo ou selo vocês puseram na carta aos Correios?",
+        "Qual foi a primeira coisa entregue no endereço?",
+        "O que o morador do número 6 gritou da varanda?"
+      ],
+      "followUps": [
+        "Que tipo de letra vocês usaram nas placas?",
+        "O que vocês cortaram no lugar da fita na inauguração?",
+        "Quem vocês subornaram, e com que quitute?",
+        "Qual é o lema oficial do Boulevard?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carta registrada",
+          "text": "Endereçada aos “Fundadores” na rua nova. O remetente é um morador com uma queixa sobre as árvores.",
+          "ask": "O que vocês fizeram sobre as árvores?"
+        },
+        {
+          "tag": "Ímã de geladeira",
+          "text": "O ímã de um corretor da região anuncia casas “no prestigiado” endereço de vocês.",
+          "ask": "O que o corretor deu a vocês por isso?"
+        },
+        {
+          "tag": "Escada alugada",
+          "text": "Uma escada de quatro metros, alugada por quatro horas, voltou com tinta verde no último degrau.",
+          "ask": "O que foi pintado de verde?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Um homem do quarteirão ao lado também rebatizou a rua com o próprio nome, e ficou mais bonita.",
+          "ask": "Qual é a resposta de vocês?"
+        },
+        {
+          "text": "A Fazenda municipal avisa que imóvel em boulevard paga o triplo de IPTU.",
+          "ask": "Como vocês explicam isso aos vizinhos?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-016",
+      "title": "Empurra que Vai",
+      "charge": "Vocês trocaram as placas de EMPURRE e PUXE de 61 portas do centro numa única noite.",
+      "brief": "Na sexta, ao meio-dia, 61 portas estavam invertidas. Os ferimentos se limitam ao nariz e ao orgulho. Um senhor ficou vinte minutos na porta do banco e foi para casa.",
+      "place": "Centro de Santa Rita, seis quadras",
+      "time": "Sexta-feira, entre 1h e 5h",
+      "known": [
+        "O serviço foi feito com uma faca de mesa e fita adesiva.",
+        "Uma porta agora diz EMPURRE dos dois lados.",
+        "A placa da padaria foi trocada por outra que diz LEVANTE."
+      ],
+      "questions": [
+        "Por qual porta vocês começaram?",
+        "Onde vocês escondiam as placas enquanto trabalhavam?",
+        "Quem foi para a esquerda e quem foi para a direita?",
+        "O que vocês comeram durante o serviço?",
+        "Que comércio vocês pularam, e por quê?",
+        "O que vocês disseram ao homem que varria em frente à lanchonete?"
+      ],
+      "followUps": [
+        "O que o senhor do banco fez com o envelope de depósito?",
+        "De onde veio a placa de LEVANTE?",
+        "O que vocês vestiram para ninguém olhar duas vezes?",
+        "Quem foi a primeira pessoa que vocês viram errar?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cartão fidelidade",
+          "text": "Um cartão de cafeteria com dez carimbos, todos de sexta antes das 6h.",
+          "ask": "Onde vocês tomam café a essa hora?"
+        },
+        {
+          "tag": "Ficha do pronto-socorro",
+          "text": "Um paciente declara: “Entrei na farmácia a toda. Dois jovens aplaudiram.”",
+          "ask": "Onde vocês estavam quando viram isso?"
+        },
+        {
+          "tag": "Folha impressa",
+          "text": "Um mapa do centro desenhado à mão, com cada porta avaliada de uma a cinco estrelas.",
+          "ask": "Que porta ganhou cinco estrelas?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A associação comercial diz que o movimento subiu e quer repeteco no Natal.",
+          "ask": "O que vocês trocariam no Natal?"
+        },
+        {
+          "text": "Um chaveiro informa que uma porta emperrou de vez, com o dentista lá dentro.",
+          "ask": "Como vocês vão tirar o dentista?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-017",
+      "title": "Quarto Minguante",
+      "charge": "Vocês roubaram a lua do planetário.",
+      "brief": "A lua cenográfica de dois metros e meio do Planetário Bandeira estava na sessão das 16h e não estava na das 17h. O apresentador seguiu e apontou para o lugar vazio.",
+      "place": "Planetário Bandeira, cúpula central",
+      "time": "Sábado, 16h48",
+      "known": [
+        "A lua não passa por nenhuma porta do prédio.",
+        "Um rastro de pó cinza leva até a área de carga.",
+        "Dois adultos compraram ingresso para a sessão de Saturno e não se sentaram."
+      ],
+      "questions": [
+        "Como vocês tiraram a lua do prédio?",
+        "Em que vocês a transportaram?",
+        "Com o que vocês a cobriram?",
+        "Onde está a lua neste momento?",
+        "Que cratera vocês danificaram?",
+        "O que vocês disseram ao homem da área de carga?"
+      ],
+      "followUps": [
+        "Como vocês desligaram a lua?",
+        "Quem espirrou, e quando?",
+        "O que vocês deixaram no lugar da lua?",
+        "Qual de vocês disse que ela seria mais leve do que era?"
+      ],
+      "evidence": [
+        {
+          "tag": "Nota no aplicativo",
+          "text": "Um motorista de carreto deu uma estrela a vocês: “Disseram que era uma bola de pilates.”",
+          "ask": "O que vocês disseram quando ela não coube?"
+        },
+        {
+          "tag": "Diário de astrônomo",
+          "text": "Um aposentado relata uma segunda lua no quintal de vocês, “muito baixa e meio amassada”.",
+          "ask": "O que vocês disseram quando ele tocou a campainha?"
+        },
+        {
+          "tag": "Extensão elétrica",
+          "text": "Noventa metros de fio laranja, com nó nas duas pontas, passando por cima do muro de vocês.",
+          "ask": "Por que a lua precisa de energia no quintal?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Quarenta alunos vêm ver a lua na segunda. O planetário retira a queixa se eles virem.",
+          "ask": "Como as crianças vão ver a lua?"
+        },
+        {
+          "text": "Um colecionador propôs trocar a lua por Júpiter.",
+          "ask": "Vocês aceitam a troca, e onde Júpiter ficaria?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-018",
+      "title": "Achados e Melhorados",
+      "charge": "Vocês montaram um falso achados e perdidos que devolvia coisas melhores que as perdidas.",
+      "brief": "Uma banca na rodoviária devolveu 140 itens. Uma senhora que perdeu uma sombrinha de plástico saiu com uma de seda. Um homem que perdeu uma luva agora tem um relógio.",
+      "place": "Rodoviária Oeste, mesa dobrável",
+      "time": "Dias úteis de outubro, 16h às 19h",
+      "known": [
+        "A banca tinha uma sineta de latão e uma placa pintada à mão.",
+        "Ninguém pediu o objeto original de volta.",
+        "O apartamento de vocês está visivelmente mais vazio."
+      ],
+      "questions": [
+        "O que estava escrito na placa?",
+        "Qual foi a melhor coisa que vocês deram, e de quem era?",
+        "De onde vinha o estoque?",
+        "Que pergunta vocês faziam para a pessoa provar que era dona?",
+        "O que vocês fizeram com o que era entregue de verdade?",
+        "De que objeto o seu cúmplice se recusou a abrir mão?"
+      ],
+      "followUps": [
+        "Quem voltou uma segunda vez?",
+        "O que o gerente da rodoviária levou para casa?",
+        "Quem ficou com o abajur da avó de vocês?",
+        "O que vocês se recusaram a entregar a alguém?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bilhete de obrigado",
+          "text": "Um passageiro escreve: “Perdi um sanduíche. Não esperava uma televisão de cachorro inteira.”",
+          "ask": "Onde vocês arrumaram um forno de assar frango?"
+        },
+        {
+          "tag": "Recibo de penhor",
+          "text": "Recibo de um televisor e duas banquetas, tudo de vocês, datado de meados de outubro.",
+          "ask": "Para que era o dinheiro?"
+        },
+        {
+          "tag": "Livro de estoque",
+          "text": "A linha 77 diz “um aparelho dentário móvel” e, ao lado, “trocado por caiaque”.",
+          "ask": "Quem recebeu o caiaque, e como entrou no ônibus com ele?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Um homem diz que o casaco que vocês deram a ele é do prefeito, e havia uma coisa no bolso.",
+          "ask": "O que havia no bolso?"
+        },
+        {
+          "text": "Os passageiros começaram a perder coisas de propósito. A fila dá a volta no quarteirão.",
+          "ask": "Qual é a nova regra da banca?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-019",
+      "title": "Três Ainda Lá Dentro",
+      "charge": "Vocês fizeram um labirinto de milho tão bom que três pessoas ainda estão dentro.",
+      "brief": "O labirinto abriu no sábado. Hoje é quarta. Os três visitantes estão de bom humor e elegeram um líder, segundo bilhetes jogados por cima do milharal.",
+      "place": "Sítio Santa Luzia, roça dos fundos",
+      "time": "Desde sábado, 14h15",
+      "known": [
+        "A placa da entrada diz “reserve 45 minutos”.",
+        "Não há nenhuma saída marcada no desenho de vocês.",
+        "Uma pizza foi entregue no labirinto por drone."
+      ],
+      "questions": [
+        "Que formato o labirinto tem visto de cima?",
+        "Com o que vocês abriram os corredores?",
+        "Como se chamam as três pessoas, pelo que vocês sabem?",
+        "O que existe bem no centro?",
+        "Que pista vocês puseram na primeira bifurcação?",
+        "O que vocês gritaram para eles ontem?"
+      ],
+      "followUps": [
+        "Onde está o mapa agora?",
+        "Qual de vocês entrou atrás deles, e até onde foi?",
+        "O que eles pediram para vocês mandarem?",
+        "O que vocês disseram às famílias?"
+      ],
+      "evidence": [
+        {
+          "tag": "Aviãozinho de papel",
+          "text": "Um bilhete lá de dentro: “Já temos um sistema. Avisem no serviço do Cleiton que ele não vai.”",
+          "ask": "Onde o Cleiton trabalha, e vocês ligaram?"
+        },
+        {
+          "tag": "Guardanapo",
+          "text": "O único projeto do labirinto, desenhado numa lanchonete, com uma marca de café sobre o terço do meio.",
+          "ask": "O que vocês chutaram que havia debaixo da mancha?"
+        },
+        {
+          "tag": "Termo assinado",
+          "text": "Uma cláusula no rodapé diz: “O visitante entende que o milho pode retê-lo por algum tempo.”",
+          "ask": "Quem incluiu essa cláusula, e depois de que incidente?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Os três anunciaram que não querem sair. Estão construindo um barracão.",
+          "ask": "Quanto vocês vão cobrar de aluguel?"
+        },
+        {
+          "text": "A colheita está marcada para sexta ao amanhecer e o operador da colheitadeira não atende.",
+          "ask": "Qual é o plano de resgate?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-020",
+      "title": "Juro Zero",
+      "charge": "Vocês pousaram um balão numa concessionária e em seguida tentaram negociar.",
+      "brief": "Um balão listrado pousou entre os sedãs da Toninho Veículos. Antes que perguntassem se alguém se machucou, um de vocês perguntou o preço à vista.",
+      "place": "Toninho Veículos, pátio da frente",
+      "time": "Domingo, 12h12",
+      "known": [
+        "O cesto do balão está em cima de uma minivan.",
+        "Vocês ofereceram o balão como entrada.",
+        "Um vendedor chamado Juninho não sai do lado de vocês desde então."
+      ],
+      "questions": [
+        "Onde vocês estavam tentando pousar?",
+        "Que carro vocês tentaram comprar?",
+        "Em quanto vocês avaliaram o balão?",
+        "O que vocês ofereceram ao Juninho para adoçar o negócio?",
+        "O que vocês jogaram fora do cesto na descida?",
+        "O que a concessionária serviu enquanto vocês esperavam?"
+      ],
+      "followUps": [
+        "Por causa de que vocês fingiram que iam embora?",
+        "O que quebrou no impacto?",
+        "Qual de vocês pilotava, e o que o outro disse?",
+        "De que cor vocês exigiram o carro?"
+      ],
+      "evidence": [
+        {
+          "tag": "Ficha de crédito",
+          "text": "Em “veículo atual” alguém escreveu “balão, único dono, quase só ar”.",
+          "ask": "Quem vocês informaram como empregador?"
+        },
+        {
+          "tag": "Cesta de piquenique",
+          "text": "Recolhidos na brita: frango a passarinho frio e uma caixinha de aliança, ainda fechada.",
+          "ask": "Para quem era a aliança?"
+        },
+        {
+          "tag": "Câmera do pátio",
+          "text": "A gravação mostra um de vocês chutando um pneu, ainda com o equipamento de segurança do balão.",
+          "ask": "O que vocês disseram que o pneu tinha de errado?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O Toninho aceitou a troca. O balão agora é da loja e vocês não têm como voltar para casa.",
+          "ask": "Em que carro vocês saem da loja?"
+        },
+        {
+          "text": "O verdadeiro dono do balão chegou de bicicleta.",
+          "ask": "Como vocês foram parar com o balão dele?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-021",
+      "title": "Temporada de Iscas",
+      "charge": "Vocês trocaram os patos do parque por patos de controle remoto.",
+      "brief": "A venda de pão perto da Lagoa das Garças caiu. Aposentados relatam que os patos não comem mais, nadam em formação perfeita e, certa vez, buzinaram.",
+      "place": "Lagoa das Garças, Parque Municipal",
+      "time": "Desde a segunda semana de abril",
+      "known": [
+        "Há doze patos. A lagoa tinha nove.",
+        "Um pato gira em círculos quando o rádio transmite futebol.",
+        "Duas pessoas ocupam o mesmo banco todo dia, com casacos no colo."
+      ],
+      "questions": [
+        "Onde estão os patos de verdade?",
+        "O pato líder tem o nome de quem?",
+        "Onde, no apartamento, doze patos recarregam à noite?",
+        "Que pato o seu cúmplice pilota, e qual é o seu?",
+        "Um pato afundou na frente de uma criancinha. Qual, e quem entrou na água?",
+        "O que vocês disseram à senhora do pão?"
+      ],
+      "followUps": [
+        "O que faz o botão vermelho?",
+        "Como vocês fizeram os patos grasnarem?",
+        "Na banheira de quem vocês testaram, e quem estava nela?",
+        "O que o cisne fez a respeito disso tudo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Caixa de motores",
+          "text": "Doze motores de barquinho, um tubo de silicone para box e um walkie-talkie de criança.",
+          "ask": "Com quem está o outro walkie-talkie?"
+        },
+        {
+          "tag": "Boletim de ornitologia",
+          "text": "Um sócio do clube registra a primeira aparição na história da região de “um pato com luz piscante”.",
+          "ask": "Para que era a luz?"
+        },
+        {
+          "tag": "Marca na banheira",
+          "text": "O proprietário do imóvel relata tinta verde na banheira e um biquinho laranja no ralo.",
+          "ask": "O que vocês disseram ao proprietário que estavam fazendo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Um pato de verdade voltou e está cortejando um dos patos de vocês.",
+          "ask": "Que pato, e como vocês estão lidando com isso?"
+        },
+        {
+          "text": "A Secretaria de Parques quer encomendar cinquenta cisnes até junho.",
+          "ask": "Que preço e que plano de entrega vocês propõem?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-022",
+      "title": "O Sobretudo",
+      "charge": "Vocês venceram um concurso de cachorro-quente como uma pessoa só, os dois dentro do casaco.",
+      "brief": "Um competidor de dois metros e dez, que se apresentou como “Tião Grandão”, comeu 58 cachorros-quentes. Na metade, dizem testemunhas, o estômago dele pediu mostarda.",
+      "place": "Festa da cidade, barraca principal",
+      "time": "Sábado, 15h",
+      "known": [
+        "Tião Grandão usava um sobretudo num calor de 36 graus.",
+        "Ele tem quatro sapatos registrados na chapelaria.",
+        "O prêmio era um freezer horizontal e uma faixa."
+      ],
+      "questions": [
+        "Quem ficou em cima?",
+        "O que o Tião Grandão tinha no rosto?",
+        "Quem de fato comeu os cachorros-quentes?",
+        "De que cidade vocês disseram que o Tião Grandão era?",
+        "Qual era o sinal para “parem de me alimentar”?",
+        "Onde está o freezer agora?"
+      ],
+      "followUps": [
+        "O que o Tião Grandão disse ao receber a faixa?",
+        "Que cheiro o seu cúmplice tinha depois?",
+        "O que caiu de dentro do sobretudo?",
+        "O que vocês disseram ao jurado que quis apertar a sua mão?"
+      ],
+      "evidence": [
+        {
+          "tag": "Recorte de jornal",
+          "text": "Tião Grandão conta ao jornal local que treina “pensando na minha ex-mulher”.",
+          "ask": "Como se chama a ex-mulher?"
+        },
+        {
+          "tag": "Etiqueta de brechó",
+          "text": "Um sobretudo masculino extralongo e um chapéu, comprados na sexta por onze reais.",
+          "ask": "Quem provou o sobretudo na loja, e o que o vendedor disse?"
+        },
+        {
+          "tag": "Posto médico",
+          "text": "A enfermeira atendeu “um homem com dois pulsos diferentes” e mandou que se deitasse, as duas metades.",
+          "ask": "O que vocês disseram à enfermeira?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A liga nacional quer o Tião Grandão em São Paulo no mês que vem, sem camisa na pesagem.",
+          "ask": "Como vocês vão passar pela pesagem?"
+        },
+        {
+          "text": "Uma competidora protestou. Diz que Tião Grandão a pediu em casamento atrás da barraca de pastel.",
+          "ask": "O que exatamente o Tião Grandão prometeu a ela?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    }
+  ]
+}

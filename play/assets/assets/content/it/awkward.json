@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "it",
+  "category": "awkward",
+  "pack": "awkward",
+  "cases": [
+    {
+      "id": "awkward-001",
+      "title": "Terza fila",
+      "charge": "Avete organizzato un funerale per un uomo vivo, e lui era seduto in terza fila.",
+      "brief": "Sabato al funerale di Valerio Fontana c'erano fiori, una proiezione di foto e un prosciutto. C'era anche Valerio. Era stato da sua sorella in Umbria, dove il telefono non prendeva.",
+      "place": "Cappella di San Rocco, saletta piccola",
+      "time": "Sabato, ore 11:00",
+      "known": [
+        "Uno di voi ha letto l'elogio funebre mentre Valerio prendeva appunti.",
+        "Sul santino c'era una foto di Valerio all'autolavaggio.",
+        "Le offerte sono andate a un'associazione che Valerio detesta."
+      ],
+      "questions": [
+        "Come avete saputo che Valerio era morto?",
+        "Quale canto avete scelto?",
+        "Cosa avete detto nell'elogio sulla sua cucina?",
+        "Quando vi siete accorti che c'era?",
+        "Cosa vi ha detto Valerio vicino alla macchinetta del caffè?",
+        "Chi ha pagato il prosciutto?"
+      ],
+      "followUps": [
+        "Quale associazione avete scelto, e perché Valerio la odia?",
+        "Chi ha pianto di più?",
+        "Su cosa è finita la proiezione di foto?",
+        "Cosa avete fatto del tosaerba di Valerio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Registro degli ospiti",
+          "text": "Nel registro degli ospiti, Valerio si è firmato come «amico del defunto» e ha aggiunto: «Una persona perbene.»",
+          "ask": "Cosa avete detto quando l'avete visto?"
+        },
+        {
+          "tag": "Cardigan",
+          "text": "Il cardigan preferito di Valerio, regalato da uno di voi a un mercatino dell'usato venerdì.",
+          "ask": "Chi ha preso il cardigan e dov'è adesso?"
+        },
+        {
+          "tag": "Telefonata dall'Umbria",
+          "text": "La sorella di Valerio dice che un'amica le ha riferito che sembravate 'molto sicuri'. Richiamatela.",
+          "ask": "Cosa vi ha reso così sicuri?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Valerio dice che è la cosa più bella che qualcuno abbia fatto per lui e ne vuole una ogni anno.",
+          "ask": "Come sarà quella dell'anno prossimo?"
+        },
+        {
+          "text": "Valerio ha visto le fatture e vuole sapere perché le avete addebitate a lui.",
+          "ask": "Cosa rispondete a Valerio?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-002",
+      "title": "Non era per te",
+      "charge": "Avete risposto al saluto di chi non vi salutava, e ora fate parte della loro famiglia.",
+      "brief": "Alla fiera una donna ha salutato sua cugina, che era alle vostre spalle. Voi avete risposto agitando entrambe le mani. Otto mesi dopo siete nel notiziario natalizio dei Marchetti.",
+      "place": "Fiera di paese, banco della limonata",
+      "time": "14 agosto, ore 15:20",
+      "known": [
+        "La nonna Marchetti chiama uno di voi 'nipote mio'.",
+        "Per il pranzo di Pasqua hanno assegnato a voi il dolce.",
+        "La cugina vera ha smesso di essere invitata."
+      ],
+      "questions": [
+        "Che nome credono che abbiate?",
+        "Come avete detto di essere imparentati?",
+        "Quale parente chiede più spesso notizie di voi?",
+        "Che dolce porterete?",
+        "Quale battuta che capiscono solo in famiglia avete imparato anche voi?",
+        "Cosa vi ha detto la cugina vera?"
+      ],
+      "followUps": [
+        "Dove avete detto di essere cresciuti?",
+        "Cosa vi siete fatti prestare da loro?",
+        "Chi fate finta di ricordare dall'infanzia?",
+        "Cosa avete regalato alla nonna per il compleanno?"
+      ],
+      "evidence": [
+        {
+          "tag": "Newsletter di famiglia",
+          "text": "A pagina 2 si annuncia il 'nuovo lavoro al faro' del tuo complice, con tanto di foto.",
+          "ask": "Da dove è saltato fuori quel lavoro?"
+        },
+        {
+          "tag": "Magliette uguali",
+          "text": "Due magliette verdi della rimpatriata con i vostri nomi stampati, una storta e che sa di peperonata.",
+          "ask": "Cos'è successo alla gara di peperonata?"
+        },
+        {
+          "tag": "Disegno di un bambino",
+          "text": "Una bambina di nove anni ha disegnato l'albero genealogico con voi, accanto a un cane, con scritto 'FIDATO'.",
+          "ask": "Cosa avete fatto per guadagnarvi 'fidato'?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La nonna Marchetti sta rifacendo il testamento e vorrebbe un pranzo privato con voi due.",
+          "ask": "Cosa ordinate, e cosa ammettete?"
+        },
+        {
+          "text": "La cugina vera ha ingaggiato un genealogista.",
+          "ask": "Come si chiama il vostro antenato e che mestiere faceva?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-003",
+      "title": "Comitato della rimpatriata",
+      "charge": "Avete partecipato alla rimpatriata di una famiglia sconosciuta per quattro anni, e ora la organizzate voi.",
+      "brief": "I Mariani di Bassano vi hanno conosciuto a un picnic nel 2022 e hanno dato per scontato che foste del ramo della zia Lilia. Il ramo della zia Lilia non esiste. Quest'estate tocca a voi.",
+      "place": "Parco Pineta, tettoia 3",
+      "time": "Ogni terzo sabato di giugno",
+      "known": [
+        "Siete nella foto di gruppo da quattro anni di fila.",
+        "Siete gli unici che sanno dove stanno i tavoli pieghevoli.",
+        "Lo zio Renzo vi ha prestato sessanta euro."
+      ],
+      "questions": [
+        "Da chi avete detto di discendere?",
+        "Cosa avete portato il primo anno?",
+        "Qual è il vostro Mariani preferito?",
+        "Qual è il tema di quest'estate?",
+        "Cosa avete raccontato su dove abitate?",
+        "In cosa avete speso i soldi di Renzo?"
+      ],
+      "followUps": [
+        "A che gioco vincete sempre?",
+        "Quale Mariani è diffidente nei vostri confronti?",
+        "Quale storia della vostra infanzia vi citano a memoria?",
+        "Dove tenete i tavoli pieghevoli?"
+      ],
+      "evidence": [
+        {
+          "tag": "Trofeo",
+          "text": "Il trofeo di campione di bocce 2023 con inciso il nome del tuo complice, esposto sopra la vostra TV.",
+          "ask": "Chi avete battuto in finale?"
+        },
+        {
+          "tag": "Foglio delle iscrizioni",
+          "text": "Un foglio con 'insalata russa' accanto ai vostri nomi, per quattro anni di fila, sottolineato da una zia.",
+          "ask": "Cosa ha detto la zia dell'insalata russa?"
+        },
+        {
+          "tag": "Quadrato della trapunta",
+          "text": "Un quadrato nuovo nella trapunta dei Mariani mostra due persone e una canoa.",
+          "ask": "Cos'è successo in canoa?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un parente lontano sta arrivando da Toronto con il registro di famiglia. I vostri nomi non ci sono.",
+          "ask": "Come mai non siete nel registro di famiglia, secondo la vostra versione?"
+        },
+        {
+          "text": "La zia Lilia è saltata fuori. Esiste davvero, vive a Torino e verrà.",
+          "ask": "Cosa le dite per prima cosa?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-004",
+      "title": "Rosa o azzurro",
+      "charge": "Avete sbagliato festa e avete annunciato ai Ferretti che aspettano un maschio.",
+      "brief": "La festa a cui eravate invitati era due case più in là. Dai Ferretti avete visto un palloncino, l'avete bucato e avete detto «È maschio». Loro volevano dare la notizia domenica.",
+      "place": "Via delle Ginestre 14, cortile",
+      "time": "Sabato, ore 14:05",
+      "known": [
+        "Avete portato un regalo destinato a un'altra coppia.",
+        "La futura mamma non l'aveva detto a sua madre.",
+        "Il palloncino era previsto per un momento tranquillo."
+      ],
+      "questions": [
+        "Chi ha bucato il palloncino?",
+        "Cosa avete detto appena è scoppiato?",
+        "Cosa c'era nel regalo?",
+        "A che numero civico dovevate andare?",
+        "Cosa vi ha detto la mamma?",
+        "Cosa avete mangiato prima che qualcuno se ne accorgesse?"
+      ],
+      "followUps": [
+        "Quanto siete rimasti dopo?",
+        "Cosa avete offerto per rimediare?",
+        "Come avete chiamato il bambino?",
+        "Chi vi ha seguiti fino alla macchina?"
+      ],
+      "evidence": [
+        {
+          "tag": "Coltello da torta",
+          "text": "Un coltello da torta è rimasto piantato nella glassa azzurra. Sulla maniglia della porta c'è una striscia di crema.",
+          "ask": "Chi di voi ha toccato la torta?"
+        },
+        {
+          "tag": "Busta sbagliata",
+          "text": "Indirizzata a 'Michele e Jessica', con dentro 25 euro e un biglietto sui loro gemelli.",
+          "ask": "Chi sono Michele e Jessica, e ci sono gemelli?"
+        },
+        {
+          "tag": "Video del vicino",
+          "text": "Una nonna ha filmato il momento e l'ha pubblicato con la scritta 'chi sono questi'.",
+          "ask": "Cosa avete detto alla telecamera?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'ecografia era sbagliata. È femmina. I Ferretti vogliono che lo diciate voi alla nonna.",
+          "ask": "Come glielo dite?"
+        },
+        {
+          "text": "I Ferretti sono così contenti che vi hanno chiesto di scegliere il nome.",
+          "ask": "Che nome, e a chi è ispirato?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-005",
+      "title": "Fluente",
+      "charge": "Avete finto di parlare portoghese e ora vi hanno assunto come interpreti.",
+      "brief": "A cena avete detto 'obrigado' con grande sicurezza. Un'azienda regionale di olio d'oliva vi ha preso in parola. Giovedì arriva una delegazione da Porto.",
+      "place": "Bellamy Alimentari, sala riunioni",
+      "time": "Giovedì, ore 10:00",
+      "known": [
+        "I vostri biglietti da visita dicono 'referenti lusofoni senior'.",
+        "Uno di voi si esercita con un cartone animato per bambini.",
+        "Il compenso è di 3.000 euro, metà già pagata."
+      ],
+      "questions": [
+        "Dove avete detto di averlo imparato?",
+        "Cosa avete detto che significa 'olio d'oliva'?",
+        "Qual è la vostra frase inventata per 'contratto'?",
+        "Chi parla per primo alla riunione?",
+        "Cosa avete detto al cliente del vostro accento?",
+        "In cosa avete speso l'anticipo?"
+      ],
+      "followUps": [
+        "Qual è il vostro segnale quando siete bloccati?",
+        "Quale cartone animato avete studiato?",
+        "Cosa avete promesso che avrebbe avuto la delegazione?",
+        "Chi avete detto di conoscere a Porto?"
+      ],
+      "evidence": [
+        {
+          "tag": "Schede con le frasi",
+          "text": "Su una scheda c'è scritto «Di' mmm, sim». Su un'altra: «Se ti blocchi, ridi e poi canta un fado per dieci secondi».",
+          "ask": "Cosa fate mentre cantate il fado?"
+        },
+        {
+          "tag": "Provino registrato",
+          "text": "Comparite con una sciarpa, dite 'bom dia' per due minuti e poi indicate una mappa del Perù.",
+          "ask": "Perché indicate il Perù?"
+        },
+        {
+          "tag": "Ordinazione del cibo",
+          "text": "Un ordine per il catering di sardine fritte e, per motivi poco chiari, due bandiere del Brasile.",
+          "ask": "Chi ha ordinato le bandiere?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il capo della delegazione parla solo di quote di pesca e vuole la vostra opinione.",
+          "ask": "Quale opinione traducete?"
+        },
+        {
+          "text": "Si è presentata vostra nonna. Non sapevate che parlasse portoghese.",
+          "ask": "Cosa dice che le avevate raccontato?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-006",
+      "title": "Tra due piani",
+      "charge": "Avete tenuto fermo l'ascensore tra due piani per due ore, per evitare le chiacchiere.",
+      "brief": "Il personale ha trovato l'ascensore bloccato tra il 3 e il 4 con il pulsante d'emergenza tenuto giù col nastro adesivo. Il signor Osmani del 4B vi aspettava in atrio da tutto il tempo per chiedervi del weekend.",
+      "place": "Condominio Aldwych, ascensore 2",
+      "time": "Mercoledì, dalle 18:10 alle 20:15",
+      "known": [
+        "Avevate con voi del cibo da asporto.",
+        "Al citofono avete detto che eravate bloccati.",
+        "Nessuno di voi due sa dire una cosa che ha fatto nel weekend."
+      ],
+      "questions": [
+        "Chi ha premuto il pulsante di stop?",
+        "Cosa avete detto al citofono?",
+        "Chi ha avuto l'ultimo involtino, e in cambio di cosa?",
+        "Quale segreto è saltato fuori nella seconda ora?",
+        "Da dove veniva il nastro adesivo?",
+        "Cosa avete detto al signor Osmani alla fine?"
+      ],
+      "followUps": [
+        "Come avete chiamato il gioco che avete inventato, e chi ha barato?",
+        "Chi ha avuto bisogno del bagno per primo?",
+        "Cosa vi avrebbe chiesto il signor Osmani?",
+        "Cosa avete scritto sul muro?"
+      ],
+      "evidence": [
+        {
+          "tag": "Registro del citofono",
+          "text": "Alle 19:02 una voce ha chiesto all'operatore se il 4B era 'ancora là fuori, con la posta in mano'.",
+          "ask": "Cosa ha risposto l'operatore?"
+        },
+        {
+          "tag": "Pannello del soffitto",
+          "text": "Un pannello del soffitto è fuori posto e sul corrimano c'è l'impronta di una scarpa da uomo.",
+          "ask": "Chi ha provato a salire, e perché?"
+        },
+        {
+          "tag": "Cesto del bucato",
+          "text": "Un cesto di biancheria pulita lasciato in cabina, con uno dei vostri calzini piegato a cigno.",
+          "ask": "Chi ha piegato il cigno?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il signor Osmani era in pensiero e ha chiamato i vigili del fuoco, una troupe e vostra madre.",
+          "ask": "Cosa dite a vostra madre?"
+        },
+        {
+          "text": "Il signor Osmani dice che voleva regalarvi i suoi biglietti omaggio, scaduti alle 20.",
+          "ask": "Cosa dite che avevate in programma invece?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-007",
+      "title": "Chiamata in arrivo",
+      "charge": "Avete finto una telefonata per uscire da una conversazione, e poi il telefono ha squillato.",
+      "brief": "Al pranzo parrocchiale avete detto alla signora Fanti che dovevate rispondere al vostro consulente, telefono all'orecchio. Ha squillato, forte. La suoneria era una polca.",
+      "place": "Parcheggio della parrocchia di Sant'Anna",
+      "time": "Domenica, ore 12:45",
+      "known": [
+        "Non avete nessun consulente.",
+        "Avevate già detto 'già' tre volte.",
+        "La signora Fanti vi segue da allora."
+      ],
+      "questions": [
+        "Come si chiamava il vostro consulente inventato?",
+        "Che nome è comparso sullo schermo?",
+        "Chi aveva impostato quella suoneria?",
+        "Cosa avete detto alla signora Fanti quando ha squillato?",
+        "Cosa ha fatto il tuo complice per aiutarvi?",
+        "Dove siete andati a nascondervi?"
+      ],
+      "followUps": [
+        "Cosa avete detto che voleva il consulente?",
+        "Cosa avete comprato, secondo la vostra versione?",
+        "Di cosa stava parlando la signora Fanti?",
+        "Quale teglia avete portato via con voi?"
+      ],
+      "evidence": [
+        {
+          "tag": "Registro delle chiamate",
+          "text": "Il registro del telefono mostra una chiamata di 14 minuti dallo studio del dentista, proprio mentre fingevate di parlare col consulente.",
+          "ask": "Cosa voleva il dentista?"
+        },
+        {
+          "tag": "Cartella del portafoglio",
+          "text": "Una cartella con scritto AZIONI trovata in macchina, con tre buoni sconto e una ricetta.",
+          "ask": "Quale ricetta, e chi ve l'ha data?"
+        },
+        {
+          "tag": "Bollettino parrocchiale",
+          "text": "Nella lista di preghiera della settimana c'è 'gli investimenti tribolati dei giovani'.",
+          "ask": "Cosa ha sentito dire la signora Fanti?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La signora Fanti ha un nipote che fa davvero il consulente e ha organizzato un pranzo.",
+          "ask": "In cosa direte di investire?"
+        },
+        {
+          "text": "La signora Fanti ha registrato la chiamata e la fa ascoltare al coro.",
+          "ask": "Cosa sta sentendo il coro?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-008",
+      "title": "In memoria",
+      "charge": "Vi siete presi il merito dell'elogio funebre di uno sconosciuto, e ora ve ne hanno chiesti altri tre.",
+      "brief": "Un uomo a una commemorazione era troppo scosso per parlare. Vi ha passato un foglio piegato e voi l'avete letto come se fosse vostro. Le recensioni sono state ottime. Le prenotazioni sono iniziate.",
+      "place": "Camera ardente Lago Sereno",
+      "time": "Martedì, ore 14:00",
+      "known": [
+        "Il prossimo elogio è per un dentista che non avete mai conosciuto.",
+        "Il foglio aveva una macchia di caffè e una battuta sulle barche.",
+        "La vedova ha il numero del tuo complice."
+      ],
+      "questions": [
+        "Cosa avete detto che vi legava al defunto?",
+        "Qual è stata la frase migliore che avete letto?",
+        "Cosa avete fatto quando hanno applaudito?",
+        "Quanto chiedete per il prossimo?",
+        "Che storia racconterete sul dentista?",
+        "Chi ha il foglio originale?"
+      ],
+      "followUps": [
+        "Cosa diceva la battuta sulle barche?",
+        "Come avete fatto a farvi venire le lacrime?",
+        "Chi dei due fa la seconda metà?",
+        "Cosa ha detto l'autore vero nell'atrio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Santino della funzione",
+          "text": "I vostri nomi sono stampati come 'compagni di una vita' del defunto.",
+          "ask": "Chi ha compilato il santino?"
+        },
+        {
+          "tag": "Volantino",
+          "text": "Un volantino alla camera ardente: 'PAROLE PER I CADUTI, due voci, prezzo onesto'.",
+          "ask": "Chi ha disegnato il volantino?"
+        },
+        {
+          "tag": "Biglietto di ringraziamento",
+          "text": "La famiglia scrive: «Non ha mai avuto una barca, ma siete riusciti a farcelo credere.»",
+          "ask": "Che barca avete descritto?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'autore vero è in prima fila alla funzione del dentista, con lo stesso foglio in mano.",
+          "ask": "Qual è la vostra battuta d'apertura?"
+        },
+        {
+          "text": "La vedova dice che suo marito parlava di voi in una lettera, con i vostri nomi.",
+          "ask": "Cosa dice la lettera che avete fatto insieme?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-009",
+      "title": "L'autrice viene da voi",
+      "charge": "Vi siete iscritti a un club del libro, non avete letto niente e ora ospitate l'autrice.",
+      "brief": "Da due anni parlate a lungo di romanzi che non avete aperto. La signora Prosperi, che ha scritto la saga di seicento pagine di questo mese, sta venendo nel vostro salotto.",
+      "place": "Il vostro salotto, corte degli Aceri",
+      "time": "Venerdì, ore 19:00",
+      "known": [
+        "Sul dorso del libro non c'è nemmeno una piega.",
+        "Al club avete detto che il finale era 'coraggioso'.",
+        "La vostra copia tiene su una gamba del tavolo."
+      ],
+      "questions": [
+        "Di cosa parla il libro, secondo come l'avete raccontato al club?",
+        "Qual è il vostro personaggio preferito?",
+        "Che stuzzichino avete abbinato al tema?",
+        "Quale capitolo avete detto che vi ha commosso?",
+        "Cosa chiederete per prima cosa all'autrice?",
+        "Cosa avete fatto per prepararvi, ieri sera?"
+      ],
+      "followUps": [
+        "Cosa succede al cane alla fine?",
+        "Cosa avete detto che simboleggiava il fiume?",
+        "Cosa avete scritto nei margini?",
+        "Quale socio vi tiene d'occhio con attenzione?"
+      ],
+      "evidence": [
+        {
+          "tag": "Appunti di copertina",
+          "text": "Schede copiate dal retro di copertina, più 'NON dire faro, non ce n'è nessuno'.",
+          "ask": "Cosa avevate detto del faro, prima?"
+        },
+        {
+          "tag": "Cronologia ricerche",
+          "text": "'qualcuno muore nel libro', cercato sei volte dal tablet condiviso.",
+          "ask": "Chi avete deciso che muore?"
+        },
+        {
+          "tag": "Set da fonduta",
+          "text": "Un set da fonduta preso in prestito per un libro ambientato interamente nel deserto.",
+          "ask": "Perché avete servito la fonduta?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'autrice chiede a entrambi di leggere ad alta voce il vostro passo preferito.",
+          "ask": "Cosa leggete, e chi comincia?"
+        },
+        {
+          "text": "L'autrice ammette che non l'ha scritto nemmeno lei. L'ha scritto suo cugino, ed è in veranda.",
+          "ask": "Cosa dite al cugino del suo libro?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-010",
+      "title": "Ancora là dentro",
+      "charge": "Vi siete chiusi in bagno a una festa così a lungo che i padroni hanno venduto casa.",
+      "brief": "A marzo siete entrati in bagno alla festa per la casa nuova dei Bianchi. Loro l'hanno messa in vendita, l'hanno fatta visitare e hanno firmato il rogito. Ad agosto i nuovi proprietari hanno aperto la porta. Avete detto «Occupato».",
+      "place": "Via del Colle 27, bagno del corridoio",
+      "time": "Dal 9 marzo al 2 agosto",
+      "known": [
+        "Il cibo vi veniva passato sotto la porta da un vicino.",
+        "Le vostre iniziali sono incise nel sapone.",
+        "Mentre eravate chiusi in bagno, l'agenzia ha organizzato tre giornate di visite alla casa."
+      ],
+      "questions": [
+        "Perché ci siete entrati, la prima volta?",
+        "Cosa avete mangiato la prima notte?",
+        "Come avete dormito, e chi ha preso la vasca?",
+        "Cosa avete detto a un agente immobiliare?",
+        "Cosa avete letto là dentro?",
+        "Chi ha fatto sapere alla famiglia nuova che eravate lì?"
+      ],
+      "followUps": [
+        "Come caricavate i telefoni?",
+        "Cosa avete sentito dire sul prezzo?",
+        "Cosa hanno lasciato i Bianchi?",
+        "Con chi vi siete sfogati?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foto dell'annuncio",
+          "text": "L'annuncio mostra un bagno con 'accessori extra' e un paio di piedi sotto la tenda.",
+          "ask": "Di chi erano i piedi, e perché vi siete spostati?"
+        },
+        {
+          "tag": "Muro di asciugamani",
+          "text": "Ogni asciugamano degli ospiti è stato piegato a formare un muro sopra la vasca.",
+          "ask": "Cosa c'era dietro il muro di asciugamani?"
+        },
+        {
+          "tag": "Scontrini delle consegne",
+          "text": "Quarantuno consegne di minestra mandate 'alla finestra a sinistra'.",
+          "ask": "Chi pagava la minestra?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La famiglia nuova ha un figlio adolescente che vuole il bagno per il ballo di fine anno.",
+          "ask": "Cosa offrite per andarvene?"
+        },
+        {
+          "text": "I Bianchi stanno traslocando di nuovo e vi hanno chiesto se volete andare con loro.",
+          "ask": "Quali sono le vostre condizioni?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-011",
+      "title": "Sì, mamma",
+      "charge": "A un colloquio avete chiamato «mamma» la maestra, e lei ha presentato domanda per adottarvi.",
+      "brief": "Durante il colloquio per vostra nipote, uno di voi ha chiesto alla maestra Alberti: «Mamma, posso fare merenda?» La signora Alberti non ha riso. Ha un avvocato.",
+      "place": "Aula 14, scuola elementare Collodi",
+      "time": "Lunedì, ore 16:30",
+      "known": [
+        "L'istanza elenca entrambi come figli adottivi maggiorenni.",
+        "Vostra nipote definisce tutta la faccenda 'era ora'.",
+        "Ora sul frigorifero c'è un tabellone dei compiti."
+      ],
+      "questions": [
+        "Chi dei due l'ha detto per primo?",
+        "Cosa avete chiesto, esattamente?",
+        "Cosa ha risposto la signora Alberti?",
+        "A che ora dovete rientrare la sera?",
+        "Quale compito vi è toccato?",
+        "Cosa avete detto a vostra madre vera?"
+      ],
+      "followUps": [
+        "Che merenda vi ha dato?",
+        "Chi dei due è il preferito?",
+        "Cosa avete fatto per perdere il dolce?",
+        "Cosa avete disegnato per il suo frigorifero?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pagella",
+          "text": "Una pagella intestata al tuo complice, con 'parla durante il momento di silenzio'.",
+          "ask": "Di cosa stavano parlando?"
+        },
+        {
+          "tag": "Portapranzo",
+          "text": "Due portapranzo con i vostri nomi, scritti in corsivo accurato, uno con un biglietto dentro.",
+          "ask": "Cosa dice il biglietto?"
+        },
+        {
+          "tag": "Ritratto in galleria",
+          "text": "Un ritratto in studio mostra tutti e tre con il dolcevita uguale.",
+          "ask": "Chi ha scelto i dolcevita?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Vostra madre vera è arrivata a scuola e pretende un faccia a faccia.",
+          "ask": "Accanto a chi vi sedete?"
+        },
+        {
+          "text": "La signora Alberti vi ha messi in punizione tutti e due e l'udienza è venerdì.",
+          "ask": "Cosa avete fatto per meritarvi la punizione?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-012",
+      "title": "Come si chiama",
+      "charge": "Avete dimenticato il nome di un amico per undici anni e avete messo in scena una rapina per vedere la patente.",
+      "brief": "Sabato il vostro amico è stato rapinato in cucina da due persone col passamontagna che non hanno preso altro che il portafoglio. L'hanno restituito in quattro minuti, visibilmente scossi.",
+      "place": "Una cucina in via degli Orti",
+      "time": "Sabato, ore 21:15",
+      "known": [
+        "Lo chiamate 'capo' dal 2015.",
+        "Uno di voi è stato il suo testimone di nozze.",
+        "I passamontagna li ha lavorati la zia di qualcuno."
+      ],
+      "questions": [
+        "Che nome pensate che abbia, adesso?",
+        "Come lo chiamavate prima?",
+        "Che arma avete finto di impugnare?",
+        "Cosa gli avete detto con la voce da rapinatore?",
+        "Chi dei due ha letto la patente?",
+        "Cosa avete lasciato dietro?"
+      ],
+      "followUps": [
+        "Che soprannome usavate al suo matrimonio?",
+        "Perché non glielo avete chiesto e basta?",
+        "Cosa ha detto che vi ha fatto capire che lo sapeva?",
+        "Cosa c'era nel portafoglio oltre alla patente?"
+      ],
+      "evidence": [
+        {
+          "tag": "Banana",
+          "text": "Una banana gialla con del nastro isolante sul gambo, trovata sotto il tavolo della cucina.",
+          "ask": "Chi la impugnava, e se n'è accorto?"
+        },
+        {
+          "tag": "Contatti del telefono",
+          "text": "Nel vostro telefono è salvato come 'Tipo con la canoa'.",
+          "ask": "Di chi è la canoa?"
+        },
+        {
+          "tag": "Mano scarabocchiata",
+          "text": "Sul palmo c'è scritto 'Giorgio? Goffredo? Gilberto?' con tutti e tre cerchiati.",
+          "ask": "Come avete scelto quale?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il vostro amico dice che quella era una patente falsa, la usa per entrare nei locali.",
+          "ask": "Cosa fate adesso?"
+        },
+        {
+          "text": "Dice che nemmeno lui sapeva i vostri nomi, e ora vuole vedere i vostri documenti.",
+          "ask": "Che nome pensa che abbiate?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-013",
+      "title": "Prima dell'aria",
+      "charge": "Avete applaudito nel momento sbagliato e avete fatto finire l'opera.",
+      "brief": "Durante una lunga pausa del secondo atto uno di voi ha applaudito e l'altro si è alzato. La sala ha seguito. Il direttore si è inchinato, il sipario è calato e nessuno l'ha più finita.",
+      "place": "Teatro Comunale, fila C",
+      "time": "Sabato, ore 21:05",
+      "known": [
+        "Il personaggio del soprano non era ancora morto.",
+        "Avete gridato 'bravo' due volte.",
+        "Un signore nel palco sopra ha chiesto i vostri numeri di posto."
+      ],
+      "questions": [
+        "Chi ha applaudito per primo?",
+        "Cosa avete gridato?",
+        "Cosa credevate che stesse succedendo sul palco?",
+        "Cosa avete indossato per l'opera?",
+        "Cosa vi ha detto il soprano nel camerino?",
+        "Dove siete andati dopo la fine?"
+      ],
+      "followUps": [
+        "Quale strumento stava ancora suonando?",
+        "Cosa avevate portato da mangiare?",
+        "Chi vi ha svegliato?",
+        "Cosa avete detto alla maschera?"
+      ],
+      "evidence": [
+        {
+          "tag": "Programma di sala",
+          "text": "Un programma con 'FINITO?' cerchiato accanto al secondo atto e una paperella disegnata.",
+          "ask": "Chi ha disegnato la paperella?"
+        },
+        {
+          "tag": "Mazzo di fiori",
+          "text": "Garofani comprati a un distributore, lanciati dalla fila C, che colpiscono il secondo violino.",
+          "ask": "Chi li ha lanciati, e chi ha pagato?"
+        },
+        {
+          "tag": "Ritaglio di recensione",
+          "text": "Un critico la definisce 'il finale migliore che questa produzione abbia avuto'.",
+          "ask": "Cosa dite al critico?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La compagnia vuole tenere il vostro finale e vi chiede di venire ogni sera ad applaudire.",
+          "ask": "Quanto chiedete?"
+        },
+        {
+          "text": "Il soprano, vivissimo, è alla vostra porta con uno spartito.",
+          "ask": "Cosa vuole che facciate?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-014",
+      "title": "Un cuore del 2014",
+      "charge": "Avete messo 'mi piace' a una foto di un ex del 2014 e avete inventato un blackout nazionale per coprirvi.",
+      "brief": "Il cuore è comparso sotto una foto di compleanno all'1:52 di notte. Alle 2:30 i vostri contatti avevano ricevuto la notizia che 'internet è bloccato ovunque, non controllate'.",
+      "place": "Il vostro divano",
+      "time": "Venerdì, ore 1:52",
+      "known": [
+        "Nella foto l'ex ha un taglio a scodella.",
+        "Avete stampato una falsa pagina di giornale con la vostra stampante.",
+        "Un vicino ha fatto scorta di scatolette."
+      ],
+      "questions": [
+        "Chi dei due ha messo il cuore?",
+        "Che foto era?",
+        "Cosa avete messo nell'oggetto dell'avviso di blackout?",
+        "Chi avete chiamato per confermarlo?",
+        "Come avete camuffato la voce da giornalista?",
+        "Cosa avete staccato dalla corrente?"
+      ],
+      "followUps": [
+        "Come si chiama il tuo ex?",
+        "Perché siete andati così indietro nel tempo?",
+        "Di cosa avete detto a vostra madre di fare scorta?",
+        "Cosa è successo quando ha aggiornato la pagina?"
+      ],
+      "evidence": [
+        {
+          "tag": "Titolo fatto in casa",
+          "text": "Un titolone dice «FINO A MARTEDÌ NON FIDATEVI DI NESSUNO SCHERMO». Sotto c'è un'immagine del mondo in fiamme.",
+          "ask": "Chi ha scritto il titolo?"
+        },
+        {
+          "tag": "Router in freezer",
+          "text": "Il vostro router è nel freezer accanto a un sacchetto di piselli, con il cavo dentro.",
+          "ask": "Perché nel freezer?"
+        },
+        {
+          "tag": "Messaggio dell'ex",
+          "text": "Inviato alle 2:10 di notte: 'Ti ho visto'.",
+          "ask": "Cosa avete risposto?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Per tutta risposta, il tuo ex ha messo «mi piace» a una vostra foto del 2013.",
+          "ask": "Quale foto, e cosa si vede?"
+        },
+        {
+          "text": "Una radio locale ha ripreso il vostro blackout e vuole un commento dalla fonte.",
+          "ask": "Cosa dite in diretta?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-015",
+      "title": "Quinto testimone",
+      "charge": "Vi siete seduti nella fila sbagliata a un matrimonio e siete finiti nel corteo degli sposi.",
+      "brief": "Avete preso posto in prima fila. Il cerimoniere ha dato a uno di voi un fiore da mettere all'occhiello e all'altro un mazzo. Siete comparsi in quarantasette foto.",
+      "place": "Fienile delle Malve, prato della cerimonia",
+      "time": "Sabato, ore 16:00",
+      "known": [
+        "In realtà eravate invitati al matrimonio di fianco.",
+        "Uno di voi ha fatto un brindisi.",
+        "La sposa ha scambiato uno di voi per il cugino dello sposo emigrato in Svizzera."
+      ],
+      "questions": [
+        "Cosa vi ha detto il cerimoniere?",
+        "Cosa tenevate in mano durante le promesse?",
+        "Dove stavate nelle foto?",
+        "Cosa diceva il vostro brindisi sullo sposo?",
+        "Con chi avete ballato?",
+        "Che regalo avete lasciato al tavolo?"
+      ],
+      "followUps": [
+        "Come avete chiamato la sposa?",
+        "Cosa avete mangiato per primo?",
+        "Chi se n'è accorto?",
+        "Cosa è successo alle fedi?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cuscino delle fedi",
+          "text": "Un cuscino portafedi, ancora nel vostro vano portaoggetti, con un filo sciolto e nessun anello.",
+          "ask": "Chi aveva l'anello, e quando?"
+        },
+        {
+          "tag": "Segnaposto",
+          "text": "Un segnaposto con 'Cugino Svizzera e accompagnatore' accanto a un posto con due forchette.",
+          "ask": "Chi era l'accompagnatore?"
+        },
+        {
+          "tag": "Video del brindisi",
+          "text": "Un video in cui dite 'ho conosciuto quest'uomo in molte stagioni'. Nel filmato piove.",
+          "ask": "Che storia di stagioni avete raccontato?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Lo sposo vi ha chiesto di fare da padrini.",
+          "ask": "Cosa promettete al bambino?"
+        },
+        {
+          "text": "Gli sposi del matrimonio accanto, quello a cui eravate invitati, vi hanno visti nelle foto.",
+          "ask": "Qual è la vostra scusa per loro?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-016",
+      "title": "Acqua santa",
+      "charge": "Avete rotto il water dei padroni di casa e avete dato la colpa a un fantasma, e ora hanno chiamato un prete.",
+      "brief": "La cena a casa Vasconi è finita col corridoio allagato. Dite di aver sentito una folata d'aria fredda e un lamento, e di aver visto la leva dello scarico muoversi da sola. Il prete arriva giovedì.",
+      "place": "Casa Vasconi, bagno al piano di sopra",
+      "time": "Sabato, ore 21:40",
+      "known": [
+        "Il galleggiante è spezzato in due.",
+        "Avete parlato di una bambina del 1890.",
+        "Il signor Vasconi si è trasferito in garage."
+      ],
+      "questions": [
+        "Chi l'ha rotto?",
+        "Come si chiama il fantasma?",
+        "Che suono aveva il lamento?",
+        "Cosa diceva il fantasma, secondo il vostro resoconto?",
+        "Cosa avete usato per fermare l'acqua?",
+        "Cosa avete detto al prete al telefono?"
+      ],
+      "followUps": [
+        "Di cosa è morto il fantasma?",
+        "Dov'è il pezzo mancante?",
+        "Cosa avete fatto degli asciugamani degli ospiti?",
+        "Cosa ha aggiunto il tuo complice alla storia che non vi è piaciuto?"
+      ],
+      "evidence": [
+        {
+          "tag": "Galleggiante del water",
+          "text": "Un pezzo del galleggiante di plastica è stato trovato nella tasca di una vostra giacca, ancora bagnato.",
+          "ask": "Perché l'avete portato a casa?"
+        },
+        {
+          "tag": "Mazzo di salvia",
+          "text": "La signora Vasconi ha comprato salvia e candele e ha messo lo scontrino da 94 euro nella cassetta.",
+          "ask": "Pagate, e con quale scusa?"
+        },
+        {
+          "tag": "Pagina di diario",
+          "text": "Una pagina in una calligrafia antiquata, macchiata di tè, infilata sotto la porta del bagno.",
+          "ask": "Cosa dice, e chi l'ha scritta?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il prete è arrivato prima con un amico idraulico. L'idraulico vuole dare un'occhiata.",
+          "ask": "Come fermate l'idraulico?"
+        },
+        {
+          "text": "Il prete dice che nelle tubature c'è davvero qualcosa e vi vuole entrambi come testimoni.",
+          "ask": "Cosa raccontate al prete di aver visto?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-017",
+      "title": "Compagni di commissioni",
+      "charge": "Siete saliti sull'auto sbagliata e avete passato la giornata a fare commissioni con l'autista.",
+      "brief": "Il signor Norberto era fermo davanti a una farmacia. Siete saliti sul sedile posteriore e avete detto «Vai». È partito. Nelle sei ore successive l'avete aiutato a restituire una lampada e a ritirare un gatto.",
+      "place": "La berlina di Norberto, in giro per la città",
+      "time": "Sabato, dalle 10 alle 16",
+      "known": [
+        "Norberto pensava che foste di un'app di auto con conducente che lui non ha.",
+        "La lampada è stata accettata in cambio di un buono, grazie a voi.",
+        "La moglie di Norberto ora vi aspetta domenica."
+      ],
+      "questions": [
+        "Chi si è spostato sul sedile davanti alla prima sosta?",
+        "Cosa ha chiesto Norberto per primo?",
+        "Cosa avete detto per farvi rimborsare la lampada?",
+        "Come si chiama il gatto?",
+        "Dove avete pranzato, e chi ha pagato?",
+        "Quando avete capito che era l'auto sbagliata?"
+      ],
+      "followUps": [
+        "Cosa vi ha confidato Norberto all'autolavaggio?",
+        "Chi dei due preferisce Norberto, e perché?",
+        "Cosa vi siete tenuti di quella giornata?",
+        "Cosa avete detto all'autista che avevate prenotato davvero?"
+      ],
+      "evidence": [
+        {
+          "tag": "Striscia di scontrini",
+          "text": "Tre metri di scontrini: lettiera, pile, un sacchetto di liquirizia e un biglietto 'per la mamma'.",
+          "ask": "Di chi era la mamma, e cosa avete scritto dentro?"
+        },
+        {
+          "tag": "Copia delle chiavi",
+          "text": "Una chiave di casa appena copiata su un portachiavi a forma di pesce, in tasca al tuo complice.",
+          "ask": "Quale porta apre?"
+        },
+        {
+          "tag": "Reclamo dell'autista",
+          "text": "Il vostro vero autista ha aspettato 40 minuti e dice che gli avete fatto cenno da un'auto di passaggio.",
+          "ask": "Cosa voleva dire quel cenno?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Norberto ha una lista per sabato prossimo e c'è anche un pianoforte da spostare.",
+          "ask": "Qual è la vostra scusa, se ne avete una?"
+        },
+        {
+          "text": "La figlia di Norberto ha chiamato per chiedere perché siete nel calendario di famiglia.",
+          "ask": "Cosa le raccontate?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-018",
+      "title": "Novanta e via",
+      "charge": "Avete cominciato a ridere durante un ritiro di silenzio, e tutti e novanta si sono messi a ridere con voi.",
+      "brief": "Al centro Acqua Cheta, il terzo giorno prevedeva il silenzio assoluto. Alle 7:14 dal vostro angolo è partita una risata che ha contagiato tutta la sala. A nulla è servito suonare il gong.",
+      "place": "Centro Acqua Cheta, sala grande",
+      "time": "Terzo giorno, ore 7:14",
+      "known": [
+        "Il voto di silenzio costava a ogni ospite 900 euro.",
+        "L'insegnante è uscita dalla sala piangendo dal ridere.",
+        "Avete firmato l'impegno a non incrociare gli sguardi."
+      ],
+      "questions": [
+        "Quale oggetto o rumore vi ha fatto scoppiare?",
+        "Chi ha riso per primo?",
+        "Come avete provato a fermarvi?",
+        "Quali sono state le prime parole dell'insegnante dopo tre giorni?",
+        "Cosa avevate ai piedi?",
+        "Cosa c'era nella ciotola che non riuscivate a guardare a colazione?"
+      ],
+      "followUps": [
+        "Quale ospite si è arrabbiato, e cosa ha scritto?",
+        "Quanto è durata?",
+        "Che rumore ha fatto il tuo complice?",
+        "Cosa avete fatto del gong?"
+      ],
+      "evidence": [
+        {
+          "tag": "Biglietto passato",
+          "text": "Un biglietto silenzioso passato al tuo complice dice: 'Guarda i suoi calzini'.",
+          "ask": "Di chi erano i calzini, e cosa c'era sopra?"
+        },
+        {
+          "tag": "Cuscino da meditazione",
+          "text": "Dentro un cuscino da meditazione è stato trovato un cuscino che fa il rumore di una pernacchia. Non si sa da dove venga.",
+          "ask": "Chi l'ha portato?"
+        },
+        {
+          "tag": "Modulo di rimborso",
+          "text": "Quaranta ospiti vogliono i soldi indietro. Cinquanta vi vogliono prenotare per il mese prossimo.",
+          "ask": "Cosa offrite il mese prossimo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'insegnante ha deciso che la risata ora fa parte della pratica e vuole che la guidiate voi.",
+          "ask": "Come la fate iniziare di proposito?"
+        },
+        {
+          "text": "Un ospite, un monaco in prestito, non si è più fermato da domenica.",
+          "ask": "Cosa dite per farlo smettere?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-019",
+      "title": "Sta benissimo",
+      "charge": "Avete detto al barbiere che era perfetto, poi avete provato a far chiudere il negozio.",
+      "brief": "Dal barbiere da Sal vi siete sorrisi, avete lasciato il trenta per cento di mancia e avete detto 'perfetto'. Alle 16 avevate presentato un esposto alla Asl e una raccolta firme con 11 nomi.",
+      "place": "Barbiere da Sal, corso principale",
+      "time": "Sabato, dalle 13 alle 16",
+      "known": [
+        "Uno di voi porta ancora il cappello in casa.",
+        "Nella raccolta firme c'è anche un cane come firmatario.",
+        "Sal ha incorniciato la vostra mancia."
+      ],
+      "questions": [
+        "Chi dei due si è tagliato i capelli?",
+        "Cosa avete chiesto?",
+        "Cosa vi è stato fatto invece?",
+        "Cosa avete riferito alla Asl?",
+        "Come avete raccolto le firme?",
+        "Cosa avete detto a Sal quando siete tornati?"
+      ],
+      "followUps": [
+        "Cosa ha detto il tuo complice quando li ha visti?",
+        "Con cosa avete provato a sistemarli?",
+        "Cosa c'era in TV dal barbiere?",
+        "Chi era l'undicesima firma?"
+      ],
+      "evidence": [
+        {
+          "tag": "Ciuffi nel sacchetto",
+          "text": "Un sacchetto di capelli con scritto PROVA, e un ciuffo irregolare attaccato a un righello.",
+          "ask": "Quanto misura?"
+        },
+        {
+          "tag": "Cartello da picchetto",
+          "text": "Un cartello fatto con una scatola di cereali: 'IL LATO SINISTRO È UNA BUGIA'.",
+          "ask": "Cosa non va nel lato sinistro?"
+        },
+        {
+          "tag": "Agenda degli appuntamenti",
+          "text": "Nell'agenda di Sal, fra tre settimane c'è un altro appuntamento a vostro nome. L'avete segnato voi.",
+          "ask": "Perché l'avete prenotato di nuovo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Sal va in pensione e vuole che gestiate voi il negozio, visto quanto vi sta a cuore.",
+          "ask": "Cosa cambiate per primo?"
+        },
+        {
+          "text": "La Asl sta per arrivare e Sal vi ha chiesto di testimoniare sulla sua condotta.",
+          "ask": "Cosa dite di Sal?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-020",
+      "title": "Chiosco non ci separi",
+      "charge": "Avete finto di essere sposati per sfuggire a un venditore di chiosco, e ora quel chiosco è vostro.",
+      "brief": "Al chiosco del centro commerciale Nord, uno di voi ha detto al venditore di custodie che dei soldi si occupava sua moglie. Il venditore si è rivolto all'altro. Avete firmato entrambi. Lunedì aprite.",
+      "place": "Centro commerciale Nord, corridoio centrale",
+      "time": "Domenica, ore 14:30",
+      "known": [
+        "Il contratto ha una clausola su un massaggiatore per il cuoio capelluto.",
+        "Gli avete detto la data del vostro anniversario.",
+        "Il direttore del centro ha mandato un cesto di frutta di benvenuto."
+      ],
+      "questions": [
+        "Che data avete detto che era il vostro anniversario?",
+        "Chi dei due avete detto che gestisce i soldi, e perché?",
+        "Quale prodotto vi ha fatto provare il venditore?",
+        "Quante custodie c'erano nel pacchetto, e cosa c'era sulla più brutta?",
+        "Cosa c'è dipinto sul lato del chiosco adesso?",
+        "Chi lavora lunedì mattina?"
+      ],
+      "followUps": [
+        "Che nomignolo usavate per vostro marito o moglie?",
+        "Come avete detto che vi siete conosciuti?",
+        "Cosa ha detto il venditore del vostro matrimonio?",
+        "Qual è il più venduto finora?"
+      ],
+      "evidence": [
+        {
+          "tag": "Dito verde",
+          "text": "Due anelli di una macchinetta da 25 centesimi, uno dei quali ha colorato un dito di verde.",
+          "ask": "Chi ha comprato gli anelli, e quando?"
+        },
+        {
+          "tag": "Campione di crema",
+          "text": "Uno scontrino da 300 euro di crema al sale marino, addebitato a un conto cointestato nuovo.",
+          "ask": "Perché avete aperto un conto cointestato?"
+        },
+        {
+          "tag": "Striscione del banco",
+          "text": "Un cartello scritto a mano ordinato per il banco: 'AZIENDA FAMILIARE DA DOMENICA'.",
+          "ask": "Chi ha inventato lo slogan?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "I vostri veri compagni sono passati davanti al chiosco e hanno visto il cartello.",
+          "ask": "Cosa dite loro?"
+        },
+        {
+          "text": "Il venditore dice che il contratto prevede un secondo chiosco se restate sposati un mese.",
+          "ask": "Come dimostrate il matrimonio?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-021",
+      "title": "Anche a te",
+      "charge": "Avete risposto «Anche a te» al cameriere che vi augurava buon appetito e vi siete fatti assumere lì per rimediare.",
+      "brief": "Marco si è fermato quando gliel'avete detto. La mattina dopo vi siete candidati entrambi alla Bella Notte. Il vostro piano prevede che Marco passi nel giorno libero a ordinare un pranzo.",
+      "place": "Bella Notte, settore 4",
+      "time": "Venerdì 20:02, e da allora",
+      "known": [
+        "Avete fatto tre settimane di doppi turni.",
+        "Nessuno di voi due ha ancora mangiato lì durante il turno.",
+        "Marco non si ricorda l'episodio."
+      ],
+      "questions": [
+        "Chi dei due l'ha detto?",
+        "Cosa avevate ordinato quella sera?",
+        "Cosa avete scritto nella domanda di assunzione?",
+        "Come pensate di convincere Marco a sedersi e ordinare da mangiare?",
+        "Cosa indossate al lavoro?",
+        "Cosa ha detto Marco il vostro primo giorno?"
+      ],
+      "followUps": [
+        "Qual è il vostro tavolo peggiore?",
+        "Cosa avete rotto?",
+        "Cosa avete detto al direttore che era il vostro obiettivo?",
+        "Quanto avete guadagnato di mance?"
+      ],
+      "evidence": [
+        {
+          "tag": "Blocco del cameriere",
+          "text": "Una pagina di blocchetto: 'FASE 3: far sedere Marco. Far ordinare Marco. Dirglielo'.",
+          "ask": "Quali sono le prime due fasi del piano?"
+        },
+        {
+          "tag": "Badge del dipendente",
+          "text": "Un badge con scritto 'stagista del mese' e un adesivo con una polpetta sorridente.",
+          "ask": "Cosa avete fatto per meritarvelo?"
+        },
+        {
+          "tag": "Macchia di vino",
+          "text": "Uno schizzo rosso su una camicia bianca, su una piastrella del soffitto e sul toupet di un cliente.",
+          "ask": "Cosa è successo al toupet?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Marco si è licenziato ed è passato a un altro ristorante dall'altra parte della città.",
+          "ask": "Lo seguite, e qual è la vostra proposta?"
+        },
+        {
+          "text": "Marco si è finalmente seduto come cliente. Ha ordinato e aspetta voi.",
+          "ask": "Cosa dite mentre posate il piatto?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    }
+  ]
+}

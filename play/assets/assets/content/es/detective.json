@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "es",
+  "category": "detective",
+  "pack": "detective",
+  "cases": [
+    {
+      "id": "detective-001",
+      "title": "El apagón de la tostadora",
+      "charge": "Robaron el diamante Blackwood durante un corte de luz que provocaron con una tostadora.",
+      "brief": "A las nueve y dos de la noche, los invitados de la señora Blackwood se quedaron a oscuras. Olía a pan de centeno. Cuando volvió la luz, el diamante había desaparecido y dos camareros comían tostadas.",
+      "place": "Mansión Blackwood, el comedor largo",
+      "time": "Sábado, 9:02 p. m.",
+      "known": [
+        "La tostadora estaba conectada a un enchufe con la etiqueta «NUNCA».",
+        "Los contrataron como camareros con los nombres «Niles» y «Otro Niles».",
+        "Encontraron un tenedor doblado con esmero en forma de gancho."
+      ],
+      "questions": [
+        "¿Qué metieron en la tostadora?",
+        "¿Cuál de ustedes sacó el diamante de su soporte?",
+        "¿Dónde lo escondieron en la oscuridad?",
+        "¿Qué hacían con el tenedor?",
+        "¿Qué dijo la señora Blackwood cuando volvió la luz?",
+        "¿Qué le pusieron a la tostada?"
+      ],
+      "followUps": [
+        "¿Cómo averiguaron qué enchufe no aguantaba la tostadora?",
+        "¿Qué invitado chocó con ustedes en la oscuridad?",
+        "¿Cómo se llamaron entre ustedes por error?",
+        "¿Qué dejaron sobre el soporte vacío?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cuchillo de mantequilla",
+          "text": "Un cuchillo de mantequilla de la mansión apareció en el cajón de sus calcetines, todavía con olor a mermelada.",
+          "ask": "¿Quién unta mermelada y sobre qué?"
+        },
+        {
+          "tag": "Temporizador",
+          "text": "Un temporizador de cuerda puesto a las 9:02 está en su abrigo, junto a una nota que dice «cuenten hasta nueve primero».",
+          "ask": "¿Qué pasa al contar hasta nueve?"
+        },
+        {
+          "tag": "Tarjeta de mesa",
+          "text": "Alguien cambió una tarjeta de la mesa para que Niles quedara junto al diamante. El nombre está escrito con su letra.",
+          "ask": "¿A quién movieron y dónde acabó?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La señora Blackwood dice que el diamante era de vidrio y que guarda el verdadero en su calcetín.",
+          "ask": "¿Qué tienen entonces en el bolsillo?"
+        },
+        {
+          "text": "La cocinera dice que lo vio todo a la luz de la tostadora.",
+          "ask": "¿Qué le prometieron a la cocinera?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "detective-002",
+      "title": "El abogado del mayordomo",
+      "charge": "Inculparon al mayordomo, y él contrató a un abogado muy bueno.",
+      "brief": "Encontraron al mayordomo Jenkins junto al joyero vacío, con una nota en la mano: «Yo lo hice». Dice que esa letra no es suya. También dice que nunca escribe con tinta morada.",
+      "place": "Casa Ashgrove, despensa",
+      "time": "Viernes, entre el té y la cena",
+      "known": [
+        "Jenkins estuvo de vacaciones en Sarasota hasta esa mañana.",
+        "Un par de sus guantes blancos apareció en su auto.",
+        "La nota estaba escrita en el reverso de un menú de comida para llevar."
+      ],
+      "questions": [
+        "¿Qué nombre firmaron al pie de la nota?",
+        "¿Por qué el mayordomo y no el jardinero?",
+        "¿Qué local de comida para llevar aparece en el menú?",
+        "¿Quién puso los guantes en su auto y por qué?",
+        "¿Dónde está la joya ahora?",
+        "¿Qué le dijeron a Jenkins en la despensa?"
+      ],
+      "followUps": [
+        "¿Qué pidieron de ese menú?",
+        "¿Cuál de ustedes practicó su firma?",
+        "¿Qué no sabían de sus vacaciones?",
+        "¿Qué les preguntó primero su abogado?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bolígrafo morado",
+          "text": "En la bisagra de la despensa quedó atascado un bolígrafo morado que regalaba un banco. Está mordido en un extremo.",
+          "ask": "¿Quién muerde los bolígrafos y cuándo lo hace?"
+        },
+        {
+          "tag": "Postal de Sarasota",
+          "text": "Jenkins les envió una postal: «Vuelvo el viernes. No usen mis guantes otra vez».",
+          "ask": "¿Cuándo los usaron antes?"
+        },
+        {
+          "tag": "Carta del abogado",
+          "text": "El abogado de Jenkins ofrece retirar la demanda a cambio de una disculpa, 40 dólares y «la receta por la que preguntó Jenkins».",
+          "ask": "¿Qué receta es?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Jenkins aceptó decir que lo hizo, por un precio, si le dan un motivo creíble.",
+          "ask": "¿Cuál es el motivo del mayordomo?"
+        },
+        {
+          "text": "El joyero nunca estuvo cerrado con llave y la joya está en el sándwich de Jenkins.",
+          "ask": "¿Quién hizo el sándwich?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "detective-003",
+      "title": "Compartimento siete",
+      "charge": "Desaparecieron de un compartimento de tren cerrado con los cubiertos de plata del vagón comedor.",
+      "brief": "El compartimento 7 tenía el pasador puesto por dentro. La ventana solo se abre diez centímetros. Cuando entró el encargado del vagón, encontró un montón de servilletas y una cuchara sopera colocada en posición vertical.",
+      "place": "El Flechero de Medianoche, vagón 3",
+      "time": "Entre Albany y Utica, 1:26 a. m.",
+      "known": [
+        "Faltan cuarenta y ocho tenedores.",
+        "Subieron con una maleta y bajaron con tres.",
+        "El encargado del vagón dice que uno de ustedes preguntó si el techo era hueco."
+      ],
+      "questions": [
+        "¿Cómo salieron?",
+        "¿Por qué dejaron la única cuchara?",
+        "¿En qué llevaron la cubertería?",
+        "¿Dónde pasaron el resto del viaje?",
+        "¿Qué pidieron en el vagón comedor?",
+        "¿Quién cerró la puerta?"
+      ],
+      "followUps": [
+        "¿Qué fingieron estar haciendo cuando el encargado del vagón llamó a la puerta?",
+        "¿Cuál de ustedes se atascó y dónde?",
+        "¿Qué oyó la señora del compartimento 6?",
+        "¿Dónde está la salsera?"
+      ],
+      "evidence": [
+        {
+          "tag": "Perforadora de boletos",
+          "text": "Una perforadora de boletos del revisor apareció en su equipaje, junto a 200 circulitos de papel.",
+          "ask": "¿Por qué necesitaban perforar los boletos?"
+        },
+        {
+          "tag": "Gorra de tripulante",
+          "text": "En su armario hay una gorra del personal del tren con una placa que dice «Gus». Nadie con ese nombre trabaja en el tren.",
+          "ask": "¿Quién era Gus?"
+        },
+        {
+          "tag": "Informe del tintineo",
+          "text": "Un pasajero vio pasar a una figura alta a la una y media. Hacía un tintineo suave, como el de unas campanitas movidas por el viento.",
+          "ask": "¿Qué llevaban puesto bajo el abrigo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El ferrocarril informa que la cubertería se cambió por plástico y que el plástico también desapareció.",
+          "ask": "¿Qué hicieron con la plata de verdad?"
+        },
+        {
+          "text": "La compañía no ha vendido ni un solo boleto para el compartimento 7 en años. Siempre ha estado vacío.",
+          "ask": "¿De quién era el boleto que usaron entonces?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "detective-004",
+      "title": "Mejor que el original",
+      "charge": "Hicieron una copia tan buena de un cuadro que el museo la prefiere al original.",
+      "brief": "«Vaca al atardecer» volvió al Museo Ashby con dos vacas extra y un hombrecito saludando. La asistencia se triplicó. Nadie echa de menos la original.",
+      "place": "Museo Ashby, galería este",
+      "time": "Cambiada al cierre, un lunes",
+      "known": [
+        "En el cielo del cuadro hay huellas dactilares del mismo tono de marrón que las vacas.",
+        "El marco se mantenía armado gracias a un imán de su refrigerador.",
+        "El hombrecito que saluda tiene una nariz conocida."
+      ],
+      "questions": [
+        "¿De quién es la nariz del hombre que saluda?",
+        "¿Qué usaron para pintar el cielo?",
+        "¿Qué añadieron además de vacas?",
+        "¿Dónde está la original ahora?",
+        "¿Cómo sacaron la vieja?",
+        "¿Cómo llamaron a la segunda vaca?"
+      ],
+      "followUps": [
+        "¿Sobre qué vaca discutieron?",
+        "¿Quién posó para las vacas?",
+        "¿Con qué la firmaron?",
+        "¿Qué sostuvo el guardia para ustedes?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lista de clase",
+          "text": "Los dos asistieron una noche a «Pintura y Sidra» y les pidieron que se fueran con sus lienzos.",
+          "ask": "¿Qué pintaron en la clase?"
+        },
+        {
+          "tag": "Recibo de pintura",
+          "text": "Una ferretería les vendió pintura para paredes en «Rojo Granero» y «Beige de Fin de Semana».",
+          "ask": "¿Qué parte es el Beige de Fin de Semana?"
+        },
+        {
+          "tag": "Columna del crítico",
+          "text": "Un crítico escribe que el hombre que saluda «claramente añora algo». Cree que es un sándwich.",
+          "ask": "¿A qué saluda el hombre?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El museo ofrece 12.000 dólares por otro cuadro que haga juego con el primero. Lo quiere para el viernes.",
+          "ask": "¿Qué hay en la segunda pintura?"
+        },
+        {
+          "text": "Un experto dice que la original también era una falsificación, con una vaca de más.",
+          "ask": "¿Quién les contó que el cuadro original también era falso?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "detective-005",
+      "title": "Sopa por diamantes",
+      "charge": "Cambiaron maletines en la estación de tren y dejaron a alguien con sopa en la mano.",
+      "brief": "En el andén 4, un hombre de sombrero abrió lo que creía que era su maletín delante de dos socios. Dentro había un termo de sopa caliente. Ustedes se llevaron el suyo, con los diamantes.",
+      "place": "Estación Unión, Andén 4",
+      "time": "12:17 p. m., abordaje en vía 9",
+      "known": [
+        "Su maletín era marrón. Llevaba una calcomanía de un zoológico donde se podía acariciar a los animales.",
+        "La sopa llevaba etiqueta con un día de la semana.",
+        "Compraron exactamente un periódico y lo sostenían al revés."
+      ],
+      "questions": [
+        "¿Por qué llevaban sopa?",
+        "¿Qué día estaba escrito en ella?",
+        "¿Quién chocó con el hombre?",
+        "¿Qué frase debían escuchar?",
+        "¿Qué hicieron con los diamantes primero?",
+        "¿Qué comieron esa noche en su lugar?"
+      ],
+      "followUps": [
+        "¿Qué había en su maletín además de sopa?",
+        "¿Cuál de ustedes leyó el periódico y qué titular?",
+        "¿Hacia dónde corrieron?",
+        "¿De qué color era la corbata del hombre?"
+      ],
+      "evidence": [
+        {
+          "tag": "Comprobante del zapatero",
+          "text": "En su bolsillo hay un recibo del zapatero: «Dejar huecos los dos tacones. Urgente, para el viernes».",
+          "ask": "¿Qué hay en los tacones?"
+        },
+        {
+          "tag": "Galleta de la suerte",
+          "text": "En el maletín de los diamantes había un papelito de una galleta de la suerte. Alguien subrayó el mensaje: «Conocerás a dos desconocidos con sopa».",
+          "ask": "¿Quién la subrayó?"
+        },
+        {
+          "tag": "Tapa de la abuela",
+          "text": "La tapa del termo tiene las iniciales de su abuela. Ella ya notó que falta.",
+          "ask": "¿Qué le dijeron a la abuela sobre la tapa?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El hombre dice que nunca había probado una sopa tan buena. Quiere que le devuelvan el maletín a cambio de la receta.",
+          "ask": "¿Cuál es la receta?"
+        },
+        {
+          "text": "Los diamantes son de vidrio y el maletín tiene un doble fondo que ustedes no encontraron.",
+          "ask": "¿Quién encontró el doble fondo después de que ustedes entregaran el maletín?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "detective-006",
+      "title": "Protesta",
+      "charge": "Asistieron disfrazados a la lectura de su propio testamento, y protestaron.",
+      "brief": "Mientras el abogado leía el testamento, dos invitados protestaron al oír quién se quedaba con la máquina quitanieves. Uno llevaba barba falsa y el otro, un velo de luto.",
+      "place": "Bufete Pettigrew e Hijo",
+      "time": "Martes, 10:00 a. m.",
+      "known": [
+        "Ninguno de ustedes está muerto.",
+        "La barba se despegó justo cuando el abogado dijo «por cuanto».",
+        "La quitanieves se dejó a un hombre llamado Tadeo."
+      ],
+      "questions": [
+        "¿De quién era el testamento?",
+        "¿Qué le dejaron a Tadeo y por qué?",
+        "¿Quién dijeron que debía quedarse con la máquina quitanieves?",
+        "¿Quién llevaba el velo?",
+        "¿Con qué nombres firmaron la entrada?",
+        "¿Qué fue lo primero que se dejó a alguien?"
+      ],
+      "followUps": [
+        "¿Qué dijeron que eran del difunto?",
+        "¿Qué pariente reconoció su voz?",
+        "¿Qué llevaban en la fuente del guiso?",
+        "¿Quién se puso a llorar y cuánto había practicado?"
+      ],
+      "evidence": [
+        {
+          "tag": "Etiqueta del disfraz",
+          "text": "La barba aún lleva la etiqueta de una tienda de disfraces de Papá Noel. Alguien rodeó la fecha límite para devolverla.",
+          "ask": "¿Quién devuelve la barba y cuándo?"
+        },
+        {
+          "tag": "Nota del abogado",
+          "text": "Pettigrew anotó: «La mujer del velo sabe dónde está la llave de repuesto. Sugiere que no es una prima lejana».",
+          "ask": "¿Dónde dijeron que estaba la llave?"
+        },
+        {
+          "tag": "Borrador del obituario",
+          "text": "Una esquela escrita con su letra elogia el «legendario guiso picante» y la «postura perfecta» de alguien.",
+          "ask": "¿De quién era el guiso picante y qué llevaba?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Tadeo llegó con un camión y una copia firmada de un testamento más reciente.",
+          "ask": "¿Qué le prometieron a Tadeo?"
+        },
+        {
+          "text": "El abogado dice que los herederos solo heredan si el difunto sigue difunto treinta días.",
+          "ask": "¿Dónde van a estar muertos durante treinta días?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "detective-007",
+      "title": "La cena no termina",
+      "charge": "Se llevaron el candelabro de una cena en la que había que resolver un asesinato de mentira. La cena todavía no termina.",
+      "brief": "El anfitrión no puede revelar al asesino sin el candelabro. Doce invitados siguen en la mesa desde el viernes. Uno pide que lo asesinen solo para poder irse.",
+      "place": "Posada Hawthorne, comedor privado",
+      "time": "Desde el viernes, 7:45 p. m.",
+      "known": [
+        "Vieron un bulto con forma de candelabro en su bolso o mochila.",
+        "Dejaron sus folletos de personaje boca abajo en las sillas.",
+        "También falta el carrito de los postres."
+      ],
+      "questions": [
+        "¿Qué personajes interpretaban?",
+        "¿Cuándo tomaron el candelabro?",
+        "¿Dónde está ahora?",
+        "¿Quién era el asesino, según ustedes?",
+        "¿Qué dijeron que hacían cuando dejaron la mesa?",
+        "¿Qué postre se llevaron?"
+      ],
+      "followUps": [
+        "¿Contra qué chocó el candelabro en su auto?",
+        "¿Quién imitó un acento y de dónde era el acento?",
+        "¿Con qué lo encendieron en casa?",
+        "¿Quién notó que se fueron?"
+      ],
+      "evidence": [
+        {
+          "tag": "Gotas de cera",
+          "text": "Un rastro de cera roja va de la posada a un lavadero de autos abierto 24 horas y luego se detiene.",
+          "ask": "¿Qué estaban lavando?"
+        },
+        {
+          "tag": "Tarjeta de personaje",
+          "text": "Una tarjeta dice «Lady Ashby: temes al candelabro. Nunca debes tocarlo». Tiene una huella de pulgar.",
+          "ask": "¿Por qué lo tocaron?"
+        },
+        {
+          "tag": "Mensaje de un invitado",
+          "text": "Un invitado les escribió a las 3 a. m.: «Sé que fueron ustedes. No diré nada si traen de vuelta el pastel de queso».",
+          "ask": "¿Dónde está el pastel de queso?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El anfitrión reemplazó el candelabro con una linterna y los invitados se niegan a aceptarla.",
+          "ask": "¿Qué van a traer de vuelta y en qué estado?"
+        },
+        {
+          "text": "Llamaron a la policía porque falta un candelabro del vestíbulo de la posada, valorado en 3.000 dólares.",
+          "ask": "¿Cuál se llevaron?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "detective-008",
+      "title": "Robo alfabético",
+      "charge": "Entraron a la bóveda de un banco y solo la reorganizaron.",
+      "brief": "El lunes a las ocho de la mañana, la bóveda de Ahorros Lakewood estaba abierta. No faltaba nada. Las cajas de seguridad estaban ordenadas por color y en el piso había una etiquetadora todavía tibia.",
+      "place": "Ahorros Lakewood, bóveda",
+      "time": "Domingo, 2:00 a 6:00 a. m.",
+      "known": [
+        "Todos los billetes quedaron orientados en el mismo sentido.",
+        "Dejaron atrás una lista titulada «Cosas que nos molestan».",
+        "La silla del gerente se movió quince centímetros hacia la luz."
+      ],
+      "questions": [
+        "¿Qué color pusieron más cerca de la puerta?",
+        "¿Cómo abrieron la puerta de la bóveda?",
+        "¿Qué era el punto uno de la lista?",
+        "¿Qué comieron durante el descanso?",
+        "¿Quién manejaba la etiquetadora?",
+        "¿Qué etiquetaron como «VARIOS»?"
+      ],
+      "followUps": [
+        "¿Qué desacuerdo tuvieron sobre las monedas de un centavo?",
+        "¿Cuál de ustedes limpió el piso?",
+        "¿Qué tiraron?",
+        "¿Qué dejaron como sugerencia?"
+      ],
+      "evidence": [
+        {
+          "tag": "Orden de cajas",
+          "text": "Cuarenta y dos cajas transparentes con tapa se entregaron al banco a la 1:40 a. m. a su nombre.",
+          "ask": "¿Dónde pusieron las tapas extra?"
+        },
+        {
+          "tag": "Plano de la bóveda",
+          "text": "Un boceto de la bóveda tiene un área marcada que dice «DE ESTO les estaba hablando».",
+          "ask": "¿De qué se trataba?"
+        },
+        {
+          "tag": "Huella de calcetín",
+          "text": "Se distinguen dos rastros de pisadas en calcetines. Una huella muestra el dedo gordo desnudo: el calcetín tenía un agujero.",
+          "ask": "¿De quién es el dedo y por qué los calcetines?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Al gerente le encanta y quiere contratarlos para el resto de las sucursales, fuera de horario.",
+          "ask": "¿Cuánto cobran por hora y cuál es su única regla?"
+        },
+        {
+          "text": "La caja de un cliente ahora guarda la llave de una segunda bóveda que nadie conocía.",
+          "ask": "¿De dónde salió esa llave?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "detective-009",
+      "title": "El auto compartido",
+      "charge": "Siguieron al detective que los seguía, y ahora los tres comparten el auto.",
+      "brief": "Alguien contrató al detective privado Frank Duval para que los vigilara. Ahora Duval tiene una llave de repuesto de su auto, pide siempre el mismo café y los martes se sienta adelante.",
+      "place": "Ruta 9 al centro",
+      "time": "Días de semana, 7:30 a. m.",
+      "known": [
+        "En su informe, Duval le cuenta a su cliente sobre todo qué música ponen ustedes en el auto.",
+        "Cada uno empezó a llamarlo con un apodo distinto.",
+        "Ahora hay una lupa en su guantera."
+      ],
+      "questions": [
+        "¿Qué le dijeron a Duval la primera vez que tocaron la ventanilla de su auto?",
+        "¿Quién sugirió compartir el auto?",
+        "¿Cuál es el pedido de café de Duval?",
+        "¿De qué se queja más?",
+        "¿Quién lo contrató, según él?",
+        "¿Quién se sienta adelante los viernes?"
+      ],
+      "followUps": [
+        "¿Qué encontraron en el compartimento de equipaje del auto de Duval?",
+        "¿Cuál de ustedes es su favorito?",
+        "¿Qué cantaron juntos?",
+        "¿Qué le ayudaron a escribir en el informe?"
+      ],
+      "evidence": [
+        {
+          "tag": "Recibos de gasolina",
+          "text": "Los recibos de gasolina tienen la cuenta dividida entre tres y una nota: «F. D. debe 1,40 dólares. F. D. no está de acuerdo».",
+          "ask": "¿Cuál es la disputa?"
+        },
+        {
+          "tag": "Foto de vigilancia",
+          "text": "Una foto del propio Duval muestra a los dos dormidos atrás mientras él maneja, sosteniendo su sándwich.",
+          "ask": "¿De quién era el sándwich?"
+        },
+        {
+          "tag": "Factura al cliente",
+          "text": "A su cliente le cobraron «tiempo de calidad con los sujetos» y «un pastel de cumpleaños».",
+          "ask": "¿De quién era el cumpleaños y qué decía el pastel?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La clienta de Duval es pariente de ustedes. El lunes se suma al viaje en auto.",
+          "ask": "¿Dónde se sienta y cuál es su apodo?"
+        },
+        {
+          "text": "Un segundo detective empezó a seguir a Duval, que dice que no le importa.",
+          "ask": "¿El nuevo consigue asiento y quién decide?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "detective-010",
+      "title": "Descuento por fantasma",
+      "charge": "Hicieron creer que un faro estaba embrujado para que le bajaran el precio.",
+      "brief": "El faro de Punta Gaviota estaba en venta por 420.000 dólares. Tras once noches de gemidos y un suéter flotante, el vendedor bajó el precio a 900. Ustedes intentaron dejárselo en 850.",
+      "place": "Faro de Punta Gaviota, sala de la linterna",
+      "time": "Once noches de octubre",
+      "known": [
+        "En la escalera encontraron una caña de pescar con un suéter atado al extremo.",
+        "Una agente inmobiliaria dice que el fantasma preguntó por el techo.",
+        "Sus botas huelen mucho a carnada."
+      ],
+      "questions": [
+        "¿Cómo se llamaba el fantasma?",
+        "¿Quién gemía?",
+        "¿De dónde salió el suéter?",
+        "¿Qué quería el fantasma, oficialmente?",
+        "¿Cómo entraban de noche?",
+        "¿Qué comían allá arriba?"
+      ],
+      "followUps": [
+        "¿Qué dijeron por la sirena del faro?",
+        "¿Cuál de ustedes se asustó de verdad y de qué?",
+        "¿Qué hizo el perro del vendedor?",
+        "¿Cuánto habrían pagado si los presionaban?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bocina",
+          "text": "Una bocina portátil en la escalera reproduce una pista titulada «Gemido 3 (el mejor)».",
+          "ask": "¿Quién grabó el Gemido 3 y dónde?"
+        },
+        {
+          "tag": "Inspección de la casa",
+          "text": "Un inspector que contrataron anota: «Techo bien. Cimientos bien. El fantasma pide una segunda opinión».",
+          "ask": "¿Qué le dijo el fantasma al inspector?"
+        },
+        {
+          "tag": "Informe de gaviota",
+          "text": "Vieron a una gaviota con una sábana blanca diminuta, que ahora se niega a soltar.",
+          "ask": "¿Cómo le pusieron la sábana a la gaviota?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Apareció un segundo fantasma y la agente dice que está subiendo el precio.",
+          "ask": "¿Cómo describe tu cómplice al fantasma nuevo?"
+        },
+        {
+          "text": "La tía del vendedor dice que el fantasma real del faro es su difunto esposo y está furioso.",
+          "ask": "¿Qué le dijeron a él?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "detective-011",
+      "title": "El muñeco habló",
+      "charge": "Pasaron joyas de contrabando dentro de un muñeco de ventrílocuo, y el muñeco habló.",
+      "brief": "En la aduana, el señor Botones respondió preguntas durante cuarenta minutos. Ninguno de ustedes movió los labios. El muñeco habló de un collar, un almacén y el dueño del lugar donde viven.",
+      "place": "Aduana de Puerto Hadley, carril 2",
+      "time": "Jueves, 4:40 p. m.",
+      "known": [
+        "Del cuello de la camisa del muñeco se deslizó un collar de perlas.",
+        "Dijeron que el número se llama «Dos tipos y un tipo».",
+        "Ninguno de ustedes sabe hacer ventriloquia de verdad."
+      ],
+      "questions": [
+        "¿Qué voz tiene el señor Botones?",
+        "¿Quién lo sostenía?",
+        "¿Cuál dijeron que es el mejor chiste del número?",
+        "¿Dónde compraron el muñeco?",
+        "¿En qué parte de él pusieron las joyas?",
+        "¿Qué le preguntó el oficial primero?"
+      ],
+      "followUps": [
+        "¿Qué dijo el señor Botones de uno de ustedes?",
+        "¿Qué fingieron estar haciendo mientras hablaba el señor Botones?",
+        "¿Qué parte del espectáculo presentaron como demostración?",
+        "¿Qué le dieron de comer en el avión?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pase de abordar",
+          "text": "Un pase de abordar para el asiento 14C está a nombre de «Sr. B. Botones» y pagado por completo.",
+          "ask": "¿Quién se sentó a su lado?"
+        },
+        {
+          "tag": "Anuncio del espectáculo",
+          "text": "Un volante de un centro de jubilados anuncia su número el sábado, bajo una nota: «NO dejen que cuente historias».",
+          "ask": "¿Qué historias no quieren que cuente el señor Botones?"
+        },
+        {
+          "tag": "Grabadora oculta",
+          "text": "Una grabadora diminuta apareció en la cabeza del muñeco con un archivo titulado «respuestas, por si acaso».",
+          "ask": "¿Qué hay en la primera respuesta?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El oficial decidió interrogar a cada uno de ustedes a través del muñeco.",
+          "ask": "¿Qué dice el señor Botones de tu cómplice?"
+        },
+        {
+          "text": "El señor Botones está dispuesto a declarar contra ustedes si le dan su propio asiento en la audiencia.",
+          "ask": "¿Qué trato le ofrecen?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "detective-012",
+      "title": "Bonita caligrafía",
+      "charge": "Enviaron cartas anónimas a todos los miembros del club de jardinería.",
+      "brief": "Los veintitrés miembros del Club de Jardinería Rosewood recibieron una carta en papel lavanda que decía «Sé lo de sus tomates». Siete han confesado cosas.",
+      "place": "Buzones de Rosewood",
+      "time": "Enviadas el lunes, 6 a. m.",
+      "known": [
+        "La letra es la más fina que la policía haya visto.",
+        "Había una sola violeta prensada en cada sobre.",
+        "A su juego de caligrafía le falta la plumilla azul."
+      ],
+      "questions": [
+        "¿Qué saben de los tomates?",
+        "¿Quién escribió y quién lamió las estampillas?",
+        "¿Qué decía la carta a la presidenta?",
+        "¿Dónde recogieron las violetas?",
+        "¿Con qué nombre firmaron las cartas?",
+        "¿Qué miembro empezó esto?"
+      ],
+      "followUps": [
+        "¿Qué admitió la séptima persona que confesó?",
+        "¿Qué comieron en la mesa de escritura?",
+        "¿Cuál de ustedes también recibió una carta?",
+        "¿Qué derramaron sobre la carta cuatro?"
+      ],
+      "evidence": [
+        {
+          "tag": "Librito de estampillas",
+          "text": "En su bolso hay un librito de estampillas empezado. Todas las estampillas llevan la imagen de un tomate.",
+          "ask": "¿Por qué estampillas de tomate?"
+        },
+        {
+          "tag": "Servilleta de cafetería",
+          "text": "En una servilleta de cafetería alguien ordenó a los miembros del club bajo el título «Los que más tienen que ocultar».",
+          "ask": "¿Quién está en el número uno?"
+        },
+        {
+          "tag": "Cuenta de fertilizante",
+          "text": "Un vivero le cobró a la presidenta del club un envío secreto. En el comprobante de entrega figura el nombre de uno de ustedes.",
+          "ask": "¿Qué llevaron y a quién?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El club los eligió secretarios y quiere el próximo boletín con esa letra.",
+          "ask": "¿Cuál es el primer escándalo del boletín?"
+        },
+        {
+          "text": "Una socia dice que recibió otra carta. No la enviaron ustedes y está escrita con una letra todavía más bonita.",
+          "ask": "¿Quién creen que la escribió?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "detective-013",
+      "title": "A pescar en el barco",
+      "charge": "Hicieron trampa en una partida de póker con apuestas altas jugando a «A pescar», un juego de cartas para niños.",
+      "brief": "El bote del póker a bordo del Lodoso llegó a 90.000 dólares antes de que nadie notara la trampa. Uno de ustedes le pedía los sietes a un empresario petrolero. Él se los daba cada vez.",
+      "place": "El Lodoso, sala de juegos de cartas",
+      "time": "Sábado, pasada la medianoche",
+      "known": [
+        "Sus mangas guardaban un abanico pequeño y una baraja de cartas infantiles.",
+        "Un hombre de traje blanco perdió su barco.",
+        "La señal entre ustedes incluía un gajo de limón."
+      ],
+      "questions": [
+        "¿Cuál era la señal con el limón?",
+        "¿Cuál de ustedes se sentó a la mesa?",
+        "¿Qué decían antes de pedir sietes?",
+        "¿Qué ganaron primero?",
+        "¿Dónde escondieron las cartas extra?",
+        "¿Cómo se llamaron a sí mismos en la mesa?"
+      ],
+      "followUps": [
+        "¿Cuánto le pagaron al crupier?",
+        "¿Qué bebida pidieron y cuántas?",
+        "¿Qué pasó cuando el petrolero dijo «a pescar»?",
+        "¿Dónde está la gorra del capitán del barco?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carta de pez",
+          "text": "Una carta de juego infantil con un pulpo sonriente apareció en el sombrero del petrolero.",
+          "ask": "¿Por qué le dieron una carta?"
+        },
+        {
+          "tag": "Escritura",
+          "text": "En el documento de propiedad del barco de vapor consta que los nuevos dueños son «Dos amigos del pulpo».",
+          "ask": "¿Cómo van a llamar al barco?"
+        },
+        {
+          "tag": "Relato del marinero",
+          "text": "Un marinero dice que los vio practicando al anochecer, con una caña de pescar de juguete.",
+          "ask": "¿Qué estaban pescando?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El empresario petrolero dice que él también hacía trampa. Jugaba a «La solterona», el juego infantil en el que pierde quien se queda con la carta sin pareja.",
+          "ask": "¿Cómo arreglaron con él?"
+        },
+        {
+          "text": "El barco ya zarpó. Ustedes son legalmente los responsables, pero nadie sabe manejarlo.",
+          "ask": "¿Quién está al timón y hacia dónde van?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "detective-014",
+      "title": "Espías que leen",
+      "charge": "Robaron el libro de códigos de un club de lectura de espías jubilados.",
+      "brief": "Seis exagentes se reúnen los miércoles a comentar novelas y son muy buenos para notar cosas. Su libro de códigos se fue en un bolso con forma de gato.",
+      "place": "Cafetería de Lou, mesa del fondo",
+      "time": "Miércoles, después del pastel",
+      "known": [
+        "Se inscribieron como «Pat y Pat» la semana pasada.",
+        "Ninguno de ustedes leyó el libro asignado.",
+        "Un hombre llamado Vasili, de 84 años, los siguió a casa a paso muy lento."
+      ],
+      "questions": [
+        "¿Qué libro dijeron que leyeron?",
+        "¿Qué dijeron de su final?",
+        "¿Quién agarró el libro de códigos?",
+        "¿Cuál era la contraseña para entrar?",
+        "¿Qué pastel pidieron?",
+        "¿Dónde está escondido el libro de códigos ahora?"
+      ],
+      "followUps": [
+        "¿Qué espía los descubrió primero?",
+        "¿Qué comieron mientras los interrogaban?",
+        "¿Cuál de ustedes se hizo el dormido?",
+        "¿Qué decía la página uno del libro de códigos?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bolso con forma de gato",
+          "text": "Un bolso con forma de gato está en su perchero. Dentro hay unos lentes de lectura con una cámara diminuta.",
+          "ask": "¿Qué han estado filmando?"
+        },
+        {
+          "tag": "Nota descifrada",
+          "text": "En su puerta apareció una nota cifrada. El mensaje dice: «Devuelvan el libro. También traigan papas fritas».",
+          "ask": "¿Cómo supieron qué decía?"
+        },
+        {
+          "tag": "Registro de llamadas",
+          "text": "A las dos de la madrugada, uno de ustedes llamó a un número guardado como «La Tía».",
+          "ask": "¿Qué le dijeron a la Tía?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Los espías dicen que el libro es falso y que el real está en el pastel.",
+          "ask": "¿A dónde fue su pastel?"
+        },
+        {
+          "text": "Vasili les ofreció un lugar en el club, con la condición de que ahora sí lean algo.",
+          "ask": "¿Qué sugieren para el próximo mes?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "detective-015",
+      "title": "La estampilla del plátano",
+      "charge": "Cambiaron la estampilla más rara del mundo por una calcomanía de plátano.",
+      "brief": "La estampilla de un centavo «Albatros Púrpura», de 1851, estaba en una vitrina de la exposición del condado. Desde las tres de la tarde hay en su lugar una calcomanía que dice «Maduro y dulce, n.º 4011».",
+      "place": "Salón del Motel Alder, exposición filatélica",
+      "time": "Sábado, 3:00 p. m.",
+      "known": [
+        "Encontraron una cáscara de plátano en la basura junto a la vitrina.",
+        "Le preguntaron a un comerciante qué tan pegajosa creía que era una estampilla.",
+        "Sus pinzas eran nuevas, con la etiqueta del precio puesta."
+      ],
+      "questions": [
+        "¿Cómo abrieron la vitrina?",
+        "¿Quién sostuvo las pinzas?",
+        "¿De dónde salió la calcomanía?",
+        "¿Qué pasó con el plátano?",
+        "¿Dónde está la estampilla ahora mismo?",
+        "¿Qué le dijeron al curador?"
+      ],
+      "followUps": [
+        "¿Qué lamieron por error?",
+        "¿Cuál de ustedes se comió el plátano?",
+        "¿Qué dijeron que coleccionan?",
+        "¿Con cuántas otras calcomanías practicaron?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carta matasellada",
+          "text": "Poco después, el dueño de la vivienda que alquilan recibió el pago en un sobre con la estampilla de un pájaro púrpura.",
+          "ask": "¿Quién mandó el pago del alquiler?"
+        },
+        {
+          "tag": "Lupa",
+          "text": "Una lupa con una mancha de plátano quedó en el puesto de limonada cerca de la salida.",
+          "ask": "¿Qué miraban tan de cerca?"
+        },
+        {
+          "tag": "Tarjeta de coleccionista",
+          "text": "En su bolsillo hay una tarjeta de un coleccionista. En el reverso dice «40.000 dólares, sin preguntas, el martes».",
+          "ask": "¿Qué le respondieron?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El curador prefiere la calcomanía y preguntó de quién es.",
+          "ask": "¿A quién se la atribuyen?"
+        },
+        {
+          "text": "Los tasadores ahora dicen que la calcomanía de plátano es de 1962 y vale más que la estampilla.",
+          "ask": "¿Cómo piensan recuperar la calcomanía?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "detective-016",
+      "title": "Sabotaje de calabaza",
+      "charge": "Sabotearon la calabaza premiada del condado la noche antes del pesaje.",
+      "brief": "La calabaza de Efraín Durán, «Gran Loreta», pesó 640 kilos el viernes y 276 el sábado. Habían cortado una puerta en la parte de atrás. Adentro había una silla.",
+      "place": "Granero de Efraín Durán",
+      "time": "Viernes, 11 p. m. a 3 a. m.",
+      "known": [
+        "Ustedes inscribieron una calabaza propia, del tamaño de un buzón.",
+        "Un cucharón de cocina quedó clavado en el piso de tierra del granero.",
+        "Todavía tienen semillas en el pelo."
+      ],
+      "questions": [
+        "¿Con qué cortaron la puerta?",
+        "¿Dónde dejaron la pulpa de la calabaza?",
+        "¿Quién se sentó en la silla?",
+        "¿Qué le dijeron al perro de Efraín?",
+        "¿Cómo llamaron a su propia calabaza?",
+        "¿Qué les hizo Efraín para que le guardaran rencor?"
+      ],
+      "followUps": [
+        "¿Qué encontraron dentro de Gran Loreta?",
+        "¿Cuál de ustedes se atascó?",
+        "¿Qué bebieron ahí dentro?",
+        "¿Cómo cerraron la puerta?"
+      ],
+      "evidence": [
+        {
+          "tag": "Moldes de pastel",
+          "text": "El viernes a las nueve de la noche alguien compró sesenta bases congeladas para pastel con un cupón a nombre de ustedes.",
+          "ask": "¿Para quién hornearon?"
+        },
+        {
+          "tag": "Radio del granero",
+          "text": "La radio de Efraín estaba sintonizada en una emisora de jazz suave que nadie de su familia escucha.",
+          "ask": "¿Quién eligió la emisora?"
+        },
+        {
+          "tag": "Bota embarrada",
+          "text": "Una bota manchada de naranja, de ustedes, apareció en el techo del granero.",
+          "ask": "¿Cómo subió una bota hasta allá?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Gran Loreta se inscribió en la categoría pequeña y ganó el primer lugar.",
+          "ask": "¿Quién dijeron que la cultivó?"
+        },
+        {
+          "text": "Efraín dice que él la vació primero y quiere saber quién se sentó en su silla.",
+          "ask": "¿Qué guardaba Efraín ahí dentro?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "detective-017",
+      "title": "Resolvieron el caso equivocado",
+      "charge": "Se hicieron pasar por los dos detectives de su propio caso y lo resolvieron mal.",
+      "brief": "A los detectives Ruiz y Kowalczyk les asignaron la caja fuerte desaparecida de la panadería. Dos personas con gabardinas a juego dieron una conferencia de prensa y arrestaron al gato del alcalde.",
+      "place": "Escalinata de la Quinta Comisaría",
+      "time": "Miércoles, 11:15 a. m.",
+      "known": [
+        "Las placas estaban recortadas de una caja de cereal.",
+        "Los detectives de verdad quedaron atrapados en la fila de la ventanilla de un restaurante al que ustedes los mandaron.",
+        "En el tablero de la investigación, en su apartamento, aparecen sus propias fotos, tachadas."
+      ],
+      "questions": [
+        "¿Cuál de ustedes era Ruiz?",
+        "¿Por qué arrestaron al gato?",
+        "¿Dónde está la caja fuerte ahora?",
+        "¿Cuál era su teoría, en una frase?",
+        "¿Qué les dijeron a los reporteros?",
+        "¿Qué pidieron para los detectives reales?"
+      ],
+      "followUps": [
+        "¿Qué dibujaron en el tablero de la investigación?",
+        "¿Cuál de ustedes hizo la voz ronca?",
+        "¿Qué hizo el gato al esposarlo?",
+        "¿Qué le dijeron al alcalde?"
+      ],
+      "evidence": [
+        {
+          "tag": "Recibo de abrigos",
+          "text": "En el recibo por dos gabardinas alquiladas en un teatro hay una nota: «Para lo de la cosa. Talla: seguridad en uno mismo».",
+          "ask": "¿Qué le dijeron al teatro que era la cosa?"
+        },
+        {
+          "tag": "Pan de canela",
+          "text": "En el mostrador dejaron un pan de canela del día anterior con una nota: «Prueba. No comer». Tiene una mordida.",
+          "ask": "¿Quién le dio un mordisco?"
+        },
+        {
+          "tag": "Notas del reportero",
+          "text": "Un reportero escribió: «El detective dijo que la caja está en casa de la tía de su socio. Se retractó enseguida».",
+          "ask": "¿Qué dijeron para retractarse?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Al jefe le gustó la conferencia de prensa y les asignó un segundo caso.",
+          "ask": "¿Cuál es su primer movimiento?"
+        },
+        {
+          "text": "El gato confesó y el alcalde paga sus honorarios legales.",
+          "ask": "¿Qué dijo el gato, según ustedes?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "detective-018",
+      "title": "Falta la última página",
+      "charge": "Recortaron los finales de todo un estante de novelas policiales de la biblioteca y los vendieron a un dólar cada uno.",
+      "brief": "Cuatrocientos doce lectores llegaron a la página 318 sin averiguar quién cometió el crimen. Desde el viernes, un hombre sigue sentado en la mesa 5, diciendo sus teorías en voz alta.",
+      "place": "Biblioteca Pública Carver, pasillo M",
+      "time": "Durante un fin de semana largo",
+      "known": [
+        "Las páginas se cortaron con tijeras, en una línea perfectamente recta.",
+        "Apareció un cartel que decía «Finales: 1 dólar».",
+        "Uno de ustedes renovó su tarjeta esa semana."
+      ],
+      "questions": [
+        "¿En qué sacaron las páginas?",
+        "¿Quién hizo los cortes?",
+        "¿Dónde guardan las páginas?",
+        "¿Qué libro se saltaron y por qué?",
+        "¿Qué le dijeron al bibliotecario?",
+        "¿De quién vendieron primero el final?"
+      ],
+      "followUps": [
+        "¿Cuánto le cobraron a un cliente que volvió por otro final?",
+        "¿Cuál de ustedes los leyó todos y qué lo sorprendió?",
+        "¿Qué hicieron con las notas adhesivas?",
+        "¿Qué adivinó el hombre de la mesa 5?"
+      ],
+      "evidence": [
+        {
+          "tag": "Caja de zapatos",
+          "text": "Una caja de zapatos etiquetada «Finales, A a K» está bajo su cama. Falta la de «L a Z».",
+          "ask": "¿Dónde está la segunda caja?"
+        },
+        {
+          "tag": "Solicitud de reserva",
+          "text": "El bibliotecario dejó un aviso en su ficha: «Le contaron el final a una señora muy simpática llamada Peg».",
+          "ask": "¿Qué le dijeron a Peg?"
+        },
+        {
+          "tag": "Confeti",
+          "text": "Un montoncito de márgenes de páginas apareció en el portavasos de su auto, con notas a lápiz.",
+          "ask": "¿Qué escribieron en los márgenes?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Los usuarios ahora prefieren adivinar y empezaron una quiniela.",
+          "ask": "¿Cómo están ajustando las probabilidades?"
+        },
+        {
+          "text": "Una autora invitada leerá el capítulo final de su novela a las seis de la tarde. Ustedes se llevaron la última página.",
+          "ask": "¿Qué final le entregarán si no lo encuentran?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "detective-019",
+      "title": "Examen de manejo",
+      "charge": "Contrataron a un chofer para la huida. Resultó que estaba en pleno examen de manejo.",
+      "brief": "El auto en el que huyeron de la joyería se detenía por completo en cada señal de alto. El examinador de manejo tomaba notas en el asiento del copiloto mientras ustedes le pedían a Kevin que acelerara.",
+      "place": "Calle Olmo, frente a Joyería Pemberton",
+      "time": "Lunes, 2:05 p. m.",
+      "known": [
+        "El chofer tiene diecinueve años y se llama Kevin.",
+        "El examinador no soltó en ningún momento la tabla con la hoja de evaluación.",
+        "Kevin aprobó, con una nota que elogia su compostura."
+      ],
+      "questions": [
+        "¿Dónde encontraron a Kevin?",
+        "¿En qué le dijeron a Kevin que consistía el trabajo?",
+        "¿Quién subió primero y dónde se sentaron?",
+        "¿Qué le dijeron al examinador?",
+        "¿Qué llevaban en la bolsa?",
+        "¿Dónde los dejó Kevin al final?"
+      ],
+      "followUps": [
+        "¿Qué hizo Kevin en el semáforo amarillo?",
+        "¿Cuál de ustedes gritó y qué?",
+        "¿Cuánto le quedaron debiendo a Kevin?",
+        "¿Qué música puso el examinador?"
+      ],
+      "evidence": [
+        {
+          "tag": "Hoja del examen",
+          "text": "El formulario anota «dos pasajeros tranquilos, uno con pasamontañas» y no le resta puntos a Kevin.",
+          "ask": "¿Quién llevaba el pasamontañas y por qué?"
+        },
+        {
+          "tag": "Foto del estacionamiento",
+          "text": "El auto está estacionado de forma impecable frente a la comisaría, con su bolsa en el techo.",
+          "ask": "¿Por qué se detuvieron ahí?"
+        },
+        {
+          "tag": "Nota de agradecimiento",
+          "text": "La madre de Kevin escribió: «Gracias por ayudarlo a mantener la calma. Dice que le dieron muchos ánimos».",
+          "ask": "¿A qué animaron a Kevin, exactamente?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Kevin quiere una recomendación para un trabajo de reparto y los puso como exjefes.",
+          "ask": "¿Qué dirán de Kevin?"
+        },
+        {
+          "text": "El examinador pidió su parte: un tercio.",
+          "ask": "¿Qué le ofrecieron al examinador?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "detective-020",
+      "title": "Devuélvanlo",
+      "charge": "Entraron a la sala de evidencias de la policía para devolver algo.",
+      "brief": "La policía encontró abierto el casillero de pruebas. Había un objeto nuevo, envuelto en un paño de cocina: el adorno de un pastel de bodas, registrado en un caso cerrado en 2009.",
+      "place": "Tercera Comisaría, sótano",
+      "time": "Domingo, 3:50 a. m.",
+      "known": [
+        "Firmaron el registro como «Oficial Dewey» y «Oficial También Dewey».",
+        "No quedó ni una galleta de mantequilla de maní en la máquina expendedora.",
+        "Pegaron una tarjeta de agradecimiento al casillero."
+      ],
+      "questions": [
+        "¿Qué ropa llevaban las dos figuras del adorno del pastel?",
+        "¿Cuándo se llevaron el adorno?",
+        "¿Qué decía la tarjeta?",
+        "¿Cómo pasaron la recepción?",
+        "¿Quién montó guardia?",
+        "¿Por qué tenía que volver esta semana?"
+      ],
+      "followUps": [
+        "¿Qué se llevaron además de las galletas?",
+        "¿Qué leyeron mientras estaban ahí abajo?",
+        "¿Quién llevaba uniforme y de dónde lo sacó?",
+        "¿Qué le dijeron al sargento de noche?"
+      ],
+      "evidence": [
+        {
+          "tag": "Expediente",
+          "text": "El expediente de 2009 tiene una nota adhesiva nueva: «Perdón por la demora. Estaba en el congelador».",
+          "ask": "¿De quién era el congelador y cuánto tiempo estuvo ahí el adorno?"
+        },
+        {
+          "tag": "Paño de cocina",
+          "text": "El paño de cocina tiene bordado un apellido que pertenece a uno de ustedes.",
+          "ask": "¿Quién de la familia estuvo involucrado en 2009?"
+        },
+        {
+          "tag": "Audio de recepción",
+          "text": "Se oye al sargento de la recepción decir: «¿Otra vez? Está bien, pero rápido. Y quiero la receta».",
+          "ask": "¿Qué le prometieron al sargento?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Avisaron a la dueña original del objeto y va en camino.",
+          "ask": "¿Qué le dirán a ella?"
+        },
+        {
+          "text": "Falta un segundo objeto del casillero desde su visita.",
+          "ask": "¿Qué se llevaron a casa sin querer?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "detective-021",
+      "title": "La silla de dos millones",
+      "charge": "Pujaron uno contra el otro en una subasta hasta deber dos millones de dólares por una silla.",
+      "brief": "El lote 62 era una silla de madera con una pata corta. Dos postores en extremos opuestos de la sala intercambiaron ofertas durante diecinueve minutos. Eran ustedes.",
+      "place": "Sala de Subastas Sterling",
+      "time": "Jueves, 4:18 p. m.",
+      "known": [
+        "Cada uno creía que el otro era un belga adinerado.",
+        "Uno de ustedes levantó al revés el cartel con su número de postor.",
+        "Ninguno de ustedes tiene dos millones."
+      ],
+      "questions": [
+        "¿Qué creían que tenía de especial la silla?",
+        "¿Quién pujó primero y cuánto?",
+        "¿Dónde estaba sentado cada uno?",
+        "¿Qué disfraz llevaba cada uno?",
+        "¿Cómo se dieron cuenta de que estaban pujando uno contra el otro?",
+        "¿Qué le dijeron al subastador?"
+      ],
+      "followUps": [
+        "¿A qué asintieron por accidente?",
+        "¿Quién sostenía al revés el cartel con el número?",
+        "¿Qué está escondido en la pata corta?",
+        "¿Dónde está la silla ahora?"
+      ],
+      "evidence": [
+        {
+          "tag": "Catálogo de subasta",
+          "text": "En su catálogo hay un círculo alrededor del lote 62. Una nota dice «A ella le va a encantar» y otra, con distinta letra, «A ÉL le va a encantar».",
+          "ask": "¿A quién creían que le iba a encantar la silla?"
+        },
+        {
+          "tag": "Fósforos",
+          "text": "Una caja de fósforos de un bar tiene un sistema de señas a lápiz: «tirar de la oreja significa alto». No se siguió.",
+          "ask": "¿Quién se tiró de la oreja y quién ignoró la señal?"
+        },
+        {
+          "tag": "Tasación",
+          "text": "Un tasador valora la silla en 19 dólares y nota un chicle de interés histórico.",
+          "ask": "¿De quién es el chicle?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un museo ofrece 2,1 millones, si pueden explicar la historia de la silla.",
+          "ask": "¿Quién se sentó en esta silla, según ustedes?"
+        },
+        {
+          "text": "La casa de subastas acepta que paguen la silla trabajando para ellos. Ya tiene listo un contrato de doce años.",
+          "ask": "¿Qué trabajo tomará cada uno?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    }
+  ]
+}

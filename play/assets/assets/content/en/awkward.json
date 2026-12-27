@@ -1,0 +1,1185 @@
+{
+ "schema": 1,
+ "version": 1,
+ "lang": "en",
+ "category": "awkward",
+ "pack": "awkward",
+ "cases": [
+  {
+   "id": "awkward-001",
+   "title": "Third Row",
+   "charge": "You organized a funeral for a man who was alive, and he sat in the third row.",
+   "brief": "Services for Walt Brubaker were held Saturday with flowers, a slide show and a ham. Walt attended. He had been at his sister's in Ohio with no cell signal.",
+   "place": "Fernwood Chapel, small hall",
+   "time": "Saturday, 11 a.m.",
+   "known": [
+    "One of you delivered the eulogy while Walt took notes.",
+    "The program used a photo of Walt at a car wash.",
+    "Donations went to a charity Walt dislikes."
+   ],
+   "questions": [
+    "How did you hear Walt had died?",
+    "Which hymn did you pick?",
+    "What did you say in the eulogy about his cooking?",
+    "When did you notice him?",
+    "What did Walt say to you at the coffee urn?",
+    "Who paid for the ham?"
+   ],
+   "followUps": [
+    "What charity did you choose, and why does Walt hate it?",
+    "Who cried the hardest?",
+    "What did the slide show end on?",
+    "What did you do with Walt's lawn mower?"
+   ],
+   "evidence": [
+    {
+     "tag": "Guest register",
+     "text": "Walt signed the book under 'Friend of the deceased' and added 'a solid man.'",
+     "ask": "What did you say when you saw that?"
+    },
+    {
+     "tag": "Cardigan",
+     "text": "Walt's favorite cardigan, donated by one of you to a thrift store on Friday.",
+     "ask": "Who took the cardigan and where is it now?"
+    },
+    {
+     "tag": "Call from Ohio",
+     "text": "Walt's sister says she heard from a friend that you 'seemed very sure.' Call her back.",
+     "ask": "What made you so sure?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Walt says it was the nicest thing anyone has done for him and wants one every year.",
+     "ask": "What will next year's be like?"
+    },
+    {
+     "text": "Walt has seen the bills and would like to know why you charged it to him.",
+     "ask": "What do you tell Walt?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-002",
+   "title": "Not at You",
+   "charge": "You waved back at someone who was not waving at you, and now you are in their family.",
+   "brief": "At the county fair a woman waved past you to her cousin. You waved with both hands. Eight months later you are listed in the Delgado family holiday newsletter.",
+   "place": "County fair, lemonade stand",
+   "time": "August 14, 3:20 p.m.",
+   "known": [
+    "Grandma Delgado calls one of you 'mijo.'",
+    "You have been assigned to bring the dessert at Easter.",
+    "The actual cousin has stopped getting invited."
+   ],
+   "questions": [
+    "What name do they think is yours?",
+    "How did you say you are related?",
+    "Which family member asks the most about you?",
+    "What dessert are you bringing?",
+    "What inside joke do you now know?",
+    "What did the real cousin say to you?"
+   ],
+   "followUps": [
+    "Where did you say you grew up?",
+    "What did you borrow from them?",
+    "Who do you pretend to remember from childhood?",
+    "What did you get Grandma for her birthday?"
+   ],
+   "evidence": [
+    {
+     "tag": "Family newsletter",
+     "text": "Page 2 announces your partner's 'new job at the lighthouse' with a photo.",
+     "ask": "Where did that job come from?"
+    },
+    {
+     "tag": "Matching shirts",
+     "text": "Two green reunion shirts with your names ironed on, one crooked and smelling of chili.",
+     "ask": "What happened at the chili cook-off?"
+    },
+    {
+     "tag": "Kid's drawing",
+     "text": "A nine-year-old drew the family tree with you on it, next to a dog, labeled 'TRUSTED.'",
+     "ask": "What did you do to earn 'trusted'?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Grandma Delgado is rewriting her will and would like a private lunch with you both.",
+     "ask": "What will you order, and what will you admit?"
+    },
+    {
+     "text": "The real cousin has hired a genealogist.",
+     "ask": "What is your ancestor's name and trade?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-003",
+   "title": "Reunion Committee",
+   "charge": "You attended a stranger's family reunion four years in a row, and now you run it.",
+   "brief": "The Whitlocks of Branson met you at a picnic shelter in 2022 and assumed you were Aunt Lil's side. There is no Aunt Lil's side. This summer is your turn.",
+   "place": "Pine Ridge Park, shelter 3",
+   "time": "Every third Saturday of June",
+   "known": [
+    "You are in the group photo four years running.",
+    "You are the only ones who know where the folding tables are.",
+    "Uncle Ray lent you 60 dollars."
+   ],
+   "questions": [
+    "Who did you claim to be descended from?",
+    "What did you bring the first year?",
+    "Who is your favorite Whitlock?",
+    "What is the theme for this summer?",
+    "What did you tell them about where you live?",
+    "What did you spend Ray's money on?"
+   ],
+   "followUps": [
+    "What game do you always win?",
+    "Which Whitlock is suspicious of you?",
+    "What story about your childhood do they quote back?",
+    "Where do the folding tables live?"
+   ],
+   "evidence": [
+    {
+     "tag": "Trophy",
+     "text": "The 2023 Horseshoe Champion trophy with your partner's name engraved on it, displayed on your TV.",
+     "ask": "Who did you beat in the final?"
+    },
+    {
+     "tag": "Potluck signup",
+     "text": "A sheet with 'potato salad' next to your names, four years straight, underlined by an aunt.",
+     "ask": "What did the aunt say about the potato salad?"
+    },
+    {
+     "tag": "Quilt square",
+     "text": "A new square on the Whitlock quilt shows two people and a canoe.",
+     "ask": "What happened in the canoe?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A distant relative is coming from Perth with the family Bible. You are not in it.",
+     "ask": "How do you explain your absence from the Bible?"
+    },
+    {
+     "text": "Aunt Lil has been found. She is real, lives in Tulsa and will be attending.",
+     "ask": "What will you say to her first?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-004",
+   "title": "Pink or Blue",
+   "charge": "You went to the wrong gender reveal and revealed it.",
+   "brief": "The Pattersons had not yet cut their cake. You arrived two houses early, saw a balloon, popped it and said 'It is a boy.' They were planning to reveal on Sunday.",
+   "place": "14 Larkspur Lane, backyard",
+   "time": "Saturday, 2:05 p.m.",
+   "known": [
+    "You brought a gift meant for a different couple.",
+    "The mother-to-be had not told her own mother.",
+    "The balloon had been intended for a quiet moment."
+   ],
+   "questions": [
+    "Who popped the balloon?",
+    "What did you say as it popped?",
+    "What was in your gift?",
+    "Which house were you supposed to be at?",
+    "What did the mother say to you?",
+    "What did you eat before anyone noticed?"
+   ],
+   "followUps": [
+    "How long did you stay after?",
+    "What did you offer to fix it?",
+    "What did you call the baby?",
+    "Who followed you to your car?"
+   ],
+   "evidence": [
+    {
+     "tag": "Frosting knife",
+     "text": "A cake knife stuck in blue frosting and a smear of icing on the sliding door handle.",
+     "ask": "Which of you touched the cake?"
+    },
+    {
+     "tag": "Wrong envelope",
+     "text": "Addressed to 'Mike and Jess,' containing 25 dollars and a note about their twins.",
+     "ask": "Who are Mike and Jess, and are there twins?"
+    },
+    {
+     "tag": "Neighbor's video",
+     "text": "A grandmother filmed the moment and posted it with the caption 'who are these people.'",
+     "ask": "What did you say to the camera?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The ultrasound was wrong. It is a girl. The Pattersons want you to tell the grandmother.",
+     "ask": "How do you tell her?"
+    },
+    {
+     "text": "The Pattersons are so pleased that you have been asked to name the baby.",
+     "ask": "What name, and who is it after?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-005",
+   "title": "Fluent",
+   "charge": "You pretended to speak Portuguese and have now been hired as interpreters.",
+   "brief": "At a dinner you said 'obrigado' with great confidence. A regional olive oil firm took you at your word. A delegation from Porto lands on Thursday.",
+   "place": "Bellamy Foods, conference room",
+   "time": "Thursday, 10 a.m.",
+   "known": [
+    "Your business cards say 'Senior Lusophone Liaisons.'",
+    "One of you has been practicing with a children's cartoon.",
+    "The fee is 3,000 dollars, half paid."
+   ],
+   "questions": [
+    "Where did you say you learned it?",
+    "What did you say means 'olive oil'?",
+    "What is your made-up phrase for 'contract'?",
+    "Who speaks first at the meeting?",
+    "What did you tell the client about your accent?",
+    "What did you spend the deposit on?"
+   ],
+   "followUps": [
+    "What is your signal when you are stuck?",
+    "Which cartoon did you study?",
+    "What did you promise the delegation would get?",
+    "Who in Porto did you claim to know?"
+   ],
+   "evidence": [
+    {
+     "tag": "Phrase cards",
+     "text": "Index cards reading 'Say: Mmm, sim' and 'If stuck, laugh, then say ten seconds of fado.'",
+     "ask": "What do you do when you sing fado?"
+    },
+    {
+     "tag": "Audition tape",
+     "text": "You appear in a scarf, saying 'bom dia' for two minutes and then pointing at a map of Peru.",
+     "ask": "Why are you pointing at Peru?"
+    },
+    {
+     "tag": "Food order",
+     "text": "A catering order for fried sardines and, for reasons unclear, two flags of Brazil.",
+     "ask": "Who ordered the flags?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The lead delegate speaks only about fishing quotas and wants your opinion.",
+     "ask": "What opinion do you translate?"
+    },
+    {
+     "text": "Your own grandmother, who you did not know spoke Portuguese, has arrived.",
+     "ask": "What does she say you told her?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-006",
+   "title": "Between Floors",
+   "charge": "You held an elevator between floors for two hours to avoid small talk.",
+   "brief": "Building staff found the elevator stopped between 3 and 4 with the emergency button taped down. Mr. Osei from 4B was waiting at the lobby the entire time to ask about your weekend.",
+   "place": "Aldwych Apartments, elevator 2",
+   "time": "Wednesday, 6:10 to 8:15 p.m.",
+   "known": [
+    "You had takeout with you.",
+    "You told the intercom you were stuck.",
+    "Neither of you can name one thing you did last weekend."
+   ],
+   "questions": [
+    "Who pressed the stop button?",
+    "What did you tell the intercom?",
+    "Who got the last egg roll, and what was traded for it?",
+    "Which secret came out somewhere in hour two?",
+    "Where did the tape come from?",
+    "What did you say to Mr. Osei at the end?"
+   ],
+   "followUps": [
+    "What did you name the game you invented, and who cheated?",
+    "Who needed the bathroom first?",
+    "What would Mr. Osei have asked?",
+    "What did you write on the wall?"
+   ],
+   "evidence": [
+    {
+     "tag": "Intercom log",
+     "text": "At 7:02 p.m. a voice asked the operator if 4B was 'still out there, holding his mail.'",
+     "ask": "What did the operator answer?"
+    },
+    {
+     "tag": "Ceiling tile",
+     "text": "A ceiling panel is out of place and a man's shoeprint is on the handrail.",
+     "ask": "Who tried to climb, and why?"
+    },
+    {
+     "tag": "Laundry bag",
+     "text": "A basket of clean laundry left in the car, with one of your socks folded into a swan.",
+     "ask": "Who folded the swan?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Mr. Osei was worried and called the fire department, a news van and your mother.",
+     "ask": "What do you tell your mother?"
+    },
+    {
+     "text": "Mr. Osei says he was hoping to give you his spare tickets, which expired at 8.",
+     "ask": "What do you say you had planned instead?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-007",
+   "title": "Incoming Call",
+   "charge": "You faked a phone call to get out of a conversation, and then the phone rang.",
+   "brief": "At the church potluck you told Mrs. Fay you had to take an urgent call from your broker, phone to ear. It rang, loudly. The ringtone was a polka.",
+   "place": "St. Anne's parking lot potluck",
+   "time": "Sunday, 12:45 p.m.",
+   "known": [
+    "You do not have a broker.",
+    "You had already said 'uh huh' three times.",
+    "Mrs. Fay has been following you since."
+   ],
+   "questions": [
+    "What was your fake broker's name?",
+    "What name popped up on the screen?",
+    "Who had set the phone to that ringtone?",
+    "What did you say to Mrs. Fay when it rang?",
+    "What did your partner do to help?",
+    "Where did you go to hide?"
+   ],
+   "followUps": [
+    "What did you say the broker wanted?",
+    "What did you buy, supposedly?",
+    "What was Mrs. Fay talking about?",
+    "Which casserole did you carry off with you?"
+   ],
+   "evidence": [
+    {
+     "tag": "Phone records",
+     "text": "A 14 minute call from your dentist's office, answered during the act.",
+     "ask": "What did the dentist want?"
+    },
+    {
+     "tag": "Portfolio folder",
+     "text": "A folder labeled STOCKS found in your car, containing three coupons and a recipe.",
+     "ask": "What recipe, and who gave it to you?"
+    },
+    {
+     "tag": "Church bulletin",
+     "text": "Next week's prayer list includes 'the young people's troubled investments.'",
+     "ask": "What did Mrs. Fay hear you say?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Mrs. Fay has a nephew who is a real broker and she has set up lunch.",
+     "ask": "What will you say you invest in?"
+    },
+    {
+     "text": "Mrs. Fay recorded the call and is playing it for the choir.",
+     "ask": "What are the choir hearing?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-008",
+   "title": "In Loving Memory",
+   "charge": "You took credit for a stranger's eulogy and have been asked to do three more.",
+   "brief": "A man at a memorial was too upset to speak. He handed you a folded paper and you read it as your own. The reviews were strong. The bookings have begun.",
+   "place": "Lakeside Funeral Home",
+   "time": "Tuesday, 2 p.m.",
+   "known": [
+    "The next eulogy is for a dentist you never met.",
+    "The paper had a coffee stain and a joke about boats.",
+    "The widow has your partner's number."
+   ],
+   "questions": [
+    "What did you say your connection to the deceased was?",
+    "What was the best line you read?",
+    "What did you do when they applauded?",
+    "What is your rate for the next one?",
+    "What story will you tell about the dentist?",
+    "Who has the original paper?"
+   ],
+   "followUps": [
+    "What did the joke about boats say?",
+    "How did you make yourself tear up?",
+    "Which of you takes the second half?",
+    "What did the real author say in the lobby?"
+   ],
+   "evidence": [
+    {
+     "tag": "Funeral program",
+     "text": "Your names are printed as 'Lifelong Companions' of the departed.",
+     "ask": "Who filled out the program?"
+    },
+    {
+     "tag": "Flyer",
+     "text": "A flyer at the funeral home: 'WORDS FOR THE FALLEN, two speakers, fair price.'",
+     "ask": "Who designed the flyer?"
+    },
+    {
+     "tag": "Thank-you card",
+     "text": "The family writes: 'He never owned a boat, but you made us believe he did.'",
+     "ask": "What boat did you describe?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The original author is in the front row at the dentist's service, holding the same paper.",
+     "ask": "What is your opening line?"
+    },
+    {
+     "text": "The widow says her husband spoke of you in a letter, with your names.",
+     "ask": "What does the letter say you did together?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-009",
+   "title": "Meet the Author",
+   "charge": "You joined a book club, never read a book, and are now hosting the author.",
+   "brief": "For two years you have spoken at length about novels you have not opened. Ms. Pruett, who wrote this month's 600 page saga, is coming to your living room.",
+   "place": "Your living room, Maple Court",
+   "time": "Friday, 7:00 p.m.",
+   "known": [
+    "The book's spine is uncracked.",
+    "You have told the club the ending was 'brave.'",
+    "Your copy is being used under a table leg."
+   ],
+   "questions": [
+    "What is the book about, as you told the club?",
+    "Who is your favorite character?",
+    "What snack did you pair with the theme?",
+    "Which chapter did you say moved you?",
+    "What will you ask the author first?",
+    "What did you do to prepare last night?"
+   ],
+   "followUps": [
+    "What happens to the dog at the end?",
+    "What did you say the river symbolized?",
+    "What did you write in the margins?",
+    "Which club member has been watching you closely?"
+   ],
+   "evidence": [
+    {
+     "tag": "Back cover notes",
+     "text": "Index cards copied from the back cover, plus 'do NOT say lighthouse, there is none.'",
+     "ask": "What did you say about the lighthouse before?"
+    },
+    {
+     "tag": "Search history",
+     "text": "'does anyone die in book,' searched six times from your shared tablet.",
+     "ask": "Who did you decide dies?"
+    },
+    {
+     "tag": "Fondue set",
+     "text": "A fondue set borrowed for a book set entirely in a desert.",
+     "ask": "Why did you serve fondue?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The author asks you both to read your favorite passage aloud.",
+     "ask": "What do you read, and who starts?"
+    },
+    {
+     "text": "The author admits she did not write it either. Her cousin did, and he is on the porch.",
+     "ask": "What do you say to the cousin about his book?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-010",
+   "title": "Still in There",
+   "charge": "You hid in the bathroom at a party so long that the owners sold the house.",
+   "brief": "You went in during the Feldmans' housewarming in March. The Feldmans listed, showed and closed. In August a new family opened the door and you said 'occupied.'",
+   "place": "27 Cherry Hill, hall bathroom",
+   "time": "March 9 to August 2",
+   "known": [
+    "Food was passed under the door by a neighbor.",
+    "Your initials are carved in the soap.",
+    "Three open houses took place around you."
+   ],
+   "questions": [
+    "Why did you first go in?",
+    "What did you eat on the first night?",
+    "How did you sleep, and who got the tub?",
+    "What did you say to a real estate agent?",
+    "What did you read in there?",
+    "Who let the new family know you were there?"
+   ],
+   "followUps": [
+    "How did you charge your phones?",
+    "What did you overhear about the price?",
+    "What did the Feldmans leave behind?",
+    "Who did you cry to?"
+   ],
+   "evidence": [
+    {
+     "tag": "Listing photo",
+     "text": "The listing shows a bathroom with 'bonus features' and a pair of feet under the curtain.",
+     "ask": "Whose feet, and why did you move?"
+    },
+    {
+     "tag": "Towel forts",
+     "text": "Every guest towel has been folded into a wall across the bathtub.",
+     "ask": "What was behind the towel wall?"
+    },
+    {
+     "tag": "Delivery receipts",
+     "text": "Forty-one soup deliveries sent to 'the window on the left.'",
+     "ask": "Who paid for the soup?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The new family has a teenager who wants the bathroom for prom.",
+     "ask": "What is your offer to leave?"
+    },
+    {
+     "text": "The Feldmans are moving again and have asked if you would like to come along.",
+     "ask": "What are your conditions?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-011",
+   "title": "Yes, Mom",
+   "charge": "You called the teacher 'Mom' at a conference, and she has filed the paperwork.",
+   "brief": "During a parent conference for your niece, one of you asked Mrs. Albright if you could have a snack, Mom. Mrs. Albright did not laugh. She has a lawyer.",
+   "place": "Room 14, Lincoln Elementary",
+   "time": "Monday, 4:30 p.m.",
+   "known": [
+    "The petition lists both of you as adult adoptees.",
+    "The niece calls the whole thing 'about time.'",
+    "There is now a chore chart on the refrigerator."
+   ],
+   "questions": [
+    "Which of you said it first?",
+    "What exactly did you ask for?",
+    "What did Mrs. Albright answer?",
+    "What is your curfew?",
+    "What chore did you get?",
+    "What did you tell your actual mother?"
+   ],
+   "followUps": [
+    "What snack did she give you?",
+    "Which of you is the favorite?",
+    "What did you do to lose dessert?",
+    "What did you draw for her refrigerator?"
+   ],
+   "evidence": [
+    {
+     "tag": "Progress report",
+     "text": "A report card issued to your partner, with 'talks during quiet time.'",
+     "ask": "What were they talking about?"
+    },
+    {
+     "tag": "Lunch box",
+     "text": "Two lunch boxes with your names, labeled in careful cursive, one with a note inside.",
+     "ask": "What does the note say?"
+    },
+    {
+     "tag": "Mall portrait",
+     "text": "A mall studio portrait shows the three of you in matching turtlenecks.",
+     "ask": "Who chose the turtlenecks?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Your real mother has arrived at the school and is demanding a sit-down.",
+     "ask": "Who do you sit next to?"
+    },
+    {
+     "text": "Mrs. Albright has grounded you both and the court hearing is Friday.",
+     "ask": "What did you do to get grounded?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-012",
+   "title": "What's-His-Name",
+   "charge": "You forgot a friend's name for eleven years and staged a robbery to see his license.",
+   "brief": "Your friend was held up Saturday in his own kitchen by two people in ski masks who took nothing but his wallet. They returned it in four minutes, visibly shaken.",
+   "place": "A kitchen on Orchard Street",
+   "time": "Saturday, 9:15 p.m.",
+   "known": [
+    "You have called him 'buddy' since 2015.",
+    "One of you was his best man.",
+    "The masks were knit by someone's aunt."
+   ],
+   "questions": [
+    "What name do you now think he has?",
+    "What did you call him before?",
+    "What weapon did you pretend to hold?",
+    "What did you say to him in your robber voice?",
+    "Which of you read the license?",
+    "What did you leave behind?"
+   ],
+   "followUps": [
+    "What was the nickname you used at his wedding?",
+    "Why did you not just ask?",
+    "What did he say that told you he knew?",
+    "What was in the wallet besides the license?"
+   ],
+   "evidence": [
+    {
+     "tag": "Banana",
+     "text": "A yellow banana with electrical tape around the stem, found under the kitchen table.",
+     "ask": "Who held it, and did he notice?"
+    },
+    {
+     "tag": "Phone contacts",
+     "text": "In your phone he is saved as 'Guy With The Canoe.'",
+     "ask": "Who owns the canoe?"
+    },
+    {
+     "tag": "Scribbled hand",
+     "text": "Writing on a palm reads 'Harold? Howard? Hal?' with all three circled.",
+     "ask": "How did you settle on one?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Your friend says it was a fake license he uses for bars.",
+     "ask": "What do you do now?"
+    },
+    {
+     "text": "He says he never knew your names either, and he is asking to see yours.",
+     "ask": "What name does he think you have?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-013",
+   "title": "Before the Aria",
+   "charge": "You clapped at the wrong moment and ended the opera.",
+   "brief": "During a long pause in Act Two one of you clapped and the other stood. The house followed. The conductor bowed, the curtain fell and no one has finished it since.",
+   "place": "Civic Opera House, row C",
+   "time": "Saturday, 9:05 p.m.",
+   "known": [
+    "The soprano had not yet died.",
+    "You shouted 'Bravo' twice.",
+    "A man in the box above has requested your seat numbers."
+   ],
+   "questions": [
+    "Who clapped first?",
+    "What did you shout?",
+    "What did you think was happening on stage?",
+    "What did you wear to the opera?",
+    "What did the soprano say to you backstage?",
+    "Where did you go after the curtain fell?"
+   ],
+   "followUps": [
+    "Which instrument was still playing?",
+    "What did you bring to eat?",
+    "Who woke you up?",
+    "What did you tell the usher?"
+   ],
+   "evidence": [
+    {
+     "tag": "Playbill",
+     "text": "A playbill with the word 'DONE?' circled next to Act Two and a doodle of a duck.",
+     "ask": "Who drew the duck?"
+    },
+    {
+     "tag": "Bouquet",
+     "text": "Carnations bought at a gas station, thrown from row C, striking the second violin.",
+     "ask": "Who threw them, and who paid?"
+    },
+    {
+     "tag": "Review clipping",
+     "text": "A critic calls it 'the finest ending this production has had.'",
+     "ask": "What do you say to the critic?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The company wants to keep your ending and asks you to attend every night to clap.",
+     "ask": "How much do you ask for?"
+    },
+    {
+     "text": "The soprano, very alive, is at your door with a sheet of music.",
+     "ask": "What does she want you to do?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-014",
+   "title": "A Heart from 2014",
+   "charge": "You liked an ex's photo from 2014 and faked a nationwide outage to cover it.",
+   "brief": "The heart appeared under a picture of a birthday at 1:52 a.m. By 2:30 your contacts had received word that 'the internet is down everywhere, do not check.'",
+   "place": "Your couch",
+   "time": "Friday, 1:52 a.m.",
+   "known": [
+    "The photo shows the ex with a bowl haircut.",
+    "You printed a fake news page on your own printer.",
+    "One neighbor has stocked up on canned goods."
+   ],
+   "questions": [
+    "Which of you hit the heart?",
+    "What was the photo of?",
+    "What did you put in the subject line of the outage alert?",
+    "Who did you phone to confirm it?",
+    "How did you disguise your voice as a news anchor?",
+    "What did you unplug?"
+   ],
+   "followUps": [
+    "What is your ex's name?",
+    "Why were you that far back?",
+    "What did you tell your mother to stockpile?",
+    "What happened when she refreshed?"
+   ],
+   "evidence": [
+    {
+     "tag": "Homemade headline",
+     "text": "A paper headline: 'ALL SCREENS UNSAFE UNTIL TUESDAY,' with a clip art globe on fire.",
+     "ask": "Who wrote the headline?"
+    },
+    {
+     "tag": "Router in freezer",
+     "text": "Your router is in the freezer beside a bag of peas, with the cord tucked in.",
+     "ask": "Why the freezer?"
+    },
+    {
+     "tag": "Text from the ex",
+     "text": "Sent at 2:10 a.m.: 'I saw that.'",
+     "ask": "What did you text back?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Your ex liked a photo of yours from 2013 in reply.",
+     "ask": "Which photo, and what is in it?"
+    },
+    {
+     "text": "A local radio station has picked up your outage and wants a comment from the source.",
+     "ask": "What do you tell them on air?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-015",
+   "title": "Fifth Groomsman",
+   "charge": "You sat in the wrong row at a wedding and ended up in the wedding party.",
+   "brief": "You took seats in row one. An usher handed one of you a boutonniere and the other a bouquet. The photographs were delivered and you are in forty-seven of them.",
+   "place": "Hollyhock Barn, ceremony lawn",
+   "time": "Saturday, 4:00 p.m.",
+   "known": [
+    "You were actually invited to the wedding next door.",
+    "One of you gave a toast.",
+    "The bride thought you were the groom's cousin from Ohio."
+   ],
+   "questions": [
+    "What did the usher say to you?",
+    "What did you hold during the vows?",
+    "Where did you stand in the photos?",
+    "What did your toast say about the groom?",
+    "Who did you dance with?",
+    "What gift did you leave at the table?"
+   ],
+   "followUps": [
+    "What did you call the bride?",
+    "What did you eat first?",
+    "Who figured it out?",
+    "What happened to the rings?"
+   ],
+   "evidence": [
+    {
+     "tag": "Ring pillow",
+     "text": "A ring pillow, still in your glove box, with a single loose thread and no ring.",
+     "ask": "Who had the ring, and when?"
+    },
+    {
+     "tag": "Seating card",
+     "text": "A table card reading 'Cousin Ohio and Guest' next to a place setting with two forks.",
+     "ask": "Who was the guest?"
+    },
+    {
+     "tag": "Toast footage",
+     "text": "A video of you saying 'I have known this man through many seasons.' It is raining in the clip.",
+     "ask": "What season story did you tell?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The groom has asked you to be godparents.",
+     "ask": "What do you promise the child?"
+    },
+    {
+     "text": "The couple next door, your real hosts, have seen you in the photos.",
+     "ask": "What is your excuse to them?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-016",
+   "title": "Holy Water",
+   "charge": "You broke the host's toilet and blamed a ghost, and now they have hired a priest.",
+   "brief": "Dinner at the Vasquez home ended with a flood in the hall. You reported cold air, a moan and the handle 'turning by itself.' The priest is coming Thursday.",
+   "place": "The Vasquez home, upstairs bath",
+   "time": "Saturday, 9:40 p.m.",
+   "known": [
+    "The float arm was snapped in two.",
+    "You mentioned a child from 1890.",
+    "Mr. Vasquez has moved into the garage."
+   ],
+   "questions": [
+    "Who broke it?",
+    "What is the ghost's name?",
+    "What did the moan sound like?",
+    "What did the ghost say, as you reported it?",
+    "What did you use to stop the water?",
+    "What did you tell the priest on the phone?"
+   ],
+   "followUps": [
+    "What did the ghost die of?",
+    "Where is the missing piece?",
+    "What did you do with the guest towels?",
+    "What did your partner add to the story that you did not like?"
+   ],
+   "evidence": [
+    {
+     "tag": "Toilet float",
+     "text": "A plastic float ball in your jacket pocket, still damp.",
+     "ask": "Why did you take it home?"
+    },
+    {
+     "tag": "Sage bundle",
+     "text": "Mrs. Vasquez bought sage and candles and put the 94 dollar receipt in your mailbox.",
+     "ask": "Do you pay, and with what excuse?"
+    },
+    {
+     "tag": "Diary page",
+     "text": "A page in old-looking handwriting, tea-stained, slipped under their bathroom door.",
+     "ask": "What does it say, and who wrote it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The priest has arrived early with a plumber friend. The plumber wants a look.",
+     "ask": "How do you stop the plumber?"
+    },
+    {
+     "text": "The priest says there really is something in the pipes and needs you both as witnesses.",
+     "ask": "What do you tell the priest you saw?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-017",
+   "title": "Errand Partners",
+   "charge": "You got into the wrong car and ran the driver's errands with him all day.",
+   "brief": "Norm Haverford was parked outside a pharmacy. You climbed in the back and said 'Go.' He went. Six hours later you had helped him return a lamp and pick up a cat.",
+   "place": "Norm's sedan, all over town",
+   "time": "Saturday, 10 a.m. to 4 p.m.",
+   "known": [
+    "Norm thought you were from a rideshare app he does not have.",
+    "The lamp was accepted for store credit because of you.",
+    "Norm's wife now expects you Sunday."
+   ],
+   "questions": [
+    "Who moved up front at the first stop?",
+    "What did Norm ask first?",
+    "What did you say to get the lamp refunded?",
+    "What is the cat's name?",
+    "Where did you get lunch, and who paid?",
+    "When did you realize it was the wrong car?"
+   ],
+   "followUps": [
+    "What did Norm confide at the car wash?",
+    "Which of you Norm prefers, and why?",
+    "What did you keep from the day?",
+    "What did you say to your actual ride?"
+   ],
+   "evidence": [
+    {
+     "tag": "Receipt strip",
+     "text": "Three feet of receipts: cat litter, batteries, one bag of licorice and a birthday card 'for Mom.'",
+     "ask": "Whose mom, and what did you write inside?"
+    },
+    {
+     "tag": "Key copy",
+     "text": "A freshly cut house key on a fish keychain, found in your partner's pocket.",
+     "ask": "Whose door does it open?"
+    },
+    {
+     "tag": "Driver's complaint",
+     "text": "Your actual driver waited 40 minutes and says you waved at him from a passing car.",
+     "ask": "What did you mean by the wave?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Norm has a list for next Saturday and it includes moving a piano.",
+     "ask": "What is your excuse, if any?"
+    },
+    {
+     "text": "Norm's daughter has called to ask why you are in the family calendar.",
+     "ask": "What do you tell her?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-018",
+   "title": "Ninety and Counting",
+   "charge": "You started laughing at a silent retreat, and all ninety people went.",
+   "brief": "Day three at the Stillwater Center was held under a strict vow of silence. A sound from your corner at 7:14 a.m. spread to the whole hall. The gong was struck in vain.",
+   "place": "Stillwater Center, main hall",
+   "time": "Day three, 7:14 a.m.",
+   "known": [
+    "The vow of silence cost each guest 900 dollars.",
+    "The head teacher left the room crying with laughter.",
+    "You signed a pledge not to make eye contact."
+   ],
+   "questions": [
+    "Which object or noise set you off?",
+    "Who laughed first?",
+    "How did you try to stop it?",
+    "What were the teacher's first spoken words in three days?",
+    "What were you wearing on your feet?",
+    "What was in the bowl you could not look at at breakfast?"
+   ],
+   "followUps": [
+    "Which guest got upset, and what did they write down?",
+    "How long did it last?",
+    "What noise did your partner make?",
+    "What did you do about the gong?"
+   ],
+   "evidence": [
+    {
+     "tag": "Passed note",
+     "text": "A silent note passed to your partner reads: 'Look at his socks.'",
+     "ask": "Whose socks, and what was on them?"
+    },
+    {
+     "tag": "Seat cushion",
+     "text": "A meditation cushion with a whoopee cushion tucked inside, origin unconfirmed.",
+     "ask": "Who brought it?"
+    },
+    {
+     "tag": "Refund form",
+     "text": "Forty guests want their money back. Fifty want to book you for next month.",
+     "ask": "What do you offer next month?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The teacher has decided laughter is now part of the practice and wants you to lead it.",
+     "ask": "How do you start it on purpose?"
+    },
+    {
+     "text": "One guest, a monk on loan, has not stopped since Sunday.",
+     "ask": "What do you say to make him stop?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-019",
+   "title": "Looks Great",
+   "charge": "You told the barber it looked great, then tried to have the shop closed.",
+   "brief": "At Sal's Barber Shop you smiled, tipped thirty percent and said 'perfect.' By 4 p.m. you had filed a complaint with the health board and a petition with 11 names.",
+   "place": "Sal's Barber Shop, Main Street",
+   "time": "Saturday, 1 p.m. to 4 p.m.",
+   "known": [
+    "One of you still wears a hat indoors.",
+    "The petition lists a dog as a signer.",
+    "Sal has framed your tip."
+   ],
+   "questions": [
+    "Which of you got the haircut?",
+    "What did you ask for?",
+    "What did you get instead?",
+    "What did you tell the health board?",
+    "How did you get signatures?",
+    "What did you say to Sal when you came back?"
+   ],
+   "followUps": [
+    "What did your partner say when they saw it?",
+    "What did you try to fix it with?",
+    "What was on the TV in the shop?",
+    "Who was the eleventh signature?"
+   ],
+   "evidence": [
+    {
+     "tag": "Bagged hair",
+     "text": "A sandwich bag of hair labeled EVIDENCE, with an uneven tuft taped to a ruler.",
+     "ask": "What is the measurement?"
+    },
+    {
+     "tag": "Picket sign",
+     "text": "A sign made from a cereal box: 'THE LEFT SIDE IS A LIE.'",
+     "ask": "What is wrong with the left side?"
+    },
+    {
+     "tag": "Appointment book",
+     "text": "You are booked with Sal again in three weeks, in your own handwriting.",
+     "ask": "Why did you book him again?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Sal is retiring and wants you to run the shop, since you care so much.",
+     "ask": "What do you change first?"
+    },
+    {
+     "text": "The health board is visiting and Sal has asked you to be his character witness.",
+     "ask": "What do you say about Sal?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-020",
+   "title": "Till Kiosk Do Us Part",
+   "charge": "You pretended to be married to get past a kiosk salesman, and now you own the kiosk.",
+   "brief": "You told a man selling phone cases at Northgate Mall that your spouse handles the money. He handled the spouse. Both signed. You are open Monday.",
+   "place": "Northgate Mall, center aisle",
+   "time": "Sunday, 2:30 p.m.",
+   "known": [
+    "The contract has a clause about a heated scalp massager.",
+    "You told him your anniversary.",
+    "The mall manager has sent a welcome fruit basket."
+   ],
+   "questions": [
+    "What did you say was your anniversary?",
+    "Which of you did you say handles the money, and why?",
+    "What did the salesman demonstrate on you?",
+    "How many phone cases came with the deal, and what was on the ugliest one?",
+    "What is painted on the side of the kiosk now?",
+    "Who is working Monday morning?"
+   ],
+   "followUps": [
+    "What pet name did you use for your spouse?",
+    "How did you say you met?",
+    "What did the salesman say about your marriage?",
+    "What is the best seller so far?"
+   ],
+   "evidence": [
+    {
+     "tag": "Green finger",
+     "text": "Two rings from a 25 cent machine, one of which has turned a finger green.",
+     "ask": "Who bought the rings, and when?"
+    },
+    {
+     "tag": "Lotion sample",
+     "text": "A receipt for 300 dollars of sea salt lotion, charged to a new joint account.",
+     "ask": "Why did you open a joint account?"
+    },
+    {
+     "tag": "Cart banner",
+     "text": "A hand-lettered sign ordered for the cart: 'A FAMILY BUSINESS SINCE SUNDAY.'",
+     "ask": "Who came up with the slogan?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Your actual partners have walked past the kiosk and seen the sign.",
+     "ask": "What do you tell them?"
+    },
+    {
+     "text": "The salesman says the contract includes a second kiosk if you stay married a month.",
+     "ask": "How do you prove the marriage?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "awkward-021",
+   "title": "You Too",
+   "charge": "You said 'you too' when the waiter said enjoy your meal, and took a job there to fix it.",
+   "brief": "Marco paused when you said it. The next morning you both applied at Bella Notte. Your plan requires Marco to come in on his day off and order lunch.",
+   "place": "Bella Notte, section 4",
+   "time": "Friday 8:02 p.m., and ever since",
+   "known": [
+    "You have worked three weeks of doubles.",
+    "Neither of you has yet had a meal there on shift.",
+    "Marco does not remember the incident."
+   ],
+   "questions": [
+    "Which of you said it?",
+    "What did you order that night?",
+    "What did you put on the job application?",
+    "What is your plan to hand Marco a plate?",
+    "What do you wear to work?",
+    "What did Marco say on your first day?"
+   ],
+   "followUps": [
+    "What is your worst table?",
+    "What have you broken?",
+    "What did you tell the manager your goal was?",
+    "How much have you made in tips?"
+   ],
+   "evidence": [
+    {
+     "tag": "Waiter's pad",
+     "text": "A notepad page: 'PHASE 3: get Marco to sit. Get Marco to order. Say it to HIM.'",
+     "ask": "What are phases one and two?"
+    },
+    {
+     "tag": "Employee badge",
+     "text": "A badge reading 'Trainee of the Month' with a sticker of a smiling meatball.",
+     "ask": "What did you do to earn it?"
+    },
+    {
+     "tag": "Wine stain",
+     "text": "A red splash across a white shirt, a ceiling tile and one regular customer's hairpiece.",
+     "ask": "What happened to the hairpiece?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Marco has quit and moved to another restaurant across town.",
+     "ask": "Do you follow him, and what is your pitch?"
+    },
+    {
+     "text": "Marco finally sat down as a customer. He has ordered and is waiting for you.",
+     "ask": "What do you say as you set down the plate?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  }
+ ]
+}

@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "es",
+  "category": "celebrity",
+  "pack": "celebrity",
+  "cases": [
+    {
+      "id": "celebrity-001",
+      "title": "Escolta para otra persona",
+      "charge": "Se hicieron pasar por el equipo de seguridad de una estrella del pop y cuidaron a la persona equivocada toda la noche.",
+      "brief": "La cantante Kiki Valdivia entró sola y sin problemas a la Arena Starlite. Dos personas con saco escoltaron a Marcela, una higienista dental, a todas partes, hasta al baño.",
+      "place": "Arena Starlite, muelle de carga",
+      "time": "Viernes, 6:30 p. m. a 1 a. m.",
+      "known": [
+        "Sus auriculares no estaban conectados a nada.",
+        "A Marcela le dijeron que mantuviera la cabeza baja y lo hizo durante seis horas.",
+        "Uno de ustedes derribó a un hombre que llevaba un churro."
+      ],
+      "questions": [
+        "¿Qué les hizo pensar que Marcela era Kiki?",
+        "¿Qué nombre clave le dieron?",
+        "¿Qué le dijeron al personal de la arena para entrar?",
+        "¿A dónde llevaron a Marcela a cenar?",
+        "¿Quién derribó al hombre del churro?",
+        "¿De qué color eran sus sacos?"
+      ],
+      "followUps": [
+        "¿En qué le pidieron a Marcela que pusiera su autógrafo?",
+        "¿En qué auto la subieron y de quién era?",
+        "¿Qué confiscaron en la puerta?",
+        "¿Cuál de ustedes lloró cuando Kiki volvió al escenario para cantar otra canción?"
+      ],
+      "evidence": [
+        {
+          "tag": "Hilo dental",
+          "text": "Marcela les dejó a cada uno una cajita de muestra de hilo dental con «Gracias por cuidarme, por fin» escrito encima.",
+          "ask": "¿Qué quiso decir con «por fin»?"
+        },
+        {
+          "tag": "Bitácora de radio",
+          "text": "En el registro de radio de las 21:02 se oye: «La persona escoltada pide nachos. Dice que puede ir sola al mostrador».",
+          "ask": "¿Qué pasó después de los nachos?"
+        },
+        {
+          "tag": "Forro del saco",
+          "text": "Un saco todavía tiene la etiqueta de alquiler de una funeraria, con devolución el lunes.",
+          "ask": "¿Qué funeraria y a quién le dijeron que había muerto?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Kiki Valdivia vio cómo trataron a Marcela y quiere contratarlos, empezando esta noche.",
+          "ask": "¿Cuál es su primera regla de seguridad?"
+        },
+        {
+          "text": "Marcela ha declarado que solo irá a trabajar con su escolta.",
+          "ask": "¿Qué hacen mientras ella limpia dientes?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-002",
+      "title": "Premio al mejor portarrollos",
+      "charge": "Robaron una estatuilla de actuación y la usan como portarrollos de papel higiénico.",
+      "brief": "La estatuilla dorada del actor Damián Cruz desapareció de la fiesta que siguió a la gala. Alguien la reconoció en una foto que uno de ustedes se tomó frente al espejo de un baño diminuto.",
+      "place": "El baño de su apartamento",
+      "time": "Desaparecida desde la 1:12 del domingo",
+      "known": [
+        "La estatuilla sostiene dos rollos y uno de repuesto.",
+        "La placa está cubierta con una calcomanía de fresa.",
+        "Sus invitados a cenar la han elogiado."
+      ],
+      "questions": [
+        "¿Cómo entraron a la fiesta después de la gala?",
+        "¿En qué sacaron el premio?",
+        "¿Quién puso el primer rollo?",
+        "¿Qué discurso dieron en el baño?",
+        "¿Sobre qué está parada?",
+        "¿Qué les dijeron a los invitados que era?"
+      ],
+      "followUps": [
+        "¿Qué les dijo Damián Cruz en la fiesta?",
+        "¿Quién llevó la estatuilla en brazos en el auto que pidieron?",
+        "¿Qué más de la fiesta hay en su apartamento?",
+        "¿De dónde salió la calcomanía de fresa?"
+      ],
+      "evidence": [
+        {
+          "tag": "Calificación del viaje",
+          "text": "Su conductor les dio dos estrellas: «Agradecieron al comité de los Laureles Dorados y a un tal Fil. Dos veces».",
+          "ask": "¿Quién es Fil?"
+        },
+        {
+          "tag": "Servilleta de gala",
+          "text": "Una servilleta en su abrigo dice «Debo un (1) trofeo» con la letra del actor, o una buena copia.",
+          "ask": "¿Qué le dieron a cambio del pagaré?"
+        },
+        {
+          "tag": "Nota del plomero",
+          "text": "Su plomero dejó una tarjeta: «Buen trofeo. Apreté la base. También encontré un arete en el desagüe».",
+          "ask": "¿De quién es ese arete?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Cruz vio la foto y dice que nunca había visto su estatuilla tan bien aprovechada. Quiere visitarlos.",
+          "ask": "¿Qué le van a servir?"
+        },
+        {
+          "text": "El comité de premios la necesita de vuelta el lunes, grabada con sus nombres.",
+          "ask": "¿Qué dice el grabado?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-003",
+      "title": "La sorpresa del chef",
+      "charge": "Le dijeron a un chef famoso, en plena transmisión en vivo, que eran los hijos que había perdido hace años.",
+      "brief": "Marcelo Duarte doraba mantequilla ante dos millones de televidentes cuando dos personas del público se levantaron con una foto de un bebé. Al chef le cayeron las lágrimas en el risotto.",
+      "place": "Estudio 4, «Duarte esta noche»",
+      "time": "Miércoles, 7:19 p. m., en vivo",
+      "known": [
+        "En la foto aparece un solo bebé, pero ustedes son dos.",
+        "Dijeron que su madre era pescadera en Marsella.",
+        "Desde entonces les ha pedido probar algo ante la cámara."
+      ],
+      "questions": [
+        "¿Cómo se llamaba su madre?",
+        "¿En qué año dijeron que nacieron?",
+        "¿Qué plato dijeron recordar?",
+        "¿Quién se puso de pie primero?",
+        "¿Cuál de ustedes heredó su nariz, según ustedes?",
+        "¿Qué dijeron que querían de él?"
+      ],
+      "followUps": [
+        "¿Qué acento intentaron?",
+        "¿De dónde salió la foto del bebé?",
+        "¿Qué les dijo el encargado del estudio moviendo los labios sin hacer ruido?",
+        "¿Qué palabra en francés dijeron mal?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tatuaje de receta",
+          "text": "El equipo de maquillaje dice que, antes del programa, uno de ustedes se escribió en el antebrazo la receta de la salsa más famosa del chef con delineador de ojos.",
+          "ask": "¿Qué dejaron fuera de la receta?"
+        },
+        {
+          "tag": "Boletos del programa",
+          "text": "Sus boletos para la grabación están grapados a una hoja impresa con la dirección de la casa del chef.",
+          "ask": "¿Qué planeaban en su casa?"
+        },
+        {
+          "tag": "Cuchillo de regalo",
+          "text": "El chef les envió un cuchillo de 400 dólares grabado con «Para mis hijos» y las que él cree que son sus iniciales.",
+          "ask": "¿Quién se queda el cuchillo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Apareció otra hija que dice llevar años separada del chef. Es idéntica a él.",
+          "ask": "¿Cuál es su historia para su nueva hermana?"
+        },
+        {
+          "text": "El chef reservó una prueba de ADN en vivo para el domingo, entre el pescado y el suflé.",
+          "ask": "¿Qué excusa van a dar para no hacerse la prueba del domingo?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-004",
+      "title": "La tercera mitad",
+      "charge": "Vendieron lo que quedaba del sándwich de una estrella de cine. Luego vendieron otras dos mitades.",
+      "brief": "La actriz Ramona Valle dejó un sándwich de pastrami en pan de centeno en la tienda de Izzy. Tres compradores distintos pagaron por llevarse una mitad del mismo sándwich.",
+      "place": "Tienda de sándwiches de Izzy, mesa 6",
+      "time": "Desde el almuerzo del lunes",
+      "known": [
+        "La marca de la mordida tiene la misma forma en las tres mitades.",
+        "La tercera mitad es de pavo.",
+        "Un certificado de autenticidad se selló con una tapa de botella."
+      ],
+      "questions": [
+        "¿Cómo sacaron el sándwich de la mesa?",
+        "¿En cuánto se vendió la primera mitad?",
+        "¿Quién hizo la tercera mitad?",
+        "¿Quién mordió las mitades falsas para dejar la marca?",
+        "¿Dónde guardaron las mitades?",
+        "¿Qué decía el certificado?"
+      ],
+      "followUps": [
+        "¿Qué comieron del original cuando nadie miraba?",
+        "¿Qué comprador se presentó en persona?",
+        "¿Qué nombre usaron como autenticador?",
+        "¿Qué mostaza usaron para igualarla?"
+      ],
+      "evidence": [
+        {
+          "tag": "Nota del pedido",
+          "text": "Una nota con su letra: «Pastrami en pan de centeno. Que se vea triste. Sin pepinillos: le dan un aire demasiado alegre».",
+          "ask": "¿Qué dijo el del mostrador sobre «triste»?"
+        },
+        {
+          "tag": "Etiqueta del congelador",
+          "text": "Una bolsa del congelador dice «Ramona 2», y detrás hay otra que dice «Ramona 7».",
+          "ask": "¿Dónde están las mitades de la tres a la seis?"
+        },
+        {
+          "tag": "Correo del tasador",
+          "text": "El tasador de un coleccionista dice que la lechuga de la mitad uno es de una cadena que cerró en 2019.",
+          "ask": "¿Cómo explican la lechuga?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ramona Valle dice que estuvo todo el lunes en un retiro de yoga en Sedona.",
+          "ask": "¿Quién estaba entonces en la mesa 6?"
+        },
+        {
+          "text": "Un museo de Reno quiere exhibir todas las mitades juntas y ha pedido sus notas.",
+          "ask": "¿Qué va a decir la placa?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-005",
+      "title": "Su vida, escrita por ustedes",
+      "charge": "Escribieron a escondidas las memorias de una leyenda de la música country. Él dice que todo es cierto.",
+      "brief": "«Botas en el tablero», de Homero Rayas Téllez, es un éxito de ventas. Rayas, de 71 años, no ha escrito una palabra. Ha confirmado cada página, incluidas las que ustedes inventaron.",
+      "place": "Su mesa de cocina, una computadora portátil",
+      "time": "De enero a abril, por las noches",
+      "known": [
+        "El capítulo cuatro describe una mula que nunca mencionó en público.",
+        "Enviaron el manuscrito y pusieron la dirección de la casa de Rayas como remitente.",
+        "Rayas empezó a contar sus historias en el escenario."
+      ],
+      "questions": [
+        "¿Cómo se llama la mula?",
+        "¿Quién escribió el capítulo sobre su primera esposa?",
+        "¿Dónde dijeron que escribió su mayor éxito?",
+        "¿Qué es lo más raro que inventaron?",
+        "¿Qué hicieron con el cheque del anticipo?",
+        "¿Qué comían mientras escribían?"
+      ],
+      "followUps": [
+        "¿Sobre qué capítulo discutieron más?",
+        "¿Cómo llamaron a la segunda mula?",
+        "¿Cuál de ustedes imita a Rayas y qué frase dice con su voz?",
+        "¿Qué les agradeció Rayas sin saber que lo habían hecho ustedes?"
+      ],
+      "evidence": [
+        {
+          "tag": "Mensaje de una admiradora",
+          "text": "Una mujer de Amarillo dice que estaba en la parada de camiones del capítulo nueve y que se equivocaron con el sabor del pastel.",
+          "ask": "¿Qué sabor de pastel pusieron en el libro?"
+        },
+        {
+          "tag": "Púa de guitarra",
+          "text": "Una púa grabada «gracias, fantasmas» llegó a su puerta en una lata de galletas.",
+          "ask": "¿Cómo descubrió dónde viven?"
+        },
+        {
+          "tag": "Nota al margen",
+          "text": "Al margen, uno de ustedes escribió «muy triste, denle un perro» y el otro escribió «TRES perros».",
+          "ask": "¿Qué pasó con los perros en el borrador final?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Rayas quiere un segundo volumen. Dice que esta vez ni siquiera va a aportar una anécdota.",
+          "ask": "¿Cómo empieza el volumen dos?"
+        },
+        {
+          "text": "Un estudio de cine quiere la mula. Rayas dice que la mula es real y está en su patio.",
+          "ask": "¿Qué les dirán que puede hacer la mula?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-006",
+      "title": "Muy quietos",
+      "charge": "Se hicieron pasar por figuras de cera en un museo durante seis horas.",
+      "brief": "En la sala C del Museo de Cera Marlowe aparecieron dos figuras bajo el cartel «Pareja desconocida, años noventa». Un visitante le dio a una de ellas tres estrellas por realismo.",
+      "place": "Museo de Cera Marlowe, Sala C",
+      "time": "Sábado, 10 a. m. a 4 p. m.",
+      "known": [
+        "Movieron una cuerda de terciopelo para incluirlos.",
+        "Una guía inventó una biografía para uno de ustedes.",
+        "Vieron a una figura rascándose el tobillo."
+      ],
+      "questions": [
+        "¿Qué pose mantuvo cada uno?",
+        "¿Qué llevaban puesto?",
+        "¿Quiénes dijo la guía que eran?",
+        "¿Quién se rascó y cuándo?",
+        "¿Qué baño usaron durante esas seis horas?",
+        "¿Qué figura famosa de cera estaba a su lado?"
+      ],
+      "followUps": [
+        "¿De qué se quejó la reseña?",
+        "¿Qué les puso un niño en la mano?",
+        "¿Cuál de ustedes estornudó y qué hizo?",
+        "¿A qué hora se movieron por fin y quién los vio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foto de un turista",
+          "text": "En la foto de un turista, alguien les acomoda la pose a uno de ustedes y le apoya un pastel frito de feria contra el hombro.",
+          "ask": "¿Se lo comieron y cómo?"
+        },
+        {
+          "tag": "Bitácora del conserje",
+          "text": "El conserje anotó: «Quité el polvo a la figura nueva. La figura dio las gracias. No me pagan lo suficiente para averiguar».",
+          "ask": "¿Qué más le dijeron al conserje?"
+        },
+        {
+          "tag": "Cartel",
+          "text": "Su cartel dice con marcador: «No tocar. Muy delicado. Ha pasado por mucho».",
+          "ask": "¿Quién escribió el cartel y sobre quién?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El museo quiere que vuelvan como figuras permanentes. Les ofrece nueve minutos para almorzar.",
+          "ask": "¿Qué negociarían primero?"
+        },
+        {
+          "text": "Una celebridad de verdad compró su figura para su recibidor.",
+          "ask": "¿Quién viene a recogerlos y qué pasa?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-007",
+      "title": "Final alternativo",
+      "charge": "Filtraron un final falso de película tan bueno que el estudio tuvo que filmarlo.",
+      "brief": "Su publicación anónima decía que la saga espacial «Al filo de la órbita» termina con la capitana abriendo una panadería. A los admiradores les encantó. Volver a filmar el final costó 31 millones de dólares.",
+      "place": "Una computadora de biblioteca, terminal 3",
+      "time": "Publicado el martes, 3:02 a. m.",
+      "known": [
+        "La publicación estaba firmada «Un informante muy real».",
+        "Incluía una foto de un decorado hecho con cajas de cereal.",
+        "El director ahora dice que la panadería fue idea suya."
+      ],
+      "questions": [
+        "¿Cómo se llama la panadería en su publicación?",
+        "¿Quién dice la última frase y cuál es?",
+        "¿Qué dijeron que era su trabajo en el rodaje?",
+        "¿Quién escribía y quién hablaba?",
+        "¿Qué usaron para la vitrina de la panadería?",
+        "¿Qué le pasa al extraterrestre en su versión?"
+      ],
+      "followUps": [
+        "¿Qué bebieron en la biblioteca a las 3 a. m.?",
+        "¿Qué parte borraron antes de publicar?",
+        "¿Qué actor dijeron que lloró?",
+        "¿Cómo se llamaron a sí mismos en las respuestas?"
+      ],
+      "evidence": [
+        {
+          "tag": "Multa de biblioteca",
+          "text": "Su cuenta de la biblioteca tiene una multa de 6 dólares y una nota: «Por favor, dejen de imprimir los guiones gráficos».",
+          "ask": "¿Qué había en el guion gráfico número uno?"
+        },
+        {
+          "tag": "Canasta del estudio",
+          "text": "Una canasta de regalo del jefe del estudio contiene un solo croissant y un acuerdo de confidencialidad.",
+          "ask": "¿Qué pidieron antes de firmar?"
+        },
+        {
+          "tag": "Decorado de cartón",
+          "text": "Una caja de hojuelas de salvado con un ojo de buey pintado apareció en su reciclaje, etiquetada «Escena 80».",
+          "ask": "¿Qué pasa en la escena 80?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El estudio compró la secuela y necesita la trama de ustedes para las 9 a. m.",
+          "ask": "¿A dónde se expande la panadería?"
+        },
+        {
+          "text": "Un hombre llamado Vernon dice que escribió ese final en 2004 y tiene la servilleta.",
+          "ask": "¿Cómo conocieron a Vernon?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-008",
+      "title": "Bizcocho, mejor educado",
+      "charge": "Cambiaron el perro de una condesa por otro igual de pequeño e idéntico, pero mejor educado.",
+      "brief": "La condesa Lulú de la Hoz llevó a Bizcocho al té benéfico. Se fue con un perro que se sentaba cuando se lo pedían, cosa que Bizcocho no ha hecho en nueve años.",
+      "place": "Club Náutico del Puerto, carpa del té",
+      "time": "Domingo, 3:40 p. m.",
+      "known": [
+        "El perro nuevo sabe dar la pata.",
+        "Vieron su bolso o mochila moverse solo.",
+        "Esa mañana, uno de ustedes compró un collar rosa con piedritas brillantes."
+      ],
+      "questions": [
+        "¿Cómo se llama en realidad el perro de reemplazo?",
+        "¿Dónde lo encontraron?",
+        "¿En qué sacaron a Bizcocho?",
+        "¿Quién distrajo a la condesa y cómo?",
+        "¿Qué mordió Bizcocho en su casa?",
+        "¿Qué premio usaron?"
+      ],
+      "followUps": [
+        "¿Qué hizo Bizcocho en su auto?",
+        "¿Cuál de ustedes fue mordido y dónde?",
+        "¿Qué le dijeron a la condesa sobre la postura de su perro?",
+        "¿En qué lado de la cara tiene la manchita?"
+      ],
+      "evidence": [
+        {
+          "tag": "Informe de mordida",
+          "text": "En un formulario de urgencias figura «Mordedura de perro pequeño en el pulgar». El nombre del paciente es el de una marca de jabón.",
+          "ask": "¿Por qué dieron ese nombre?"
+        },
+        {
+          "tag": "Factura de peluquería",
+          "text": "En una peluquería canina les cobraron 55 dólares por teñirle una oreja al perro del tono exacto «almendra tostada».",
+          "ask": "¿Qué oreja y por qué hacía falta?"
+        },
+        {
+          "tag": "Cojín del sofá",
+          "text": "Un cojín con el escudo del club náutico está ahora en su sala, hecho trizas.",
+          "ask": "¿Cómo llegó el cojín a su casa?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La condesa dice que el Bizcocho nuevo es perfecto y no quiere al viejo de vuelta.",
+          "ask": "¿Qué van a hacer con el Bizcocho original?"
+        },
+        {
+          "text": "El perro de reemplazo ganó una exposición local y ahora está asegurado por 80.000 dólares.",
+          "ask": "¿Cuál es su truco ganador?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-009",
+      "title": "Veintidós minutos",
+      "charge": "Subieron al escenario y aceptaron el premio de otra persona, con un discurso muy largo.",
+      "brief": "El Mejor Diseño de Sonido fue para un hombre en Noruega que no pudo asistir. Dos desconocidos ocuparon el atril durante veintidós minutos y le dieron las gracias a su casero.",
+      "place": "Teatro Regio, centro del escenario",
+      "time": "Sábado, 9:51 p. m.",
+      "known": [
+        "La orquesta empezó a tocar cuatro veces para que terminaran el discurso.",
+        "Uno de ustedes atendió una llamada durante el discurso.",
+        "El trofeo pasó de mano en mano como un plato caliente."
+      ],
+      "questions": [
+        "¿A quién agradecieron primero?",
+        "¿Qué dijeron que era el sonido?",
+        "¿Quién estaba al teléfono y qué quería?",
+        "¿Cuál de ustedes lloró primero?",
+        "¿Qué le dijeron al hombre de la batuta?",
+        "¿Cómo bajaron del escenario?"
+      ],
+      "followUps": [
+        "¿Cómo dijeron que fue su infancia?",
+        "¿A qué actor de la primera fila nombraron?",
+        "¿Qué le pidieron al público que hiciera?",
+        "¿Por qué mencionaron a su casero?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pantalla del discurso",
+          "text": "En el minuto quince, el encargado de la pantalla del discurso escribió: «POR FAVOR. MI HIJA ESTÁ ESPERANDO EN EL AUTO».",
+          "ask": "¿Qué le contestaron al encargado de la pantalla?"
+        },
+        {
+          "tag": "Discurso arrugado",
+          "text": "En un mantel individual escribieron a quién dar las gracias: «Mamá, el de Noruega, los panqueques». «El de Noruega» está tachado.",
+          "ask": "¿Cuál es la historia de los panqueques?"
+        },
+        {
+          "tag": "Correo de un fan",
+          "text": "Un hombre escribió que su discurso lo hizo llamar a su hermano después de nueve años.",
+          "ask": "¿Qué dijeron sobre los hermanos?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El ganador noruego ha llegado y quisiera escuchar todo el discurso otra vez.",
+          "ask": "¿Cómo empieza?"
+        },
+        {
+          "text": "Su discurso fue nominado al Mejor Discurso y deben aceptarlo esta noche.",
+          "ask": "¿Qué dirán en sus dos frases de agradecimiento?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-010",
+      "title": "Nadie como Godofredo",
+      "charge": "Crearon un club de fans para un hombre que no era famoso, y ahora lo es.",
+      "brief": "Godofredo Pineda vendía seguros en Dayton hasta que llegó su boletín. Ahora tiene 80.000 fans, un autobús de gira y una orden de alejamiento contra un imitador.",
+      "place": "Dayton, afuera de Seguros Pineda",
+      "time": "Desde el 9 de marzo",
+      "known": [
+        "Imprimieron camisetas que dicen «Godofredo lo hizo».",
+        "A Godofredo no le avisaron hasta el segundo desfile.",
+        "Lo conocieron al fondo de un restaurante de panqueques."
+      ],
+      "questions": [
+        "¿Dónde vieron a Godofredo por primera vez?",
+        "¿Por qué es famoso Godofredo, según el club?",
+        "¿Cuál es el apretón de manos del club?",
+        "¿Quién es presidente y quién tesorero?",
+        "¿Qué pide Godofredo para almorzar?",
+        "¿Qué dijo Godofredo cuando se enteró?"
+      ],
+      "followUps": [
+        "¿Qué recibían los socios a cambio de la cuota?",
+        "¿Cuál de ustedes tiene la cara de Godofredo en algún lugar permanente?",
+        "¿Cómo se llama la canción del club de fans?",
+        "¿Qué pasó en el concurso de imitadores?"
+      ],
+      "evidence": [
+        {
+          "tag": "Boletín número 4",
+          "text": "El número cuatro informa que Godofredo una vez se estacionó en paralelo «al primer intento, bajo la lluvia, con niños mirando».",
+          "ask": "¿Qué hay en el número cinco?"
+        },
+        {
+          "tag": "Permiso del desfile",
+          "text": "Un permiso municipal para una «procesión en honor a un hombre» está firmado por uno de ustedes como «la gente de Godofredo».",
+          "ask": "¿Qué carrozas había en la procesión?"
+        },
+        {
+          "tag": "Nota de Godofredo",
+          "text": "Una nota adhesiva de Godofredo: «Mi esposa cree que ustedes dos son una religión. Por favor, llámenla».",
+          "ask": "¿Qué le dijeron a su esposa?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Godofredo los despidió como jefes del club de fans y contrató a un profesional.",
+          "ask": "¿Qué secreto de Godofredo podrían sacar a la luz?"
+        },
+        {
+          "text": "Invitaron a Godofredo a conducir una premiación y no puede hacer nada sin ustedes.",
+          "ask": "¿Cuál es el chiste de apertura de Godofredo?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-011",
+      "title": "Dirección falsa, pastel correcto",
+      "charge": "Le dieron una dirección equivocada al chofer de una banda de rock y la banda terminó tocando en un cumpleaños.",
+      "brief": "Los Hurones Fundidos estaban contratados para un estadio. Tocaron cincuenta y cinco minutos en un patio para Tadeo, que cumplía siete y les pidió que bajaran el volumen.",
+      "place": "Calle Helecho 88, junto al trampolín",
+      "time": "Sábado, 2:00 a 2:55 p. m.",
+      "known": [
+        "Llevaban chalecos del equipo de gira con la etiqueta del precio todavía puesta.",
+        "La madre de Tadeo creía haber contratado un payaso.",
+        "El baterista se tomó nueve cajitas de jugo."
+      ],
+      "questions": [
+        "¿Cómo se subieron al autobús de gira?",
+        "¿Qué le dijeron al chofer que buscara en la acera?",
+        "¿Qué es Tadeo para ustedes?",
+        "¿Qué le dijeron a la madre de Tadeo?",
+        "¿Con qué canción abrió la banda?",
+        "¿Qué comieron los músicos después del concierto?"
+      ],
+      "followUps": [
+        "¿Qué autografió el cantante?",
+        "¿Cuál de ustedes hizo coros y cómo salió?",
+        "¿Qué hizo la abuela de Tadeo durante el solo?",
+        "¿Qué le prometieron al mánager de la banda?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lista de canciones",
+          "text": "En la lista de canciones aparece «Cumpleaños feliz (versión metal)». Debajo está subrayado «Improvisación del castillo inflable».",
+          "ask": "¿Qué pasó durante la canción del castillo?"
+        },
+        {
+          "tag": "Factura de jugos",
+          "text": "El representante les cobró 2.300 dólares por el retraso de la gira y descontó ocho por la comida que les dio Tadeo.",
+          "ask": "¿Cómo lo van a pagar?"
+        },
+        {
+          "tag": "Redacción escolar",
+          "text": "En su redacción «Mi mejor día», Tadeo dice que ustedes le contaron que la banda les debía un favor de antes.",
+          "ask": "¿Qué les deben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A la banda le encantó el concierto y ahora solo toca fiestas infantiles, con ustedes como representantes.",
+          "ask": "¿Cuánto cobran de reserva?"
+        },
+        {
+          "text": "La amiga de Tadeo, Maya, cumple ocho el sábado y su mamá ya imprimió las invitaciones.",
+          "ask": "¿Qué le prometieron a Maya?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-012",
+      "title": "No son el equipo de dobles",
+      "charge": "Dejaron que en un rodaje creyeran que eran dobles de riesgo hasta que llegó el helicóptero.",
+      "brief": "En el rodaje de «Puente de Furia», dos personas que recorrían el estudio recibieron cascos y arneses. Firmaron que asumían el riesgo, almorzaron y no protestaron hasta estar a 240 metros de altura.",
+      "place": "Estudios Meridian, lote 9",
+      "time": "Lunes, 8 a. m. a 3:17 p. m.",
+      "known": [
+        "Dijeron que habían entrenado juntos en Nueva Zelanda.",
+        "Uno de ustedes se cayó de una silla antes de cualquier acrobacia.",
+        "El actor principal les pidió consejo."
+      ],
+      "questions": [
+        "¿Cuál dijeron que fue su última película?",
+        "¿Qué consejo le dieron al actor principal?",
+        "¿Qué nombre pusieron en el formulario de responsabilidad?",
+        "¿Quién recibió el arnés que le quedaba?",
+        "¿Qué almorzaron durante el rodaje?",
+        "¿Qué dijeron al ver el helicóptero?"
+      ],
+      "followUps": [
+        "¿Qué lesión falsa describieron?",
+        "¿Cuál de ustedes hizo un calentamiento y cómo se veía?",
+        "¿Qué gritó el director por el megáfono?",
+        "¿A qué se aferraron y por cuánto tiempo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cámara del casco",
+          "text": "El audio del casco graba a uno de ustedes decir: «Si morimos, tienes que decirles que fue mi idea».",
+          "ask": "¿Qué le contestó el otro?"
+        },
+        {
+          "tag": "Comprobante de pago",
+          "text": "Un talón por 1.100 dólares está a nombre de «Chip y Rocco». Ninguno de ustedes es Chip.",
+          "ask": "¿Quién es Rocco y dónde está Chip?"
+        },
+        {
+          "tag": "Notas del director",
+          "text": "En las tomas del día quedó esta nota del director: «Guarden esta toma. Los gritos son increíbles. Contrátenlos para la segunda película».",
+          "ask": "¿Qué gritaron?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Llegaron los dobles de riesgo de verdad y quieren aprender su técnica.",
+          "ask": "¿Cómo se llama su técnica?"
+        },
+        {
+          "text": "La siguiente escena es bajo el agua y ustedes dos ya se apuntaron.",
+          "ask": "¿Cuál de ustedes admite que no sabe nadar y cómo?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-013",
+      "title": "Salón de firmas",
+      "charge": "Firmaron tres mil autógrafos haciéndose pasar por un mariscal de campo retirado del fútbol americano.",
+      "brief": "En una feria de tarjetas coleccionables, la fila era para Beto Danna, que jugó doce temporadas y está en el Salón de la Fama. Uno de ustedes firmaba en la mesa y el otro cobraba 40 dólares por firma.",
+      "place": "Centro de Convenciones Pinewood, mesa 14",
+      "time": "Sábado, 9 a. m. a 6 p. m.",
+      "known": [
+        "La camiseta era dos tallas más grande y tenía una mancha de mostaza.",
+        "Un fan preguntó por el campeonato del 91 y recibió una respuesta larga.",
+        "El verdadero Beto Danna vive a doce minutos de aquí."
+      ],
+      "questions": [
+        "¿Quién era Beto y quién el asistente?",
+        "¿Qué dijeron sobre el campeonato del 91?",
+        "¿De dónde salió la camiseta?",
+        "¿Qué rodilla dijeron que tenían lesionada?",
+        "¿Qué usaron como caja de dinero?",
+        "¿Qué firmaron además de balones?"
+      ],
+      "followUps": [
+        "¿Cómo se llamaba tu compañero de equipo de toda la vida?",
+        "¿Qué fan lloró y qué le dijeron?",
+        "¿Qué pidió Beto para almorzar?",
+        "¿Cómo escribieron Danna mal?"
+      ],
+      "evidence": [
+        {
+          "tag": "Balón firmado",
+          "text": "Un balón dice «Vamos, equipo. Con cariño, Beto». Junto a la firma hay un corazón pequeño y la fecha de su aniversario.",
+          "ask": "¿Por qué escribieron esa fecha?"
+        },
+        {
+          "tag": "Tarjeta del fisioterapeuta",
+          "text": "Un admirador les dio la tarjeta de su fisioterapeuta, que trata justo el tipo de lesión de rodilla que ustedes inventaron.",
+          "ask": "¿Qué lesión le describieron?"
+        },
+        {
+          "tag": "Video del noticiero local",
+          "text": "Un reportero le pide a Beto que lance un pase. El balón termina en el puesto de nachos.",
+          "ask": "¿Qué excusa dieron por el pase fallido?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El verdadero Beto Danna está al final de la fila, con un balón y 40 dólares.",
+          "ask": "¿Qué le escriben en su balón?"
+        },
+        {
+          "text": "La secundaria quiere que Beto entrene el viernes por la noche.",
+          "ask": "¿Cómo se llama su primera jugada?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-014",
+      "title": "El ascenso del tío Lucho",
+      "charge": "Convencieron a unos fotógrafos de que su tío es una estrella de cine, y ahora tiene representante.",
+      "brief": "Lucho Marcucci tiene 64 años y vende revestimiento de aluminio. Tras su aviso, once fotógrafos lo siguieron a una tienda de neumáticos. Ahora cena con lentes de sol y dice que «no trabaja de noche».",
+      "place": "Tienda de Neumáticos del Valle y alrededores",
+      "time": "Desde la segunda semana de mayo",
+      "known": [
+        "Les dieron a los fotógrafos el nombre artístico «Luciano».",
+        "El tío Lucho practicó su saludo en la entrada del garaje de ustedes.",
+        "Una revista informó que lo «vieron con una mujer misteriosa», su hermana."
+      ],
+      "questions": [
+        "¿Por qué película es famoso Luciano?",
+        "¿Quién hizo la llamada a los fotógrafos?",
+        "¿Qué llevaba puesto el tío Lucho cuando fue a la tienda de neumáticos?",
+        "¿Cuál es su frase célebre?",
+        "¿Qué quiso el representante primero?",
+        "¿Cuánto les pagó su familia para que pararan?"
+      ],
+      "followUps": [
+        "¿Por qué papel dice Lucho que merecía un Laurel Dorado?",
+        "¿Qué le dijeron a su esposa?",
+        "¿Qué le enseñaron a decir sobre su oficio?",
+        "¿Cuál de ustedes le lleva el agua embotellada?"
+      ],
+      "evidence": [
+        {
+          "tag": "Contrato",
+          "text": "Un contrato para un comercial de dentaduras tiene una línea que dice «sobrino y sobrina, diez por ciento cada uno».",
+          "ask": "¿Qué hicieron para ganarse el diez por ciento?"
+        },
+        {
+          "tag": "Portada de revista",
+          "text": "Una foto de revista del corazón muestra a Lucho alimentando a un ganso con el titular «EL SECRETO DOLOR DE LA ESTRELLA».",
+          "ask": "¿Por qué estaba de luto Lucho, según ustedes?"
+        },
+        {
+          "tag": "Recibo del tinte",
+          "text": "Un recibo de farmacia por tinte «Nogal de medianoche» está firmado por uno de ustedes.",
+          "ask": "¿Quién hizo el teñido y dónde?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un estudio eligió a Lucho como protagonista y necesita ver su trabajo anterior.",
+          "ask": "¿Qué les van a mostrar?"
+        },
+        {
+          "text": "Lucho dice que se muda a Los Ángeles y los lleva como asistentes.",
+          "ask": "¿Qué excusa los deja en casa?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-015",
+      "title": "El presentador, eliminado",
+      "charge": "Arreglaron la votación de un concurso televisivo para que eliminaran al presentador.",
+      "brief": "En «Cocina del Naufragio», los concursantes escribieron un nombre en sus cocos. Era Chad Estrada, el conductor, que desde entonces vive en una tienda de campaña.",
+      "place": "Estudio de Catalina, junto a la fogata",
+      "time": "Episodio 11, al atardecer",
+      "known": [
+        "Ustedes atendían la mesa de bocadillos.",
+        "Todos los nombres de los cocos se escribieron con el mismo marcador morado.",
+        "El lugar de Chad en el estacionamiento ahora está reservado a nombre de ustedes."
+      ],
+      "questions": [
+        "¿Qué hizo Chad para merecerlo?",
+        "¿Cómo llegaron a los concursantes?",
+        "¿Con qué los sobornaron?",
+        "¿Quién tenía el marcador?",
+        "¿Qué dijo Chad al irse?",
+        "¿Quién conduce ahora?"
+      ],
+      "followUps": [
+        "¿Qué había en la mesa de bocadillos esa semana?",
+        "¿Qué concursante casi se lo cuenta a Chad?",
+        "¿Qué señal significaba «háganlo»?",
+        "¿Qué se llevaron del camerino rodante de Chad?"
+      ],
+      "evidence": [
+        {
+          "tag": "Marcador morado",
+          "text": "En su delantal encontraron un marcador morado que todavía huele a uva y lleva una etiqueta: «PROPIEDAD DE CHAD».",
+          "ask": "¿Cuándo tomaron el marcador de Chad?"
+        },
+        {
+          "tag": "Factura de bocadillos",
+          "text": "El servicio de comida del rodaje cobró 900 dólares por «nachos de emergencia, solo para concursantes, después de medianoche».",
+          "ask": "¿Qué prometieron los concursantes a medianoche?"
+        },
+        {
+          "tag": "Nota en la tienda",
+          "text": "En la tienda de campaña de Chad hay una nota: «Sé que fueron los dos de la cuchara para hacer bolitas de melón».",
+          "ask": "¿Para qué necesitaban una cuchara para hacer bolitas de melón?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La audiencia se duplicó. El canal quiere que el próximo eliminado por votación sea su propio ejecutivo.",
+          "ask": "¿Cómo llevarán al ejecutivo a la isla?"
+        },
+        {
+          "text": "Invitaron a Chad de vuelta como concursante y pidió ser su compañero.",
+          "ask": "¿Qué le prometieron a Chad para que se callara?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-016",
+      "title": "La bañera de la tía",
+      "charge": "Subastaron la bañera de su tía como la bañera de una estrella del pop.",
+      "brief": "Vendieron por 17.400 dólares una bañera con patas de garra en la que, según el anuncio, Sol Delacroix escribió «Cuéntamelo el martes». Hasta la semana pasada estaba en casa de su tía, en la calle Pino.",
+      "place": "Calle Pino, segundo piso; luego, en internet",
+      "time": "Publicada el lunes a las 11:59 p. m.",
+      "known": [
+        "El anuncio mostraba una vela y un cuaderno en el borde.",
+        "Su tía cree que están volviendo a esmaltar la bañera.",
+        "Un mechón de pelo rubio de muñeca está pegado bajo la llave."
+      ],
+      "questions": [
+        "¿De qué color le dijeron a su tía que quedaría la bañera al devolvérsela?",
+        "¿Quién bajó la bañera?",
+        "¿Con qué dijeron que Sol escribió sobre la bañera el título de la canción?",
+        "¿Qué dice el certificado falso?",
+        "¿Qué compraron con el dinero?",
+        "¿Qué queda ahora en el baño?"
+      ],
+      "followUps": [
+        "¿Qué se rompió en las escaleras?",
+        "¿De quién es la letra del cuaderno?",
+        "¿Qué verso inventaron para el anuncio?",
+        "¿Qué preguntó el mejor postor sobre el desagüe?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foto de la camioneta",
+          "text": "Un vecino fotografió la bañera en la parte trasera de una camioneta de reparto de flores, con uno de ustedes sentado dentro.",
+          "ask": "¿Quién estaba sentado en la bañera y por qué?"
+        },
+        {
+          "tag": "Carta del comprador",
+          "text": "El comprador dice que se baña todas las noches y que ha «sentido la presencia de Sol». También sintió un calcetín que no era suyo.",
+          "ask": "¿De quién es ese calcetín?"
+        },
+        {
+          "tag": "Postal de la tía",
+          "text": "Una postal de su tía pregunta: «¿Ya está esmaltada mi bañera? Los Henderson vienen a ducharse».",
+          "ask": "¿Qué le respondieron?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Sol Delacroix vio la noticia y dice que, de hecho, se bañó en ella.",
+          "ask": "¿Cómo conocía a su tía?"
+        },
+        {
+          "text": "El comprador la trae a la cena del domingo para mostrársela a su tía, que está invitada.",
+          "ask": "¿Cómo van a presentar al comprador ante su tía?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-017",
+      "title": "Estreno en mayo",
+      "charge": "Contrataron a doscientas personas para una película que no existe.",
+      "brief": "«El último transbordador a Duluth» tiene carteles, fecha de estreno, cuenta de comidas y doscientos extras con sombreros de época. No tiene cámara. Los cines están vendiendo boletos.",
+      "place": "Edificio de la armería, junto al lago",
+      "time": "Audiciones cada domingo, mediodía",
+      "known": [
+        "Cobraban 12 dólares por retratos de casting que tomaban con un celular.",
+        "Uno de los extras dejó su trabajo en un consultorio dental.",
+        "El avance consiste en una serie de diapositivas con el sonido de una sirena de barco."
+      ],
+      "questions": [
+        "¿En qué año está ambientada la película?",
+        "¿Quién es el director y quién el productor?",
+        "¿Qué pasa al final del viaje en transbordador?",
+        "¿Qué actor dijeron que estaba confirmado?",
+        "¿Qué usaron como cámara?",
+        "¿En qué gastaron el dinero de las fotos?"
+      ],
+      "followUps": [
+        "¿Cuál es la única frase de los extras?",
+        "¿Qué le prometieron al dentista?",
+        "¿Dónde consiguieron doscientos sombreros?",
+        "¿Cuál de ustedes grita «corten» y cómo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Hoja de rodaje",
+          "text": "Una hoja de rodaje para la escena 44 pide «niebla, una cabra, cualquiera que pueda llorar en sueco».",
+          "ask": "¿A quién interpreta la cabra?"
+        },
+        {
+          "tag": "Cuenta de comidas",
+          "text": "El servicio de comidas quiere 4.100 dólares por sopa entregada al «transbordador», que es el garaje de su primo.",
+          "ask": "¿Qué creen los extras que es el garaje?"
+        },
+        {
+          "tag": "Prueba de cámara",
+          "text": "En la grabación de la audición número nueve, su propia madre lee las líneas de la villana. Resulta muy convincente.",
+          "ask": "¿Por qué le dieron a su madre el papel de villana?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un festival aceptó la película solo por el cartel. La función es dentro de dos semanas.",
+          "ask": "¿Qué van a mostrar durante noventa minutos?"
+        },
+        {
+          "text": "Un estudio quiere comprarla por dos millones y ver una escena hoy.",
+          "ask": "¿Qué escena van a representar para el estudio?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-018",
+      "title": "El escritorio",
+      "charge": "Robaron el escritorio de un presentador de televisión mientras él seguía sentado frente a él.",
+      "brief": "En una pausa comercial de «Noche con Rex Harlan», dos tramoyistas sacaron el escritorio rodando por el muelle de carga. Rex estaba en pleno sorbo y recorrió dos cuadras con el escritorio.",
+      "place": "Estudio 4B, muelle de carga",
+      "time": "Jueves, 11:46 p. m.",
+      "known": [
+        "En sus uniformes de trabajo dice «SERVICIO DE MUDANZAS», escrito con marcador.",
+        "La taza de Rex apareció en una gasolinera.",
+        "El escritorio está ahora en su comedor. Hay lugar para cuatro personas."
+      ],
+      "questions": [
+        "¿Qué le dijeron a Rex que estaba pasando?",
+        "¿Quién empujaba y quién dirigía?",
+        "¿Dónde se bajó Rex?",
+        "¿Qué encontraron en el cajón de arriba?",
+        "¿Con qué sostuvo el guardia la puerta?",
+        "¿Qué comieron en el escritorio esa noche?"
+      ],
+      "followUps": [
+        "¿Qué dijeron a cámara al salir?",
+        "¿Cuál de ustedes se sentó primero en su silla?",
+        "¿Sobre qué le pidieron a Rex que los entrevistara?",
+        "¿Cómo pasó el escritorio por su puerta de entrada?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tarjeta del presentador",
+          "text": "Entre el papel para reciclar apareció una tarjeta del programa con sus nombres y esta pregunta: «Y bien, ¿en qué han estado TRABAJANDO ustedes dos?».",
+          "ask": "¿En qué estaban trabajando?"
+        },
+        {
+          "tag": "Contenido del cajón",
+          "text": "En el cajón había caramelos de menta, un cepillo para peluquín y una carta sellada para el rival de Rex en la secundaria.",
+          "ask": "¿Qué nombre puso Rex en el sobre?"
+        },
+        {
+          "tag": "Mensaje del vecino",
+          "text": "Su vecino escribió a medianoche: «¿Por qué hay un hombre de traje en tu porche pidiendo su escritorio?»",
+          "ask": "¿Cómo se deshicieron de él?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Rex ahora quiere hacer todo el programa desde su comedor, empezando el lunes.",
+          "ask": "¿Quién es su primer invitado musical?"
+        },
+        {
+          "text": "Los abogados de la cadena dicen que el escritorio está asegurado por 60.000 dólares y notaron un rayón nuevo.",
+          "ask": "¿Cómo se hizo el rayón?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-019",
+      "title": "Frente frío",
+      "charge": "Enfrentaron a dos presentadores del pronóstico en programas de la mañana.",
+      "brief": "Bruno Solano, del Canal 5, y Esteban Hale, del Canal 9, eran amigos desde hacía años. Después de sus notas, Bruno lanzó un pluviómetro y Esteban se niega a decir «parcialmente nublado».",
+      "place": "Dos estacionamientos y una cafetería",
+      "time": "Días de semana, 5:40 a. m.",
+      "known": [
+        "Cada hombre recibió una nota firmada con las iniciales del otro.",
+        "Pusieron una nube de caricatura en el parabrisas de Esteban.",
+        "Los dos compran el café en la misma cafetería. Ustedes se lo sirven."
+      ],
+      "questions": [
+        "¿Qué decía la primera nota?",
+        "¿Con cuál de los dos presentadores empezaron?",
+        "¿Qué le echaron al café de Bruno?",
+        "¿Dónde se escondieron a mirar?",
+        "¿Cómo llamó Esteban a Bruno en vivo?",
+        "¿Qué apostaron sobre la pelea y con quién hicieron la apuesta?"
+      ],
+      "followUps": [
+        "¿Qué dibujaron en la nube?",
+        "¿Quién escribió la nota imitando la letra del otro presentador?",
+        "¿Cuál de ustedes se hizo pasar por un televidente al teléfono?",
+        "¿Qué oyó el camarero de la cafetería?"
+      ],
+      "evidence": [
+        {
+          "tag": "Video del pronóstico",
+          "text": "Esteban dibuja a un hombrecito enojado bajo una nube de tormenta en el mapa y lo etiqueta «BRUNO».",
+          "ask": "¿Qué le dijeron a Esteban esa mañana?"
+        },
+        {
+          "tag": "Recibo de papelería",
+          "text": "Una imprenta hizo libretas con la cara de cada hombre, 200 hojas cada una, pagadas en monedas.",
+          "ask": "¿De dónde salieron las monedas?"
+        },
+        {
+          "tag": "Paraguas",
+          "text": "En el compartimento de equipaje de su auto hay un paraguas roto con el logo del Canal 5 y una marca de dientes.",
+          "ask": "¿Cómo se rompió y de quién son los dientes?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La pelea triplicó la audiencia. Los dos canales quieren pagarles para que siga.",
+          "ask": "¿Cuál es su siguiente movimiento?"
+        },
+        {
+          "text": "Bruno y Esteban hicieron las paces. Quieren hablar de las notas con ustedes mientras desayunan panqueques.",
+          "ask": "¿Qué les dicen?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-020",
+      "title": "Teloneros por accidente",
+      "charge": "Hicieron de teloneros de una cantante de música country porque estaban parados en el lugar equivocado.",
+      "brief": "El encargado del escenario vio a dos personas con una hielera y creyó que eran el Dúo Ribera. Salieron ante 12.000 personas, tocaron media hora y el público les pidió otra canción.",
+      "place": "Escenario principal del Festival de la Cosecha",
+      "time": "Sábado, 7:05 p. m.",
+      "known": [
+        "Ninguno de ustedes sabe tocar el instrumento que le dieron.",
+        "El Dúo Ribera real sigue en el tráfico.",
+        "Josefina Tarver, la estrella del festival, los miraba desde un lado del escenario con una salchicha frita en un palito."
+      ],
+      "questions": [
+        "¿Qué instrumento sostenía cada uno?",
+        "¿De qué trataba su primera canción?",
+        "¿Qué había en la hielera?",
+        "¿Qué dijeron entre canciones?",
+        "¿Qué tocaron cuando el público pidió otra canción?",
+        "¿Qué les dijo Josefina tras bambalinas?"
+      ],
+      "followUps": [
+        "¿Qué rimaba con «camión» en su coro?",
+        "¿Cuál de ustedes hizo la segunda voz y qué nota tan aguda llegó a dar?",
+        "¿Qué les lanzó un fan al escenario?",
+        "¿Qué vendieron en el puesto de recuerdos?"
+      ],
+      "evidence": [
+        {
+          "tag": "Nota de prueba de sonido",
+          "text": "El técnico de sonido escribió: «Sostiene el violín como a un bebé. El micrófono va a donde le habla al violín, no al instrumento».",
+          "ask": "¿Qué le decían al violín como si fuera un bebé?"
+        },
+        {
+          "tag": "Pulsera del festival",
+          "text": "Una pulsera marcada «ARTISTA» se encontró en una pierna de pavo en su auto.",
+          "ask": "¿De quién es la pierna de pavo?"
+        },
+        {
+          "tag": "Tono de celular",
+          "text": "Unos adolescentes usan el segundo estribillo como tono de celular. Uno de ellos ya registró el tarareo como marca.",
+          "ask": "¿Cómo va el tarareo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Una disquera les ofrece un contrato si pueden tocar el mismo repertorio el viernes.",
+          "ask": "¿Qué practican primero?"
+        },
+        {
+          "text": "El Dúo Ribera real llegó y asegura que su canción es suya.",
+          "ask": "¿Qué demuestra que ustedes la escribieron?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-021",
+      "title": "Gemelos para siempre",
+      "charge": "Los eligieron para interpretar a dos gemelos separados durante años en una telenovela. Se negaron a morir.",
+      "brief": "Los gemelos de «Corazones del Puerto» iban a salir en un solo capítulo. En el guion, ya los tiraron por la borda de un yate y los arrojaron a un volcán y a un pozo. Ustedes siguen yendo a trabajar.",
+      "place": "Foro de «Corazones del Puerto»",
+      "time": "Capítulos 4.012 a 4.061",
+      "known": [
+        "Improvisaron una frase en su propio funeral.",
+        "La guionista principal empezó a dormir en su auto.",
+        "Sus personajes comparten un lunar largo y dramático."
+      ],
+      "questions": [
+        "¿Cómo se llaman sus personajes?",
+        "¿Qué dijeron en su propio funeral?",
+        "¿Cómo sobrevivieron al volcán?",
+        "¿Cuál de los gemelos es el malo?",
+        "¿Quién pinta el lunar y en qué mejilla?",
+        "¿Dónde duermen los dos en el foro?"
+      ],
+      "followUps": [
+        "¿Qué les ofreció el guionista para que se fueran?",
+        "¿Qué actor abofeteó a cuál de ustedes y por qué?",
+        "¿Qué escondieron en la chimenea del foro?",
+        "¿Qué historia de amnesia propusieron?"
+      ],
+      "evidence": [
+        {
+          "tag": "Página de guion",
+          "text": "La página 30 dice «LOS GEMELOS MUEREN. DE VERDAD. NO VUELVEN». Alguien añadió con pluma: «a menos que».",
+          "ask": "¿A menos que qué?"
+        },
+        {
+          "tag": "Petición de fans",
+          "text": "Sesenta mil televidentes exigen que los gemelos se casen con alguien. Cada uno tiene una lista distinta.",
+          "ask": "¿A quién puso tu cómplice en su lista de candidatos para casarse?"
+        },
+        {
+          "tag": "Cinta de seguridad",
+          "text": "A las seis de la mañana del día siguiente al capítulo del pozo, una cámara captó a uno de ustedes entrando a gatas por la caseta de perro del decorado.",
+          "ask": "¿Cómo pasaron la reja?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La cadena redujo el programa a un espacio de cinco minutos. Solo se emitirán las escenas de los gemelos.",
+          "ask": "¿Cuál es su propuesta para la cadena?"
+        },
+        {
+          "text": "Los guionistas introdujeron trillizos, y el tercero es un actor real con abogado.",
+          "ask": "¿Qué hacen con el tercer hermano?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    }
+  ]
+}

@@ -1,0 +1,1241 @@
+{
+ "schema": 1,
+ "version": 1,
+ "lang": "en",
+ "category": "family",
+ "pack": "family",
+ "cases": [
+  {
+   "id": "family-001",
+   "title": "He Came Back",
+   "charge": "You taught the class hamster to escape, and he came back for the others.",
+   "brief": "On Monday, Biscotti left Room 12 on his own. On Tuesday night he returned. By Wednesday the gerbils, the guinea pig and one very slow turtle were gone too.",
+   "place": "Room 12, Fairview Elementary",
+   "time": "Wednesday, before the first bell",
+   "known": [
+    "A tiny ladder made of craft sticks was found in the cage.",
+    "Biscotti's wheel had been replaced with a map.",
+    "You signed up to feed the hamster three weekends in a row."
+   ],
+   "questions": [
+    "What trick did you teach him first?",
+    "What did you use as a reward?",
+    "Where is the guinea pig now?",
+    "Who built the ladder?",
+    "What did you tell the teacher on Wednesday?",
+    "What was drawn on the hamster's map?"
+   ],
+   "followUps": [
+    "Which animal did not want to leave?",
+    "What did you use for training hurdles?",
+    "Who gave the signal, and what was it?",
+    "What did the turtle take with him?"
+   ],
+   "evidence": [
+    {
+     "tag": "Seed trail",
+     "text": "A trail of sunflower seeds runs from Room 12 to the back seat of your family's car.",
+     "ask": "How did seeds get into the car?"
+    },
+    {
+     "tag": "Practice tunnel",
+     "text": "Forty-two paper towel tubes taped end to end were found under your bed.",
+     "ask": "Who did the taping, and where did the tubes end?"
+    },
+    {
+     "tag": "Library card",
+     "text": "A library card was used to check out 'Locks and How They Work' two days before the escape.",
+     "ask": "Who read it to the hamster?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The principal's goldfish bowl is now empty, and there are tiny wet footprints.",
+     "ask": "How did the goldfish travel?"
+    },
+    {
+     "text": "Biscotti is back in his cage, alone, wearing a very small backpack.",
+     "ask": "What is in the backpack?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "family-002",
+   "title": "Sofa Cake",
+   "charge": "You ate the principal's birthday cake and replaced it with a frosted couch cushion.",
+   "brief": "At 2 p.m. Principal Dunbar made a wish, took the big knife and could not cut her cake. She tried again with feeling. The inside was foam.",
+   "place": "Teachers' lounge, Maple Ridge School",
+   "time": "Friday, 2:00 p.m.",
+   "known": [
+    "The frosting was the good kind, applied with a ruler.",
+    "One of you has a blue tongue.",
+    "A couch in the nurse's office is now one cushion short."
+   ],
+   "questions": [
+    "What flavor was the real cake?",
+    "Who carried the cushion?",
+    "What color was the frosting you used?",
+    "Where did you eat the cake?",
+    "What did you write on top?",
+    "Who was supposed to be watching the lounge door?"
+   ],
+   "followUps": [
+    "How did you get the frosting to stick?",
+    "Which of you got the corner piece?",
+    "What did you say when she tried to cut it?",
+    "What did you use as forks?"
+   ],
+   "evidence": [
+    {
+     "tag": "Paper plate",
+     "text": "A paper plate under your desk has a note: 'Dear Principal, I saved you the flower. Then I did not.'",
+     "ask": "Which flower was it, and who ate it?"
+    },
+    {
+     "tag": "Nurse's report",
+     "text": "The nurse says two children asked for 'something for a tummy that is mostly frosting.'",
+     "ask": "What did you tell the nurse you had eaten?"
+    },
+    {
+     "tag": "Art supply log",
+     "text": "The art room is missing one tube of red food coloring and a cake spatula it did not know it had.",
+     "ask": "Where is the spatula now?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Principal Dunbar liked the cushion and wants the same baker for her retirement party.",
+     "ask": "What shape is the retirement cake?"
+    },
+    {
+     "text": "The real cake was actually the vice principal's. The principal's is still in the fridge.",
+     "ask": "What are you going to do with the second cake?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "family-003",
+   "title": "Googly Night",
+   "charge": "You put googly eyes on absolutely everything in a grocery store.",
+   "brief": "Hadley's Market opened Saturday to find 4,000 pairs of eyes looking back. Cantaloupes, mops, the pharmacy window. A manager is standing very still in frozen foods.",
+   "place": "Hadley's Market, all nine aisles",
+   "time": "Friday, between 9 and 10 p.m.",
+   "known": [
+    "One egg has three eyes.",
+    "A craft store sold its entire googly eye shelf to someone on a bike.",
+    "The lobsters were also given eyebrows."
+   ],
+   "questions": [
+    "Which aisle did you start in?",
+    "What got the biggest eyes?",
+    "How many bags of eyes did you buy?",
+    "Who did the lobster eyebrows?",
+    "How did you carry the eyes in?",
+    "Which thing looked the most surprised?"
+   ],
+   "followUps": [
+    "What name did you give the cantaloupe?",
+    "What did you buy so you would look like shoppers?",
+    "Which of you stood on the cart?",
+    "What did you say to the night stocker?"
+   ],
+   "evidence": [
+    {
+     "tag": "Cart wheel",
+     "text": "A cart in the parking lot has an eye on every wheel and a list in your handwriting: 'Do the peas.'",
+     "ask": "Did you do the peas one by one?"
+    },
+    {
+     "tag": "Self-checkout tape",
+     "text": "At 9:58 p.m. someone bought a single banana and paid in coins. The banana already had eyes.",
+     "ask": "Why did you buy the banana?"
+    },
+    {
+     "tag": "Jacket pocket",
+     "text": "Your mom found a single loose eye in the dryer, and then about two hundred more.",
+     "ask": "What did you tell Mom they were for?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Sales are up. The manager wants the eyes kept and new ones every season.",
+     "ask": "What goes on the holiday turkeys?"
+    },
+    {
+     "text": "A shopper says the mop followed her home.",
+     "ask": "What did you name the mop?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "family-004",
+   "title": "Lime Pool",
+   "charge": "You filled the school swimming pool with lime gelatin, and it set.",
+   "brief": "The Brookdale swim team arrived at 6 a.m. and Coach Alvarez stepped onto the water and did not go under. The pool is now a very large dessert.",
+   "place": "Brookdale School, indoor pool",
+   "time": "Monday, 6:00 a.m.",
+   "known": [
+    "Eight hundred empty boxes were stacked in the locker room.",
+    "A wagon was borrowed from the drama department.",
+    "A spoon was found standing upright in the deep end."
+   ],
+   "questions": [
+    "What did you stir it with?",
+    "How did you get the water hot?",
+    "Where did you buy that many boxes?",
+    "Who poured in the last box?",
+    "What did you put in the middle of it?",
+    "Who tested it first?"
+   ],
+   "followUps": [
+    "What flavor did you almost use?",
+    "Which of you fell in before it set?",
+    "What did you say to the custodian?",
+    "What did it smell like in the morning?"
+   ],
+   "evidence": [
+    {
+     "tag": "Green sneakers",
+     "text": "One pair of sneakers, permanently lime to the ankles, was found on your porch.",
+     "ask": "Whose sneakers are they, and how deep did you go?"
+    },
+    {
+     "tag": "Science fair form",
+     "text": "Your project form says 'How big can a snack be. Method: trust me.'",
+     "ask": "What was your hypothesis?"
+    },
+    {
+     "tag": "Fruit can lids",
+     "text": "Forty lids from cans of fruit cocktail were found beside the diving board.",
+     "ask": "Where is the fruit now?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The swim team is practicing on top of it and has broken two records.",
+     "ask": "What flavor do you recommend for the state meet?"
+    },
+    {
+     "text": "A raft of marshmallows has appeared in the shallow end overnight.",
+     "ask": "Who is riding the raft?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "family-005",
+   "title": "Moon Closes at Nine",
+   "charge": "You told a whole summer camp that the moon closes at nine.",
+   "brief": "Since July 3, ninety campers at Camp Whippoorwill have been in bed by 8:55 to avoid looking at a closed moon. Two counselors have also gone to bed.",
+   "place": "Camp Whippoorwill, fire circle",
+   "time": "First night, 8:40 p.m.",
+   "known": [
+    "A handmade sign reading 'MOON HOURS' hangs on the flagpole.",
+    "One camper has asked for a refund on a late moon.",
+    "You had a flashlight, a whistle and a clipboard."
+   ],
+   "questions": [
+    "Why does the moon close, according to you?",
+    "Who does the moon work for?",
+    "What happens if you look after nine?",
+    "What time does it open?",
+    "Who blew the whistle?",
+    "What did you say about the weekend moon hours?"
+   ],
+   "followUps": [
+    "What did you claim is on the back side?",
+    "Which counselor believed it first?",
+    "What did you do while everyone slept?",
+    "What did the sign say under the hours?"
+   ],
+   "evidence": [
+    {
+     "tag": "Camp letter",
+     "text": "A letter home from Ruby, age 8: 'The moon man is called Carl. He has two kids and hates overtime.'",
+     "ask": "What are the names of Carl's kids?"
+    },
+    {
+     "tag": "S'mores count",
+     "text": "The kitchen reports 140 chocolate bars missing after 9:05 on every night of moon curfew.",
+     "ask": "Where did the chocolate go?"
+    },
+    {
+     "tag": "Night photo",
+     "text": "A trail camera shows two campers at 10 p.m. in pajamas, waving at the sky.",
+     "ask": "What were you waving at?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The camp director has made a flyer: the moon now charges admission.",
+     "ask": "How much is it, and who collects?"
+    },
+    {
+     "text": "A child's grandmother, a retired astronomer, is coming to Friday's campfire.",
+     "ask": "What will you tell her about Carl?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "family-006",
+   "title": "Bronze Grandpa",
+   "charge": "You entered your grandpa in a skateboarding contest, and he took third place.",
+   "brief": "Harold, 81, entered the open division in a cardigan over his pads. The judges are naming a trick after him.",
+   "place": "Westside Skate Park, big bowl",
+   "time": "Saturday, 10:30 a.m.",
+   "known": [
+    "Grandma was told you were all at the library.",
+    "Grandpa wore his good cardigan over regulation elbow pads.",
+    "He brought a thermos and a folding chair into the bowl."
+   ],
+   "questions": [
+    "What is his trick called?",
+    "Who taught him, and where?",
+    "What did Grandpa put on the front of his helmet?",
+    "What did he drink from the thermos?",
+    "What did the announcer call him?",
+    "What book did you tell Grandma that Grandpa checked out?"
+   ],
+   "followUps": [
+    "What song did he skate to?",
+    "Which of you held Grandpa's cardigan during his run?",
+    "What did he shout on the way down?",
+    "Where is the medal now?"
+   ],
+   "evidence": [
+    {
+     "tag": "Thermos cap",
+     "text": "Grandpa's thermos cap was found at the bottom of the bowl with a flame sticker on top.",
+     "ask": "Who put the sticker on it?"
+    },
+    {
+     "tag": "Sponsor letter",
+     "text": "A wheel company offers Harold a contract, paid partly in pudding cups.",
+     "ask": "Who negotiated the pudding?"
+    },
+    {
+     "tag": "Practice video",
+     "text": "A video from your driveway shows Grandpa on a skateboard held steady by two bricks.",
+     "ask": "How long did he practice on the bricks?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Grandma saw the news and has signed up for the next contest.",
+     "ask": "What is her trick?"
+    },
+    {
+     "text": "Grandpa has a tattoo of a skateboard now and says you were there.",
+     "ask": "Where is it, and what does it say under the board?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "family-007",
+   "title": "Fort Postal Code",
+   "charge": "You built a blanket fort so big that it got its own mail carrier.",
+   "brief": "The fort on Poplar Lane now covers three rooms and the deck. A postal worker named Jeanette crawls in each afternoon. There are six residents and a waiting list.",
+   "place": "Poplar Lane, the whole downstairs",
+   "time": "Since the second snow day",
+   "known": [
+    "Every blanket in the house is missing, plus two from the neighbor.",
+    "A mailbox made from a cereal box holds real bills.",
+    "Your dad lost his way coming out of the bathroom."
+   ],
+   "questions": [
+    "What is the fort's name?",
+    "Which room is the capital?",
+    "What is the password?",
+    "Who holds up the middle?",
+    "What did Jeanette deliver first?",
+    "What is not allowed inside?"
+   ],
+   "followUps": [
+    "How did Dad get out?",
+    "What are the taxes, and who collects?",
+    "Which of you is mayor, and how was it decided?",
+    "What snack is kept in the vault?"
+   ],
+   "evidence": [
+    {
+     "tag": "Town charter",
+     "text": "Rule 4 of a charter in purple crayon states: 'No sisters after six except the good one.'",
+     "ask": "Which sister is the good one?"
+    },
+    {
+     "tag": "Utility notice",
+     "text": "The power company noted a suspicious extension cord running to a lamp, a fan and a popcorn maker.",
+     "ask": "Where is the popcorn maker?"
+    },
+    {
+     "tag": "Forwarding form",
+     "text": "A change-of-address form filed for the family cat lists the Fort, Unit B.",
+     "ask": "Why did the cat move?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The city has asked the fort to hold an election, and Jeanette is running.",
+     "ask": "What does Jeanette promise?"
+    },
+    {
+     "text": "Laundry day is Saturday, and the fort's only north wall is Mom's good quilt.",
+     "ask": "What replaces the north wall?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "family-008",
+   "title": "Announcements in Pirate",
+   "charge": "You switched the school morning announcements to pirate, and nobody fixed it for a month.",
+   "brief": "For twenty-three school days, Cedar Grove has begun with a gravelly voice reading the lunch menu. Teachers now answer attendance with 'aye.'",
+   "place": "Front office, the microphone",
+   "time": "Every day at 8:05 a.m.",
+   "known": [
+    "A paper hat was hung over the intercom button.",
+    "The vice principal now says 'matey' at board meetings.",
+    "One of you was in the office 'returning a permission slip.'"
+   ],
+   "questions": [
+    "What is your pirate name?",
+    "What did you call pizza Friday?",
+    "Who did the parrot noises?",
+    "How did you get the microphone?",
+    "What did you say the principal was?",
+    "What did you call the library?"
+   ],
+   "followUps": [
+    "What song did you sing on day ten?",
+    "Which teacher joined in first?",
+    "What did you say happened to the vice principal's ship?",
+    "Which of you does the voice, and how does it go?"
+   ],
+   "evidence": [
+    {
+     "tag": "Script notebook",
+     "text": "A notebook page reads 'Day 9. Bus is late. Blame the kraken. Also mention Jenna's birthday.'",
+     "ask": "What did the kraken do to the bus?"
+    },
+    {
+     "tag": "Parrot puppet",
+     "text": "A puppet parrot with a library due date stamped on its foot was found by the speaker.",
+     "ask": "Who checked out the parrot?"
+    },
+    {
+     "tag": "Recording",
+     "text": "A parent's recording has one of you saying in a normal voice, 'Is this thing still on?'",
+     "ask": "What did the other one answer, in character?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The superintendent is visiting tomorrow and wants to hear the morning announcements.",
+     "ask": "How will you open?"
+    },
+    {
+     "text": "The school board has voted to keep pirate and add cowboy on Mondays.",
+     "ask": "What is the cowboy lunch announcement?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "family-009",
+   "title": "Ding Dong Dogs",
+   "charge": "You taught every dog on the block to ring doorbells.",
+   "brief": "Residents of Hickory Street have answered their doors 340 times this week to find a dog looking up politely. A beagle has learned to run away.",
+   "place": "Hickory Street, every porch",
+   "time": "Mostly at dinnertime",
+   "known": [
+    "A practice doorbell is taped to a tree in your yard.",
+    "Your pockets still smell like hot dogs.",
+    "Mrs. Ortiz has let a golden retriever in three times."
+   ],
+   "questions": [
+    "Which dog learned first?",
+    "What did you use for treats?",
+    "What word did you say to make them ring?",
+    "Which dog was the worst student?",
+    "Who held the practice doorbell?",
+    "What did you charge the owners for lessons?"
+   ],
+   "followUps": [
+    "Where does the beagle hide after ringing?",
+    "Whose dog did you borrow without asking?",
+    "What did you name the class?",
+    "Which of you demonstrated with your nose?"
+   ],
+   "evidence": [
+    {
+     "tag": "Report cards",
+     "text": "Homemade report cards for dogs. Duke got an 'A' in Ringing and 'Needs work' in Waiting.",
+     "ask": "What grade did you give Mrs. Ortiz?"
+    },
+    {
+     "tag": "Porch video",
+     "text": "A video shows a dachshund standing on a stack of three of your textbooks to reach the button.",
+     "ask": "Who brought the textbooks?"
+    },
+    {
+     "tag": "Butcher note",
+     "text": "The butcher wrote: 'Your tab is $28. I also saw the poodle come in alone.'",
+     "ask": "What did the poodle come to buy?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The dogs are now ringing at 3 a.m., in a line.",
+     "ask": "Who is leading the line?"
+    },
+    {
+     "text": "A dog has appeared at city hall and rung the emergency bell.",
+     "ask": "What did that dog want?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "family-010",
+   "title": "Four Miles an Hour",
+   "charge": "You got an ice cream vendor to drive his truck to the park at walking speed.",
+   "brief": "Mr. Sal agreed to take a detour in his ice cream truck. He kept pace with two kids on foot, playing the truck's song for six blocks.",
+   "place": "Franklin Avenue, heading to the park",
+   "time": "Wednesday, 3:12 p.m.",
+   "known": [
+    "The truck reached the park in forty-one minutes.",
+    "Six free popsicles were handed out along the way.",
+    "A man pushing a lawn mower overtook the truck twice."
+   ],
+   "questions": [
+    "Which of you walked in front with the route map?",
+    "What did the music sound like, and could you stop it?",
+    "What flavor did you hand out first?",
+    "Which entrance did you use at the park?",
+    "What did you say to the man with the lawn mower?",
+    "What did you use to prop up the menu at the window?"
+   ],
+   "followUps": [
+    "What did you do at the stop sign?",
+    "Which of you kept eating, and what?",
+    "What button did you press that you should not have?",
+    "What did you tell Mr. Sal when he asked for the next turn?"
+   ],
+   "evidence": [
+    {
+     "tag": "Sticker chart",
+     "text": "A sticker chart in the truck shows nine stars in your names under 'Good directions.'",
+     "ask": "Who gave out the stars?"
+    },
+    {
+     "tag": "Melted popsicle",
+     "text": "A red popsicle is stuck to the ceiling with a bite out of both sides.",
+     "ask": "How did a popsicle get on the ceiling?"
+    },
+    {
+     "tag": "Police note",
+     "text": "Officer Kemp wrote: 'Walked alongside for two blocks. Declined a sprinkle cone, then accepted.'",
+     "ask": "What did the officer say while walking next to you?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Mr. Sal saw sales double on your route and wants you to plan next week's.",
+     "ask": "Where does the route go on Friday?"
+    },
+    {
+     "text": "The truck's song is stuck, and it has been playing from your garage since last night.",
+     "ask": "How did the truck get into your garage?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "family-011",
+   "title": "Inside Buster",
+   "charge": "You both got inside the team mascot and invented a dance that lost the game.",
+   "brief": "Buster the Bulldog was twice his usual size at halftime. His new routine caused three of our players to join in during live play. We lost by one.",
+   "place": "Lincoln Gym, half court",
+   "time": "Friday, third quarter",
+   "known": [
+    "The mascot suit has a split along the back seam.",
+    "One leg of Buster walked the wrong direction.",
+    "The real mascot was found in the equipment closet eating crackers."
+   ],
+   "questions": [
+    "Who was the front and who was the back?",
+    "What is the dance called?",
+    "What was move number three?",
+    "What song was playing?",
+    "How did you get the real mascot into the closet?",
+    "What did the coach yell?"
+   ],
+   "followUps": [
+    "Which player did the dance best?",
+    "What did it smell like inside?",
+    "Which of you sneezed, and what did the head do?",
+    "What did the other team's mascot do back?"
+   ],
+   "evidence": [
+    {
+     "tag": "Choreography",
+     "text": "A napkin reads 'Step 1: wiggle. Step 2: big wiggle. Step 3: trust the back half.'",
+     "ask": "What happened at step three?"
+    },
+    {
+     "tag": "Cracker crumbs",
+     "text": "The closet has a note from the real mascot: 'Paid in cheese crackers. Three sleeves. Deal.'",
+     "ask": "What did you promise besides crackers?"
+    },
+    {
+     "tag": "Scoreboard video",
+     "text": "The big screen caught Buster's tail being held up by a jump rope.",
+     "ask": "Who tied the jump rope, and to what?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The dance has gone around the county and the winning team now does it too.",
+     "ask": "What is the new ending?"
+    },
+    {
+     "text": "The state finals need Buster to perform, and they are asking for the double version.",
+     "ask": "What did you change in the dance?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "family-012",
+   "title": "Premium Lemonade",
+   "charge": "You sold lemonade for four hundred dollars a cup, and there was a line.",
+   "brief": "A card table on Sunset Drive attracted a banker, two dentists and a man with a briefcase. Total sales: $11,600. The lemonade is described as 'fine.'",
+   "place": "Sunset Drive, curb",
+   "time": "Saturday, noon to 4",
+   "known": [
+    "A sign promises 'Something Extra' in gold marker.",
+    "Customers left with a paper crown.",
+    "The lemons came from the neighbor's tree without a meeting."
+   ],
+   "questions": [
+    "What was the something extra?",
+    "What was your secret ingredient?",
+    "Who was your first customer?",
+    "Who took the money, and where did it go?",
+    "What did you say made it worth $400?",
+    "What did you pour it from?"
+   ],
+   "followUps": [
+    "What did the man with the briefcase say?",
+    "Which of you did the sales speech?",
+    "What did you do with the first $400?",
+    "What did you offer the neighbor for the lemons?"
+   ],
+   "evidence": [
+    {
+     "tag": "Price sign",
+     "text": "Under the price is scratched out: 'Refills $2.' A new line says 'Refills: ask about membership.'",
+     "ask": "What does membership get you?"
+    },
+    {
+     "tag": "Customer card",
+     "text": "A card reads: 'The part where you told me I was doing great was worth every penny. Back Tuesday.'",
+     "ask": "What else did you tell this person?"
+    },
+    {
+     "tag": "Piggy bank",
+     "text": "Your piggy bank now has a second piggy bank next to it, and a small safe.",
+     "ask": "Which of you has the key to the safe?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A franchise company wants to buy your stand for $2 million and one crown.",
+     "ask": "What will you keep for yourselves?"
+    },
+    {
+     "text": "It rained and the line is still there.",
+     "ask": "What are you selling in the rain?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "family-013",
+   "title": "Floor Model Sleepover",
+   "charge": "You had a secret sleepover in a mattress store.",
+   "brief": "When Snooze Barn opened Sunday, the king display had two dented pillows, a half-finished puzzle and a note thanking staff for 'the best night.'",
+   "place": "Snooze Barn, back showroom",
+   "time": "Saturday closing to Sunday, 10 a.m.",
+   "known": [
+    "Someone ordered pancake mix from the store computer.",
+    "A sleeping bag with a dinosaur print was left behind.",
+    "Your parents thought you were at each other's houses."
+   ],
+   "questions": [
+    "Where did you hide at closing time?",
+    "Which mattress did you try first?",
+    "What was the puzzle a picture of?",
+    "Who fell asleep first?",
+    "What snacks did you bring?",
+    "What noise scared you?"
+   ],
+   "followUps": [
+    "What did you tell each set of parents?",
+    "Which of you jumped on the bed?",
+    "What did you use as a bathroom light?",
+    "What did you rate each mattress?"
+   ],
+   "evidence": [
+    {
+     "tag": "Flashlight",
+     "text": "A flashlight with fresh batteries was found in the $3,000 adjustable bed, which was folded into a V.",
+     "ask": "Who got folded?"
+    },
+    {
+     "tag": "Toothbrush",
+     "text": "Two toothbrushes with your names on masking tape are in the display nightstand.",
+     "ask": "Where did you spit?"
+    },
+    {
+     "tag": "Ghost story book",
+     "text": "A library book of ghost stories was open to page 40, with 'NO' written across it in chalk.",
+     "ask": "What happens on page 40?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The manager wants you as official sleep testers and will pay in pillows.",
+     "ask": "What will your first report say?"
+    },
+    {
+     "text": "Cameras show a third person asleep on the bunk bed.",
+     "ask": "Who is it, and when did they arrive?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "family-014",
+   "title": "Official Nap Policy",
+   "charge": "You told a substitute teacher that nap time goes through eighth grade.",
+   "brief": "Mr. Bellweather, filling in for one day, turned off the lights at 1 p.m. for twenty-eight seventh graders and played whale sounds. He would not let anyone skip it.",
+   "place": "Room 204, Oak Park Middle",
+   "time": "Thursday, 1:00 to 2:15 p.m.",
+   "known": [
+    "A laminated 'Nap Policy' was handed to the sub at the door.",
+    "You each brought a pillow to school that day.",
+    "The principal walked in and also lay down."
+   ],
+   "questions": [
+    "What did the policy say was the reason?",
+    "Who handed it to him?",
+    "What did you say happens if a student does not nap?",
+    "Who brought the whale sounds?",
+    "What did you say the snack was?",
+    "Who was in on it besides you?"
+   ],
+   "followUps": [
+    "What did you put next to the signature to make it look official?",
+    "Which classmate actually slept?",
+    "What did Mr. Bellweather hum?",
+    "How did you wake the principal?"
+   ],
+   "evidence": [
+    {
+     "tag": "Policy sheet",
+     "text": "Section 3 reads: 'Teachers shall tuck in upon request.' It is signed 'Dr. Snore.'",
+     "ask": "What did the first student ask to be tucked in with?"
+    },
+    {
+     "tag": "Lost blanket",
+     "text": "A tiny blanket with a duck on it is in the lost and found with your last name stitched in.",
+     "ask": "Whose duck blanket is it?"
+    },
+    {
+     "tag": "Sub's report",
+     "text": "Mr. Bellweather's note: 'Lovely class. The two leaders requested a second story. I gave one.'",
+     "ask": "What was the story about?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Test scores after the nap were the highest in the school, and the board wants details.",
+     "ask": "How long is the ideal nap, according to your research?"
+    },
+    {
+     "text": "Mr. Bellweather is now your permanent teacher and takes the policy seriously.",
+     "ask": "What will you add to Section 4?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "family-015",
+   "title": "Overdue Tortoise",
+   "charge": "You borrowed a tortoise from the zoo with a library card, and it is overdue.",
+   "brief": "The zoo's outreach desk lends books about tortoises. Somebody handed over a tortoise. Sheldon, 110 pounds, was due back nineteen days ago and owes $4.75.",
+   "place": "Your backyard, behind the shed",
+   "time": "Checked out June 2, 11:40 a.m.",
+   "known": [
+    "Sheldon traveled home in a red wagon.",
+    "Your mom has noticed the lettuce budget.",
+    "A party hat was found upside down in Sheldon's lettuce bowl."
+   ],
+   "questions": [
+    "What did you say to the woman at the desk?",
+    "Who pulled the wagon?",
+    "Where does Sheldon sleep?",
+    "What is his favorite food?",
+    "What have you told Mom he is?",
+    "What was the party for?"
+   ],
+   "followUps": [
+    "How far did Sheldon get when he escaped?",
+    "What did you paint on the side of Sheldon's wagon?",
+    "Which of you tried to read to him, and what?",
+    "How are you paying the fine?"
+   ],
+   "evidence": [
+    {
+     "tag": "Due date stamp",
+     "text": "A slip is stuck under his shell with a stamp and, in your handwriting, 'Renew, please. He likes it here.'",
+     "ask": "How did you try to renew him?"
+    },
+    {
+     "tag": "Grocery list",
+     "text": "A list on the fridge says 'strawberries, romaine, hibiscus, one cake for Sheldon.'",
+     "ask": "Where did you find the hibiscus?"
+    },
+    {
+     "tag": "Slow chase photo",
+     "text": "A neighbor photographed both of you flat on the lawn, eye to eye with a tortoise heading for the petunias.",
+     "ask": "What did you offer him to turn around?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The zoo sent a kind letter. Sheldon is 90 and has been asking to retire.",
+     "ask": "What room will he retire in?"
+    },
+    {
+     "text": "The library has sent a second tortoise by mistake, also due.",
+     "ask": "What did you name the second one?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "family-016",
+   "title": "Dino on Wheels",
+   "charge": "You rebuilt the museum's dinosaur overnight, and now it has wheels.",
+   "brief": "The Hartwell Museum's T. rex skeleton was found Monday mounted on four shopping cart wheels and a lawn chair. The tail has a bicycle bell.",
+   "place": "Hartwell Museum, Fossil Hall",
+   "time": "Sunday night, after the field trip",
+   "known": [
+    "A sleeping bag and two juice pouches were found in the mummy room.",
+    "The dinosaur now has one rib labeled 'spare.'",
+    "The night guard says he heard a bell and chose to keep walking."
+   ],
+   "questions": [
+    "How did you stay behind after the field trip?",
+    "Where did the wheels come from?",
+    "Which bone gave you trouble?",
+    "Who rode it first?",
+    "What did you use to hold it together?",
+    "What name did you give the dinosaur?"
+   ],
+   "followUps": [
+    "How fast did it go down the hall?",
+    "What did you crash into?",
+    "Which of you wore the guard's hat?",
+    "What did you do with the extra bones?"
+   ],
+   "evidence": [
+    {
+     "tag": "Drawing plan",
+     "text": "A crayon blueprint labels the skull 'driver's seat' and the arms 'useless, sorry.'",
+     "ask": "Who sat in the skull?"
+    },
+    {
+     "tag": "Glue receipt",
+     "text": "A hardware store sold two children forty tubes of school glue, paid in birthday money.",
+     "ask": "Whose birthday money was it?"
+    },
+    {
+     "tag": "Field trip form",
+     "text": "Your permission slips are both signed, with 'may improve exhibits' added by hand.",
+     "ask": "Who added that line, and did a parent see it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Visitor numbers are up and the museum wants a second dinosaur motorized by Friday.",
+     "ask": "What does the triceratops get?"
+    },
+    {
+     "text": "The dinosaur has been reported in a neighbor's carport.",
+     "ask": "How did it get across town?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "family"
+  },
+  {
+   "id": "family-017",
+   "title": "Mr. Bubbles Awakens",
+   "charge": "You held a beautiful funeral for a goldfish who was only sleeping.",
+   "brief": "Eighteen mourners, a shoebox boat and a kazoo solo sent off Mr. Bubbles by the backyard pond. During the eulogy, he flipped over and blew a bubble.",
+   "place": "Backyard, the plastic pond",
+   "time": "Saturday, 4:00 p.m.",
+   "known": [
+    "Invitations were hand delivered with a black crayon border.",
+    "Grandma wore a veil made from a dish towel.",
+    "The fish was mid-nap in a cup of tap water."
+   ],
+   "questions": [
+    "Who gave the eulogy?",
+    "What did you say he was known for?",
+    "What song did the kazoo play?",
+    "Who noticed the bubble?",
+    "What did you serve after?",
+    "Who picked out the rock for the headstone?"
+   ],
+   "followUps": [
+    "What did you put in the shoebox boat?",
+    "Which of you cried, and how hard?",
+    "Who was angry to have come?",
+    "What did you put on Mr. Bubbles for the service?"
+   ],
+   "evidence": [
+    {
+     "tag": "Program",
+     "text": "The program lists 'Moment of silence (90 seconds)' and 'Cousin Jayden says something about ducks.'",
+     "ask": "What did Jayden say about ducks?"
+    },
+    {
+     "tag": "Headstone",
+     "text": "A flat rock reads 'Mr. Bubbles. He Swam. 2024 to 2026' with '2026' now scribbled out.",
+     "ask": "What did you write after scribbling?"
+    },
+    {
+     "tag": "Casserole dish",
+     "text": "A neighbor brought a noodle casserole for your loss and would like the dish back, along with the truth.",
+     "ask": "What did you tell the neighbor?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Mr. Bubbles has been asleep again for twenty minutes and Grandma has her veil on.",
+     "ask": "How do you check before the next service?"
+    },
+    {
+     "text": "The pet shop says your fish is named Susan and was sold as a female.",
+     "ask": "What will you tell the family?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "family-018",
+   "title": "Dad's Big Float",
+   "charge": "You turned Dad's car into a parade float the night before his big interview.",
+   "brief": "Dad left for a 9 a.m. interview in a sedan covered in tissue paper flowers, with a papier-mache swan under a sign reading 'MISS COUNTY BUTTER.'",
+   "place": "Your driveway, then downtown",
+   "time": "Wednesday night into Thursday",
+   "known": [
+    "Mom's good flour is all gone.",
+    "A wand was found in the cup holder.",
+    "Dad was too nervous to look at the car until the second red light."
+   ],
+   "questions": [
+    "What was your swan's name?",
+    "Who did the tissue flowers?",
+    "What did you glue to the hood?",
+    "What did Dad shout when he saw it?",
+    "What did you hide in the glove box?",
+    "What did you say you were doing in the garage at midnight?"
+   ],
+   "followUps": [
+    "Where is the glue now?",
+    "Which decoration came loose before Dad left the driveway?",
+    "What did the interviewer see first?",
+    "What did you pack in Dad's lunch?"
+   ],
+   "evidence": [
+    {
+     "tag": "Sticky note",
+     "text": "A note on the steering wheel: 'Good luck Daddy. Wave like this.' There is a diagram of a hand.",
+     "ask": "Who drew the hand, and which way does it wave?"
+    },
+    {
+     "tag": "Grocery bill",
+     "text": "Twelve rolls of crepe paper and one frosting tube, charged to your mom's card at 8 p.m.",
+     "ask": "How did you get to the store?"
+    },
+    {
+     "tag": "Company newsletter",
+     "text": "The company that interviewed Dad has put a photo of the car in its staff newsletter.",
+     "ask": "What does the caption say?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Dad got the job and his new boss wants the float at the company picnic.",
+     "ask": "What are you adding for the picnic?"
+    },
+    {
+     "text": "The reigning Miss County Butter is at your door. She needs the swan for Saturday's parade.",
+     "ask": "What did you offer her?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "family-019",
+   "title": "Syrup Slide",
+   "charge": "You greased the town's giant slide with pancake syrup, and a rider reached the picnic tables.",
+   "brief": "The seventy-foot slide at Founders Park used to take six seconds. On Saturday a retired dentist rode it on a burlap sack and stopped under a picnic table.",
+   "place": "Founders Park, the big slide",
+   "time": "Saturday, 8:30 a.m.",
+   "known": [
+    "Four gallon jugs of syrup were in your wagon.",
+    "Ducks have been following you ever since.",
+    "One of you went down first to 'check.'"
+   ],
+   "questions": [
+    "Who made the last trip up the slide stairs?",
+    "Who went down first, and how far?",
+    "What did you sit on?",
+    "Why syrup and not something else?",
+    "Where did you watch from?",
+    "What did you tell the park ranger was on your shoes?"
+   ],
+   "followUps": [
+    "How many pancakes did you make afterward?",
+    "Which of you got a duck stuck to you?",
+    "What did the dentist say from under the picnic table?",
+    "Who was next in line?"
+   ],
+   "evidence": [
+    {
+     "tag": "Bathtub ring",
+     "text": "A parent reports that the ring around your bathtub is amber and smells strongly of maple.",
+     "ask": "Who took the first bath, and what did they say?"
+    },
+    {
+     "tag": "Stopwatch log",
+     "text": "A notebook lists ride times, ending with 'Dr. Nguyen: did not stop.'",
+     "ask": "Who was holding the stopwatch?"
+    },
+    {
+     "tag": "Diner receipt",
+     "text": "A diner sold you a 'bucket of table syrup, to go' and asked what the party was for.",
+     "ask": "What did you tell the diner?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The mayor wants a second ride, this time for the county fair.",
+     "ask": "What do you charge for a turn?"
+    },
+    {
+     "text": "A bear is climbing the slide from the bottom.",
+     "ask": "What is your plan for the bear?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "family-020",
+   "title": "Hopscotch Crossing",
+   "charge": "You repainted the crosswalk as a hopscotch court, and traffic waited its turn.",
+   "brief": "On Elm Street, businessmen with briefcases now hop on one foot to get to the bank. A city bus has stopped for twenty minutes while a driver waits for his turn.",
+   "place": "Elm and Church Street crossing",
+   "time": "Since Tuesday, 6:45 a.m.",
+   "known": [
+    "Two buckets of pink paint were found in your garage.",
+    "The new court has a square marked 'Double Points.'",
+    "A crossing guard has joined your side."
+   ],
+   "questions": [
+    "How many squares are there?",
+    "What is in the last square?",
+    "What did you use as a marker to toss?",
+    "Who painted the numbers?",
+    "What time did you finish?",
+    "What happens if you miss?"
+   ],
+   "followUps": [
+    "Which driver got mad, and what changed their mind?",
+    "What did you give the crossing guard?",
+    "Which of you painted something backward?",
+    "What did you do with the leftover paint?"
+   ],
+   "evidence": [
+    {
+     "tag": "Shoe print",
+     "text": "A tiny pink shoe print leads from the crosswalk to the front of your house, then stops at a hose.",
+     "ask": "Who tried to hose off, and with what result?"
+    },
+    {
+     "tag": "Bus schedule",
+     "text": "A bus driver has added 'Hop Time' to the posted schedule in pen, with your names as contacts.",
+     "ask": "How long is Hop Time?"
+    },
+    {
+     "tag": "City letter",
+     "text": "The city asks for your permit number. You replied with a drawing of a permit.",
+     "ask": "What did your drawing of a permit look like?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The mayor wants every crosswalk in town done by Friday, each a different game.",
+     "ask": "What game is at Main Street?"
+    },
+    {
+     "text": "The fire captain has brought his crew to the park to try a copy of the court. He's been on one foot for a full minute.",
+     "ask": "What square is the captain stuck on?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "family-021",
+   "title": "Mayor Frosty",
+   "charge": "You entered a snowman in the town election, and he is ahead.",
+   "brief": "Candidate Chester Frost has no record, no voice and a carrot nose. He leads by 340 votes. His opponent has asked for a debate on a warm day.",
+   "place": "Town square gazebo",
+   "time": "Election day, twenty-one degrees",
+   "known": [
+    "His campaign signs read 'Cool Head. Good Heart.'",
+    "Someone has been delivering him ice from a truck.",
+    "He is wearing your dad's scarf and tie."
+   ],
+   "questions": [
+    "What is his campaign promise?",
+    "Who built his body?",
+    "What did you use for his eyes?",
+    "Who speaks for him at events?",
+    "Who brings the ice when it starts to warm up?",
+    "What is his position on the town parking meters?"
+   ],
+   "followUps": [
+    "What did you give out at rallies?",
+    "What happened to his head on Sunday?",
+    "Which of you wrote his speech, and what is its best line?",
+    "Who did you pay with hot cocoa?"
+   ],
+   "evidence": [
+    {
+     "tag": "Debate notes",
+     "text": "An index card reads 'If they ask about snow removal, make no comment. You are the snow.'",
+     "ask": "What did you write on the back of the card?"
+    },
+    {
+     "tag": "Freezer receipt",
+     "text": "A rented chest freezer was delivered under the name 'C. Frost, care of parents.'",
+     "ask": "What is in the freezer besides him?"
+    },
+    {
+     "tag": "Endorsement letter",
+     "text": "The Elm Street Penguin Appreciation Society has endorsed him. There are two members.",
+     "ask": "Who are the two members?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The forecast says 58 degrees tomorrow. The oath of office is at noon.",
+     "ask": "How will he take the oath?"
+    },
+    {
+     "text": "A second snowman has declared, built by your next-door neighbor.",
+     "ask": "What scandal will you use on him?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "family-022",
+   "title": "Chicken Dance Wedding",
+   "charge": "You swapped the wedding march for the chicken dance, and the bride went with it.",
+   "brief": "Aunt Carla reached the back of the aisle, heard the first notes and committed. Two hundred guests flapped. The groom's mother is still reviewing the tape.",
+   "place": "Hillcrest Chapel",
+   "time": "Saturday, 2:00 p.m.",
+   "known": [
+    "You were in charge of the music for your first wedding job.",
+    "The flower girl says one of you winked at her.",
+    "A sheet of paper was taped to the speaker reading 'TRUST US.'"
+   ],
+   "questions": [
+    "Who pressed play?",
+    "What was the groom doing at the altar?",
+    "Who started flapping first?",
+    "What did you do with the real song?",
+    "What did Aunt Carla say to you after?",
+    "What song did you play once the dance was over?"
+   ],
+   "followUps": [
+    "Which grandparent danced the longest?",
+    "What did the minister do with his hands?",
+    "Which of you was supposed to hold the rings?",
+    "What did you shout when the music got faster?"
+   ],
+   "evidence": [
+    {
+     "tag": "Music list",
+     "text": "The planner's song list shows 'Canon in D' crossed out, with 'BIRD' written beside it in your color.",
+     "ask": "Whose pen was that?"
+    },
+    {
+     "tag": "Feather",
+     "text": "A yellow craft feather was found on the bride's train and in one of your socks.",
+     "ask": "Where did the feathers come from?"
+    },
+    {
+     "tag": "Video clip",
+     "text": "The videographer caught one of you rehearsing moves behind the piano before the ceremony.",
+     "ask": "What were you counting out loud?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Uncle Ted's wedding is in three weeks and he has already requested you by name.",
+     "ask": "What song will you surprise him with?"
+    },
+    {
+     "text": "The groom's mother confesses she paid someone to do this. She will not say who.",
+     "ask": "What did she pay you?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  }
+ ]
+}

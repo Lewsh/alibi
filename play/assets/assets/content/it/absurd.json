@@ -1,0 +1,1241 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "it",
+  "category": "absurd",
+  "pack": "absurd",
+  "cases": [
+    {
+      "id": "absurd-001",
+      "title": "Il colpo del pinguino",
+      "charge": "Avete rubato un pinguino allo zoo cittadino e lo avete portato fuori dal cancello principale.",
+      "brief": "All'ora di chiusura una guardia ha tenuto aperta la porta per due adulti e quello che le sembrava un bambino molto tranquillo. Era un pinguino di nome Gastone.",
+      "place": "Zoo cittadino, cancello principale",
+      "time": "Domenica, ore 17:52",
+      "known": [
+        "Gastone indossava un impermeabile giallo da bambino e un solo guanto.",
+        "Qualcuno ha comprato tre biglietti d'ingresso, uno a metà prezzo.",
+        "La guardia dice che uno di voi l'ha chiamata 'campione'."
+      ],
+      "questions": [
+        "Chi ha portato il pinguino?",
+        "Cosa avete detto alla guardia al cancello?",
+        "Con cosa siete tornati a casa, e dove stava seduto il pinguino?",
+        "Cosa gli avete dato da mangiare quella sera?",
+        "Che nome gli avete dato prima di sapere che era Gastone?",
+        "Dove ha dormito in casa?"
+      ],
+      "followUps": [
+        "Da dove veniva l'impermeabile?",
+        "Su quale mano aveva il guanto e dov'è l'altro?",
+        "Cosa ha rotto per primo il pinguino?",
+        "Chi avete dovuto convincere, e cosa gli ha fatto cambiare idea?"
+      ],
+      "evidence": [
+        {
+          "tag": "Scontrino della spesa",
+          "text": "Cinque chili di sardine e una candelina di compleanno, pagati in contanti quaranta minuti dopo la chiusura.",
+          "ask": "Di chi era il compleanno?"
+        },
+        {
+          "tag": "Lamentela per il rumore",
+          "text": "Il vicino del piano di sotto ha segnalato 'rumori di schiaffi, come ciabatte bagnate' fino alle tre di notte.",
+          "ask": "Come avete spiegato quei rumori al vicino?"
+        },
+        {
+          "tag": "Foto del negozio",
+          "text": "La foto ricordo vi ritrae tutti e tre su una barchetta della giostra acquatica. Gastone è l'unico che guarda l'obiettivo.",
+          "ask": "Di chi è stata l'idea della barchetta, e dove stava seduto ognuno?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Lo zoo ha rifatto il conteggio. Mancano due pinguini.",
+          "ask": "Dov'è il secondo pinguino, adesso?"
+        },
+        {
+          "text": "Gastone è stato restituito per posta, in buona salute, con un biglietto di ringraziamento.",
+          "ask": "Cosa diceva il biglietto?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-002",
+      "title": "Ascensore escluso",
+      "charge": "Avete venduto la Mole Antonelliana a un turista. È tornato il giorno dopo a comprare l'ascensore.",
+      "brief": "Il signor Gervasio Fitti, un turista di Como, ha comprato la Mole da voi. Il giorno dopo è tornato alle nove con il libretto degli assegni e un metro a nastro.",
+      "place": "Un tavolino pieghevole ai piedi della Mole",
+      "time": "Martedì e mercoledì, ore 9",
+      "known": [
+        "Il signor Fitti ha un contratto scritto sul retro del menù di una piadineria.",
+        "Uno di voi aveva al collo il badge di un congresso di odontoiatria.",
+        "L'ascensore costava più della torre."
+      ],
+      "questions": [
+        "Quanto ha pagato il signor Fitti per la torre?",
+        "Che qualifica vi siete dati?",
+        "Cosa voleva farci il signor Fitti, a sentir lui?",
+        "Cosa avete usato come timbro ufficiale?",
+        "Chi ha parlato dell'ascensore?",
+        "Dove avete mangiato quella sera, e chi ha pagato?"
+      ],
+      "followUps": [
+        "Di che colore era il cappello del signor Fitti?",
+        "Per cosa era vietato usare la torre, secondo il contratto?",
+        "Quale piano gli avete detto che non era incluso?",
+        "Cosa avete aggiunto in omaggio per chiudere l'affare?"
+      ],
+      "evidence": [
+        {
+          "tag": "Copia carbone",
+          "text": "Una garanzia scritta a mano che copre la torre da ruggine, scricchiolii e 'grandi uccelli' per novanta giorni.",
+          "ask": "Chi di voi ha insistito sulla parte degli uccelli?"
+        },
+        {
+          "tag": "Segreteria telefonica",
+          "text": "Il signor Fitti ha chiamato per chiedere se il negozio di souvenir è compreso nella proprietà. Sembrava molto felice.",
+          "ask": "Cosa gli avete risposto quando l'avete richiamato?"
+        },
+        {
+          "tag": "Cartellino da bagaglio",
+          "text": "Un cartellino con scritto 'Proprietà di G. Fitti' è ora legato alla ringhiera del secondo piano.",
+          "ask": "Chi è salito fin lassù con lui per attaccarlo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il signor Fitti ha trovato un altro compratore, ma è disposto a rivendere la torre a voi, a un prezzo più alto.",
+          "ask": "Qual è la vostra controproposta?"
+        },
+        {
+          "text": "La moglie del signor Fitti è atterrata. Ha letto la garanzia e ha un reclamo.",
+          "ask": "Qual è il reclamo, e come l'avete sistemato?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-003",
+      "title": "Sindaco facente funzioni",
+      "charge": "Avete convinto un intero paese che uno di voi era il sindaco, per undici giorni.",
+      "brief": "Poggio Secco ha un sindaco. Non era nessuno di voi due. Il paese non se n'è accorto finché quello vero non è tornato da Rimini, e diversi cittadini hanno chiesto di tenersi il nuovo.",
+      "place": "Municipio di Poggio Secco",
+      "time": "Dal 4 al 14 giugno",
+      "known": [
+        "Il gradimento è salito di diciannove punti.",
+        "Avete tagliato un nastro all'autolavaggio con le cesoie da siepe.",
+        "Ora in municipio, un venerdì sì e uno no, si lavora solo mezza giornata."
+      ],
+      "questions": [
+        "Quale dei due era il sindaco?",
+        "Qual era il titolo ufficiale dell'altro?",
+        "Cos'è stata la prima cosa che il sindaco ha firmato?",
+        "Cosa avete messo al collo al sindaco?",
+        "Quale cittadino faceva più domande?",
+        "Cosa avete promesso al paese sulla buca in via dei Tigli?"
+      ],
+      "followUps": [
+        "Con che nome si faceva chiamare il sindaco?",
+        "Cosa c'è adesso nel cassetto principale della scrivania del sindaco?",
+        "Chi avete nominato a una carica che non voleva?",
+        "Cosa diceva il sindaco per chiudere ogni riunione?"
+      ],
+      "evidence": [
+        {
+          "tag": "Proclama",
+          "text": "Un documento incorniciato che dichiara il 9 giugno 'Giornata di Gabriella', firmato con uno svolazzo.",
+          "ask": "Chi è Gabriella, e cosa ha fatto per meritarselo?"
+        },
+        {
+          "tag": "Cartello di sosta",
+          "text": "Un nuovo cartello davanti al municipio recita 'RISERVATO: SINDACO E AMICO DEL SINDACO'.",
+          "ask": "Che macchina c'è parcheggiata?"
+        },
+        {
+          "tag": "Bollettino parrocchiale",
+          "text": "Il sindaco risulta giudice della gara di sugo di domenica, avendo accettato 'due mazzette, entrambe di pane'.",
+          "ask": "Chi ha vinto la gara, e perché?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il sindaco vero vuole restare come vostro vice. Ha portato il curriculum.",
+          "ask": "Che lavoro gli date?"
+        },
+        {
+          "text": "Il paese ha fatto circolare una petizione per rendere permanente il vostro mandato. Ha 1.400 firme.",
+          "ask": "Qual è la vostra dichiarazione al giornale?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-004",
+      "title": "Il terzo ospite",
+      "charge": "Avete nascosto un lama in una camera d'albergo e l'avete registrato come un cugino alto.",
+      "brief": "L'Albergo Belvedere ha registrato tre ospiti nella camera 214. Il personale delle pulizie dice del terzo che è molto alto, non lascia mance ed è rimasto sempre in piedi.",
+      "place": "Albergo Belvedere, camera 214",
+      "time": "Da venerdì sera al check-out di lunedì",
+      "known": [
+        "Il cugino indossava un cardigan da uomo, taglia XXL.",
+        "Il servizio in camera ha portato sei insalate e nient'altro.",
+        "Ha preso l'ascensore fino alla terrazza della piscina due volte."
+      ],
+      "questions": [
+        "Con che nome avete registrato il cugino?",
+        "Cosa avete detto alla reception sul fatto che non parla?",
+        "Quale letto gli è toccato?",
+        "Come l'avete fatto passare dalla hall?",
+        "Cosa ha fatto in bagno?",
+        "Cosa avete guardato in TV con lui in camera?"
+      ],
+      "followUps": [
+        "Da dove veniva il cardigan?",
+        "Su cosa ha sputato?",
+        "Cosa avete detto quando il direttore di notte ha bussato?",
+        "Chi di voi ha dichiarato di essere parente di sangue?"
+      ],
+      "evidence": [
+        {
+          "tag": "Conto del servizio",
+          "text": "Una seconda ordinazione, alle due di notte, per una ciotola d'avena 'e quello che vuole lui', addebitata alla camera.",
+          "ask": "Cosa voleva?"
+        },
+        {
+          "tag": "Questionario in camera",
+          "text": "Gli ospiti della camera 216 dicono di aver sentito il cugino gorgogliare dall'altra parte del muro per quasi tutto sabato.",
+          "ask": "Cosa stava canticchiando?"
+        },
+        {
+          "tag": "Asciugamano della piscina",
+          "text": "Un asciugamano dell'albergo con due grandi impronte di zoccolo e un odore che il direttore chiama 'sagra'.",
+          "ask": "Il vostro cugino ha fatto il bagno, e chi è andato a riprenderlo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Una fattoria a tre chilometri denuncia un lama scomparso. Dicono che si chiama Budino e odia le scale.",
+          "ask": "Come avete scoperto che Budino odia le scale?"
+        },
+        {
+          "text": "L'albergo ospita un matrimonio sabato e la sposa dice che il vostro cugino è in tutte le foto.",
+          "ask": "In quale foto è in prima fila, e perché?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-005",
+      "title": "La mucca sul tetto",
+      "charge": "Avete rubato la mucca di vetroresina di quattro metri dal tetto di una bisteccheria.",
+      "brief": "La mucca, nota ai clienti abituali come Loretta, stava sul tetto della Brace da ventinove anni. Giovedì mattina c'erano quattro bulloni e una sdraio piegata.",
+      "place": "Bisteccheria La Brace, statale 9",
+      "time": "Giovedì, ore 3:40",
+      "known": [
+        "Un carro attrezzi è stato noleggiato a nome 'Signor Latticini'.",
+        "Un testimone ha visto una mucca 'passare dentro l'autolavaggio, in piedi'.",
+        "Il proprietario ha trovato quaranta euro sotto un sasso vicino alla porta."
+      ],
+      "questions": [
+        "Come l'avete fatta scendere dal tetto?",
+        "Quale attrezzo avete portato che si è rivelato inutile?",
+        "Chi guidava il carro attrezzi?",
+        "Con cosa l'avete coperta, se l'avete coperta?",
+        "Dov'è Loretta adesso?",
+        "Che canzone passava alla radio quando siete partiti?"
+      ],
+      "followUps": [
+        "Quale pezzo della mucca si è staccato?",
+        "Cosa avete detto all'uomo della pesa?",
+        "Chi stava sulla sdraio, e perché era lassù?",
+        "A cosa servivano i quaranta euro?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foto del casello",
+          "text": "Nella foto del casello si vede la cabina del carro attrezzi. Il conducente tiene in grembo una grossa mammella rosa.",
+          "ask": "Perché quel pezzo viaggiava davanti?"
+        },
+        {
+          "tag": "Busta del ferramenta",
+          "text": "Sessanta metri di corda da bucato, un tubo da piscina e una bottiglia di detersivo per piatti, comprati alle 1:15.",
+          "ask": "A cosa serviva il tubo da piscina?"
+        },
+        {
+          "tag": "Cartolina",
+          "text": "Alla bisteccheria è arrivata una cartolina firmata «Con affetto, Loretta». Il timbro postale è di due paesi più in là.",
+          "ask": "Cosa dice Loretta che sta facendo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il proprietario dice che Loretta era vuota, e che suo zio defunto ci teneva qualcosa dentro.",
+          "ask": "Cosa avete trovato dentro?"
+        },
+        {
+          "text": "Un'altra bisteccheria ha offerto di comprare Loretta. Il proprietario della Brace pareggia l'offerta in buoni pasto.",
+          "ask": "Chi si prende la mucca, e a che prezzo?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-006",
+      "title": "Commento d'autore",
+      "charge": "Avete sostituito le audioguide di un museo con il vostro commento.",
+      "brief": "Da aprile, i visitatori del Museo Civico sentono due voci non identificate parlare della collezione. Gli ingressi sono raddoppiati. Il curatore non si è più ripreso.",
+      "place": "Museo Civico, ala est",
+      "time": "Dal 3 aprile a oggi",
+      "known": [
+        "Alla tappa 12 l'audioguida parla per otto minuti di una vostra zia.",
+        "Ora c'è la fila davanti a un dipinto con una semplice ciotola di pere.",
+        "Nella parte sul Rinascimento si sente qualcuno sgranocchiare patatine."
+      ],
+      "questions": [
+        "Quale dipinto avete detto che era un autoritratto di cavallo?",
+        "Dove l'avete registrato?",
+        "Che notizia vi siete inventati sulle pere?",
+        "Chi dà il benvenuto ai visitatori?",
+        "Che musica di sottofondo avete usato?",
+        "Come avete rimesso le audioguide nella rastrelliera?"
+      ],
+      "followUps": [
+        "Cosa avete detto della zia?",
+        "A quale statua avete dato un nome, e quale?",
+        "Su cosa vi siete contraddetti nella registrazione?",
+        "Cosa avete detto alla gente di fare davanti al grande paesaggio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Libro degli ospiti",
+          "text": "Un visitatore ha scritto: 'Ho pianto alla tappa 7 e ho sessantun anni.'",
+          "ask": "Cosa avete detto alla tappa 7?"
+        },
+        {
+          "tag": "Conteggio vendite",
+          "text": "Il museo ha venduto 340 cartoline di un quadro minore che l'anno scorso non riusciva a regalare.",
+          "ask": "Quale quadro, e come l'avete chiamato?"
+        },
+        {
+          "tag": "File dei fuori onda",
+          "text": "Un fuori onda rimasto sull'audioguida 19 contiene un campanello, un cagnolino e uno di voi che dice 'ricominciamo'.",
+          "ask": "Chi ha suonato il campanello, e cosa voleva?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il museo vuole una seconda stagione, dedicata al giardino delle sculture.",
+          "ask": "Qual è la prima tappa, e chi la racconta?"
+        },
+        {
+          "text": "Un uomo dice di aver dipinto una delle opere e ha sentito cosa avete detto delle sue nuvole.",
+          "ask": "Cosa avete detto delle sue nuvole?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-007",
+      "title": "In forte ritardo",
+      "charge": "Avete restituito un libro di biblioteca con 47 anni di ritardo e poi avete fatto causa alla biblioteca per il danno morale.",
+      "brief": "Il libro andava restituito nel 1979. L'avete riportato in un sacchetto da freezer, vi siete rifiutati di pagare la multa e avete chiesto i danni in nove pagine.",
+      "place": "Biblioteca comunale di Cerro",
+      "time": "Lunedì, ore 10:05",
+      "known": [
+        "Nessuno di voi due era nato quando è stato preso in prestito.",
+        "Nella richiesta di risarcimento figurano 12.000 euro e una poltrona comoda.",
+        "Il libro parla di apicoltura."
+      ],
+      "questions": [
+        "Su quale tessera è stato preso in prestito?",
+        "Dove è stato il libro per 47 anni?",
+        "Cosa avete usato come segnalibro?",
+        "Cos'ha fatto esattamente il libro alla vostra famiglia?",
+        "Cosa ha detto la bibliotecaria quando l'avete appoggiato?",
+        "Quale pagina è rovinata, e da cosa?"
+      ],
+      "followUps": [
+        "Come si chiama il vostro avvocato, e dove ha lo studio?",
+        "Chi in famiglia non voleva parlare del libro?",
+        "Di che colore è la poltrona che avete in mente?",
+        "Come siete arrivati a dodicimila euro?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foto del picnic",
+          "text": "Un picnic di famiglia di tanto tempo fa. Il libro si vede sotto un piatto di uova ripiene.",
+          "ask": "Chi tiene il piatto delle uova nella foto?"
+        },
+        {
+          "tag": "Nota a margine",
+          "text": "A pagina 84 c'è una nota a matita: 'NON dirlo a Ray.'",
+          "ask": "Chi è Ray, e cosa non gli si doveva dire?"
+        },
+        {
+          "tag": "Testimone di quattro anni",
+          "text": "Un bambino di quattro anni racconta che uno di voi, prima, ha provato a piangere nella sezione ragazzi.",
+          "ask": "A cosa pensavate per farvi venire le lacrime?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La bibliotecaria che aveva prestato il libro ha 91 anni, lavora ancora il venerdì e vi fa causa a sua volta.",
+          "ask": "Cosa ricorda della vostra famiglia?"
+        },
+        {
+          "text": "Un collezionista dice che quella copia vale 30.000 euro. La biblioteca la rivorrebbe molto.",
+          "ask": "Che accordo offrite alla biblioteca?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-008",
+      "title": "Un certo Gino",
+      "charge": "Avete sostituito la statua del fondatore del paese con la statua di un uomo di nome Gino.",
+      "brief": "Il colonnello Giosuè Marzocchi stava in piazza dal 1891. Al suo posto c'è ora un uomo a grandezza naturale in bermuda, con la canna dell'acqua in mano. La targa dice solo GINO.",
+      "place": "Fontana di piazza Marzocchi",
+      "time": "Notte del 2 luglio",
+      "known": [
+        "I bermuda di Gino hanno undici tasche scolpite.",
+        "I residenti hanno iniziato a lasciare lattine di aranciata ai suoi piedi.",
+        "La statua del colonnello è stata trovata seduta in un chiosco di piadine."
+      ],
+      "questions": [
+        "Chi è Gino per voi?",
+        "Qual è il cognome di Gino?",
+        "Con cosa avete modellato le tasche di Gino?",
+        "Come avete portato il colonnello al chiosco delle piadine?",
+        "Cosa ha Gino nella tasca anteriore sinistra?",
+        "Chi ha scolpito il viso e a chi si è ispirato?"
+      ],
+      "followUps": [
+        "Cosa ha fatto Gino per meritarsi una statua?",
+        "Cosa ha ordinato il colonnello?",
+        "Cosa c'è scritto sul retro della targa?",
+        "Dove avete nascosto Gino mentre asciugava?"
+      ],
+      "evidence": [
+        {
+          "tag": "Segreteria",
+          "text": "Un uomo che si presenta come Gino dice di essere lusingato, ma che l'orecchio sinistro è tutto sbagliato.",
+          "ask": "Come avete sbagliato l'orecchio?"
+        },
+        {
+          "tag": "Ordine di gesso",
+          "text": "Quaranta chili di gesso, una canna da giardino e un paio di sandali da uomo, numero 45.",
+          "ask": "Chi ha indossato i sandali per primo?"
+        },
+        {
+          "tag": "Fotogramma di sicurezza",
+          "text": "La telecamera di una farmacia mostra due persone che trascinano un uomo sotto un lenzuolo con gli angoli, su un carrello da mobili.",
+          "ask": "Da quale letto è venuto il lenzuolo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il consiglio comunale ha votato di tenere Gino se sabato riuscite a fare un discorso su di lui.",
+          "ask": "Qual è la prima frase del discorso?"
+        },
+        {
+          "text": "Arriva una discendente del colonnello Marzocchi. D'accordo che Gino è meglio, ma vuole una modifica.",
+          "ask": "Che modifica vuole?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-009",
+      "title": "Seconda per un pelo",
+      "charge": "Avete iscritto una pecora molto ben toelettata a una mostra canina, e ha preso il secondo posto.",
+      "brief": "L'Associazione Cinofila del Triveneto ha assegnato una rosetta rossa a un esemplare iscritto come 'Terrier delle Nuvole Norvegese'. Il giudice ha lodato la sua calma. È una pecora.",
+      "place": "Fiera di paese, padiglione B",
+      "time": "Sabato, ore 11:20",
+      "known": [
+        "Gli zoccoli della pecora erano stati verniciati per sembrare zampe.",
+        "Il conduttore indossava un tailleur preso in prestito a una madre.",
+        "Il primo posto è andato a un beagle con cui la pecora non ha rancori."
+      ],
+      "questions": [
+        "Qual è il nome da mostra della pecora?",
+        "Chi teneva il guinzaglio?",
+        "Cosa avete detto al giudice quando il cane ha fatto 'bee'?",
+        "Che acconciatura aveva la pecora?",
+        "Cosa avete usato come premietti nel ring?",
+        "Dov'è la rosetta adesso?"
+      ],
+      "followUps": [
+        "Cosa avete detto che quella razza era nata per fare?",
+        "Quale prodotto avete usato per quel lucido?",
+        "Chi ha morso chi nel retropalco?",
+        "Come è arrivata la pecora in fiera?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fattura del salone",
+          "text": "Lavaggio, piega e rifinitura orecchie per una cliente di nome 'Signora Pemberton', con 40 euro di supplemento rischio.",
+          "ask": "Cos'è successo al salone per meritare il supplemento?"
+        },
+        {
+          "tag": "Modulo d'iscrizione",
+          "text": "Alla voce «Comandi che esegue» c'è scritto «Resta». Alla voce «Passatempi» c'è un paragrafo intero.",
+          "ask": "Che hobby avete elencato?"
+        },
+        {
+          "tag": "Programma della mostra",
+          "text": "Un espositore rivale ha scarabocchiato a pagina 3: 'Quel cane si è mangiato la mia spilla.'",
+          "ask": "Che fiore era, e cosa gli avete detto?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La finale regionale ha invitato il vostro terrier. Lì i giudici controlleranno i denti.",
+          "ask": "Qual è il vostro piano per i denti?"
+        },
+        {
+          "text": "Una famiglia vuole comprare due cuccioli e ha già lasciato la caparra.",
+          "ask": "Cosa avete promesso sulla consegna?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-010",
+      "title": "Il quarto gradino",
+      "charge": "Avete rubato un gradino da una scalinata pubblica. Solo quello.",
+      "brief": "La scalinata della sede distaccata del tribunale aveva ventisei gradini. Da mercoledì ne ha venticinque e un buco. Sono già inciampate nove persone, tra cui il giudice.",
+      "place": "Scalinata della sede distaccata del tribunale",
+      "time": "Mercoledì, prima delle 7",
+      "known": [
+        "Era il quarto gradino dal basso.",
+        "Intorno al buco sono stati messi con ordine dei coni arancioni.",
+        "Sulla ringhiera è rimasto un post-it con scritto 'scusate'."
+      ],
+      "questions": [
+        "Quanto pesa il gradino?",
+        "Quale attrezzo l'ha staccato davvero?",
+        "Dove l'avete messo in macchina?",
+        "A cosa serve adesso il gradino?",
+        "Cosa c'era sotto?",
+        "Chi faceva il palo, e qual era il segnale?"
+      ],
+      "followUps": [
+        "Cos'aveva che non andava il terzo gradino?",
+        "Da dove venivano i coni?",
+        "Cosa vi ha chiesto l'uomo che portava il cane?",
+        "Di chi è la calligrafia sul post-it?"
+      ],
+      "evidence": [
+        {
+          "tag": "Visita dal chiropratico",
+          "text": "Mercoledì alle 9 avete preso appuntamento uno dopo l'altro e avete dato la stessa scusa.",
+          "ask": "Che scusa avete dato al chiropratico?"
+        },
+        {
+          "tag": "Nota dello scalpellino",
+          "text": "Uno scalpellino locale riferisce di un cliente che chiede se 'un singolo gradino si può rifinire, ipoteticamente'.",
+          "ask": "Che finitura avete chiesto?"
+        },
+        {
+          "tag": "Foto di famiglia",
+          "text": "Una foto nel vostro salotto mostra un bambino seduto su una lastra di granito del tribunale.",
+          "ask": "Di chi è il bambino, e cosa tiene in mano?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La provincia dice che il gradino ha grande valore storico. Un presidente ci si è seduto una volta.",
+          "ask": "Cosa ci avete fatto da allora?"
+        },
+        {
+          "text": "Di notte è stato montato un gradino nuovo. Non è della provincia. È di legno.",
+          "ask": "Chi l'ha costruito?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-011",
+      "title": "Gate B, vicino ai salatini",
+      "charge": "Per un weekend di tre giorni avete gestito un aeroporto abusivo nel parcheggio di un centro commerciale.",
+      "brief": "I clienti del Centro Il Leccio riferiscono carte d'imbarco, una fila per i controlli e un servizio di altoparlanti. Sono atterrati quattordici aerei leggeri. Un pilota non è più ripartito e vive vicino all'area ristoro.",
+      "place": "Centro commerciale Il Leccio, parcheggio C",
+      "time": "Ponte del 2 giugno",
+      "known": [
+        "La torre di controllo era una sedia da bagnino.",
+        "Ai passeggeri è stato chiesto di togliersi le scarpe sull'asfalto.",
+        "Un aereo leggero è ancora parcheggiato in una corsia di servizio."
+      ],
+      "questions": [
+        "Il vostro aeroporto aveva un codice di tre lettere. Qual era?",
+        "Chi di voi stava in torre?",
+        "Sul retro degli scontrini di quale negozio avete stampato le carte d'imbarco?",
+        "Quale oggetto sequestravate più spesso ai controlli?",
+        "Dove finiva la pista?",
+        "Chi aveva il megafono, e come diceva 'in ritardo'?"
+      ],
+      "followUps": [
+        "In cosa consistevano le divise?",
+        "Cosa vendevate al tavolo del duty free?",
+        "Quale negozio si è lamentato per primo, e di cosa?",
+        "Dove tenevate i bagagli smarriti?"
+      ],
+      "evidence": [
+        {
+          "tag": "Reclamo bagaglio",
+          "text": "Un viaggiatore cerca ancora una valigia blu con una statuina per torta nuziale e un clarinetto.",
+          "ask": "Dov'è finita la valigia?"
+        },
+        {
+          "tag": "Tessera fedeltà",
+          "text": "Una tessera a timbri con scritto '9° volo gratis, chiedere del Capitano Debora' è stata trovata con otto timbri.",
+          "ask": "Chi è il Capitano Debora?"
+        },
+        {
+          "tag": "Bastoncino luminoso",
+          "text": "Trenta bastoncini luminosi piegati e due racchette da ping pong sono stati raccolti vicino al carrello.",
+          "ask": "Chi vi ha insegnato a fare segnali ai piloti?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Una compagnia aerea di linea ha aggiunto il vostro parcheggio all'orario. Un jet è atteso alle 16:15.",
+          "ask": "Dove pensate di metterlo?"
+        },
+        {
+          "text": "Il centro commerciale chiede metà degli incassi e di tenere l'aeroporto aperto fino a Natale.",
+          "ask": "A quali condizioni accettate?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-012",
+      "title": "Posto 14B",
+      "charge": "Avete verniciato un posto auto in più in via del Corso e l'avete affittato per due anni.",
+      "brief": "Le mappe del comune mostrano quattordici posti in quell'isolato. Ce ne sono quindici. Il quindicesimo è largo trenta centimetri a un'estremità e ha un affittuario mensile.",
+      "place": "Via del Corso, davanti alla gelateria",
+      "time": "Da maggio 2024 a giovedì scorso",
+      "known": [
+        "L'affittuario paga 85 euro al mese con un assegno.",
+        "Hanno installato un parcometro. È un timer da cucina su un palo.",
+        "I vigili hanno già fatto due multe a chi parcheggiava lì senza chiedersi da dove venisse quel posto auto."
+      ],
+      "questions": [
+        "Come si chiama l'affittuario?",
+        "Di che colore era la vernice che avete usato?",
+        "A che ora della notte l'avete verniciato?",
+        "Cosa avete detto all'uomo che vi guardava verniciare?",
+        "Cosa vieta il contratto d'affitto?",
+        "Come avete speso l'incasso del primo mese?"
+      ],
+      "followUps": [
+        "Cosa guida l'affittuario?",
+        "Chi avete ingaggiato per ridipingere il vecchio marciapiede?",
+        "Cosa avete detto all'ausiliaria del traffico?",
+        "Cosa succede al posto durante la parata del Santo patrono?"
+      ],
+      "evidence": [
+        {
+          "tag": "Auguri di stagione",
+          "text": "Il vostro affittuario ha mandato un biglietto: 'I migliori proprietari che abbia mai avuto. Scusate per l'olio.'",
+          "ask": "Cos'avete fatto per l'olio?"
+        },
+        {
+          "tag": "Lista d'attesa",
+          "text": "Un quaderno a spirale elenca trentadue persone che sperano di affittare il posto. Un nome è cerchiato due volte.",
+          "ask": "Di chi è il nome cerchiato, e perché?"
+        },
+        {
+          "tag": "Cono stradale",
+          "text": "Un cono con un cartello plastificato: 'RISERVATO. Ai trasgressori si parla.'",
+          "ask": "Chi parla, e cosa dice?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il comune vuole inaugurare il nuovo posto con un taglio del nastro. Siete invitati.",
+          "ask": "Cosa dite nel vostro intervento?"
+        },
+        {
+          "text": "Il vostro affittuario ha subaffittato il posto a un venditore di hot dog e guadagna il doppio di voi.",
+          "ask": "Come affrontate il vostro affittuario?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-013",
+      "title": "In forma dietro le sbarre",
+      "charge": "Vi siete introdotti in un carcere per usare la palestra.",
+      "brief": "Le guardie del carcere di Rocca Murata hanno contato due detenuti in più rispetto ai registri. Entrambi erano alla leg press. Entrambi, all'uscita, hanno chiesto un permesso giornaliero.",
+      "place": "Carcere di Rocca Murata, cortile",
+      "time": "Lunedì e giovedì, ore 6",
+      "known": [
+        "Siete entrati nel retro del furgone del pane.",
+        "I detenuti dicono che uno di voi non rimette mai a posto i pesi.",
+        "Un shaker proteico è stato trovato sul davanzale del direttore."
+      ],
+      "questions": [
+        "Qual è stato il vostro primo esercizio?",
+        "Come siete usciti?",
+        "Che soprannome vi hanno dato i detenuti?",
+        "Quale detenuto vi faceva assistenza alla panca?",
+        "Cosa vi siete messi per confondervi tra la folla?",
+        "Che scusa avete dato alla guardia con i baffi?"
+      ],
+      "followUps": [
+        "Cosa avete portato da scambiare?",
+        "Quanto solleva di panca il tuo complice?",
+        "Cosa ha detto il direttore sulla vostra tecnica?",
+        "Perché è meglio della palestra vicino a casa?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foglio delle presenze",
+          "text": "Il registro della sala pesi riporta le vostre iniziali 23 volte, ognuna accanto alle parole 'solo in visita'.",
+          "ask": "Chi vi ha detto per primo di firmarlo?"
+        },
+        {
+          "tag": "Lettera",
+          "text": "Un detenuto di nome Mastino scrive per chiedere perché giovedì scorso non siete venuti. Dice che era in pensiero.",
+          "ask": "Dov'eri giovedì scorso?"
+        },
+        {
+          "tag": "Calzino bagnato",
+          "text": "Un calzino a rombi, fradicio, recuperato dalla scivola della lavanderia.",
+          "ask": "Come è finito lì quel calzino?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il direttore vi offre un abbonamento a trenta euro al mese, con una condizione.",
+          "ask": "Qual è la condizione, e accettate?"
+        },
+        {
+          "text": "I detenuti hanno votato per escludervi dal gruppo del giovedì.",
+          "ask": "Cos'avete fatto per farvi cacciare dal gruppo?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-014",
+      "title": "Niente rimborsi, niente oche",
+      "charge": "Avete tenuto in ostaggio un'oca, e il proprietario vi ha detto di tenervela.",
+      "brief": "Il signor Ottavio Prati ha ricevuto domenica la vostra richiesta di cinquecento euro. Ha risposto in quattro minuti. Ora l'oca è con voi da tre settimane.",
+      "place": "Il vostro garage, più che altro",
+      "time": "Da domenica 7 aprile",
+      "known": [
+        "Il biglietto del riscatto era fatto di lettere ritagliate da un catalogo di sementi.",
+        "La risposta del signor Prati diceva, per intero: 'Dio vi benedica'.",
+        "Ora avete entrambi dei lividi sugli stinchi."
+      ],
+      "questions": [
+        "Come si chiama l'oca?",
+        "Qual è stata la vostra seconda offerta, più bassa?",
+        "Dove dorme l'oca?",
+        "Cosa vi ha preso l'oca?",
+        "Come l'avete presa, all'inizio?",
+        "Cosa avete fatto per far riprendere l'oca al signor Prati?"
+      ],
+      "followUps": [
+        "A che ora l'oca vi sveglia?",
+        "Quale dei due preferisce l'oca?",
+        "Cosa ha fatto l'oca al drive-through?",
+        "Cosa avete lasciato sul portico del signor Prati?"
+      ],
+      "evidence": [
+        {
+          "tag": "Conto del veterinario",
+          "text": "Il veterinario ha preso novanta euro per la visita. Alla voce 'preoccupazioni del proprietario' qualcuno ha scritto 'continua ad aprire il freezer'.",
+          "ask": "Cosa ha tirato fuori l'oca dal freezer?"
+        },
+        {
+          "tag": "Foto della prova di vita",
+          "text": "L'oca con il giornale di oggi, in vasca da bagno, con quello che sembra un cappellino da festa.",
+          "ask": "Perché il cappellino?"
+        },
+        {
+          "tag": "Rapporto sugli odori",
+          "text": "L'amministratore di condominio descrive un odore dal vostro garage come 'stagno, concentrato'.",
+          "ask": "Cosa avete detto all'amministratore del condominio?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il signor Prati vi ha spedito un assegno di duecento euro, a patto di non rivedere mai più l'animale.",
+          "ask": "Lo incassate, e cosa comprate?"
+        },
+        {
+          "text": "L'oca ha fatto un uovo nel vecchio cappello del signor Prati, che avete anche voi.",
+          "ask": "Dov'è l'uovo, e chi ci sta seduto sopra?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-015",
+      "title": "Torna al mittente",
+      "charge": "Avete intitolato una via a voi stessi e vi siete fatti recapitare la posta lì.",
+      "brief": "Via delle Betulle ora compare su due cartelli, un'app di mappe e una bolletta dell'acqua con un altro nome. Il nuovo nome contiene i vostri due cognomi e la parola 'Lungomare'.",
+      "place": "Ex via delle Betulle",
+      "time": "I cartelli sono spuntati il 30 marzo",
+      "known": [
+        "Il postino ha consegnato 212 lettere al nuovo indirizzo senza fare domande.",
+        "Un vicino si è fatto stampare nuova carta intestata.",
+        "La via è lunga un isolato e non è un lungomare."
+      ],
+      "questions": [
+        "Qual è il nome completo nuovo della via?",
+        "Di chi viene prima il nome, e chi ha deciso?",
+        "Come avete attaccato i cartelli?",
+        "Quale timbro o sigillo avete messo sulla lettera alle poste?",
+        "Cos'è stato il primo oggetto consegnato lì?",
+        "Cosa ha gridato dal portico l'uomo del numero 6?"
+      ],
+      "followUps": [
+        "Che carattere avete usato sui cartelli?",
+        "Cosa avete tagliato invece del nastro all'inaugurazione?",
+        "Chi avete corrotto, e con quale dolce?",
+        "Qual è il motto ufficiale del Lungomare?"
+      ],
+      "evidence": [
+        {
+          "tag": "Raccomandata",
+          "text": "Indirizzata a 'I Fondatori' nella vostra nuova via. Il mittente è un residente con un reclamo sugli alberi.",
+          "ask": "Cosa avete fatto per gli alberi?"
+        },
+        {
+          "tag": "Calendario magnetico",
+          "text": "Una calamita pubblicitaria di un'agenzia immobiliare offre case nella vostra via e la definisce «prestigiosa».",
+          "ask": "Cosa vi ha dato l'agente per questo?"
+        },
+        {
+          "tag": "Scala a noleggio",
+          "text": "Una scala di tre metri e mezzo, noleggiata per quattro ore, riconsegnata con vernice verde sul piolo in cima.",
+          "ask": "Cosa è stato verniciato di verde?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un uomo dell'isolato accanto ha intitolato la sua via a se stesso, e la sua è più bella.",
+          "ask": "Qual è la vostra risposta?"
+        },
+        {
+          "text": "L'ufficio tributi fa presente che chi abita sul lungomare paga il triplo.",
+          "ask": "Come lo spiegate ai vicini?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-016",
+      "title": "Spingere o tirare",
+      "charge": "Avete scambiato i cartelli SPINGERE e TIRARE su 61 porte del centro in una sola notte.",
+      "brief": "Venerdì a mezzogiorno, 61 porte avevano le istruzioni al contrario. Qualche naso ammaccato. Un uomo è rimasto venti minuti davanti alla banca prima di tornare a casa.",
+      "place": "Centro storico, sei isolati",
+      "time": "Venerdì, tra l'una e le cinque",
+      "known": [
+        "Il lavoro è stato fatto con un coltello da burro e nastro adesivo.",
+        "Una porta ora dice SPINGERE da entrambi i lati.",
+        "Il cartello del panificio è stato sostituito con uno che dice SOLLEVARE."
+      ],
+      "questions": [
+        "Da quale porta avete cominciato?",
+        "Dove nascondevate i cartelli mentre lavoravate?",
+        "Chi è andato a sinistra e chi a destra?",
+        "Cosa avete mangiato durante il lavoro?",
+        "Quale negozio avete saltato, e perché?",
+        "Cosa avete detto all'uomo che spazzava fuori dal bar?"
+      ],
+      "followUps": [
+        "Cosa ha fatto l'uomo della banca con la busta del versamento?",
+        "Da dove veniva il cartello SOLLEVARE?",
+        "Come vi siete vestiti per passare inosservati?",
+        "Chi è stato il primo a sbagliare sotto i vostri occhi?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tessera a timbri",
+          "text": "Una tessera caffè con dieci timbri, tutti datati venerdì prima delle sei.",
+          "ask": "Dove si prende il caffè a quell'ora?"
+        },
+        {
+          "tag": "Modulo del pronto soccorso",
+          "text": "Un paziente scrive: 'Sono entrato in farmacia a tutta velocità. Due ragazzi hanno applaudito.'",
+          "ask": "Dove stavate quando l'avete visto?"
+        },
+        {
+          "tag": "Stampa dalla biblioteca",
+          "text": "Una mappa del centro disegnata a mano con ogni porta votata da una a cinque stelle.",
+          "ask": "Quale porta ha preso cinque stelle?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'associazione dei commercianti dice che il passeggio è aumentato e vuole rifarlo a Natale.",
+          "ask": "Cosa cambiereste a Natale?"
+        },
+        {
+          "text": "Un fabbro segnala che una porta è bloccata per sempre con il dentista dentro.",
+          "ask": "Come fate uscire il dentista?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-017",
+      "title": "Gibbosa calante",
+      "charge": "Avete rubato la Luna dal planetario.",
+      "brief": "Il modello della Luna del Planetario Civico, largo due metri e mezzo, c'era allo spettacolo delle 16. A quello delle 17 il presentatore ha continuato a indicare il vuoto.",
+      "place": "Planetario Civico, cupola",
+      "time": "Sabato, ore 16:48",
+      "known": [
+        "La Luna non passa da nessuna porta dell'edificio.",
+        "Una scia di polvere grigia porta alla rampa di carico.",
+        "Due adulti hanno comprato il biglietto per lo spettacolo su Saturno e non si sono mai seduti."
+      ],
+      "questions": [
+        "Come l'avete fatta uscire dall'edificio?",
+        "Su cosa l'avete trasportata?",
+        "Cosa le avete buttato sopra?",
+        "Dov'è la Luna in questo momento?",
+        "Quale cratere avete rovinato?",
+        "Cosa avete detto all'uomo alla rampa di carico?"
+      ],
+      "followUps": [
+        "Come l'avete spenta?",
+        "Chi ha starnutito, e quando?",
+        "Cosa avete lasciato al posto della Luna?",
+        "Chi di voi ha detto che sarebbe stata più leggera?"
+      ],
+      "evidence": [
+        {
+          "tag": "Recensione del passaggio",
+          "text": "Un conducente vi ha dato una stella: 'Ha detto che era una palla da yoga.'",
+          "ask": "Cosa avete detto quando non entrava?"
+        },
+        {
+          "tag": "Diario dell'astrofilo",
+          "text": "Un pensionato segnala una seconda luna nel vostro cortile, 'molto bassa e un po' ammaccata'.",
+          "ask": "Cosa gli avete detto quando ha bussato?"
+        },
+        {
+          "tag": "Prolunga elettrica",
+          "text": "Novanta metri di cavo arancione, annodato alle due estremità, che passa sopra il vostro recinto.",
+          "ask": "Perché la Luna ha bisogno di corrente in cortile?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Lunedì arriva una classe di quaranta bambini a vedere la Luna. Il planetario ritira la denuncia se ci sarà.",
+          "ask": "Come faranno i bambini a vederla?"
+        },
+        {
+          "text": "Un collezionista vi ha offerto Giove in cambio.",
+          "ask": "Accettate lo scambio, e dove finirebbe Giove?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-018",
+      "title": "Oggetti ritrovati e migliorati",
+      "charge": "Avete gestito un finto ufficio oggetti smarriti che restituiva roba migliore di quella persa.",
+      "brief": "Una bancarella alla stazione degli autobus ha restituito 140 oggetti. Una signora che aveva perso un ombrello di plastica è uscita con uno di seta. Un uomo che aveva perso un guanto ora ha un orologio.",
+      "place": "Autostazione ovest, un tavolino",
+      "time": "Feriali di ottobre, 16-19",
+      "known": [
+        "La bancarella aveva un campanello d'ottone e un'insegna dipinta a mano.",
+        "Nessuno ha chiesto indietro il proprio oggetto vero.",
+        "Il vostro appartamento ora è sensibilmente più vuoto."
+      ],
+      "questions": [
+        "Cosa c'era scritto sull'insegna?",
+        "Qual è stata la cosa migliore che avete regalato, e di chi era?",
+        "Dove prendevate la merce?",
+        "Che domanda facevate per farvi dimostrare la proprietà?",
+        "Cosa facevate degli oggetti davvero consegnati?",
+        "A cosa si è rifiutato di rinunciare il tuo complice?"
+      ],
+      "followUps": [
+        "Chi è tornato una seconda volta?",
+        "Con cosa se n'è andato il capostazione?",
+        "Chi ha preso la lampada di tua nonna?",
+        "Per cosa avete detto no a qualcuno?"
+      ],
+      "evidence": [
+        {
+          "tag": "Biglietto di ringraziamento",
+          "text": "Un viaggiatore scrive: 'Avevo perso un panino. Non mi aspettavo un forno intero.'",
+          "ask": "Dove avete preso un forno?"
+        },
+        {
+          "tag": "Ricevuta del banco pegni",
+          "text": "A metà ottobre avete dato in pegno un televisore e due sgabelli da bar. Risultavano tutti di vostra proprietà.",
+          "ask": "A cosa servivano i soldi?"
+        },
+        {
+          "tag": "Registro d'inventario",
+          "text": "La voce 77 dice 'un apparecchio per i denti' e, accanto, 'promosso a canoa'.",
+          "ask": "Chi ha ricevuto la canoa, e come l'ha portata sull'autobus?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un uomo dice che il cappotto che gli avete dato è del sindaco, e che in tasca c'era qualcosa.",
+          "ask": "Cosa c'era in tasca?"
+        },
+        {
+          "text": "I viaggiatori hanno iniziato a perdere roba apposta. La fila fa il giro dell'isolato.",
+          "ask": "Qual è la vostra nuova politica?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-019",
+      "title": "Tre ancora dentro",
+      "charge": "Avete costruito un labirinto di mais così riuscito che tre persone ci sono ancora dentro.",
+      "brief": "Il labirinto ha aperto sabato. Ora è mercoledì. I tre ospiti sono di buon umore e, secondo i biglietti lanciati oltre le piante, hanno eletto un capo.",
+      "place": "Azienda agricola Hubbard, campo dietro",
+      "time": "Da sabato, ore 14:15",
+      "known": [
+        "Il cartello all'ingresso dice 'prevedere quarantacinque minuti'.",
+        "Sul vostro disegno non c'è nessuna uscita segnata.",
+        "Una pizza è stata consegnata nel labirinto con un drone."
+      ],
+      "questions": [
+        "Che forma ha il labirinto visto dall'alto?",
+        "Con cosa l'avete tagliato?",
+        "Come si chiamano i tre, per quanto ne sapete?",
+        "Cosa c'è esattamente al centro?",
+        "Che indizio avete messo al primo bivio?",
+        "Cosa gli avete gridato ieri?"
+      ],
+      "followUps": [
+        "Dov'è la mappa adesso?",
+        "Chi di voi è entrato a cercarli, e quanto è arrivato lontano?",
+        "Cosa vi hanno chiesto di mandargli?",
+        "Cosa avete detto alle famiglie?"
+      ],
+      "evidence": [
+        {
+          "tag": "Aeroplanino di carta",
+          "text": "Un biglietto lanciato da dentro dice: «Ormai ci siamo organizzati. Avvisate al lavoro che Kyle non torna.»",
+          "ask": "Dove lavora Kyle, e avete chiamato?"
+        },
+        {
+          "tag": "Schizzo sul tovagliolo",
+          "text": "L'unico progetto del labirinto, disegnato al bar, con un cerchio di caffè sul terzo centrale.",
+          "ask": "Cosa avete immaginato che ci fosse sotto il cerchio?"
+        },
+        {
+          "tag": "Liberatoria",
+          "text": "In fondo alla liberatoria si legge: «Il visitatore accetta che il mais possa trattenerlo per un po'.»",
+          "ask": "Chi ha aggiunto la clausola, e dopo quale incidente?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "I tre hanno annunciato che non vogliono uscire. Stanno costruendo una baracca.",
+          "ask": "Quanto gli fate pagare d'affitto?"
+        },
+        {
+          "text": "La raccolta è prevista venerdì all'alba e il conducente della mietitrebbia non risponde.",
+          "ask": "Qual è il vostro piano di salvataggio?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-020",
+      "title": "Tasso zero",
+      "charge": "Avete fatto atterrare una mongolfiera su una concessionaria e poi avete provato a trattare.",
+      "brief": "Una mongolfiera a righe si è fermata tra le berline della concessionaria Da Gino. Prima che qualcuno chiedesse se vi eravate fatti male, uno di voi ha chiesto il prezzo esposto.",
+      "place": "Concessionaria Da Gino, piazzale",
+      "time": "Domenica, ore 12:12",
+      "known": [
+        "Il cesto della mongolfiera è ora sul tetto di un monovolume.",
+        "Avete offerto la mongolfiera come permuta.",
+        "Un venditore di nome Tobia non si è più staccato da voi."
+      ],
+      "questions": [
+        "Dove volevate atterrare?",
+        "Che macchina avete provato a comprare?",
+        "Che valore avete dato alla mongolfiera?",
+        "Cosa avete offerto a Tobia per addolcire l'affare?",
+        "Cosa avete buttato fuori durante la discesa?",
+        "Cosa vi ha offerto la concessionaria mentre aspettavate?"
+      ],
+      "followUps": [
+        "Su quale punto della trattativa avete fatto finta di volervene andare?",
+        "Cosa si è rotto all'impatto?",
+        "Chi di voi pilotava, e cosa ha detto l'altro?",
+        "Su che colore avete insistito?"
+      ],
+      "evidence": [
+        {
+          "tag": "Richiesta di finanziamento",
+          "text": "Alla voce 'veicolo attuale' qualcuno ha scritto 'mongolfiera, unico proprietario, quasi tutta aria'.",
+          "ask": "Chi avete indicato come datore di lavoro?"
+        },
+        {
+          "tag": "Cesto da picnic",
+          "text": "Recuperati dalla ghiaia: pollo fritto freddo e un astuccio con anello, ancora chiuso.",
+          "ask": "Per chi era l'anello?"
+        },
+        {
+          "tag": "Telecamera del piazzale",
+          "text": "Il filmato mostra uno di voi che dà un calcio a una gomma indossando ancora l'imbragatura.",
+          "ask": "Cosa avete detto che non andava nella gomma?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Da Gino ha accettato la permuta. La mongolfiera è della concessionaria e voi non avete un passaggio a casa.",
+          "ask": "Con cosa uscite dal piazzale?"
+        },
+        {
+          "text": "Il vero proprietario della mongolfiera è arrivato in bicicletta.",
+          "ask": "Come siete entrati in possesso della sua mongolfiera?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-021",
+      "title": "Stagione delle esche",
+      "charge": "Avete sostituito le anatre del parco con anatre radiocomandate.",
+      "brief": "Il chiosco dello Stagno delle Lanterne vende meno pane. I pensionati dicono che le anatre non mangiano più, nuotano in formazione e una volta hanno suonato il clacson.",
+      "place": "Stagno delle Lanterne, parco degli Olmi",
+      "time": "Dalla seconda settimana di aprile",
+      "known": [
+        "Ci sono dodici anatre. Prima nello stagno ce n'erano nove.",
+        "Un'anatra gira in tondo quando alla radio c'è la partita.",
+        "Due persone stanno sulla stessa panchina ogni giorno con il cappotto sulle ginocchia."
+      ],
+      "questions": [
+        "Dove sono le anatre vere?",
+        "Da chi prende il nome l'anatra capo?",
+        "Dove si ricaricano le dodici anatre di notte?",
+        "Quale anatra guida il tuo complice, e quale è la tua?",
+        "Un'anatra è affondata davanti a un bambino. Quale, e chi è entrato in acqua?",
+        "Cosa avete detto alla signora con il pane?"
+      ],
+      "followUps": [
+        "Cosa fa il pulsante rosso?",
+        "Come avete fatto a farle starnazzare?",
+        "In quale vasca le avete provate, e chi c'era dentro?",
+        "Cosa ha fatto il cigno al riguardo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Scatola motori per barche",
+          "text": "Dodici motorini per barchette giocattolo, un tubetto di sigillante e una ricetrasmittente da bambino.",
+          "ask": "Chi ha l'altra ricetrasmittente?"
+        },
+        {
+          "tag": "Notiziario degli uccelli",
+          "text": "Un socio registra la prima segnalazione locale di 'un'anatra con una luce lampeggiante'.",
+          "ask": "A cosa serviva la luce?"
+        },
+        {
+          "tag": "Becco nello scarico",
+          "text": "Il padrone di casa ha trovato tracce di vernice verde nella vasca e un becco arancione nello scarico.",
+          "ask": "Cosa avete detto di stare preparando?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un'anatra vera è tornata e sta corteggiando una delle vostre.",
+          "ask": "Quale anatra, e come la state gestendo?"
+        },
+        {
+          "text": "L'ufficio del verde vuole ordinare cinquanta cigni entro giugno.",
+          "ask": "Che prezzo e che tempi di consegna offrite?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-022",
+      "title": "Il cappotto lungo",
+      "charge": "Avete vinto una gara di panini con la salsiccia in due, dentro un solo cappotto.",
+      "brief": "Un concorrente di due metri di nome 'Lino il Grande' ha mangiato 58 panini alla sagra di paese. A metà gara, dicono i testimoni, il suo stomaco ha chiesto la senape.",
+      "place": "Campo della sagra, padiglione gastronomico",
+      "time": "Sabato, ore 15:00",
+      "known": [
+        "Lino il Grande indossava un cappotto con 35 gradi.",
+        "Al guardaroba ha lasciato quattro scarpe.",
+        "Il premio era un congelatore a pozzetto e una fascia."
+      ],
+      "questions": [
+        "Chi stava sopra?",
+        "Cosa aveva in faccia Lino il Grande?",
+        "Chi ha mangiato davvero i panini?",
+        "Di che paese avete detto che era Lino il Grande?",
+        "Qual era il segnale per 'smetti di darmi da mangiare'?",
+        "Dov'è il congelatore adesso?"
+      ],
+      "followUps": [
+        "Cosa ha detto Lino il Grande quando ha ritirato la fascia?",
+        "Che odore aveva il tuo complice dopo?",
+        "Cosa è caduto fuori dal cappotto?",
+        "Cosa avete detto al giudice che ha provato a stringervi la mano?"
+      ],
+      "evidence": [
+        {
+          "tag": "Ritaglio di giornale",
+          "text": "Lino il Grande dice al giornale locale che si allena 'pensando alla mia ex moglie'.",
+          "ask": "Come si chiama l'ex moglie?"
+        },
+        {
+          "tag": "Cartellino del mercatino",
+          "text": "Un impermeabile da uomo, extralungo, e un cappello a falda, comprati venerdì per undici euro.",
+          "ask": "Chi l'ha provato in negozio, e cosa ha detto la commessa?"
+        },
+        {
+          "tag": "Nota della tenda medica",
+          "text": "L'infermiera ha curato 'un uomo con due battiti separati' e gli ha consigliato di sdraiarsi, entrambe le metà.",
+          "ask": "Cosa avete detto all'infermiera?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La lega nazionale dei panini vuole Lino il Grande a Milano il mese prossimo, a torso nudo per la pesatura.",
+          "ask": "Come superate la pesatura?"
+        },
+        {
+          "text": "Un'altra concorrente ha fatto reclamo. Dice che Lino il Grande le ha chiesto di sposarla dietro le frittelle.",
+          "ask": "Cosa le ha promesso esattamente Lino il Grande?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    }
+  ]
+}

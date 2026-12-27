@@ -1,0 +1,1185 @@
+{
+ "schema": 1,
+ "version": 1,
+ "lang": "en",
+ "category": "holiday",
+ "pack": "holiday",
+ "cases": [
+  {
+   "id": "holiday-001",
+   "title": "Over Delaware",
+   "charge": "You let go of the biggest balloon in the Thanksgiving parade.",
+   "brief": "Sergeant Waffles, a sixty-foot cartoon beagle, left Center Street with sixteen handlers looking at the two of you. He was last seen over Delaware, heading east.",
+   "place": "Center Street, in front of the bank",
+   "time": "Thanksgiving, 10:12 a.m.",
+   "known": [
+    "You signed up as handlers eleven minutes before the parade.",
+    "One of you was holding a breakfast burrito with both hands.",
+    "The second rope was found tied to nothing, in a very neat bow."
+   ],
+   "questions": [
+    "Which ropes were you each holding?",
+    "What did you say as he went up?",
+    "What was in the burrito?",
+    "Who tied the bow?",
+    "Where did you go immediately afterward?",
+    "What did you tell the marching band director?"
+   ],
+   "followUps": [
+    "Which body part passed over your heads last?",
+    "What did the other handlers call you?",
+    "What did you have on your hands that morning?",
+    "Who tried to grab the rope with a lawn chair?"
+   ],
+   "evidence": [
+    {
+     "tag": "Pilot report",
+     "text": "A crop duster reports a large beagle at 4,000 feet with something tied to one paw. He believes it is a jacket.",
+     "ask": "Whose jacket is it, and what is in the pockets?"
+    },
+    {
+     "tag": "Parade program",
+     "text": "Page six of your program has a drawing of the wind, several arrows and the word 'Maybe.'",
+     "ask": "What were you working out on page six?"
+    },
+    {
+     "tag": "Ransom postcard",
+     "text": "The mayor received a postcard reading 'He is happy now.' The stamp was licked by one of you.",
+     "ask": "What is on the front of the postcard?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Delaware has the balloon and will not return him without a formal letter.",
+     "ask": "What does your letter offer in exchange?"
+    },
+    {
+     "text": "The parade committee needs a replacement by Saturday and has given you $75.",
+     "ask": "What are you building?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "holiday-002",
+   "title": "Two Santas",
+   "charge": "You replaced the mall Santa and worked the chair in shifts.",
+   "brief": "Santa was tall on Monday and short by Tuesday. One Santa promised ponies. The other asked children whether they had considered socks. Parents have compared photos.",
+   "place": "Northgate Mall, the gazebo of snow",
+   "time": "December 14 through 19",
+   "known": [
+    "The real Santa was found at a matinee with a note reading 'take the week.'",
+    "There is one red suit, and it has been pinned in two different places.",
+    "An elf named Priya says the two of you swap at the pretzel stand."
+   ],
+   "questions": [
+    "Who worked mornings?",
+    "What did you pay the real Santa to leave?",
+    "What was the strangest thing a child asked for?",
+    "What did you use for the belly?",
+    "What did you tell Priya the elf?",
+    "Where did the off-duty Santa change?"
+   ],
+   "followUps": [
+    "Which Santa had the accent, and what was it?",
+    "What did you promise a child that you now have to deliver?",
+    "What happened to the beard on Wednesday?",
+    "What did you each name the reindeer when you forgot?"
+   ],
+   "evidence": [
+    {
+     "tag": "Child's letter",
+     "text": "A boy named Owen, six, writes: 'Dear Short Santa, you said Tuesday. It is Friday. Where is the turtle.'",
+     "ask": "What is your plan for the turtle?"
+    },
+    {
+     "tag": "Dry cleaning slip",
+     "text": "One red suit, rush order. Stains listed as candy cane, orange soda and 'baby, various.'",
+     "ask": "Who had the orange soda incident?"
+    },
+    {
+     "tag": "Photo package",
+     "text": "A family's $39 portrait shows Santa mid-yawn, with a parking stub from your car stuck to his mitten.",
+     "ask": "Which Santa was wearing the mitten with the parking stub?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The mall has hired the real Santa back and wants to keep one of you as his understudy.",
+     "ask": "Which of you gets the job, and why?"
+    },
+    {
+     "text": "Forty-two children have been promised the same thing, and their parents have a sign-up sheet.",
+     "ask": "What did you promise all of them?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "holiday-003",
+   "title": "Fried Garage",
+   "charge": "You deep-fried a turkey and, briefly, your neighbor's garage.",
+   "brief": "The fire department arrived to find a twenty-two pound bird in perfect condition. The Hollis family garage was less fortunate. So was their canoe.",
+   "place": "Hollis driveway, which is not yours",
+   "time": "Thursday, 1:47 p.m.",
+   "known": [
+    "The turkey arrived in a roasting pan with a card bearing the wrong family's name.",
+    "Instructions for the fryer were found unopened in the mailbox.",
+    "One of you was wearing swim goggles."
+   ],
+   "questions": [
+    "Why were you in the Hollises' driveway and not yours?",
+    "Who lowered the turkey?",
+    "What did you use to carry the turkey down the driveway?",
+    "Who called the fire department, and what did they say?",
+    "What did you tell Mr. Hollis?",
+    "Did you still eat the turkey, and who got the leg?"
+   ],
+   "followUps": [
+    "What was in the garage that he will miss most?",
+    "Who was on the phone while it happened?",
+    "Which of you took a picture instead of helping?",
+    "What did the fire captain ask for on his way out?"
+   ],
+   "evidence": [
+    {
+     "tag": "Hardware receipt",
+     "text": "The hardware receipt lists a folding table and a roll of blue tape. The cashier wrote 'Do not lend them the display table again.'",
+     "ask": "What happened to the hardware store's display table?"
+    },
+    {
+     "tag": "Recipe printout",
+     "text": "Cousin Ray circled the serving instructions and wrote 'Use my platter. Tell them I supplied the platter.'",
+     "ask": "What else did Cousin Ray tell you?"
+    },
+    {
+     "tag": "Melted lawn swan",
+     "text": "Mrs. Hollis's hand-painted lawn swan is now a white puddle with one orange beak, facing your house.",
+     "ask": "What did you offer to replace it with?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Mrs. Hollis says she wanted that garage gone for years. She has asked you to judge the plans for its replacement.",
+     "ask": "What does Mrs. Hollis want instead of a garage?"
+    },
+    {
+     "text": "The turkey won a neighborhood taste vote from the front lawn.",
+     "ask": "What is the secret seasoning?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "holiday-004",
+   "title": "Egg Number 500",
+   "charge": "You hid five hundred Easter eggs and lost the map.",
+   "brief": "The St. Brendan's egg hunt recovered 212 eggs in April. It is now July. Eggs continue to turn up in hymnals, a transmission and one deacon's boot.",
+   "place": "St. Brendan's, grounds and beyond",
+   "time": "Found daily since April 9",
+   "known": [
+    "Some of the eggs were plastic and some were very much not.",
+    "The map was last seen with coffee on it.",
+    "One of you told the children there was a golden egg worth $50."
+   ],
+   "questions": [
+    "Where did you hide the golden egg?",
+    "What did the map look like, and what was it drawn on?",
+    "How many of the eggs were real?",
+    "What is the best hiding spot you used?",
+    "Who lost the map, and where were you?",
+    "What did you put inside the plastic ones?"
+   ],
+   "followUps": [
+    "What landmark did you label wrong?",
+    "Which of you went somewhere you were not allowed, and where?",
+    "What did you tell the pastor in April?",
+    "What did you eat while hiding them?"
+   ],
+   "evidence": [
+    {
+     "tag": "Smell report",
+     "text": "Church staff report a strong odor from the organ on warm days. The organist is taking it personally.",
+     "ask": "What is in the organ, and who put it there?"
+    },
+    {
+     "tag": "Map fragment",
+     "text": "A torn corner shows an X, the words 'behind Gary' and a drawing of a ladder.",
+     "ask": "Who is Gary?"
+    },
+    {
+     "tag": "Mechanic's bill",
+     "text": "A parishioner paid $340 to remove nine eggs from a minivan that had been locked all spring.",
+     "ask": "How did nine eggs get into a locked van?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A nine-year-old says she has the golden egg and will not open it until she gets paid $200.",
+     "ask": "What is actually inside the golden egg?"
+    },
+    {
+     "text": "A robin has been sitting on one of your plastic eggs for six weeks.",
+     "ask": "What color is the egg, and what will hatch?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "holiday-005",
+   "title": "Candy Revenue Service",
+   "charge": "You collected a thirty percent candy tax on Halloween, with receipts.",
+   "brief": "Trick-or-treaters on Sycamore Lane passed a card table staffed by two officials in neckties. Children were assessed by weight. Several have appealed.",
+   "place": "Corner of Sycamore and 3rd",
+   "time": "October 31, 5:45 to 8:30 p.m.",
+   "known": [
+    "A kitchen scale and an ink stamp were set up on the table.",
+    "A kid dressed as a hot dog was audited twice.",
+    "Full-size bars were taxed at a special rate."
+   ],
+   "questions": [
+    "What was your agency called?",
+    "What did the stamp say?",
+    "Which candy was exempt?",
+    "Where did the collected candy go that night?",
+    "What did you say to the first parent who objected?",
+    "Who did the weighing?"
+   ],
+   "followUps": [
+    "What was the penalty for late filing?",
+    "Which costume got a discount?",
+    "Who was your best-paying customer?",
+    "What did you keep in the locked tin box?"
+   ],
+   "evidence": [
+    {
+     "tag": "Carbon receipt",
+     "text": "A receipt made out to 'Little Witch, age approx. 7' lists 'one lollipop, seized, pending review.'",
+     "ask": "What was wrong with the lollipop?"
+    },
+    {
+     "tag": "Appeal letter",
+     "text": "A crayon letter from a boy named Theo states that the candy corn was counted as income and should not be.",
+     "ask": "How did you rule on candy corn?"
+    },
+    {
+     "tag": "Dentist's card",
+     "text": "A dentist on Sycamore Lane left his card on your table with 'Let's talk partnership' on the back.",
+     "ask": "What deal did you make with the dentist?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The children have unionized, led by the hot dog, and are withholding all candy until you meet.",
+     "ask": "What is your opening offer?"
+    },
+    {
+     "text": "The city treasurer wants to know why children lined up to pay a tax when adults won't even open their bills.",
+     "ask": "What is your one collection method?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "holiday-006",
+   "title": "Stopped at Three",
+   "charge": "You stopped the New Year's countdown at three because you were not ready.",
+   "brief": "Four hundred people at the Lakeside Ballroom counted down to three and held there for twenty-six minutes while one of you dealt with something.",
+   "place": "Lakeside Ballroom, near the big clock",
+   "time": "December 31, 11:59 and holding",
+   "known": [
+    "The big clock's plug was found in one of your jacket pockets.",
+    "A man with a ring had already gotten down on one knee.",
+    "The DJ says you promised him it would be two minutes."
+   ],
+   "questions": [
+    "What were you not ready for?",
+    "Who pulled the plug?",
+    "What did you say into the microphone?",
+    "Who were you kissing at midnight, supposedly?",
+    "What was the crowd holding when you stopped them?",
+    "What number did you restart from?"
+   ],
+   "followUps": [
+    "What was one of you missing and looking for?",
+    "What did the man on his knee say to you?",
+    "What did you give the DJ for his patience?",
+    "Which of you finally said go, and why then?"
+   ],
+   "evidence": [
+    {
+     "tag": "Coat room camera",
+     "text": "Footage shows one of you at 11:58 running into the coat room holding a single shoe.",
+     "ask": "Where was the other shoe?"
+    },
+    {
+     "tag": "Champagne tab",
+     "text": "The bar charged your table for nineteen glasses that went flat while waiting.",
+     "ask": "What did you tell the bartender about the bill?"
+    },
+    {
+     "tag": "Calendar entry",
+     "text": "Your phone lists 11:59 p.m. as 'THE THING. Both of us. Do not let them count.'",
+     "ask": "What was the thing?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The man with the ring says he can only propose on a true midnight and has booked you for next year.",
+     "ask": "What did you promise him for next year?"
+    },
+    {
+     "text": "Half the room insists it is still last year and has refused to pay rent.",
+     "ask": "What will you say to fix the year?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "holiday-007",
+   "title": "Four-Second Finale",
+   "charge": "You set off the entire Fourth of July fireworks show in four seconds.",
+   "brief": "The Harmon County display was scheduled for twenty-two minutes. It ran four seconds. Witnesses describe one enormous flash and the sound of a man yelling about his budget.",
+   "place": "Harmon Lake, the launch barge",
+   "time": "July 4, 8:14 p.m.",
+   "known": [
+    "You rowed out to the barge in an inflatable dinosaur.",
+    "It was still broad daylight.",
+    "One of you was found holding a stopwatch sealed in a sandwich bag."
+   ],
+   "questions": [
+    "What were you doing on the barge?",
+    "What were you supposed to say when the big clock hit zero?",
+    "Who was rowing?",
+    "Which direction did you jump?",
+    "What did the pyrotechnics man shout at you?",
+    "What color was the biggest one?"
+   ],
+   "followUps": [
+    "What did you bring with you to eat out there?",
+    "What did the dinosaur look like after?",
+    "What time had you set on the stopwatch?",
+    "What did you tell the crowd to do for the rest of the show?"
+   ],
+   "evidence": [
+    {
+     "tag": "Wet sock",
+     "text": "A single tube sock with a name tag sewn in was recovered from the lake, smelling of sparklers.",
+     "ask": "Whose name is on the sock?"
+    },
+    {
+     "tag": "Lawn chair petition",
+     "text": "Forty residents signed a complaint that they had only just opened their potato salad.",
+     "ask": "How did you apologize to the lawn chair people?"
+    },
+    {
+     "tag": "Marshmallow stick",
+     "text": "A roasting stick with a marshmallow on each end was found beside the empty announcer's chair.",
+     "ask": "Who was supposed to sit in the announcer's chair?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A satellite company wants to use its photo of the flash in the county calendar. It needs a caption by noon.",
+     "ask": "What caption did you send for the calendar?"
+    },
+    {
+     "text": "The mayor proposed to someone on the word 'finale,' and it has not been said yet.",
+     "ask": "What did you tell the mayor to do?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "holiday-008",
+   "title": "Big Bones",
+   "charge": "You took your neighbor's twelve-foot skeleton and have been dressing it for every holiday since.",
+   "brief": "Mr. Abernathy's skeleton left his lawn on November 2. It has since appeared as a cupid, a leprechaun and a tax preparer, always facing his kitchen window.",
+   "place": "Various lawns, Linden Street",
+   "time": "November 2 to present",
+   "known": [
+    "Mr. Abernathy receives a photo of the skeleton each Friday.",
+    "Someone bought a size 14XL bathrobe at the outlet mall.",
+    "Your garage door no longer closes all the way."
+   ],
+   "questions": [
+    "What name did you give him?",
+    "How did you get him off the lawn?",
+    "What is he wearing right now?",
+    "Where does he sleep?",
+    "Which holiday outfit was the hardest?",
+    "What did you do with his head when he would not fit?"
+   ],
+   "followUps": [
+    "What did you make his leprechaun hat from?",
+    "Which of you talks to him, and about what?",
+    "What did a police officer think he was?",
+    "What is planned for Flag Day?"
+   ],
+   "evidence": [
+    {
+     "tag": "Toll booth photo",
+     "text": "A camera caught your pickup at 3 a.m. with a very tall passenger whose seat belt is properly fastened.",
+     "ask": "Where were the three of you going?"
+    },
+    {
+     "tag": "Craft store card",
+     "text": "A loyalty card in one of your names now qualifies for a free item after nine yards of pink felt.",
+     "ask": "What did you pick as the free item?"
+    },
+    {
+     "tag": "Valentine",
+     "text": "Mr. Abernathy found a valentine on his door signed with a drawing of a very large hand.",
+     "ask": "What did the valentine say?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Mr. Abernathy has bought a second skeleton, and it is now staring at your window.",
+     "ask": "What did his skeleton do first?"
+    },
+    {
+     "text": "The town has asked your skeleton to run the Memorial Day parade.",
+     "ask": "How will he get down Main Street?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "holiday-009",
+   "title": "Zip Code Cupid",
+   "charge": "You scrambled every Valentine's Day flower delivery in one zip code.",
+   "brief": "Two hundred and thirty bouquets arrived with the wrong cards. Since February 14 the county has recorded nine breakups, three weddings and one very confused orthodontist.",
+   "place": "Petal Pushers Florist, back room",
+   "time": "February 14, 6 to 7 a.m.",
+   "known": [
+    "You volunteered to help load the vans.",
+    "Each card envelope was steamed open with a clothes iron.",
+    "One bouquet, the largest, went to one of your own exes."
+   ],
+   "questions": [
+    "Who let you into the florist's back room?",
+    "Who dropped the card box?",
+    "What did the biggest bouquet's card say?",
+    "Which flowers did you take home?",
+    "What did you tell the delivery driver?",
+    "How did you decide which card went where?"
+   ],
+   "followUps": [
+    "Who was supposed to get the orchid and got carnations?",
+    "What did you write on a card when one went missing?",
+    "Whose wedding are you now in?",
+    "What did your ex text you that night?"
+   ],
+   "evidence": [
+    {
+     "tag": "Orthodontist's note",
+     "text": "Dr. Pell received a card reading 'I have never stopped thinking about your hands.' He has canceled appointments.",
+     "ask": "Who was that card really meant for?"
+    },
+    {
+     "tag": "Delivery route",
+     "text": "The driver's clipboard has two addresses circled and your initials with a little heart.",
+     "ask": "Which two addresses did you swap on purpose?"
+    },
+    {
+     "tag": "Wedding invitation",
+     "text": "A couple who met over your mistake invites you to stand up and tell how it happened.",
+     "ask": "How will you tell it to the guests?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The florist has had 600 new orders from singles asking to be scrambled.",
+     "ask": "What is your matching system called?"
+    },
+    {
+     "text": "One of the breakups wants to be undone by Friday, and only you two know the original card.",
+     "ask": "What did the original card say?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "holiday-010",
+   "title": "Weekend with Clyde",
+   "charge": "You rented the camel from the live nativity for the weekend.",
+   "brief": "Grace Fellowship's camel, Clyde, was due back before the 7 p.m. manger scene. Instead he was seen at a car wash, a drive-in bank and a gender-neutral barber.",
+   "place": "Grace Fellowship, side lot",
+   "time": "Friday 4 p.m. to Monday dawn",
+   "known": [
+    "A wise man says he was given $60 and told not to ask.",
+    "Clyde returned with a shorter, much tidier hairdo.",
+    "Your apartment complex has a no-pets rule and a new hoofprint."
+   ],
+   "questions": [
+    "What did you need a camel for?",
+    "Which of you rode him, and for how far?",
+    "Where did Clyde spend Saturday night?",
+    "What did you feed him?",
+    "What did he spit on?",
+    "What did you tell the bank teller?"
+   ],
+   "followUps": [
+    "What did you hang from his saddle?",
+    "Who held the leash at the car wash?",
+    "What did your landlord see?",
+    "What did you name his new hairdo?"
+   ],
+   "evidence": [
+    {
+     "tag": "Bank deposit slip",
+     "text": "The drive-through teller put a lollipop and a carrot in the tube. The slip is signed with a nose print.",
+     "ask": "What were you depositing?"
+    },
+    {
+     "tag": "Manger incident",
+     "text": "On Friday night the nativity used a neighbor's Great Dane under a brown blanket. The review was harsh.",
+     "ask": "Whose idea was the Great Dane?"
+    },
+    {
+     "tag": "Camel's bill",
+     "text": "The handler invoiced you for one eaten windshield wiper, one hedge and 'emotional wear.'",
+     "ask": "Which hedge was it, and whose?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Clyde has refused to go back and will only walk when he sees your car.",
+     "ask": "What are you doing with your week?"
+    },
+    {
+     "text": "A wedding party saw you and wants to book you and Clyde for Saturday at $900.",
+     "ask": "What did you promise the bride he can do?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "holiday-011",
+   "title": "The Blackout Sweater",
+   "charge": "You won the ugly sweater contest with a sweater that took out the power grid.",
+   "brief": "At 8:09 p.m. one of you plugged in a sweater at the county holiday party. Six neighborhoods went dark. The judges announced the winner by candlelight.",
+   "place": "County social hall, by the only outlet",
+   "time": "December 17, 8:09 p.m.",
+   "known": [
+    "The sweater held 2,000 lights, a toaster oven and a working train.",
+    "The cord reached the outlet only with the contestant standing on the judge's stool.",
+    "The first-place prize was a flashlight."
+   ],
+   "questions": [
+    "Who wore it?",
+    "Why was there a toaster oven on it?",
+    "How long did it take to build?",
+    "What did the sweater play when it was plugged in?",
+    "Who plugged it in?",
+    "What was the last thing anyone saw before dark?"
+   ],
+   "followUps": [
+    "What did you cook in the sweater?",
+    "Which neighbor's decorations did you borrow?",
+    "What did the utility worker call it?",
+    "What was the runner-up sweater, and how did they react?"
+   ],
+   "evidence": [
+    {
+     "tag": "Electrician's sketch",
+     "text": "A diagram found in your kitchen labels one sleeve 'MAIN' and the other 'do not touch both.'",
+     "ask": "Which sleeve did you touch?"
+    },
+    {
+     "tag": "Utility bill",
+     "text": "The power company billed you $1,400 and attached a photo of a transformer wearing a tiny reindeer.",
+     "ask": "How did the reindeer get up there?"
+    },
+    {
+     "tag": "Knitting note",
+     "text": "A card in your grandmother's hand reads 'I did the sweater. The wires were their idea.'",
+     "ask": "What did Grandma knit into it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The mayor wants the sweater to light the town tree on Saturday, with someone inside it.",
+     "ask": "Which of you is wearing it, and why?"
+    },
+    {
+     "text": "The sweater's little train is still running. A neighbor says it left the sweater and is now in her basement.",
+     "ask": "What was the train carrying when it left?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "holiday-012",
+   "title": "Too Good to Inspect",
+   "charge": "You built a haunted house so good that the fire inspector has not come out.",
+   "brief": "Inspector Dwayne Kittle entered your garage attraction at 7 p.m. on October 28 with a clipboard. His truck is still out front. The clipboard came out through a slot.",
+   "place": "Your garage, now with a second floor",
+   "time": "Since October 28, 7:00 p.m.",
+   "known": [
+    "You built it mostly from moving boxes and a treadmill.",
+    "Muffled laughter comes from inside every night around supper.",
+    "His wife has been told he is 'doing great.'"
+   ],
+   "questions": [
+    "What is in the first room?",
+    "What scares him most?",
+    "What are you feeding him, and how does it get in?",
+    "Who plays the ghost?",
+    "Where is the exit, exactly?",
+    "What did you charge him for admission?"
+   ],
+   "followUps": [
+    "What is the treadmill for?",
+    "Which of you last saw his face, and where?",
+    "What did he write on the clipboard?",
+    "What did you tell his wife?"
+   ],
+   "evidence": [
+    {
+     "tag": "Baby monitor",
+     "text": "A monitor in your kitchen crackles with a man saying, 'Okay, okay, one more time, do the clown.'",
+     "ask": "What does the clown do?"
+    },
+    {
+     "tag": "Grocery list",
+     "text": "Your list for this week: fog juice, forty rubber bats, two dinners for Dwayne, his reading glasses.",
+     "ask": "What does Dwayne like for dinner?"
+    },
+    {
+     "tag": "Inspection tag",
+     "text": "A passed-inspection tag, dated November 4, was slipped under your neighbor's door in shaky handwriting.",
+     "ask": "What did you give him in exchange?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A second inspector went in to find the first. He has been promoted to vampire.",
+     "ask": "What costume did you give him?"
+    },
+    {
+     "text": "Kittle has applied for a job with you and listed the house as his mailing address.",
+     "ask": "What is his job title?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "holiday-013",
+   "title": "Front of the Line",
+   "charge": "You held the first spot in a Black Friday line and sold it to forty-one people.",
+   "brief": "Forty-one shoppers each believed they had bought the only first place at TV Town. When the doors opened at 5 a.m., all of them tried to use it.",
+   "place": "TV Town, front doors",
+   "time": "Friday, 4:58 a.m.",
+   "known": [
+    "You had a lawn chair, a cooler and a numbered roll of raffle tickets.",
+    "Prices ranged from $20 to a gently used canoe paddle.",
+    "A news crew interviewed one of you under a different name."
+   ],
+   "questions": [
+    "What time did you set up the chair?",
+    "What was the highest price you got?",
+    "What did you say made the spot special?",
+    "Where did you go when the doors opened?",
+    "What name did you give the news crew?",
+    "What were you wearing to stay warm?"
+   ],
+   "followUps": [
+    "Which buyer did you like best?",
+    "Who paid with the canoe paddle?",
+    "Which of you wrote the tickets twice?",
+    "What did you buy inside with the money?"
+   ],
+   "evidence": [
+    {
+     "tag": "Ticket stubs",
+     "text": "Forty-one stubs found in one of your coat linings are all numbered 1, in different colors.",
+     "ask": "What did each color cost extra for?"
+    },
+    {
+     "tag": "Cooler",
+     "text": "Your cooler holds a thermos, three wallets' worth of IOUs and a framed photo of a shopper's dog.",
+     "ask": "Why do you have the dog photo?"
+    },
+    {
+     "tag": "Grandpa's receipt",
+     "text": "An 84-year-old man paid you with a signed check and the words 'for the blue TV, per our agreement.'",
+     "ask": "What exactly was in your agreement?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The forty-one buyers have formed a line outside your house.",
+     "ask": "Who do you let in first, and why?"
+    },
+    {
+     "text": "TV Town wants to hire you to manage its line. They require a referee whistle and a plan.",
+     "ask": "What is your line rule number one?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "holiday-014",
+   "title": "Two Winters",
+   "charge": "You swapped the groundhog on Groundhog Day, and there have been two winters.",
+   "brief": "On February 2 the official groundhog, Chester, came out looking thinner and saw his shadow twice. It is May. It snowed this morning.",
+   "place": "Gobbler's Hollow, the stump",
+   "time": "February 2, 7:25 a.m.",
+   "known": [
+    "A pet carrier was seen in your backseat on February 1.",
+    "The new groundhog answers to a different name.",
+    "The mayor in the top hat says one of you asked to hold the hat."
+   ],
+   "questions": [
+    "Where did you get the replacement?",
+    "Where is the real Chester now?",
+    "How did you distract the man in the top hat?",
+    "What time did you make the swap?",
+    "What did you feed the new one?",
+    "What do you call the replacement?"
+   ],
+   "followUps": [
+    "What did Chester bite first?",
+    "Which of you wore a disguise, and what was it?",
+    "How did you know the new one would not bolt?",
+    "What has Chester been watching on your television?"
+   ],
+   "evidence": [
+    {
+     "tag": "Snow shovel",
+     "text": "A new shovel arrived at your door with a neighbor's note reading 'You know what you did.'",
+     "ask": "How does the neighbor know?"
+    },
+    {
+     "tag": "Vet records",
+     "text": "A clinic lists a visit from 'Chester Smith' for a mild case of too much cantaloupe.",
+     "ask": "Whose last name is Smith, and who fed him cantaloupe?"
+    },
+    {
+     "tag": "Paparazzi photo",
+     "text": "A photo shows two people in bathrobes letting a plump groundhog ride a robot vacuum.",
+     "ask": "Whose idea was the vacuum?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Chester will not leave your couch and has begun predicting the weather inside your house.",
+     "ask": "How does he tell you it will rain?"
+    },
+    {
+     "text": "The town wants a third winter for its ski hill and is offering you $500.",
+     "ask": "What do you do to the groundhog?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "holiday-015",
+   "title": "The Wrong River",
+   "charge": "You dyed the wrong river green for St. Patrick's Day, and it was in Canada.",
+   "brief": "A small Ontario town woke to a bright green river and two Americans holding empty drums. The ducks looked green only in photos taken from the footbridge.",
+   "place": "Peachfield, Ontario, footbridge",
+   "time": "March 17, 6:30 a.m.",
+   "known": [
+    "Your GPS was set to 'River Street.'",
+    "Customs recorded your cargo as 'party supplies, liquid.'",
+    "A woman with a canoe says one of you asked whether this was still Ohio."
+   ],
+   "questions": [
+    "How many drums did you pour?",
+    "What did you tell the border officer?",
+    "Who was driving when you crossed?",
+    "What was the first thing you saw turn green?",
+    "What did you say to the woman in the canoe?",
+    "What was the dye's brand name, as you read it?"
+   ],
+   "followUps": [
+    "What did you stop to buy on the way?",
+    "Which of you slept through the border?",
+    "What did the town offer you for breakfast?",
+    "What else besides the river got dyed?"
+   ],
+   "evidence": [
+    {
+     "tag": "Gas station map",
+     "text": "A paper map with one river circled three times has 'trust me' written beside it in one person's hand.",
+     "ask": "Who wrote 'trust me'?"
+    },
+    {
+     "tag": "Green boot",
+     "text": "A green boot labeled with one of your sizes was found on the footbridge, still tacky.",
+     "ask": "How did the boot come off?"
+    },
+    {
+     "tag": "Town bulletin",
+     "text": "Peachfield now lists a Green River Festival, founded by 'two visionary neighbors from the south.'",
+     "ask": "What did you tell them you were visionaries in?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The river has turned blue overnight and the town demands its green back by the weekend.",
+     "ask": "What color did you tell the town to put on the festival posters?"
+    },
+    {
+     "text": "Canada has offered you an honorary title and would like you to choose it.",
+     "ask": "What title did you choose?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "family"
+  },
+  {
+   "id": "holiday-016",
+   "title": "The Good Card",
+   "charge": "You took a professional Christmas card photo with somebody else's family.",
+   "brief": "The Brennans booked a 2 p.m. portrait and were running late. You wore matching plaid. The card went to 140 of their relatives, and it is the best one yet.",
+   "place": "Snapshots Studio, hay bale set",
+   "time": "December 2, 2:00 p.m.",
+   "known": [
+    "The photographer was told one of you is 'the middle child, grown.'",
+    "The Brennan grandmother has framed it.",
+    "Your sweaters still had the tags tucked inside."
+   ],
+   "questions": [
+    "What were you at the studio for?",
+    "Where did each of you stand or sit?",
+    "What did you say to make everyone smile?",
+    "What name did you give the photographer?",
+    "What did you hold in the picture?",
+    "What color was the plaid?"
+   ],
+   "followUps": [
+    "Which Brennan did you hold on your lap?",
+    "What did the real Brennans do when they walked in?",
+    "Who paid the sitting fee?",
+    "Which of you has since received a card from them?"
+   ],
+   "evidence": [
+    {
+     "tag": "Proof sheet",
+     "text": "Frame 14 shows one of you kissing the Brennan family's dog on the mouth. It is the one they almost chose.",
+     "ask": "Whose idea was frame 14?"
+    },
+    {
+     "tag": "Return envelope",
+     "text": "Aunt Lorraine mailed you $20 and wrote 'So glad you are doing better. You know.'",
+     "ask": "What were you 'doing better' from?"
+    },
+    {
+     "tag": "Group text",
+     "text": "A Brennan cousin added you to a family chat called 'Christmas Eve Assignments.' You were given rolls.",
+     "ask": "How are you handling the rolls?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The Brennans want you in the Easter photo and have already bought your pastel shirts.",
+     "ask": "What role are you playing by Easter?"
+    },
+    {
+     "text": "The real middle child is home from Alaska and would like to know why you have the good spot.",
+     "ask": "What did you tell the middle child?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "holiday-017",
+   "title": "Grandma's Secret",
+   "charge": "You entered a gas station pie in the state fair as Grandma's recipe, and it won.",
+   "brief": "The judges praised its 'honest crust.' A blue ribbon and a cookbook deal followed. Grandma does not bake and has been asked to teach a class.",
+   "place": "State Fair, Home Arts building",
+   "time": "Saturday, judging at 11:20 a.m.",
+   "known": [
+    "A price sticker reading $4.99 was found on your shirt sleeve.",
+    "The entry card says 'Recipe handed down from the old country.'",
+    "The pie was in the original tin, with one crimp added by thumb."
+   ],
+   "questions": [
+    "Which gas station, and which pump did you use?",
+    "What flavor was it?",
+    "What old country did you name?",
+    "Who added the thumb crimp?",
+    "What did you tell the judges was the secret ingredient?",
+    "What did you do with the receipt?"
+   ],
+   "followUps": [
+    "What did Grandma say when she first saw the ribbon?",
+    "Which of you wore the apron?",
+    "What did you buy at the pump besides the pie?",
+    "What did you name the recipe?"
+   ],
+   "evidence": [
+    {
+     "tag": "Cookbook draft",
+     "text": "Page one reads 'First, drive to the corner of 8th and Elm.' The editor has circled it with a question mark.",
+     "ask": "How are you rewriting page one?"
+    },
+    {
+     "tag": "Cashier's statement",
+     "text": "A cashier named Deb says she recognizes the ribbon photo and 'would like her share or a mention.'",
+     "ask": "What did you give Deb?"
+    },
+    {
+     "tag": "Grandma's voicemail",
+     "text": "Grandma, at volume: 'I don't know what old country. Call me before Channel 8 gets here.'",
+     "ask": "What did you coach Grandma to say?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Channel 8 wants Grandma to bake it live on Friday, from scratch.",
+     "ask": "How does the finished pie get into the oven?"
+    },
+    {
+     "text": "The gas station has stopped making that pie, and the cookbook company wants a sample.",
+     "ask": "Who is baking the sample, and how?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "holiday-018",
+   "title": "Ten Dollar Limit",
+   "charge": "You turned the office Secret Santa into a money laundering operation.",
+   "brief": "The gift limit was ten dollars. Since December 1, $48,000 has moved through forty-three gift bags. Hal in Shipping now drives a boat to work.",
+   "place": "Harker Claims Office, supply nook",
+   "time": "December 1 to the 23rd",
+   "known": [
+    "Every gift bag had the same green tissue paper.",
+    "Your boss received eleven identical candles.",
+    "The drawing of names was done from your own coat pocket."
+   ],
+   "questions": [
+    "Who was your own Secret Santa assignment?",
+    "What was hidden inside the gift bags?",
+    "What code did you write on the gift tags?",
+    "Where did you keep the real list?",
+    "Why did Hal get so much?",
+    "What did you tell HR at the party?"
+   ],
+   "followUps": [
+    "What candle scent meant 'stop'?",
+    "Which coworker is not in on it and keeps asking?",
+    "What did you buy for yourselves?",
+    "Who counts the money, and where?"
+   ],
+   "evidence": [
+    {
+     "tag": "Gift receipt",
+     "text": "A $9.99 novelty mug receipt has 'plus the usual, under the foam' written on it in pencil.",
+     "ask": "What is the usual?"
+    },
+    {
+     "tag": "Spreadsheet printout",
+     "text": "A sheet called 'Holiday Cheer' has columns for Naughty, Nice and Cayman.",
+     "ask": "Who is in the Cayman column?"
+    },
+    {
+     "tag": "Fruitcake",
+     "text": "A fruitcake in the break room fridge weighs nine pounds and rattles.",
+     "ask": "What is inside the fruitcake?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The IRS auditor drew one of your names and needs a gift by Friday, under ten dollars.",
+     "ask": "What are you giving the auditor?"
+    },
+    {
+     "text": "Your boss has opened the eleventh candle and found something he intends to keep.",
+     "ask": "What did he find?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "holiday-019",
+   "title": "Table for Two",
+   "charge": "You reserved a Mother's Day table for two and arrived with nineteen mothers.",
+   "brief": "The Copper Kettle had one two-top by the restrooms. You walked in with nineteen women in corsages, some of whom had never met you before breakfast.",
+   "place": "The Copper Kettle brunch buffet",
+   "time": "Mother's Day, 11:30 a.m.",
+   "known": [
+    "A charter shuttle was rented under one of your names.",
+    "Each mother was told a different thing about which of you is her child.",
+    "The omelet station closed at 11:52."
+   ],
+   "questions": [
+    "How many of the mothers are yours?",
+    "Where did you pick up the others?",
+    "What did you promise them was included?",
+    "Who got the one chair by the window?",
+    "What did you tell the hostess?",
+    "What did you give each mother as a gift?"
+   ],
+   "followUps": [
+    "Which mother started the trouble at the waffle station?",
+    "What did your actual mother say in the parking lot?",
+    "Which of you is calling which mother Mom?",
+    "Who paid, and how was it split?"
+   ],
+   "evidence": [
+    {
+     "tag": "Bingo card",
+     "text": "A card in the shuttle shows someone's mother winning bingo while you drive, with the prize marked 'the son.'",
+     "ask": "Who did she win, and what does that mean?"
+    },
+    {
+     "tag": "Corsage order",
+     "text": "A florist delivered nineteen identical corsages, each with a ribbon reading 'World's Best (Temporary).'",
+     "ask": "Who wrote 'Temporary'?"
+    },
+    {
+     "tag": "Sunday phone list",
+     "text": "One mother has put your number on her fridge under 'Call weekly.' She has started.",
+     "ask": "What do you talk about when she calls?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Six of the mothers want to do it again for Father's Day, dressed as fathers.",
+     "ask": "Who is taking the fathers to lunch?"
+    },
+    {
+     "text": "Your real mother is now the leader of the other eighteen and has made rules.",
+     "ask": "What is her first rule?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "holiday-020",
+   "title": "The Florida Job",
+   "charge": "You decorated the wrong house for Christmas while the owners were in Florida.",
+   "brief": "The Petersens returned to 30,000 lights, a lit sleigh on the roof and a nine-foot inflatable manger. Their neighbors, who hired you, got nothing.",
+   "place": "418 Aspen Court, supposed to be 481",
+   "time": "December 6, nine hours straight",
+   "known": [
+    "You left a business card with a misspelled name of your own company.",
+    "The Petersens do not celebrate Christmas in a big way, or at all.",
+    "You found their spare key under a ceramic frog."
+   ],
+   "questions": [
+    "What was your company called on the card?",
+    "Who read the house number?",
+    "What did you use to keep the sleigh from sliding off the roof?",
+    "Where did you take your lunch break?",
+    "What did you do inside their house?",
+    "What did you charge the right customer?"
+   ],
+   "followUps": [
+    "What did the Petersens' timer do at midnight?",
+    "What did you drop from the ladder, and where did it land?",
+    "What music does it play?",
+    "What did you borrow from their fridge?"
+   ],
+   "evidence": [
+    {
+     "tag": "Florida postcard",
+     "text": "A postcard on the Petersens' fridge now reads, in your writing, 'Enjoy. We watered the flamingo.'",
+     "ask": "Why were you writing on their postcard?"
+    },
+    {
+     "tag": "Electric meter",
+     "text": "Their meter has spun so fast that the utility sent a man to check for a greenhouse.",
+     "ask": "What did you tell the utility man?"
+    },
+    {
+     "tag": "Neighbor's text",
+     "text": "The real client texted at 5 p.m.: 'Are you here? I see lights next door and I'm so jealous.'",
+     "ask": "What did you text back?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The Petersens love it and want it up all year, with a summer version.",
+     "ask": "What goes on the roof in July?"
+    },
+    {
+     "text": "The Petersens want it gone by sunset. You mailed the teardown instructions to their rental in Florida.",
+     "ask": "What comes down first, and where does it go?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "holiday-021",
+   "title": "Thanksgiving at Tan-Fastic",
+   "charge": "You moved Thanksgiving dinner for thirty into a tanning salon and served the turkey from a tanning bed.",
+   "brief": "An ice storm cut power after the turkey came out of the oven. At 6 p.m. thirty relatives ate at a strip mall salon with the bird under a tanning bed lid.",
+   "place": "Tan-Fastic Salon, Bed 3",
+   "time": "Thanksgiving, 12:05 to 6:00 p.m.",
+   "known": [
+    "A salon key card belonging to someone's coworker was used at 12:40.",
+    "The stuffing smells faintly of coconut.",
+    "Your uncle is wearing tiny protective goggles in every photo."
+   ],
+   "questions": [
+    "What did you set the turkey platter on inside the bed?",
+    "What did you cook in the one oven?",
+    "Who held the key card, and how did you get it?",
+    "What did you use as a serving table?",
+    "What did Grandma say about the taste?",
+    "Which dish did not work?"
+   ],
+   "followUps": [
+    "What did you wrap the turkey in?",
+    "Who fell asleep in Bed 1?",
+    "What did you leave for the salon owner?",
+    "Which of you carved the turkey at the salon?"
+   ],
+   "evidence": [
+    {
+     "tag": "Meat thermometer",
+     "text": "A thermometer was found in a basket of lotion samples, still reading 165 degrees.",
+     "ask": "Who took the temperature, and where did you put it?"
+    },
+    {
+     "tag": "Family recipe card",
+     "text": "A new card titled 'Aunt Dot's Bronzed Bird' is already in circulation among your relatives.",
+     "ask": "Why is it Aunt Dot's?"
+    },
+    {
+     "tag": "Salon bill",
+     "text": "The owner charged you for 342 minutes of bed time, at the unlimited rate, plus one gravy.",
+     "ask": "How did gravy get on the ceiling?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The owner wants to offer holiday dinners next year. The brochure has room for one photo and a price.",
+     "ask": "What dish did you pick for the brochure photo?"
+    },
+    {
+     "text": "Power was only out at your house. Your next-door neighbor offered their kitchen at noon.",
+     "ask": "Why did you turn the neighbor down?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  }
+ ]
+}

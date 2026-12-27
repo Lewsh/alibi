@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "it",
+  "category": "celebrity",
+  "pack": "celebrity",
+  "cases": [
+    {
+      "id": "celebrity-001",
+      "title": "La scorta sbagliata",
+      "charge": "Avete finto di essere la sicurezza di una pop star e avete scortato la persona sbagliata tutta la sera.",
+      "brief": "La cantante Niki Valli è entrata da sola e indisturbata al Palazzetto Starlite. Una igienista dentale di nome Marcy è stata scortata ovunque, anche in bagno, da due persone in giacca.",
+      "place": "Palazzetto Starlite, zona di carico",
+      "time": "Venerdì, dalle 18:30 all'1:00",
+      "known": [
+        "I vostri auricolari non erano collegati a niente.",
+        "A Marcy è stato detto di tenere la testa bassa, e l'ha tenuta per sei ore.",
+        "Uno di voi ha atterrato un uomo che teneva un cartoccio di frittura."
+      ],
+      "questions": [
+        "Cosa vi ha fatto pensare che Marcy fosse Niki?",
+        "Che nome in codice le avete dato?",
+        "Cosa avete detto allo staff del palazzetto per entrare?",
+        "Dove avete portato Marcy a cena?",
+        "Chi dei due ha atterrato l'uomo del cartoccio?",
+        "Di che colore erano le vostre giacche?"
+      ],
+      "followUps": [
+        "Cosa avete fatto firmare a Marcy?",
+        "In che macchina l'avete messa, e di chi era?",
+        "Cosa avete sequestrato all'ingresso?",
+        "Chi dei due ha pianto durante il bis?"
+      ],
+      "evidence": [
+        {
+          "tag": "Filo interdentale",
+          "text": "Marcy ha lasciato a ciascuno di voi una confezione di filo interdentale con sopra scritto 'Grazie per avermi protetta, finalmente'.",
+          "ask": "Cosa intendeva con 'finalmente'?"
+        },
+        {
+          "tag": "Registro della radio",
+          "text": "Un controllo radio alle 21:02 dice: 'La soggetta chiede nachos. Dice che al banco può andarci da sola.'",
+          "ask": "Cosa è successo dopo i nachos?"
+        },
+        {
+          "tag": "Fodera della giacca",
+          "text": "Una giacca ha ancora l'etichetta di noleggio di un'agenzia di pompe funebri, da riconsegnare lunedì.",
+          "ask": "Da quale agenzia viene la giacca e chi avete detto che fosse il defunto?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Niki Valli ha visto come avete trattato Marcy e vuole assumervi, a partire da stasera.",
+          "ask": "Qual è la vostra prima regola di sicurezza?"
+        },
+        {
+          "text": "Marcy ha dichiarato che andrà al lavoro solo con la sua scorta.",
+          "ask": "Cosa fate mentre lei pulisce i denti?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-002",
+      "title": "Premio non protagonista",
+      "charge": "Avete rubato un premio importante per la recitazione, e adesso tiene su la carta igienica.",
+      "brief": "La statuetta dorata dell'attore Dario Sarti è sparita dal dopofestival. È stata riconosciuta in un selfie allo specchio che uno di voi ha pubblicato da un bagno minuscolo.",
+      "place": "Il bagno di casa vostra",
+      "time": "Sparita da domenica all'1:12",
+      "known": [
+        "La statuetta tiene due rotoli e uno di scorta.",
+        "La targhetta è stata coperta con un adesivo a forma di fragola.",
+        "I vostri ospiti a cena l'hanno elogiata."
+      ],
+      "questions": [
+        "Come siete entrati al dopofestival?",
+        "In cosa avete portato via il premio?",
+        "Chi ha messo il primo rotolo sopra?",
+        "Che discorso avete fatto in bagno?",
+        "Su cosa è appoggiata la statuetta?",
+        "Cosa avete detto agli ospiti che fosse?"
+      ],
+      "followUps": [
+        "Cosa vi ha detto Dario Sarti alla festa?",
+        "Chi dei due l'ha tenuta in macchina?",
+        "Cos'altro della festa c'è a casa vostra?",
+        "Da dove è saltato fuori l'adesivo a fragola?"
+      ],
+      "evidence": [
+        {
+          "tag": "Giudizio del taxi",
+          "text": "Il vostro autista vi ha dato due stelle: 'Hanno ringraziato il comitato del Lauro d'Oro e un certo Pino. Due volte.'",
+          "ask": "Chi è Pino, e cosa fa?"
+        },
+        {
+          "tag": "Tovagliolo del gala",
+          "text": "Un tovagliolo nella vostra giacca dice 'Vi devo un (1) trofeo' con la calligrafia dell'attore, o una buona copia.",
+          "ask": "Per quale favore Dario vi doveva un trofeo?"
+        },
+        {
+          "tag": "Nota dell'idraulico",
+          "text": "Il vostro idraulico ha lasciato un biglietto: 'Bel trofeo. Ho stretto la base. Ho anche trovato un orecchino nello scarico.'",
+          "ask": "Di chi è quell'orecchino?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Dario Sarti ha visto il selfie e dice che il trofeo non è mai stato così utile. Vuole venire a vederlo.",
+          "ask": "Cosa gli servite?"
+        },
+        {
+          "text": "Il comitato del premio lo rivuole entro lunedì, inciso con i vostri nomi.",
+          "ask": "Cosa dice l'incisione?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-003",
+      "title": "Sorpresa dello chef",
+      "charge": "Avete detto in diretta tv a un famoso chef che eravate i suoi figli ritrovati.",
+      "brief": "Lo chef Oscar Bellandi stava facendo imbrunire il burro davanti a due milioni di spettatori quando due persone dal pubblico si sono alzate con in mano la foto di un neonato. Ha pianto nel risotto.",
+      "place": "Studio 4, 'Bellandi stasera'",
+      "time": "Mercoledì, ore 19:19, in diretta",
+      "known": [
+        "La foto del neonato è di un solo bambino, e voi siete in due.",
+        "Avete detto che vostra madre faceva la pescivendola a Genova.",
+        "Da allora lui vi ha chiesto di assaggiare qualcosa in diretta."
+      ],
+      "questions": [
+        "Come si chiamava vostra madre?",
+        "In che anno avete detto di essere nati?",
+        "Quale piatto avete detto di ricordare?",
+        "Chi dei due si è alzato per primo?",
+        "Chi dei due gli somiglia di più di profilo?",
+        "Cosa avete detto che volevate da lui?"
+      ],
+      "followUps": [
+        "Che accento avete provato a fare?",
+        "Da dove è saltata fuori la foto del neonato?",
+        "Cosa vi ha detto sottovoce il direttore di scena?",
+        "Quale parola italiana avete sbagliato?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tatuaggio ricetta",
+          "text": "Il trucco dice che uno di voi si è disegnato la ricetta della salsa segreta sull'avambraccio con la matita per gli occhi.",
+          "ask": "Cosa avete lasciato fuori dalla ricetta?"
+        },
+        {
+          "tag": "Biglietto del pubblico",
+          "text": "I vostri biglietti per la registrazione sono spillati a una stampa dell'indirizzo di casa dello chef.",
+          "ask": "Cosa avevate in mente a casa sua?"
+        },
+        {
+          "tag": "Coltello regalo",
+          "text": "Lo chef ha spedito un coltello da 400 euro inciso 'Ai miei figli' e le iniziali che crede vostre.",
+          "ask": "Chi si tiene il coltello?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Si è fatta avanti una terza figlia. È identica a Bellandi.",
+          "ask": "Che storia avete per la nuova sorella?"
+        },
+        {
+          "text": "Lo chef ha prenotato un test del dna in diretta domenica, tra il pesce e il soufflé.",
+          "ask": "Come ve la cavate domenica?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-004",
+      "title": "La terza metà",
+      "charge": "Avete venduto il panino mezzo mangiato di un'attrice, e poi le altre due metà.",
+      "brief": "Gli offerenti hanno pagato per il panino con la porchetta di Livia Ferri, abbandonato al banco del mercato. Tre acquirenti diversi ora possiedono una metà dello stesso panino.",
+      "place": "Paninoteca Da Nino, tavolo 6",
+      "time": "Pranzo di lunedì, poi ancora",
+      "known": [
+        "Sulle tre metà c'è un morso con la stessa impronta dei denti.",
+        "La terza metà è al prosciutto.",
+        "Un certificato di autenticità è stato timbrato con un tappo di bottiglia."
+      ],
+      "questions": [
+        "Come avete preso il panino dal tavolo?",
+        "A quanto è andata la prima metà?",
+        "Chi ha preparato la terza metà?",
+        "Di chi sono i denti sul morso dei falsi?",
+        "Dove tenevate le metà?",
+        "Cosa diceva il certificato?"
+      ],
+      "followUps": [
+        "Cosa avete mangiato dell'originale quando nessuno guardava?",
+        "Quale acquirente si è presentato di persona?",
+        "Che nome avete usato come perito?",
+        "Che senape avete usato per farla uguale?"
+      ],
+      "evidence": [
+        {
+          "tag": "Comanda del banco",
+          "text": "Una comanda di vostro pugno: 'Porchetta, pane, fallo sembrare triste. Niente cetriolo, i cetrioli sembrano speranzosi.'",
+          "ask": "Cosa ha detto il banconiere del 'triste'?"
+        },
+        {
+          "tag": "Etichetta del freezer",
+          "text": "Un sacchetto da freezer è etichettato 'Livia 2', e dietro ce n'è un altro con scritto 'Livia 7'.",
+          "ask": "Dove sono le metà dalla tre alla sei?"
+        },
+        {
+          "tag": "Mail del perito",
+          "text": "Il perito di un collezionista dice che la lattuga della metà uno viene da una catena chiusa nel 2019.",
+          "ask": "Come spiegate la lattuga?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Livia Ferri dice che lunedì ha passato la giornata a un ritiro di yoga in Umbria.",
+          "ask": "E allora chi era al tavolo 6?"
+        },
+        {
+          "text": "Un museo di provincia vuole esporre tutte le metà insieme e ha chiesto i vostri appunti.",
+          "ask": "Cosa dirà la targhetta?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-005",
+      "title": "La sua vita, le vostre parole",
+      "charge": "Avete scritto l'autobiografia di una leggenda della canzone senza dirglielo, e lui dice che è tutto vero.",
+      "brief": "'Stivali sul cruscotto' di Bruno Fanti è un caso editoriale. Fanti, 71 anni, non ha scritto una parola. Ha confermato ogni pagina, comprese quelle che avete inventato.",
+      "place": "Il tavolo della cucina, un portatile",
+      "time": "Da gennaio a aprile, di notte",
+      "known": [
+        "Il capitolo quattro parla di un mulo che non ha mai nominato in pubblico.",
+        "Avete spedito il manoscritto con il suo indirizzo di casa come mittente.",
+        "Fanti ha cominciato a raccontare le vostre storie sul palco."
+      ],
+      "questions": [
+        "Come si chiama il mulo?",
+        "Chi ha scritto il capitolo sulla prima moglie?",
+        "Dove avete detto che ha scritto il suo più grande successo?",
+        "Qual è la cosa più strana che avete inventato?",
+        "Cosa avete fatto con l'assegno dell'anticipo?",
+        "Cosa mangiavate mentre scrivevate?"
+      ],
+      "followUps": [
+        "Su quale capitolo avete litigato più a lungo?",
+        "Come avete chiamato il secondo mulo?",
+        "Chi dei due imita la voce di Fanti e con quale battuta?",
+        "Per cosa vi ha ringraziato, senza sapere perché?"
+      ],
+      "evidence": [
+        {
+          "tag": "Messaggio di un fan",
+          "text": "Una donna di Foggia dice che era all'autogrill del capitolo nove e che avete sbagliato il gusto della torta.",
+          "ask": "Che gusto avete scritto?"
+        },
+        {
+          "tag": "Plettro",
+          "text": "Un plettro inciso 'grazie, fantasmi' è arrivato alla vostra porta in una scatola di biscotti.",
+          "ask": "Come ha fatto a scoprire dove abitate?"
+        },
+        {
+          "tag": "Nota a margine",
+          "text": "A margine uno di voi ha scritto 'troppo triste, dagli un cane' e l'altro 'TRE cani'.",
+          "ask": "Che fine hanno fatto i cani nella stesura finale?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Fanti vuole il secondo volume, e dice che questa volta non fornirà proprio niente.",
+          "ask": "Come comincia il secondo volume?"
+        },
+        {
+          "text": "Una casa di produzione vuole il mulo. Fanti dice che il mulo è vero ed è nel suo cortile.",
+          "ask": "Cosa direte che il mulo sa fare?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-006",
+      "title": "Molto immobili",
+      "charge": "Siete rimasti immobili in un museo delle cere, tra le statue, per sei ore.",
+      "brief": "Nella sala C del Museo delle cere Vergani sono comparse due statue con la targhetta «Coppia sconosciuta, anni Novanta». Un visitatore ha dato a una delle due tre stelle per il realismo.",
+      "place": "Museo delle cere Vergani, sala C",
+      "time": "Sabato, dalle 10 alle 16",
+      "known": [
+        "Un cordone di velluto è stato spostato per includervi.",
+        "Una guida ha inventato una biografia per uno di voi.",
+        "Una statua è stata vista grattarsi la caviglia."
+      ],
+      "questions": [
+        "Che posa teneva ciascuno di voi?",
+        "Cosa indossavate?",
+        "Chi ha detto la guida che eravate?",
+        "Chi si è grattato, e quando?",
+        "Dove siete andati in bagno?",
+        "Quale statua famosa vi stava accanto?"
+      ],
+      "followUps": [
+        "Di cosa si lamentava la recensione?",
+        "Cosa vi ha messo in mano un bambino?",
+        "Chi dei due ha starnutito, e cosa ha fatto?",
+        "A che ora vi siete mossi, e chi vi ha visto?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foto del turista",
+          "text": "La foto di un turista mostra uno di voi mentre gli appoggiano una frittella sulla spalla.",
+          "ask": "L'avete mangiata, e come?"
+        },
+        {
+          "tag": "Registro del bidello",
+          "text": "Il bidello ha scritto: 'Spolverata la statua nuova. La statua ha detto grazie. Non mi pagano abbastanza per indagare.'",
+          "ask": "Cos'altro avete detto al bidello?"
+        },
+        {
+          "tag": "Cartellino",
+          "text": "Il vostro cartellino dice a pennarello: 'Non toccare. Molto delicata. Ne ha passate tante.'",
+          "ask": "Chi ha scritto il cartellino, e su chi?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il museo vi rivuole come statue della collezione permanente, con nove minuti di pausa pranzo.",
+          "ask": "Su cosa negoziereste per primo?"
+        },
+        {
+          "text": "Una vera celebrità ha comprato la vostra statua per il suo ingresso.",
+          "ask": "Chi viene a prendervi, e cosa succede?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-007",
+      "title": "Finale alternativo",
+      "charge": "Avete diffuso un finale falso così bello che la casa di produzione l'ha dovuto girare.",
+      "brief": "Il vostro post anonimo diceva che la saga spaziale 'Il confine dell'orbita' finisce con il capitano che apre un forno. Ai fan è piaciuto. Le riprese aggiuntive sono costate 31 milioni.",
+      "place": "Un computer della biblioteca, postazione 3",
+      "time": "Pubblicato martedì, ore 3:02",
+      "known": [
+        "Il post era firmato 'Un vero insider'.",
+        "Conteneva la foto di un set fatto di scatole di cereali.",
+        "Ora il regista dice che il forno era una sua idea."
+      ],
+      "questions": [
+        "Come si chiama il forno nel vostro post?",
+        "Chi dice l'ultima battuta, e qual è?",
+        "Che lavoro avete detto di fare sul set?",
+        "Chi scriveva, e chi parlava?",
+        "Cosa avete usato per fare il vetro dello sportello del forno?",
+        "Che fine fa l'alieno nella vostra versione?"
+      ],
+      "followUps": [
+        "Cosa avete bevuto in biblioteca alle 3?",
+        "Quale parte avete cancellato prima di pubblicare?",
+        "Quale attore avete detto che piangeva?",
+        "Come vi siete firmati nelle risposte?"
+      ],
+      "evidence": [
+        {
+          "tag": "Multa della biblioteca",
+          "text": "Il vostro account della biblioteca ha una multa di 6 euro e una nota: 'Smettete di stampare gli storyboard.'",
+          "ask": "Cosa c'era sullo storyboard numero uno?"
+        },
+        {
+          "tag": "Cesto della casa",
+          "text": "Un cesto regalo del capo dello studio contiene un solo cornetto e un accordo di riservatezza.",
+          "ask": "Cosa avete chiesto prima di firmare?"
+        },
+        {
+          "tag": "Set di scatole",
+          "text": "Una scatola di fiocchi di cereali con un oblò dipinto è stata trovata nella vostra raccolta, etichettata 'Scena 80'.",
+          "ask": "Cosa succede nella scena 80?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La casa di produzione ha comprato i diritti per il seguito. Vuole la trama entro le nove.",
+          "ask": "Dove si espande il forno?"
+        },
+        {
+          "text": "Un uomo di nome Vittorio dice che quel finale l'ha scritto nel 2004 e ha il tovagliolo.",
+          "ask": "Come avete conosciuto Vittorio?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-008",
+      "title": "Biscotto più educato",
+      "charge": "Avete scambiato il cagnolino di una contessina con un cagnolino identico e più educato.",
+      "brief": "La contessina Dada di Porto Alto ha portato Biscotto al tè di beneficenza. È andata via con un cane che si sedeva al comando, cosa che Biscotto non ha mai fatto in nove anni.",
+      "place": "Circolo velico di Porto Alto, tenda del tè",
+      "time": "Domenica, ore 15:40",
+      "known": [
+        "Il cane nuovo sa dare la zampa.",
+        "La vostra borsa o lo zaino è stato visto muoversi da solo.",
+        "Uno di voi ha comprato quella mattina un collare rosa con strass."
+      ],
+      "questions": [
+        "Come si chiama davvero il cane sostituto?",
+        "Dove l'avete trovato?",
+        "In cosa avete portato fuori Biscotto?",
+        "Chi ha distratto la contessina, e come?",
+        "Cosa ha masticato Biscotto a casa vostra?",
+        "Con che bocconcino l'avete convinto?"
+      ],
+      "followUps": [
+        "Cosa ha fatto Biscotto in macchina?",
+        "Chi dei due è stato morso, e dove?",
+        "Cosa avete detto alla contessina della postura del cane?",
+        "Su che lato della faccia ha la macchiolina?"
+      ],
+      "evidence": [
+        {
+          "tag": "Referto del morso",
+          "text": "Un modulo del pronto soccorso elenca 'morso di cane piccolo al pollice' sotto un nome che appartiene a un'azienda di saponi.",
+          "ask": "Perché avete dato quel nome?"
+        },
+        {
+          "tag": "Fattura della toeletta",
+          "text": "Un salone vi ha chiesto 55 euro per tingere un orecchio del cane esattamente nel tono 'mandorla tostata'.",
+          "ask": "Quale orecchio, e perché serviva?"
+        },
+        {
+          "tag": "Cuscino del divano",
+          "text": "Un cuscino con lo stemma del circolo velico ora è nel vostro soggiorno, a brandelli.",
+          "ask": "Come è arrivato il cuscino a casa vostra?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La contessina dice che il nuovo Biscotto è perfetto e non riprenderà il vecchio.",
+          "ask": "Cosa fate con il Biscotto originale?"
+        },
+        {
+          "text": "Il cane sostituto ha vinto una gara locale ed è assicurato per 80.000 euro.",
+          "ask": "Con quale numero ha vinto la gara?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-009",
+      "title": "Ventidue minuti",
+      "charge": "Siete saliti sul palco e avete ritirato il premio di un altro, con un discorso molto lungo.",
+      "brief": "Il miglior sonoro è andato a un uomo in Norvegia che non poteva venire. Due sconosciuti hanno preso la parola per ventidue minuti e ringraziato il loro padrone di casa.",
+      "place": "Teatro Regio, centro del palco",
+      "time": "Sabato, ore 21:51",
+      "known": [
+        "L'orchestra ha provato a mandarvi via quattro volte.",
+        "Uno di voi ha risposto al telefono durante il discorso.",
+        "Il trofeo è passato di mano come un piatto caldo."
+      ],
+      "questions": [
+        "Chi avete ringraziato per primo?",
+        "Cosa avete detto che fosse il suono?",
+        "Chi era al telefono, e cosa voleva?",
+        "Chi dei due ha pianto per primo?",
+        "Cosa avete detto all'uomo con la bacchetta?",
+        "Come siete usciti dal palco?"
+      ],
+      "followUps": [
+        "Come avete detto che era stata la vostra infanzia?",
+        "Quale attore in prima fila avete chiamato in causa?",
+        "Cosa avete chiesto al pubblico di fare?",
+        "Per cosa è stato nominato il vostro padrone di casa?"
+      ],
+      "evidence": [
+        {
+          "tag": "Registro del suggeritore",
+          "text": "Al minuto quindici l'operatore ha scritto: PER FAVORE. MIA FIGLIA ASPETTA IN MACCHINA.",
+          "ask": "Come avete risposto al suggeritore?"
+        },
+        {
+          "tag": "Discorso stropicciato",
+          "text": "Un discorso su una tovaglietta da bar elenca 'Mamma, quello norvegese, i pancake' con una riga sopra 'quello norvegese'.",
+          "ask": "Qual è la storia dei pancake?"
+        },
+        {
+          "tag": "Posta dei fan",
+          "text": "Un uomo ha scritto che il vostro discorso l'ha convinto a telefonare al fratello dopo nove anni.",
+          "ask": "Cosa avete detto dei fratelli?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il vincitore norvegese è arrivato e vorrebbe risentire tutto il discorso.",
+          "ask": "Come comincia?"
+        },
+        {
+          "text": "Il vostro discorso è stato nominato Miglior Discorso e dovete ritirarlo stasera.",
+          "ask": "Con quali due frasi ringraziate per il premio?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-010",
+      "title": "Nessuno come Gianni",
+      "charge": "Avete creato un fan club per un uomo che non era famoso, e adesso lo è.",
+      "brief": "Gianni Baffo vendeva assicurazioni a Rocca Bassi fino alla vostra newsletter. Ora ha 80.000 fan, un pullman per i tour e un divieto di avvicinamento contro un sosia.",
+      "place": "Rocca Bassi, fuori dall'agenzia Baffo",
+      "time": "Dal 9 marzo",
+      "known": [
+        "Avete stampato magliette con scritto 'Gianni l'ha fatto'.",
+        "Gianni è stato informato solo alla seconda sfilata.",
+        "Il vostro primo incontro è stato sul retro di una tavola calda."
+      ],
+      "questions": [
+        "Dove avete visto Gianni la prima volta?",
+        "Per cosa è famoso Gianni, secondo il club?",
+        "Qual è la stretta di mano del club?",
+        "Chi è il presidente e chi il cassiere?",
+        "Cosa ordina Gianni a pranzo?",
+        "Cosa ha detto Gianni quando l'ha scoperto?"
+      ],
+      "followUps": [
+        "Cosa comprava la quota di iscrizione?",
+        "Chi dei due ha la faccia di Gianni da qualche parte in modo permanente?",
+        "Come si chiama la canzone del fan club?",
+        "Cosa è successo al concorso dei sosia?"
+      ],
+      "evidence": [
+        {
+          "tag": "Newsletter numero 4",
+          "text": "Il numero quattro riferisce che Gianni una volta ha parcheggiato 'al primo tentativo, sotto la pioggia, con i bambini che guardavano'.",
+          "ask": "Cosa c'è nel numero cinque?"
+        },
+        {
+          "tag": "Permesso per la sfilata",
+          "text": "Un permesso comunale per un 'corteo in onore di un uomo' è firmato da uno di voi come 'la gente di Gianni'.",
+          "ask": "Quali carri c'erano nel corteo?"
+        },
+        {
+          "tag": "Biglietto di Gianni",
+          "text": "Un foglietto di Gianni: 'Mia moglie pensa che voi due siate una religione. Per favore chiamatela.'",
+          "ask": "Cosa avete detto a sua moglie?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Gianni vi ha licenziati come capi del fan club e ha preso un professionista.",
+          "ask": "Quale segreto terrete su Gianni?"
+        },
+        {
+          "text": "A Gianni è stato chiesto di condurre una premiazione e non sa fare niente senza di voi.",
+          "ask": "Qual è la battuta d'apertura di Gianni?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-011",
+      "title": "Indirizzo sbagliato, festa giusta",
+      "charge": "Avete dato l'indirizzo sbagliato al pullman di un gruppo rock, e hanno suonato a una festa di compleanno.",
+      "brief": "I Furetti Fusi dovevano suonare allo stadio. Hanno suonato per cinquanta minuti in un cortile per Tommaso, che compiva sette anni e gli ha chiesto di abbassare il volume.",
+      "place": "Via delle Felci 88, accanto al trampolino",
+      "time": "Sabato, dalle 14:00 alle 14:55",
+      "known": [
+        "Indossavate gilet da tecnico con ancora il prezzo attaccato.",
+        "La madre di Tommaso credeva di aver prenotato un clown.",
+        "Il batterista ha bevuto nove succhi di frutta."
+      ],
+      "questions": [
+        "Come siete saliti sul pullman del gruppo?",
+        "Cosa avete detto all'autista di cercare sul marciapiede?",
+        "Cosa siete per Tommaso?",
+        "Cosa avete detto alla madre di Tommaso?",
+        "Con che pezzo hanno aperto?",
+        "Cosa hanno mangiato dopo?"
+      ],
+      "followUps": [
+        "Cosa ha autografato il cantante?",
+        "Chi dei due ha fatto i cori, e com'è andata?",
+        "Cosa ha fatto la nonna di Tommaso durante l'assolo?",
+        "Cosa avete promesso al manager del gruppo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Scaletta",
+          "text": "La scaletta del gruppo ha aggiunto 'Tanti auguri (pesante)' e ha sottolineato 'Ballo del castello gonfiabile'.",
+          "ask": "Cosa è successo durante il pezzo del castello?"
+        },
+        {
+          "tag": "Fattura dei succhi",
+          "text": "Il manager vi ha fatturato 2.300 euro per i ritardi del tour, meno 8 euro di merende offerte dal bambino.",
+          "ask": "Come la state pagando?"
+        },
+        {
+          "tag": "Tema di scuola",
+          "text": "Il tema di Tommaso 'Il mio giorno migliore' dice che il gruppo 'vi deve qualcosa da prima'.",
+          "ask": "Cosa vi devono?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il gruppo si è divertito e ora suona solo alle feste dei bambini, con voi come agenti.",
+          "ask": "Qual è la vostra tariffa di prenotazione?"
+        },
+        {
+          "text": "La compagna di Tommaso, Maya, compie otto anni sabato e sua madre ha già stampato gli inviti.",
+          "ask": "Cosa avete promesso per Maya?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-012",
+      "title": "Non eravamo le controfigure",
+      "charge": "Avete fatto credere alla troupe che foste le controfigure, fino all'arrivo dell'elicottero.",
+      "brief": "Sul set di 'Il ponte furioso', due visitatori di un tour hanno ricevuto caschi e imbragature. Hanno firmato le liberatorie, mangiato al catering e protestato solo a 250 metri.",
+      "place": "Studi Meridiano, lotto 9",
+      "time": "Lunedì, dalle 8 alle 15:17",
+      "known": [
+        "Avete detto di esservi allenati insieme in Trentino.",
+        "Uno di voi è caduto da una sedia prima che iniziassero gli stunt.",
+        "Il protagonista vi ha chiesto un consiglio."
+      ],
+      "questions": [
+        "Qual era, secondo voi, il vostro ultimo film?",
+        "Che consiglio avete dato al protagonista?",
+        "Che nome avete messo sulla liberatoria?",
+        "Chi ha avuto l'imbragatura della sua misura?",
+        "Cosa avete mangiato al tavolo del catering?",
+        "Cosa avete detto quando avete visto l'elicottero?"
+      ],
+      "followUps": [
+        "Quale finto infortunio avete descritto?",
+        "Chi dei due ha fatto il riscaldamento, e come sembrava?",
+        "Cosa ha gridato il regista nel megafono?",
+        "A cosa vi siete aggrappati, e per quanto?"
+      ],
+      "evidence": [
+        {
+          "tag": "Telecamera del casco",
+          "text": "L'audio del casco registra uno di voi che dice: 'Se moriamo, devi dirgli che è stata una mia idea.'",
+          "ask": "Cosa ha risposto l'altro?"
+        },
+        {
+          "tag": "Busta paga stunt",
+          "text": "Una busta paga da 1.100 euro è intestata a 'Chip e Rocco'. Nessuno di voi due si chiama Chip.",
+          "ask": "Chi è Rocco, e dove è finito Chip?"
+        },
+        {
+          "tag": "Appunti del regista",
+          "text": "Nota del regista sul girato del giorno: «Tenete questa ripresa. Le urla sono ottime. Chiedete a quei due se ci sono per il seguito.»",
+          "ask": "Cosa avete urlato?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Sono arrivate le vere controfigure e vogliono imparare la vostra tecnica.",
+          "ask": "Come si chiama la vostra tecnica?"
+        },
+        {
+          "text": "La scena dopo è sott'acqua, e vi siete iscritti tutti e due.",
+          "ask": "Chi dei due ammette di non saper nuotare, e come?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-013",
+      "title": "La sala delle firme",
+      "charge": "Avete firmato tremila autografi nei panni di un calciatore in pensione.",
+      "brief": "Alla fiera del collezionismo la fila era per Rocco Dante, tre scudetti, dodici stagioni. Alla sedia c'era uno di voi. L'altro incassava 40 euro a firma.",
+      "place": "Centro congressi Pineto, tavolo 14",
+      "time": "Sabato, dalle 9 alle 18",
+      "known": [
+        "La maglia era due taglie più grande e aveva una macchia di senape.",
+        "Un fan ha chiesto dello scudetto del '91 e ha ricevuto una risposta lunghissima.",
+        "Il vero Rocco Dante abita a dodici minuti da lì."
+      ],
+      "questions": [
+        "Chi dei due era Rocco, e chi il factotum?",
+        "Cosa avete detto dello scudetto del '91?",
+        "Da dove veniva la maglia?",
+        "Cosa avete detto che era il ginocchio dolorante?",
+        "Cosa avete usato come cassa?",
+        "Cos'altro avete firmato oltre ai palloni?"
+      ],
+      "followUps": [
+        "Chi era, per nome, il vostro compagno di sempre?",
+        "Quale fan si è messo a piangere, e cosa gli avete detto?",
+        "Cosa ha ordinato Rocco a pranzo?",
+        "Come avete sbagliato a scrivere Dante?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pallone firmato",
+          "text": "Un pallone dice 'Forza ragazzi! Con affetto, Rocco' con un piccolo cuore disegnato e la data del vostro anniversario.",
+          "ask": "Perché avete scritto quella data?"
+        },
+        {
+          "tag": "Biglietto del fisio",
+          "text": "Un fan vi ha dato il biglietto del suo terapista, specializzato nel ginocchio che vi siete inventati.",
+          "ask": "Che infortunio gli avete descritto?"
+        },
+        {
+          "tag": "Servizio del telegiornale",
+          "text": "Un cronista chiede a Rocco di lanciare un pallone. Il pallone finisce in un chiosco di panini.",
+          "ask": "A cosa avete dato la colpa per quel tiro?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il vero Rocco Dante è in fondo alla fila, con un pallone in mano e 40 euro.",
+          "ask": "Cosa scrivete sul suo pallone?"
+        },
+        {
+          "text": "La squadra del paese vuole Rocco come allenatore venerdì sera.",
+          "ask": "Come si chiama la vostra prima azione?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-014",
+      "title": "L'ascesa di zio Gino",
+      "charge": "Avete convinto i fotografi che vostro zio fosse una star del cinema, e ora ha un agente.",
+      "brief": "Gino Marcucci, 64 anni, vende infissi. Dopo la vostra soffiata, undici fotografi l'hanno seguito fino al gommista. Ora mette gli occhiali da sole a cena e 'non fa le serate'.",
+      "place": "Gommista della Valle e dintorni",
+      "time": "Dalla seconda settimana di maggio",
+      "known": [
+        "Ai fotografi avete dato il nome d'arte 'Luciano'.",
+        "Lo zio Gino si è esercitato a salutare nel vostro vialetto.",
+        "Una rivista ha scritto che era 'visto con una donna misteriosa', sua sorella."
+      ],
+      "questions": [
+        "Per quale film è famoso Luciano?",
+        "Chi ha fatto la telefonata ai fotografi?",
+        "Cosa indossava lo zio Gino dal gommista?",
+        "Qual è la sua frase fatta?",
+        "Cosa voleva l'agente per prima cosa?",
+        "Quanto vi ha pagato la famiglia per smettere?"
+      ],
+      "followUps": [
+        "Per quale ruolo Gino dice che meritava un premio?",
+        "Cosa avete detto a sua moglie?",
+        "Cosa gli avete insegnato a dire del suo mestiere?",
+        "Chi dei due gli porta l'acqua in bottiglia?"
+      ],
+      "evidence": [
+        {
+          "tag": "Contratto",
+          "text": "Un contratto per una pubblicità di dentiere ha una riga che dice 'nipoti, dieci per cento a testa'.",
+          "ask": "Cosa avete fatto per guadagnare il dieci per cento?"
+        },
+        {
+          "tag": "Copertina di rivista",
+          "text": "Una foto di un settimanale mostra Gino che dà da mangiare a un'oca col titolo 'IL DOLORE SEGRETO DELLA STAR'.",
+          "ask": "Di cosa era in lutto Gino, secondo voi?"
+        },
+        {
+          "tag": "Scontrino della tintura",
+          "text": "Uno scontrino di profumeria per una tintura 'Noce di mezzanotte' è firmato da uno di voi.",
+          "ask": "Chi ha fatto la tintura, e dove?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Uno studio ha scritturato Gino come protagonista e vuole vedere il suo lavoro precedente.",
+          "ask": "Cosa gli mostrerete?"
+        },
+        {
+          "text": "Gino dice che si trasferisce a Roma e vuole portarvi con lui come assistenti.",
+          "ask": "Quale scusa vi tiene a casa?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-015",
+      "title": "Votate il conduttore",
+      "charge": "Avete truccato il televoto di un reality per far eliminare il conduttore.",
+      "brief": "A 'Cucina dei Naufraghi' i concorrenti scrivevano un nome sulle noci di cocco. Era Chicco Stellari, il conduttore, che da allora vive in una tenda.",
+      "place": "Set all'Isola, falò del consiglio",
+      "time": "Episodio 11, al tramonto",
+      "known": [
+        "Lavoravate al tavolo del catering.",
+        "Ogni scheda di cocco era scritta con lo stesso pennarello viola.",
+        "Il posto auto di Chicco ora ha il vostro nome."
+      ],
+      "questions": [
+        "Cosa aveva fatto Chicco per meritarselo?",
+        "Come avete contattato i concorrenti?",
+        "Con cosa li avete convinti?",
+        "Chi teneva il pennarello?",
+        "Cosa ha detto Chicco andandosene?",
+        "Chi conduce adesso?"
+      ],
+      "followUps": [
+        "Cosa c'era sul tavolo delle merende quella settimana?",
+        "Quale concorrente ha quasi spifferato tutto a Chicco?",
+        "Quale segnale significava 'fate sul serio'?",
+        "Cosa vi siete tenuti dalla roulotte di Chicco?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pennarello viola",
+          "text": "Un pennarello viola trovato nel vostro grembiule sa ancora di uva ed è etichettato 'PROPRIETÀ DI CHICCO'.",
+          "ask": "Quando avete preso il pennarello di Chicco?"
+        },
+        {
+          "tag": "Fattura delle merende",
+          "text": "Il catering ha fatturato 900 euro per 'nachos di emergenza, solo concorrenti, dopo mezzanotte'.",
+          "ask": "Cosa hanno promesso i concorrenti a mezzanotte?"
+        },
+        {
+          "tag": "Nota sulla tenda",
+          "text": "Un biglietto appuntato sulla tenda di Chicco dice 'So che sono stati i due con lo scavino per il melone'.",
+          "ask": "Perché uno scavino per il melone?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Gli ascolti sono raddoppiati. La rete vuole che mandiate fuori il dirigente.",
+          "ask": "Come porterete il dirigente sull'isola?"
+        },
+        {
+          "text": "Chicco è stato invitato di nuovo come concorrente e ha chiesto di essere vostro compagno.",
+          "ask": "Cosa avete promesso a Chicco per tacere?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-016",
+      "title": "La sua vasca",
+      "charge": "Avete messo all'asta la vasca di vostra zia come se fosse quella di una cantante.",
+      "brief": "Una vasca con i piedini è stata venduta per 17.400 euro come quella in cui Asia Del Sole ha scritto 'Dimmi martedì'. Fino alla settimana scorsa era in casa di vostra zia, in via dei Pini.",
+      "place": "Via dei Pini, al piano di sopra, poi online",
+      "time": "Pubblicata lunedì alle 23:59",
+      "known": [
+        "L'annuncio mostrava una candela e un quaderno sul bordo.",
+        "Vostra zia crede che abbiate portato la vasca a far rimettere lo smalto.",
+        "Una ciocca di capelli biondi di bambola è attaccata sotto il rubinetto."
+      ],
+      "questions": [
+        "Di che colore avete detto a vostra zia che sarebbe tornata la vasca?",
+        "Chi ha portato giù la vasca?",
+        "Cosa avete detto che usava Asia per scrivere il titolo sulla vasca?",
+        "Cosa c'è scritto sul certificato falso?",
+        "Cosa avete comprato con i soldi?",
+        "Cosa è rimasto in bagno adesso?"
+      ],
+      "followUps": [
+        "Cosa si è rotto sulle scale?",
+        "Di chi è la calligrafia nel quaderno?",
+        "Quale verso avete inventato per l'annuncio?",
+        "Cosa ha chiesto della piletta il vincitore?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foto del furgone",
+          "text": "La foto di un vicino mostra la vasca sul retro di un furgone per le consegne di fiori, con uno di voi seduto dentro.",
+          "ask": "Chi era seduto nella vasca, e perché?"
+        },
+        {
+          "tag": "Lettera dell'acquirente",
+          "text": "L'acquirente scrive che fa il bagno ogni sera e ha 'sentito la sua presenza', più un calzino che non è suo.",
+          "ask": "Di chi è quel calzino?"
+        },
+        {
+          "tag": "Cartolina di zia",
+          "text": "Una cartolina di vostra zia chiede: 'La mia vasca è smaltata? Arrivano i Bianchi a fare la doccia.'",
+          "ask": "Cosa le avete risposto?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Asia Del Sole ha visto la notizia e dice che in realtà si è fatta il bagno lì.",
+          "ask": "Come conosceva vostra zia?"
+        },
+        {
+          "text": "L'acquirente la porta alla cena di domenica per mostrarla a vostra zia, che è stata invitata.",
+          "ask": "Come lo presenterete?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-017",
+      "title": "Esce a maggio",
+      "charge": "Avete scritturato duecento persone per un film che non esiste.",
+      "brief": "'L'ultimo traghetto per Trieste' ha manifesti, una data di uscita, un conto del catering e duecento comparse con cappelli d'epoca. Non ha una cinepresa. I cinema vendono i biglietti.",
+      "place": "Capannone dell'ex caserma, lago",
+      "time": "Provini ogni domenica, a mezzogiorno",
+      "known": [
+        "Facevate pagare 12 euro per test fotografici fatti col telefono.",
+        "Una comparsa ha lasciato uno studio dentistico.",
+        "Il trailer è una sequenza di foto con una sirena da nebbia."
+      ],
+      "questions": [
+        "In che anno è ambientato il film?",
+        "Chi è il regista e chi il produttore?",
+        "Cosa succede alla fine della traversata?",
+        "Quale attore avete detto che era già ingaggiato?",
+        "Cosa avete usato come cinepresa?",
+        "Come avete speso i soldi dei test fotografici?"
+      ],
+      "followUps": [
+        "Qual è l'unica battuta delle comparse?",
+        "Cosa è stato promesso al dentista?",
+        "Dove avete trovato duecento cappelli?",
+        "Chi dei due grida 'stop', e come?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foglio di scena",
+          "text": "Un foglio di scena per la scena 44 chiede 'nebbia, una capra, chiunque sappia piangere in tedesco'.",
+          "ask": "Chi interpreta la capra?"
+        },
+        {
+          "tag": "Conto del catering",
+          "text": "Il catering vuole 4.100 euro per la minestra consegnata 'al traghetto', che è il garage di vostro cugino.",
+          "ask": "Cosa credono che sia il garage, le comparse?"
+        },
+        {
+          "tag": "Provino",
+          "text": "Nastro di provino numero nove: vostra madre, che legge per la parte della cattiva, in modo molto convincente.",
+          "ask": "Perché avete dato la cattiva a vostra madre?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un festival ha accettato il film sulla forza del manifesto. Si proietta tra due settimane.",
+          "ask": "Cosa mostrerete per novanta minuti?"
+        },
+        {
+          "text": "Uno studio vuole comprarlo per 2 milioni e vedere una scena oggi.",
+          "ask": "Quale scena recitate?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-018",
+      "title": "La scrivania",
+      "charge": "Avete rubato la scrivania di un conduttore di seconda serata mentre era seduto lì.",
+      "brief": "Durante la pubblicità di «Seconda serata con Rex Marani», due tecnici hanno portato fuori la scrivania passando dalla zona di carico. Rex ha viaggiato con la scrivania per due isolati, con la tazza in mano.",
+      "place": "Studio 4B, zona di carico",
+      "time": "Giovedì, ore 23:46",
+      "known": [
+        "Le vostre tute dicevano 'SERVIZIO ARREDI' scritto a pennarello.",
+        "La tazza di Rex è stata recuperata a una stazione di servizio.",
+        "La scrivania ora è nella vostra sala da pranzo e ci mangiano in quattro."
+      ],
+      "questions": [
+        "Cosa avete detto a Rex che stesse succedendo?",
+        "Chi spingeva e chi guidava?",
+        "Dove è sceso Rex?",
+        "Cosa avete trovato nel cassetto in alto?",
+        "Con cosa il guardiano ha tenuto la porta?",
+        "Cosa avete mangiato alla scrivania quella sera?"
+      ],
+      "followUps": [
+        "Cosa avete detto in diretta mentre uscivate?",
+        "Chi dei due si è seduto sulla sua sedia per primo?",
+        "Di cosa avete chiesto a Rex di intervistarvi?",
+        "Come ha fatto la scrivania a passare dalla porta di casa?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cartoncino in studio",
+          "text": "Un cartoncino trovato nella vostra carta dice 'Quindi, voi due state LAVORANDO a qualcosa?' con i vostri nomi.",
+          "ask": "A cosa stavate lavorando?"
+        },
+        {
+          "tag": "Contenuto del cassetto",
+          "text": "Un inventario del cassetto elenca caramelle, una spazzola per il toupet e una lettera chiusa al rivale del liceo di Rex.",
+          "ask": "Che nome ha messo Rex sulla busta?"
+        },
+        {
+          "tag": "Messaggio del vicino",
+          "text": "Il vostro vicino ha scritto a mezzanotte: 'Perché c'è un uomo in giacca sul portico che chiede la sua scrivania?'",
+          "ask": "Come ve lo siete tolto di torno?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Rex ora vuole fare tutta la trasmissione dalla vostra sala da pranzo, da lunedì.",
+          "ask": "Chi è il vostro primo ospite musicale?"
+        },
+        {
+          "text": "Gli avvocati della rete dicono che la scrivania è assicurata per 60.000 euro e hanno notato un graffio nuovo.",
+          "ask": "Come è successo il graffio?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-019",
+      "title": "Fronte freddo",
+      "charge": "Avete scatenato una faida tra due meteorologi della tv del mattino.",
+      "brief": "Bruno Sereno di Tele Quercia e Piero Grandine di Rete Aurora erano amici da anni. Dopo i vostri biglietti, Bruno ha tirato un pluviometro e Piero si rifiuta di dire 'parzialmente'.",
+      "place": "Due parcheggi e una tavola calda",
+      "time": "Giorni feriali, ore 5:40",
+      "known": [
+        "Ogni uomo ha ricevuto un biglietto firmato con le iniziali dell'altro.",
+        "Avete messo una nuvola a fumetti sul parabrezza di Piero.",
+        "Tutti e due i meteorologi prendono il caffè dalla stessa tavola calda, da voi."
+      ],
+      "questions": [
+        "Cosa diceva il primo biglietto?",
+        "Da quale meteorologo avete cominciato?",
+        "Cosa avete infilato nell'ordine di caffè di Bruno?",
+        "Dove vi siete nascosti a guardare?",
+        "Come ha chiamato Piero Bruno in diretta?",
+        "Su cosa avete scommesso, e con chi?"
+      ],
+      "followUps": [
+        "Cosa avete disegnato sulla nuvola?",
+        "Chi ha scritto il biglietto con la calligrafia finta?",
+        "Chi dei due ha finto di essere un telespettatore al telefono?",
+        "Cosa ha sentito la cameriera della tavola calda?"
+      ],
+      "evidence": [
+        {
+          "tag": "Filmato delle previsioni",
+          "text": "Piero disegna un omino basso e arrabbiato sotto una nube temporalesca sulla mappa e lo etichetta 'BRUNO'.",
+          "ask": "Cosa avete detto a Piero quella mattina?"
+        },
+        {
+          "tag": "Scontrino della cartoleria",
+          "text": "Una tipografia ha fatto blocchetti con la faccia di ciascuno, 200 fogli a testa, pagati in monete.",
+          "ask": "Da dove venivano le monete?"
+        },
+        {
+          "tag": "Ombrello",
+          "text": "Un ombrello rotto con il logo di Tele Quercia è nel vostro bagagliaio, con un segno di denti.",
+          "ask": "Come si è rotto, e i denti di chi?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La faida ha triplicato gli ascolti. Tutte e due le reti vogliono pagarvi per tenerla viva.",
+          "ask": "Qual è la vostra mossa successiva?"
+        },
+        {
+          "text": "Bruno e Piero hanno fatto la pace e vogliono parlare dei biglietti davanti ai pancake con voi.",
+          "ask": "Cosa dite loro?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-020",
+      "title": "L'apripista per caso",
+      "charge": "Avete aperto il concerto di una cantante perché eravate nel posto sbagliato.",
+      "brief": "Un direttore di scena ha scambiato due persone con un frigo portatile per 'Il Duo del Fiume'. Sono andate davanti a 12.000 fan, hanno suonato per mezz'ora e hanno avuto il bis.",
+      "place": "Palco principale della Festa della Trebbiatura",
+      "time": "Sabato, ore 19:05",
+      "known": [
+        "Nessuno di voi due sa suonare lo strumento che gli è stato messo in mano.",
+        "Il vero Duo del Fiume è ancora nel traffico.",
+        "Gioia Ferrante, la cantante più attesa, guardava da bordo palco con un panino in mano."
+      ],
+      "questions": [
+        "Che strumento teneva ciascuno di voi?",
+        "Di cosa parlava la vostra prima canzone?",
+        "Cosa c'era nel frigo portatile?",
+        "Cosa avete detto tra una canzone e l'altra?",
+        "Cosa avete fatto per il bis?",
+        "Cosa vi ha detto Gioia dietro il palco?"
+      ],
+      "followUps": [
+        "Cosa faceva rima con 'trattore' nel ritornello?",
+        "Chi dei due ha fatto la seconda voce, e quanto alta?",
+        "Cosa vi ha tirato un fan mentre eravate sul palco?",
+        "Cosa vendevate al banco del merchandising?"
+      ],
+      "evidence": [
+        {
+          "tag": "Nota del fonico",
+          "text": "Il fonico ha scritto: 'Violino tenuto come un neonato. Non mettergli il microfono. Microfona i versetti.'",
+          "ask": "Cosa dicevate dentro il violino?"
+        },
+        {
+          "tag": "Bracciale del festival",
+          "text": "Un bracciale con scritto 'ARTISTA' è stato trovato su una coscia di tacchino nella vostra macchina.",
+          "ask": "Di chi è la coscia di tacchino?"
+        },
+        {
+          "tag": "Report delle suonerie",
+          "text": "I ragazzi usano il vostro secondo ritornello come suoneria. Uno ha registrato il motivo.",
+          "ask": "Come fa il motivo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un'etichetta offre un contratto se sapete suonare lo stesso repertorio venerdì.",
+          "ask": "Cosa provate per primo?"
+        },
+        {
+          "text": "Il vero Duo del Fiume è arrivato e dice che la vostra canzone è loro.",
+          "ask": "Cosa dimostra che l'avete scritta voi?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-021",
+      "title": "Gemelli per sempre",
+      "charge": "Siete stati scritturati come gemelli ritrovati in una soap opera e vi rifiutate di morire.",
+      "brief": "I gemelli di 'Cuori del Porto' erano previsti per una puntata. Da allora gli autori vi hanno buttato da uno yacht, in un vulcano e in un pozzo. Voi arrivate sempre al lavoro.",
+      "place": "Set di 'Cuori del Porto'",
+      "time": "Puntate dalla 4.012 alla 4.061",
+      "known": [
+        "Avete improvvisato una battuta al vostro stesso funerale.",
+        "La sceneggiatrice ha cominciato a dormire in macchina.",
+        "I vostri personaggi condividono un neo lungo e drammatico."
+      ],
+      "questions": [
+        "Come si chiamano i vostri personaggi?",
+        "Cosa avete detto al vostro stesso funerale?",
+        "Come siete sopravvissuti al vulcano?",
+        "Quale gemello è quello cattivo?",
+        "Chi dipinge il neo, e su quale guancia?",
+        "Dove dormite voi due sul set?"
+      ],
+      "followUps": [
+        "Cosa vi ha offerto la sceneggiatrice per farvi andare via?",
+        "Quale attore ha schiaffeggiato chi, e perché?",
+        "Cosa avete nascosto nel camino del set?",
+        "Che storia di amnesia avete proposto?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pagina di copione",
+          "text": "A pagina 30 c'è scritto 'I GEMELLI MUOIONO. DAVVERO. NIENTE RITORNI.' Qualcuno ha aggiunto a penna: 'a meno che'.",
+          "ask": "A meno che cosa?"
+        },
+        {
+          "tag": "Petizione dei fan",
+          "text": "Sessantamila spettatori chiedono che i gemelli sposino qualcuno. Ognuno di voi ha una lista separata.",
+          "ask": "Chi c'è nella lista del tuo complice?"
+        },
+        {
+          "tag": "Nastro di sicurezza",
+          "text": "Le telecamere mostrano uno di voi che entra strisciando dalla cuccia di scena alle 6, la mattina dopo il pozzo.",
+          "ask": "Come avete superato il cancello?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La rete ha tagliato la serie a uno spazio di cinque minuti. Andranno in onda solo le scene dei gemelli.",
+          "ask": "Qual è la vostra proposta alla rete?"
+        },
+        {
+          "text": "Gli autori hanno introdotto dei trigemini, e il terzo è un vero attore con un avvocato.",
+          "ask": "Cosa fate al terzo gemello?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    }
+  ]
+}

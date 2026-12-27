@@ -1,0 +1,1185 @@
+{
+ "schema": 1,
+ "version": 1,
+ "lang": "en",
+ "category": "detective",
+ "pack": "detective",
+ "cases": [
+  {
+   "id": "detective-001",
+   "title": "The Toaster Blackout",
+   "charge": "You stole the Blackwood diamond during a power cut you caused with a toaster.",
+   "brief": "At 9:02 Mrs. Blackwood's dinner guests sat in darkness that smelled of rye. When the lights returned, the diamond was gone and two of the waiters were eating toast.",
+   "place": "Blackwood Manor, the long dining room",
+   "time": "Saturday, 9:02 p.m.",
+   "known": [
+    "The toaster was plugged into an outlet labeled 'NEVER.'",
+    "You were hired as waiters under the names 'Niles' and 'Other Niles.'",
+    "A fork was found bent neatly into a hook."
+   ],
+   "questions": [
+    "What did you put in the toaster?",
+    "Which of you took the diamond off its stand?",
+    "Where did you hide it in the dark?",
+    "What were you doing with the fork?",
+    "What did Mrs. Blackwood say when the lights came back?",
+    "What did you put on the toast?"
+   ],
+   "followUps": [
+    "How did you learn which outlet was weak?",
+    "Which guest bumped into you in the dark?",
+    "What did you call each other by mistake?",
+    "What did you leave on the empty stand?"
+   ],
+   "evidence": [
+    {
+     "tag": "Butter knife",
+     "text": "A butter knife from the manor turned up in your sock drawer, still smelling of marmalade.",
+     "ask": "Who spreads marmalade, and on what?"
+    },
+    {
+     "tag": "Timer",
+     "text": "A wind-up egg timer set for 9:02 is in your coat, next to a note reading 'count to nine first.'",
+     "ask": "What happens at the count of nine?"
+    },
+    {
+     "tag": "Seating card",
+     "text": "A place card at the dinner was swapped to put Niles beside the diamond. It is in your handwriting.",
+     "ask": "Who did you move, and where did they end up?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Mrs. Blackwood says the diamond was a paste copy and the real one is in her sock.",
+     "ask": "So what is in your pocket?"
+    },
+    {
+     "text": "The cook says she saw everything by the light of the toaster.",
+     "ask": "What did you promise the cook?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "detective-002",
+   "title": "The Butler's Lawyer",
+   "charge": "You framed the butler, and he has hired a very good lawyer.",
+   "brief": "Butler Jenkins was found near the empty jewel box holding a note that said 'I did it.' He says it is not his handwriting. He also says he does not write in purple.",
+   "place": "Ashgrove House, pantry",
+   "time": "Friday, between tea and dinner",
+   "known": [
+    "Jenkins was on vacation in Sarasota until that morning.",
+    "A pair of his white gloves was found in your car.",
+    "The note was written on the back of a takeout menu."
+   ],
+   "questions": [
+    "Whose name did you sign at the bottom of the note?",
+    "Why the butler and not the gardener?",
+    "Which takeout place is on the menu?",
+    "Who put the gloves in your car, and why?",
+    "Where is the jewel now?",
+    "What did you say to Jenkins in the pantry?"
+   ],
+   "followUps": [
+    "What did you order from that menu?",
+    "Which of you practiced his signature?",
+    "What did you not know about his vacation?",
+    "What did his lawyer ask you first?"
+   ],
+   "evidence": [
+    {
+     "tag": "Purple pen",
+     "text": "A purple pen from a bank giveaway was found wedged in the pantry hinge, chewed at one end.",
+     "ask": "Who chews pens, and when?"
+    },
+    {
+     "tag": "Sarasota postcard",
+     "text": "Jenkins sent you a postcard: 'Back Friday. Do not use my gloves again.'",
+     "ask": "When did you use them before?"
+    },
+    {
+     "tag": "Lawyer's letter",
+     "text": "His lawyer offers to drop the suit for an apology, $40 and 'the recipe he asked about.'",
+     "ask": "Which recipe is it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Jenkins has agreed to say he did it, for a price, if you give him a believable motive.",
+     "ask": "What is the butler's motive?"
+    },
+    {
+     "text": "The jewel box was never locked, and the jewel is in Jenkins's sandwich.",
+     "ask": "Who made the sandwich?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "detective-003",
+   "title": "Compartment Seven",
+   "charge": "You vanished from a locked train compartment with the dining car's silverware.",
+   "brief": "The door of compartment 7 was bolted from inside. The window opens four inches. When the porter got in, he found a pile of napkins and a single soup spoon, propped upright.",
+   "place": "The Midnight Flyer, car 3",
+   "time": "Between Albany and Utica, 1:26 a.m.",
+   "known": [
+    "Forty-eight forks are missing.",
+    "You boarded with one suitcase and got off with three.",
+    "The porter says one of you asked if the roof was hollow."
+   ],
+   "questions": [
+    "How did you get out?",
+    "Why did you leave the one spoon?",
+    "What did you carry the silverware in?",
+    "Where did you spend the rest of the ride?",
+    "What did you order in the dining car?",
+    "Who locked the door?"
+   ],
+   "followUps": [
+    "What did you pretend to be when the porter knocked?",
+    "Which of you got stuck, and where?",
+    "What did the lady in compartment 6 hear?",
+    "Where is the gravy boat?"
+   ],
+   "evidence": [
+    {
+     "tag": "Ticket punch",
+     "text": "A conductor's ticket punch was found in your luggage, along with 200 tiny paper circles.",
+     "ask": "Why did you need the tickets punched?"
+    },
+    {
+     "tag": "Crew hat",
+     "text": "A porter's cap with a name tag reading 'Gus' is in your closet. Nobody named Gus works there.",
+     "ask": "Who was Gus?"
+    },
+    {
+     "tag": "Jingle report",
+     "text": "A passenger says a tall figure walked past at 1:30, clinking faintly like a wind chime.",
+     "ask": "What were you wearing under your coat?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The railway reports the silverware was recently replaced with plastic, and the plastic is also gone.",
+     "ask": "What did you do with the real silver?"
+    },
+    {
+     "text": "A compartment 7 passenger ticket was never sold. It has been empty for years.",
+     "ask": "So whose ticket did you use?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "detective-004",
+   "title": "The Better Painting",
+   "charge": "You forged a painting so good that the museum prefers it.",
+   "brief": "'Cow at Dusk' was returned to the Ashby Museum with two extra cows and a small man waving. Attendance tripled. The original is not missed.",
+   "place": "Ashby Museum, east gallery",
+   "time": "Swapped at closing, a Monday",
+   "known": [
+    "Fingerprints in the sky are in cow-brown.",
+    "The frame was held together with your refrigerator magnet.",
+    "The small man waving has a familiar nose."
+   ],
+   "questions": [
+    "Whose nose is on the waving man?",
+    "What did you use to paint the sky?",
+    "What did you add besides cows?",
+    "Where is the original now?",
+    "How did you get the old one out?",
+    "What did you name the second cow?"
+   ],
+   "followUps": [
+    "Which cow did you argue about?",
+    "Who posed for the cows?",
+    "What did you sign it with?",
+    "What did the security guard hold for you?"
+   ],
+   "evidence": [
+    {
+     "tag": "Art class roster",
+     "text": "You both attended one evening of 'Painting and Cider' and were asked to leave with your canvases.",
+     "ask": "What did you paint in class?"
+    },
+    {
+     "tag": "Paint receipt",
+     "text": "A hardware store sold you house paint in 'Barn Red' and 'Weekend Beige.'",
+     "ask": "Which part is Weekend Beige?"
+    },
+    {
+     "tag": "Critic's column",
+     "text": "A critic writes the waving man 'clearly longs for something.' He believes it is a sandwich.",
+     "ask": "What is the man waving at?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The museum wants a companion piece by Friday and will pay $12,000.",
+     "ask": "What is in the second painting?"
+    },
+    {
+     "text": "An expert says the original was also a forgery, with one cow too many.",
+     "ask": "Who did you learn that the original was fake from?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "detective-005",
+   "title": "Soup for Diamonds",
+   "charge": "You switched briefcases at the train station and left someone holding soup.",
+   "brief": "At Platform 4, a man in a fedora opened his case before two associates and found a warm thermos of minestrone. His case, containing diamonds, left with you.",
+   "place": "Union Station, Platform 4",
+   "time": "12:17 p.m., Track 9 boarding",
+   "known": [
+    "Your case was brown, with a sticker from a petting zoo.",
+    "The soup was labeled with a day of the week.",
+    "You bought exactly one newspaper and held it upside down."
+   ],
+   "questions": [
+    "Why were you carrying soup?",
+    "What day was written on it?",
+    "Who bumped into the man?",
+    "What was the phrase you were supposed to hear?",
+    "What did you do with the diamonds first?",
+    "What did you eat that night instead?"
+   ],
+   "followUps": [
+    "What was in your case besides soup?",
+    "Which of you read the newspaper, and what headline?",
+    "Which way did you run?",
+    "What color was the man's tie?"
+   ],
+   "evidence": [
+    {
+     "tag": "Cobbler's ticket",
+     "text": "A shoe repair ticket in your pocket lists 'hollow heel, both, rush' for Friday.",
+     "ask": "What are in the heels?"
+    },
+    {
+     "tag": "Fortune cookie",
+     "text": "The case with the diamonds also held a fortune: 'You will meet two strangers with soup.' It is underlined.",
+     "ask": "Who underlined it?"
+    },
+    {
+     "tag": "Grandma's lid",
+     "text": "The thermos lid has your grandmother's initials. She has noticed it is gone.",
+     "ask": "What did you tell Grandma about the lid?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The man says the soup was the best he has ever had and would like to trade back, for the recipe.",
+     "ask": "What is the recipe?"
+    },
+    {
+     "text": "The diamonds are glass and the case has a false bottom you did not find.",
+     "ask": "Who found the false bottom after you handed over the case?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "detective-006",
+   "title": "Objection",
+   "charge": "You attended the reading of your own will in disguise, and objected.",
+   "brief": "While the lawyer read the will, two guests, one in a fake beard and one in a mourning veil, objected to the distribution of a snow blower.",
+   "place": "Law Office of Pettigrew and Son",
+   "time": "Tuesday, 10:00 a.m.",
+   "known": [
+    "Neither of you is deceased.",
+    "The beard came loose during the word 'whereas.'",
+    "The snow blower has been left to a man named Todd."
+   ],
+   "questions": [
+    "Whose will was it?",
+    "What did you leave Todd, and why?",
+    "Who did you say should get the snow blower instead?",
+    "Who wore the veil?",
+    "What names did you sign in with?",
+    "What was the first thing left to anyone?"
+   ],
+   "followUps": [
+    "What did you say you were to the deceased?",
+    "Which relative recognized your voice?",
+    "What did you bring in the casserole dish?",
+    "Which of you cried, and was it rehearsed?"
+   ],
+   "evidence": [
+    {
+     "tag": "Costume tag",
+     "text": "The beard still has a tag from a Santa outlet, with the return window circled.",
+     "ask": "Who is returning the beard, and when?"
+    },
+    {
+     "tag": "Attorney's note",
+     "text": "Pettigrew noted: 'Veiled woman knows where the spare key is. Suggests she is not a distant cousin.'",
+     "ask": "Where did you say the key was?"
+    },
+    {
+     "tag": "Obituary draft",
+     "text": "An obituary in your handwriting praises someone's 'legendary chili and perfect posture.'",
+     "ask": "Whose chili, and what was in it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Todd has arrived with a truck and a signed copy of a newer will.",
+     "ask": "What did you promise Todd?"
+    },
+    {
+     "text": "The lawyer says the beneficiaries only inherit if the deceased stays deceased for thirty days.",
+     "ask": "Where will you stay dead for thirty days?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "detective-007",
+   "title": "Dinner Never Ends",
+   "charge": "You took the candlestick from a murder mystery dinner, and it is still going on.",
+   "brief": "The host cannot reveal the killer without the candlestick. Twelve guests remain at the table since Friday. One is asking to be murdered just to leave.",
+   "place": "Hawthorne Inn, private dining room",
+   "time": "Since Friday, 7:45 p.m.",
+   "known": [
+    "A candlestick-shaped bulge was seen in your purse or backpack.",
+    "You left your character booklets face down on your chairs.",
+    "The dessert trolley is missing as well."
+   ],
+   "questions": [
+    "Which characters were you playing?",
+    "When did you take the candlestick?",
+    "Where is it now?",
+    "Who was the killer, according to you?",
+    "What did you say you were doing when you left the table?",
+    "What was the dessert you took?"
+   ],
+   "followUps": [
+    "What did the candlestick hit in your car?",
+    "Which of you did the accent, and whose?",
+    "What did you light it with at home?",
+    "Who noticed you leave?"
+   ],
+   "evidence": [
+    {
+     "tag": "Wax drips",
+     "text": "A trail of red wax runs from the Inn to a 24-hour car wash and then stops.",
+     "ask": "What were you washing?"
+    },
+    {
+     "tag": "Character card",
+     "text": "A card reads 'Lady Ashby: you fear the candlestick. You must never touch it.' It has a thumbprint.",
+     "ask": "Why did you touch it?"
+    },
+    {
+     "tag": "Guest's text",
+     "text": "A guest texted you at 3 a.m.: 'I know it was you. I will not tell if you bring back the cheesecake.'",
+     "ask": "Where is the cheesecake?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The host has replaced the candlestick with a flashlight and the guests refuse to accept it.",
+     "ask": "What will you bring back, and in what condition?"
+    },
+    {
+     "text": "Police have been called about a real candlestick from the Inn's lobby, worth $3,000.",
+     "ask": "Which one did you take?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "detective-008",
+   "title": "Alphabetical Heist",
+   "charge": "You broke into a bank vault and only reorganized it.",
+   "brief": "Monday at 8 a.m. the Lakewood Savings vault was open, nothing missing, with deposit boxes arranged by color and a label maker still warm on the floor.",
+   "place": "Lakewood Savings, vault",
+   "time": "Sunday, 2:00 to 6:00 a.m.",
+   "known": [
+    "Every bill now faces the same direction.",
+    "A list titled 'Things That Bother Us' was left behind.",
+    "The manager's chair was moved six inches toward the light."
+   ],
+   "questions": [
+    "Which color did you put nearest the vault door?",
+    "How did you get the vault door open?",
+    "What was item one on the list?",
+    "What did you eat during the break?",
+    "Who operated the label maker?",
+    "What did you label 'MISC'?"
+   ],
+   "followUps": [
+    "What argument did you have about the pennies?",
+    "Which of you wiped the floor?",
+    "What did you throw away?",
+    "What did you leave as a suggestion?"
+   ],
+   "evidence": [
+    {
+     "tag": "Plastic bin order",
+     "text": "Forty-two clear bins with lids were delivered to the bank at 1:40 a.m. under your name.",
+     "ask": "Where did you put the extra lids?"
+    },
+    {
+     "tag": "Floor plan",
+     "text": "A sketch of the vault has one area circled and marked 'THIS is what I was talking about.'",
+     "ask": "What was it about?"
+    },
+    {
+     "tag": "Sock print",
+     "text": "Clean prints show two people in socks. One sock has a hole in the big toe.",
+     "ask": "Whose toe is it, and why the socks?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The manager loves it and wants to hire you for the rest of the branches, after hours.",
+     "ask": "What is your hourly rate, and your one rule?"
+    },
+    {
+     "text": "A customer's box now holds a key to a second vault nobody knew about.",
+     "ask": "Where did that key come from?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "detective-009",
+   "title": "The Carpool",
+   "charge": "You tailed the detective who was tailing you, and now the three of you carpool.",
+   "brief": "Private investigator Frank Duval was hired to watch you. He now has a spare key to your car, a standing coffee order and Tuesdays in the front seat.",
+   "place": "Route 9 to downtown",
+   "time": "Weekdays, 7:30 a.m.",
+   "known": [
+    "Duval's report to his client is mostly about your music.",
+    "You have each started calling him by a different nickname.",
+    "A magnifying glass is now in your glove box."
+   ],
+   "questions": [
+    "What did you say when you first knocked on his window?",
+    "Who suggested the carpool?",
+    "What is Duval's coffee order?",
+    "What does he complain about most?",
+    "Who hired him, according to him?",
+    "Who sits in front on Fridays?"
+   ],
+   "followUps": [
+    "What did you find in his trunk?",
+    "Which of you is his favorite?",
+    "What did you sing together?",
+    "What did you help him write in the report?"
+   ],
+   "evidence": [
+    {
+     "tag": "Gas receipts",
+     "text": "Receipts split three ways and signed 'F.D. owes $1.40 (disputed).'",
+     "ask": "What is the dispute?"
+    },
+    {
+     "tag": "Stakeout photo",
+     "text": "Duval's own photo shows you both asleep in the back while he drives, holding your sandwich.",
+     "ask": "Whose sandwich was it?"
+    },
+    {
+     "tag": "Client invoice",
+     "text": "His client was billed for 'quality time with subjects' and 'one birthday cake.'",
+     "ask": "Whose birthday was it, and what did the cake say?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Duval's client is a relative of yours, and she is joining the carpool Monday.",
+     "ask": "Where does she sit, and what is her nickname?"
+    },
+    {
+     "text": "A second detective has started tailing Duval, who says he does not mind.",
+     "ask": "Is the new one getting a seat, and who decides?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "detective-010",
+   "title": "Lighthouse Discount",
+   "charge": "You haunted a lighthouse to bring down the asking price.",
+   "brief": "The Gull Point lighthouse was listed at $420,000. After eleven nights of groaning and a floating cardigan, the seller lowered it to $900. Then you tried to get $850.",
+   "place": "Gull Point Light, lantern room",
+   "time": "Eleven nights in October",
+   "known": [
+    "A fishing rod was found on the stairs with a cardigan attached.",
+    "A real estate agent says the ghost asked about the roof.",
+    "Your boots smell strongly of bait."
+   ],
+   "questions": [
+    "What was the ghost's name?",
+    "Who did the groaning?",
+    "Where did the cardigan come from?",
+    "What did the ghost want, officially?",
+    "How did you get in at night?",
+    "What did you eat up there?"
+   ],
+   "followUps": [
+    "What did you say through the foghorn?",
+    "Which of you was actually frightened, and of what?",
+    "What did the seller's dog do?",
+    "What would you have paid if pressed?"
+   ],
+   "evidence": [
+    {
+     "tag": "Speaker",
+     "text": "A portable speaker on the stairwell plays a track labeled 'Moan 3 (Best One).'",
+     "ask": "Who recorded Moan 3, and where?"
+    },
+    {
+     "tag": "Home inspection",
+     "text": "An inspector you hired notes: 'Roof good. Foundation good. Ghost is asking for a second opinion.'",
+     "ask": "What did the ghost say to the inspector?"
+    },
+    {
+     "tag": "Seagull report",
+     "text": "A gull was seen wearing a tiny white sheet, which he now refuses to give up.",
+     "ask": "How did you get the sheet on the gull?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A second ghost has appeared and the agent says it is raising the price.",
+     "ask": "What does your partner say the new ghost looks like?"
+    },
+    {
+     "text": "The seller's aunt says the real lighthouse ghost is her late husband and he is furious.",
+     "ask": "What did you say to him?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "detective-011",
+   "title": "The Dummy Talked",
+   "charge": "You smuggled jewels inside a ventriloquist's dummy, and the dummy talked.",
+   "brief": "At customs, Mr. Buttons answered questions for forty minutes while neither of your mouths moved. He mentioned a necklace, a warehouse and your landlord.",
+   "place": "Port Hadley customs, lane 2",
+   "time": "Thursday, 4:40 p.m.",
+   "known": [
+    "A string of pearls fell out of the dummy's collar.",
+    "You said the act is called 'Two Guys and a Guy.'",
+    "Neither of you can actually do ventriloquism."
+   ],
+   "questions": [
+    "What voice does Mr. Buttons have?",
+    "Who held him?",
+    "What did you say the act's best joke is?",
+    "Where did you buy the dummy?",
+    "Where in him did you put the jewels?",
+    "What did the officer ask him first?"
+   ],
+   "followUps": [
+    "What did Mr. Buttons say about one of you?",
+    "What did you pretend to be doing while Mr. Buttons talked?",
+    "What did you perform to prove it?",
+    "What did you feed him on the plane?"
+   ],
+   "evidence": [
+    {
+     "tag": "Boarding pass",
+     "text": "A boarding pass for seat 14C is made out to 'Mr. B. Buttons' and paid in full.",
+     "ask": "Who sat next to him?"
+    },
+    {
+     "tag": "Talent show flyer",
+     "text": "A senior center flyer lists your act on Saturday, beneath a note: 'Do NOT let him tell stories.'",
+     "ask": "Which stories?"
+    },
+    {
+     "tag": "Hidden recorder",
+     "text": "A tiny recorder was found in the dummy's head with one file labeled 'answers, just in case.'",
+     "ask": "What is in the first answer?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The officer has decided to question each of you through the dummy.",
+     "ask": "What does Mr. Buttons say about your partner?"
+    },
+    {
+     "text": "Mr. Buttons is willing to testify against you if he can get his own seat at the hearing.",
+     "ask": "What deal do you offer him?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "detective-012",
+   "title": "Lovely Penmanship",
+   "charge": "You sent anonymous letters to every member of the garden club.",
+   "brief": "All twenty-three members of the Rosewood Garden Club received a letter on lavender paper reading 'I know about your tomatoes.' Seven have confessed to things.",
+   "place": "Rosewood mailboxes",
+   "time": "Posted Monday, 6 a.m.",
+   "known": [
+    "The handwriting is the finest the police have ever seen.",
+    "A single pressed violet was in each envelope.",
+    "Your calligraphy set is missing its blue nib."
+   ],
+   "questions": [
+    "What do you know about the tomatoes?",
+    "Who wrote and who licked the stamps?",
+    "What did the letter to the president say?",
+    "Where did you pick the violets?",
+    "What did you call yourselves at the bottom?",
+    "Which member started this?"
+   ],
+   "followUps": [
+    "What did the seventh confessor admit?",
+    "What did you eat at the writing table?",
+    "Which of you got a letter too?",
+    "What did you spill on letter four?"
+   ],
+   "evidence": [
+    {
+     "tag": "Stamp book",
+     "text": "A used book of stamps in your purse or wallet has a picture of a tomato on every one.",
+     "ask": "Why tomato stamps?"
+    },
+    {
+     "tag": "Diner napkin",
+     "text": "A napkin from a diner shows a ranked list of members, headed 'Most to Hide.'",
+     "ask": "Who is at number one?"
+    },
+    {
+     "tag": "Fertilizer bill",
+     "text": "A nursery billed the club president for a secret shipment. Your name is on the delivery line.",
+     "ask": "What did you carry, and to whom?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The club has voted you in as secretary and wants the next newsletter in that handwriting.",
+     "ask": "What is the newsletter's first scandal?"
+    },
+    {
+     "text": "A member says she received a second letter, not from you, in even better handwriting.",
+     "ask": "Who do you think wrote it?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "detective-013",
+   "title": "Riverboat Go Fish",
+   "charge": "You cheated in a high-stakes riverboat poker game by playing Go Fish.",
+   "brief": "The pot aboard the Mudlark reached $90,000 before anyone noticed. One of you kept asking the oilman if he had any sevens. He kept giving them up.",
+   "place": "The Mudlark, card room",
+   "time": "Saturday, past midnight",
+   "known": [
+    "Your sleeves held a small fan and a deck of children's cards.",
+    "A man in a white suit has lost his boat.",
+    "The signal between you involved a lemon wedge."
+   ],
+   "questions": [
+    "What was the signal with the lemon?",
+    "Which of you sat at the table?",
+    "What did you say before asking for sevens?",
+    "What did you win first?",
+    "Where did you hide the extra cards?",
+    "What did you name yourself at the table?"
+   ],
+   "followUps": [
+    "What did the dealer get paid?",
+    "What drink did you order, and how many?",
+    "What happened when the oilman said 'Go fish'?",
+    "Where is the boat's captain's hat?"
+   ],
+   "evidence": [
+    {
+     "tag": "Fish card",
+     "text": "A children's playing card with a smiling octopus was found in the oilman's hat.",
+     "ask": "Why did you give him a card?"
+    },
+    {
+     "tag": "Deed",
+     "text": "A deed to a paddle steamer is signed over to 'Two Friends of the Octopus.'",
+     "ask": "What will you name the boat?"
+    },
+    {
+     "tag": "Deckhand's account",
+     "text": "A deckhand says he saw you practicing at dusk, with a plastic fishing pole.",
+     "ask": "What were you catching?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The oilman says he was cheating too and was playing Old Maid.",
+     "ask": "How did you settle with him?"
+    },
+    {
+     "text": "The boat has set sail with you now legally in charge and no one knows how to steer.",
+     "ask": "Who is at the wheel, and where are you heading?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "detective-014",
+   "title": "Spies Who Read",
+   "charge": "You stole the codebook from a book club of retired spies.",
+   "brief": "Six former agents meet Wednesdays to discuss novels and are very good at noticing things. Their codebook left in a tote bag shaped like a cat.",
+   "place": "Back booth, Lou's Diner",
+   "time": "Wednesday, after the pie",
+   "known": [
+    "You joined as 'Pat and Pat' last week.",
+    "Neither of you read the assigned book.",
+    "A man named Vasily, 84, followed you home at a very slow pace."
+   ],
+   "questions": [
+    "What book did you say you read?",
+    "What did you say about its ending?",
+    "Who grabbed the codebook?",
+    "What was the password to get in?",
+    "What pie did you order?",
+    "Where is the codebook hidden now?"
+   ],
+   "followUps": [
+    "Which spy figured you out first?",
+    "What did you eat while being questioned?",
+    "Which of you pretended to be asleep?",
+    "What did page one of the codebook say?"
+   ],
+   "evidence": [
+    {
+     "tag": "Cat tote",
+     "text": "A cat-shaped tote bag is on your coat hook. Inside is a pair of reading glasses with a tiny camera.",
+     "ask": "What have you been filming?"
+    },
+    {
+     "tag": "Decoded note",
+     "text": "A note found on your door decodes to: 'Bring back the book. Also bring chips.'",
+     "ask": "How did you figure out what it said?"
+    },
+    {
+     "tag": "Phone log",
+     "text": "One of you called a number listed only as 'the Aunt' at 2 a.m.",
+     "ask": "What did you tell the Aunt?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The spies say the book is a fake and the real one is in the pie.",
+     "ask": "Where did your pie go?"
+    },
+    {
+     "text": "Vasily has offered you membership, on condition that you actually read something.",
+     "ask": "What do you suggest for next month?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "detective-015",
+   "title": "The Banana Stamp",
+   "charge": "You swapped the world's rarest stamp for a banana sticker.",
+   "brief": "The one-cent 'Purple Albatross' of 1851 sat under glass at the county stamp show. Since 3 p.m. a sticker reading 'Ripe and Sweet, #4011' has sat there instead.",
+   "place": "Alder Motor Inn ballroom, stamp show",
+   "time": "Saturday, 3:00 p.m.",
+   "known": [
+    "A banana peel was found in the trash beside the case.",
+    "You asked a dealer how sticky he thought a stamp was.",
+    "Your tweezers were new, with the price tag still on."
+   ],
+   "questions": [
+    "How did you open the case?",
+    "Who held the tweezers?",
+    "Where did the sticker come from?",
+    "What happened to the banana?",
+    "Where is the stamp right now?",
+    "What did you tell the curator?"
+   ],
+   "followUps": [
+    "What did you lick by mistake?",
+    "Which of you ate the banana?",
+    "What did you say you collect?",
+    "How many other stickers did you practice with?"
+   ],
+   "evidence": [
+    {
+     "tag": "Postmarked letter",
+     "text": "Your landlord received his rent in an envelope bearing a stamp with a purple bird, soon after.",
+     "ask": "Who mailed the rent?"
+    },
+    {
+     "tag": "Magnifying glass",
+     "text": "A magnifier with a smear of banana was left at the lemonade stand near the exit.",
+     "ask": "What were you looking at so closely?"
+    },
+    {
+     "tag": "Collector's card",
+     "text": "A collector's business card is in your pocket with '$40,000, no questions, Tuesday' on the back.",
+     "ask": "What did you answer?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The curator prefers the sticker and has asked who it was by.",
+     "ask": "Who do you credit?"
+    },
+    {
+     "text": "The appraisers now say the banana sticker is from 1962 and worth more than the stamp.",
+     "ask": "How do you plan to get the sticker back?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "family"
+  },
+  {
+   "id": "detective-016",
+   "title": "Pumpkin Sabotage",
+   "charge": "You sabotaged the county's prize pumpkin the night before the weigh-in.",
+   "brief": "Earl Dunn's pumpkin, 'Big Loretta,' weighed 1,412 pounds on Friday and 608 on Saturday. A door had been cut in the back. A chair was inside.",
+   "place": "Earl Dunn's barn",
+   "time": "Friday, 11 p.m. to 3 a.m.",
+   "known": [
+    "You entered a pumpkin of your own, the size of a mailbox.",
+    "A kitchen ladle was stuck in the barn's dirt floor.",
+    "Your hair still has seeds in it."
+   ],
+   "questions": [
+    "What did you use to cut the door?",
+    "Where did you put the insides?",
+    "Who sat in the chair?",
+    "What did you say to Earl's dog?",
+    "What did you name your own pumpkin?",
+    "What is the grudge with Earl?"
+   ],
+   "followUps": [
+    "What did you find inside Big Loretta?",
+    "Which of you got stuck?",
+    "What did you drink in there?",
+    "How did you close the door?"
+   ],
+   "evidence": [
+    {
+     "tag": "Pie tins",
+     "text": "Sixty frozen pie crusts were bought Friday at 9 p.m. with a coupon in your name.",
+     "ask": "Who did you bake for?"
+    },
+    {
+     "tag": "Barn radio",
+     "text": "Earl's radio was tuned to a smooth jazz station that nobody in his family listens to.",
+     "ask": "Who chose the station?"
+    },
+    {
+     "tag": "Muddy boot",
+     "text": "An orange-stained boot, one of yours, was found on the barn roof.",
+     "ask": "How did a boot get up there?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Big Loretta has been entered in the small category and won first place.",
+     "ask": "Who did you say grew it?"
+    },
+    {
+     "text": "Earl says he hollowed it out himself first and would like to know who sat in his chair.",
+     "ask": "What was Earl keeping in there?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "detective-017",
+   "title": "Case Solved, Wrongly",
+   "charge": "You posed as the two detectives on your own case, and solved it wrong.",
+   "brief": "Detectives Ruiz and Kowalczyk were assigned to the missing bakery safe. Two people in matching trench coats held a press conference and arrested the mayor's cat.",
+   "place": "Front steps of the Fifth Precinct",
+   "time": "Wednesday, 11:15 a.m.",
+   "known": [
+    "The badges were cut from a cereal box.",
+    "The real detectives were stuck in a drive-through line you sent them to.",
+    "A crime board in your apartment has your own faces on it, crossed off."
+   ],
+   "questions": [
+    "Which of you was Ruiz?",
+    "What did you arrest the cat for?",
+    "Where is the safe now?",
+    "What was your theory, in one sentence?",
+    "What did you say to reporters?",
+    "What did you order for the real detectives?"
+   ],
+   "followUps": [
+    "What did you draw on the crime board?",
+    "Which of you did the gravelly voice?",
+    "What did the cat do when handcuffed?",
+    "What did you tell the mayor?"
+   ],
+   "evidence": [
+    {
+     "tag": "Coat receipt",
+     "text": "Two trench coats were rented from a theater, with a note: 'for the thing, size Confident.'",
+     "ask": "What did you tell the theater the thing was?"
+    },
+    {
+     "tag": "Cinnamon bun",
+     "text": "The bakery reports one day-old bun left on the counter with a note: 'Evidence. Do not eat.' It has a bite.",
+     "ask": "Who took the bite?"
+    },
+    {
+     "tag": "Reporter's notes",
+     "text": "A reporter wrote: 'Detective said the safe is at his partner's aunt's. Retracted immediately.'",
+     "ask": "How did you walk it back?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The chief liked the press conference and has assigned you a second case.",
+     "ask": "What is your first move?"
+    },
+    {
+     "text": "The cat has confessed, and the mayor is paying its legal fees.",
+     "ask": "What did the cat say, according to you?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "detective-018",
+   "title": "Last Page Missing",
+   "charge": "You cut the endings out of an entire shelf of library mysteries and sold them for a dollar each.",
+   "brief": "Four hundred and twelve patrons have reached page 318 with no idea who did it. One man has been sitting at table 5 since Friday, guessing aloud.",
+   "place": "Carver Public Library, aisle M",
+   "time": "Over one long weekend",
+   "known": [
+    "The pages were clipped with scissors, in a perfectly straight line.",
+    "A sign appeared reading 'Endings: $1.'",
+    "One of you renewed your card that week."
+   ],
+   "questions": [
+    "What did you carry the pages out in?",
+    "Who did the cutting?",
+    "Where are the pages kept?",
+    "Which book did you skip, and why?",
+    "What did you tell the librarian?",
+    "Whose ending did you sell first?"
+   ],
+   "followUps": [
+    "What did you charge a repeat customer?",
+    "Which of you read them all, and what surprised you?",
+    "What did you do with the sticky notes?",
+    "What did the man at table 5 guess?"
+   ],
+   "evidence": [
+    {
+     "tag": "Shoebox",
+     "text": "A shoebox labeled 'Endings, A to K' is under your bed. 'L to Z' is missing.",
+     "ask": "Where is the second box?"
+    },
+    {
+     "tag": "Hold request",
+     "text": "The librarian has flagged your card for 'spoiling a very nice woman named Peg.'",
+     "ask": "What did you tell Peg?"
+    },
+    {
+     "tag": "Confetti",
+     "text": "A small drift of page margins was found in your car's cup holder, with pencil notes.",
+     "ask": "What did you write in the margins?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The patrons now prefer guessing and have started a betting pool.",
+     "ask": "How are you fixing the odds?"
+    },
+    {
+     "text": "A visiting author will read her final chapter aloud at 6 p.m. Her last page is one of yours.",
+     "ask": "What ending will you hand her if you cannot find it?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "detective-019",
+   "title": "Road Test",
+   "charge": "You hired a getaway driver who turned out to be taking his road test.",
+   "brief": "The jewelry store's getaway car came to a full stop at every sign. The DMV examiner in the passenger seat took notes while you asked to go faster.",
+   "place": "Elm Street, outside Pemberton Jewelers",
+   "time": "Monday, 2:05 p.m.",
+   "known": [
+    "The driver is nineteen and named Kevin.",
+    "The examiner was holding a clipboard the whole time.",
+    "Kevin passed, with a note praising his composure."
+   ],
+   "questions": [
+    "Where did you find Kevin?",
+    "What did you tell him the job was?",
+    "Who got in first, and where did you sit?",
+    "What did you say to the examiner?",
+    "What did you have in the bag?",
+    "Where did Kevin finally drop you?"
+   ],
+   "followUps": [
+    "What did Kevin do at the yellow light?",
+    "Which of you shouted, and what?",
+    "What did you owe Kevin after?",
+    "What music did the examiner play?"
+   ],
+   "evidence": [
+    {
+     "tag": "Test score sheet",
+     "text": "The form notes 'two calm passengers, one in ski mask' and docks Kevin nothing.",
+     "ask": "Who wore the ski mask, and why was it on?"
+    },
+    {
+     "tag": "Parallel park photo",
+     "text": "The car is parked beautifully in front of the police station, with your bag on the roof.",
+     "ask": "Why did you stop there?"
+    },
+    {
+     "tag": "Thank-you note",
+     "text": "Kevin's mother wrote: 'Thank you for keeping him calm. He says you were very encouraging.'",
+     "ask": "What exactly did you encourage?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Kevin wants a reference for a delivery job and has listed you as former employers.",
+     "ask": "What will you say about Kevin?"
+    },
+    {
+     "text": "The examiner has asked to be cut in for one third.",
+     "ask": "What did you offer the examiner?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "family"
+  },
+  {
+   "id": "detective-020",
+   "title": "Put It Back",
+   "charge": "You broke into the police evidence room to put something back.",
+   "brief": "Officers found the evidence locker open and one item added: a wedding cake topper, wrapped in a dish towel, filed under a case closed in 2009.",
+   "place": "Third Precinct, basement",
+   "time": "Sunday, 3:50 a.m.",
+   "known": [
+    "You signed the log as 'Officer Dewey' and 'Officer Also Dewey.'",
+    "The vending machine was emptied of the peanut butter crackers.",
+    "A thank-you card was taped to the locker."
+   ],
+   "questions": [
+    "What were the two figures on the cake topper wearing?",
+    "When did you take it?",
+    "What did the card say?",
+    "How did you get past the front desk?",
+    "Who stood watch?",
+    "Why did it need to go back this week?"
+   ],
+   "followUps": [
+    "What did you take besides crackers?",
+    "What did you read while down there?",
+    "Which of you wore a uniform, and from where?",
+    "What did you say to the night sergeant?"
+   ],
+   "evidence": [
+    {
+     "tag": "Case file",
+     "text": "The 2009 file has a new sticky note: 'Sorry it took so long. It was in the freezer.'",
+     "ask": "Whose freezer, and for how long?"
+    },
+    {
+     "tag": "Dish towel",
+     "text": "The dish towel is monogrammed with a family name that belongs to one of you.",
+     "ask": "Who in the family was involved in 2009?"
+    },
+    {
+     "tag": "Night desk audio",
+     "text": "The desk sergeant is heard saying, 'Again? Fine, but be quick. And I want the recipe.'",
+     "ask": "What did you promise the sergeant?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The original owner of the item has been notified and is on her way.",
+     "ask": "What will you say to her?"
+    },
+    {
+     "text": "A second item is missing from the locker since your visit.",
+     "ask": "What did you accidentally take home?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "detective-021",
+   "title": "The Two Million Chair",
+   "charge": "You bid against each other at an auction until you owed two million dollars for a chair.",
+   "brief": "Lot 62 was a wooden chair with one short leg. Two bidders at opposite ends of the room traded offers for nineteen minutes. They were you.",
+   "place": "Sterling Auction Hall",
+   "time": "Thursday, 4:18 p.m.",
+   "known": [
+    "Each of you thought the other was a wealthy Belgian.",
+    "One paddle number was upside down.",
+    "Neither of you has $2 million."
+   ],
+   "questions": [
+    "What did you think was so special about the chair?",
+    "Who bid first, and how much?",
+    "Where were you each sitting?",
+    "What disguise did each of you wear?",
+    "How did you find out it was each other?",
+    "What did you tell the auctioneer?"
+   ],
+   "followUps": [
+    "What did you nod at by accident?",
+    "Which of you held the paddle upside down?",
+    "What is hidden in the short leg?",
+    "Where is the chair now?"
+   ],
+   "evidence": [
+    {
+     "tag": "Auction catalog",
+     "text": "Your copy has lot 62 circled with 'She'll love it' written in one hand and 'HE'S going to love it' in another.",
+     "ask": "Who did you think would love it?"
+    },
+    {
+     "tag": "Matchbook",
+     "text": "A matchbook from a bar has a penciled signal system: 'tug ear means stop.' It was not followed.",
+     "ask": "Who tugged and who ignored it?"
+    },
+    {
+     "tag": "Appraisal",
+     "text": "An appraiser values the chair at $19 and notes a wad of gum of historical interest.",
+     "ask": "Whose gum is it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A museum offers $2.1 million, if you can explain the chair's history.",
+     "ask": "Who sat in this chair, according to you?"
+    },
+    {
+     "text": "The auction house accepts payment in labor. It has a twelve-year contract ready.",
+     "ask": "What job will you each take?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  }
+ ]
+}

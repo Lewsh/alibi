@@ -1,0 +1,1185 @@
+{
+ "schema": 1,
+ "version": 1,
+ "lang": "en",
+ "category": "night",
+ "pack": "night",
+ "cases": [
+  {
+   "id": "night-001",
+   "title": "One Song",
+   "charge": "You got into a party pretending to be the DJs and played for four hours with one song.",
+   "brief": "The Novak family hired a duo for a fiftieth birthday. Two other people arrived first. The same song was played 71 times and the guests are divided.",
+   "place": "Juniper Grange banquet hall",
+   "time": "Saturday, 8 p.m. to midnight",
+   "known": [
+    "Your equipment was a laptop on an ironing board.",
+    "The real DJs sat at table six and ate cake.",
+    "By hour three, a great-aunt was requesting the song by name."
+   ],
+   "questions": [
+    "What was the song?",
+    "What was your DJ name?",
+    "How did you introduce the song the tenth time?",
+    "Who asked for something else, and what did you say?",
+    "What did you charge the family?",
+    "What were you wearing on your head?"
+   ],
+   "followUps": [
+    "What did you do with the song to make it sound different?",
+    "Which guest took the microphone?",
+    "Where did the ironing board come from?",
+    "What did your partner do during the bathroom break?"
+   ],
+   "evidence": [
+    {
+     "tag": "Request napkin",
+     "text": "A bar napkin reads: 'PLEASE. ANYTHING. It is my birthday.'",
+     "ask": "What did you write back?"
+    },
+    {
+     "tag": "Phone video",
+     "text": "A nephew filmed the whole lodge in a line, doing the same dance move on every chorus.",
+     "ask": "What is the move, and who started it?"
+    },
+    {
+     "tag": "Tip jar",
+     "text": "A pickle jar holding 214 dollars, a set of dentures and a coupon for a free car wash.",
+     "ask": "How did you divide the contents?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The Novaks have booked you for the daughter's wedding and want something new.",
+     "ask": "What is your second song?"
+    },
+    {
+     "text": "The man who wrote the song was at table two. He left early.",
+     "ask": "What did he say to you at the door?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "night-002",
+   "title": "Thirty Minutes or Less",
+   "charge": "You hired a stretch limousine to deliver one medium pizza.",
+   "brief": "A white limousine pulled up to 88 Sycamore Court. A uniformed chauffeur walked a single box to the door on a velvet cushion. The limo cost 310 dollars.",
+   "place": "88 Sycamore Court",
+   "time": "Friday, 11:40 p.m.",
+   "known": [
+    "The pizza rode alone in the back with its seat belt on.",
+    "The man at the door says he did not order it.",
+    "The chauffeur, a Mr. Bell, has asked to be left out of this."
+   ],
+   "questions": [
+    "What was on the pizza?",
+    "Who lives at 88 Sycamore Court?",
+    "Where did the two of you ride?",
+    "How many slices arrived?",
+    "What did you tell Mr. Bell the box was?",
+    "What did you tip, and whose money was it?"
+   ],
+   "followUps": [
+    "What music did you pick for the pizza?",
+    "What did you say when the door opened?",
+    "Which pizza place did you order from?",
+    "What happened at the red light on Fifth?"
+   ],
+   "evidence": [
+    {
+     "tag": "Limo booking",
+     "text": "The reservation lists the passenger as 'Mr. Pepper Oni' and requests 'no eye contact.'",
+     "ask": "Who made the call, and in what voice?"
+    },
+    {
+     "tag": "Ice bucket",
+     "text": "The limo's ice bucket holds two cans of orange soda and a ripped-off garlic dip lid.",
+     "ask": "Who opened the dip before it got there?"
+    },
+    {
+     "tag": "Doorbell camera",
+     "text": "The footage shows one of you crouched behind a mailbox, mouthing along to a speech.",
+     "ask": "What speech was it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The man at the door says it is the best thing that happened to him all year and wants to thank you in writing.",
+     "ask": "What do you think he has been going through?"
+    },
+    {
+     "text": "Mr. Bell says the card on file belongs to one of your fathers.",
+     "ask": "What will you tell him the charge was for?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "night-003",
+   "title": "Last Call at Lou's",
+   "charge": "You got a karaoke bar shut down with a single song.",
+   "brief": "Lucky Lou's closed at 10:14 p.m. after one performance. The owner will not repeat the title. A bartender has asked to be moved to day shifts.",
+   "place": "Lucky Lou's Karaoke, Route 4",
+   "time": "Thursday, 10:14 p.m.",
+   "known": [
+    "The song lasted eleven minutes.",
+    "Forty people left without their tabs.",
+    "A health inspector was in the third booth and took notes."
+   ],
+   "questions": [
+    "What song was it?",
+    "Who held the microphone?",
+    "What did the other one do during the song?",
+    "What color was the drink you finished just before?",
+    "Which of Lou's framed photos fell off the wall?",
+    "What did Lou unplug first?"
+   ],
+   "followUps": [
+    "At which line did people start leaving?",
+    "Who was the song dedicated to?",
+    "What did you use as a prop?",
+    "Who clapped anyway?"
+   ],
+   "evidence": [
+    {
+     "tag": "Lifetime ban card",
+     "text": "An instant photo of both of you is taped by the register with 'NOT EVEN FOR WATER' in marker.",
+     "ask": "What face are you making in the photo?"
+    },
+    {
+     "tag": "Glass shards",
+     "text": "Seven wine glasses and the lens of one man's spectacles, all collected from the front row.",
+     "ask": "Which note did that?"
+    },
+    {
+     "tag": "Rideshare receipt",
+     "text": "A trip from Lou's to a 24-hour laundromat, with a note: 'riders still singing.'",
+     "ask": "Whose clothes went in the washer, and what was spilled on them?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A talent scout was at the bar. She wants you to do it again at her brother's rival's club.",
+     "ask": "What changes will you make to the act?"
+    },
+    {
+     "text": "Lou says his jukebox has not played anything but that song since.",
+     "ask": "What did you do to the jukebox?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "night-004",
+   "title": "The Line",
+   "charge": "You stole a nightclub's velvet rope and set it up outside a laundromat.",
+   "brief": "Sixty people waited outside Suds City until 2 a.m. to get in. Those admitted found dryers. Several of them said it was still the best night in weeks.",
+   "place": "Suds City Laundromat, sidewalk",
+   "time": "Saturday, 11 p.m. to 2 a.m.",
+   "known": [
+    "One of you wore an earpiece made from a phone charger.",
+    "A cover charge of eight dollars was collected in quarters.",
+    "A man doing his actual laundry was told he was not on the list."
+   ],
+   "questions": [
+    "What did you call the club?",
+    "How did you get the rope out of the first place?",
+    "Who got to be the bouncer?",
+    "What was the dress code?",
+    "What did you tell people was inside?",
+    "Who did you let in for free?"
+   ],
+   "followUps": [
+    "What did you stamp on people's hands, and with what?",
+    "What was in the VIP area?",
+    "Who tried to slip you a bribe, and what was it?",
+    "Where did the rope end up?"
+   ],
+   "evidence": [
+    {
+     "tag": "Guest list",
+     "text": "A list on the back of a takeout menu. One name is underlined with the note 'NEVER AGAIN.'",
+     "ask": "Whose name is it, and what did they do?"
+    },
+    {
+     "tag": "Quarter roll",
+     "text": "Four hundred and eighty quarters in a tube sock, weighing as much as a small ham.",
+     "ask": "What did you buy with the quarters?"
+    },
+    {
+     "tag": "Sequined selfie",
+     "text": "A woman in sequins posed beside dryer 9 and captioned it 'bottle service.'",
+     "ask": "What did you serve her?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The laundromat owner wants you back every Saturday. Detergent sales have tripled.",
+     "ask": "What is your fee and what is the theme?"
+    },
+    {
+     "text": "The nightclub has no rope and no line. The owner is offering a reward, no questions asked.",
+     "ask": "What do you ask for in exchange for the rope?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "night-005",
+   "title": "Eight Seconds",
+   "charge": "You took over the controls of the mechanical bull while the bouncer was on it.",
+   "brief": "Big Dwayne, 290 pounds, climbed on the bull to demonstrate proper technique. He stayed on for nineteen minutes at a setting the manual does not describe.",
+   "place": "The Rusty Spur, back room",
+   "time": "Friday, 12:30 a.m.",
+   "known": [
+    "The key to the control box was on a lanyard that is now missing.",
+    "Dwayne lost one boot and his glasses.",
+    "A crowd chanted a word that was not his name."
+   ],
+   "questions": [
+    "How did you get the key?",
+    "Who worked the lever?",
+    "What setting did you put it on?",
+    "What was the crowd chanting?",
+    "What did Dwayne yell first?",
+    "How did you finally leave the building?"
+   ],
+   "followUps": [
+    "Where did the boot land?",
+    "What did you say to get Dwayne on it?",
+    "Who did the announcing, and what did they call him?",
+    "What did you do while he was still spinning?"
+   ],
+   "evidence": [
+    {
+     "tag": "Exhibit: one boot",
+     "text": "A size 15 ostrich leather boot, recovered from the top of the pool table light.",
+     "ask": "Whose drink did it take out on the way?"
+    },
+    {
+     "tag": "Scoreboard chalk",
+     "text": "Someone added Dwayne to the all-time rider list at number one and drew a small crown.",
+     "ask": "Whose name did he push out of first?"
+    },
+    {
+     "tag": "Text message",
+     "text": "Sent to your mom at 12:44 a.m.: 'he is still on it mom. still.'",
+     "ask": "What did she text back?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Dwayne says it fixed a back problem he has had for six years. He wants another round on Sunday.",
+     "ask": "What do you charge him?"
+    },
+    {
+     "text": "The owner says the bull has never worked above level three. It was running on something else.",
+     "ask": "What did you plug in?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "night-006",
+   "title": "Interim Maid of Honor",
+   "charge": "You wandered into a stranger's bachelorette party and ended up running it.",
+   "brief": "Kayla Ostrowski's party began with a maid of honor named Jen. By 11 p.m. Jen was in charge of coats, one of you had a sash, and there was a new itinerary.",
+   "place": "The Copper Fig, private room",
+   "time": "Saturday, 9 p.m. until brunch",
+   "known": [
+    "The new itinerary is laminated.",
+    "Kayla introduced one of you as her 'oldest friend.'",
+    "Jen has locked herself in a restroom stall with the scrapbook."
+   ],
+   "questions": [
+    "How did you get into the private room?",
+    "Which one of you is maid of honor now?",
+    "What did you give Kayla as a gift?",
+    "What did you put on the new itinerary at midnight?",
+    "What fake memory did you share in the toast?",
+    "What did you say to Jen through the stall door?"
+   ],
+   "followUps": [
+    "What is the groom's name, as far as you know?",
+    "What color are the sashes?",
+    "Who cried, and what set it off?",
+    "What did you promise to do at the wedding?"
+   ],
+   "evidence": [
+    {
+     "tag": "Group chat",
+     "text": "You were added to 'KAYLA'S LAST RIDE' and have since posted 44 times, mostly about snacks.",
+     "ask": "What snack did you fight for?"
+    },
+    {
+     "tag": "Spa deposit",
+     "text": "A 600 dollar nonrefundable booking for eight, under your partner's full legal name.",
+     "ask": "Who is paying your partner back?"
+    },
+    {
+     "tag": "Scrapbook page",
+     "text": "A new page shows the two of you pasted over Jen at what appears to be Kayla's graduation.",
+     "ask": "Where did you get the glue and the graduation photo?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Kayla has asked one of you to officiate. The wedding is next Friday.",
+     "ask": "Which one, and what will the opening line be?"
+    },
+    {
+     "text": "The groom has seen the photos and says he recognizes one of you from somewhere.",
+     "ask": "Where does he know you from?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "night-007",
+   "title": "Ask for Dr. Kevin",
+   "charge": "You closed out a $1,900 bar tab under the name Dr. Kevin.",
+   "brief": "A bartender at the Harbor Room extended credit all evening to a physician named Kevin. The signature is a circle. The hospital has never heard of him.",
+   "place": "The Harbor Room lounge",
+   "time": "Wednesday, 6 p.m. to 1 a.m.",
+   "known": [
+    "The tab includes thirty orders of shrimp.",
+    "Someone bought a round for a softball team.",
+    "Dr. Kevin was asked about a rash and gave advice."
+   ],
+   "questions": [
+    "What hospital did Kevin say he was on call for?",
+    "Which of you was Kevin?",
+    "Who was the other one supposed to be?",
+    "What advice did you give about the rash?",
+    "What was the signature drink of the night?",
+    "What story did you tell about the emergency room?"
+   ],
+   "followUps": [
+    "What did Dr. Kevin wear around his neck?",
+    "What did the softball team give you?",
+    "How did you leave without the bartender noticing?",
+    "What is Kevin's last name?"
+   ],
+   "evidence": [
+    {
+     "tag": "Business card",
+     "text": "A homemade card reading 'Kevin, M.D. Bones and Also Feelings.' Printed on cereal box.",
+     "ask": "Who did you hand the first one to?"
+    },
+    {
+     "tag": "Voicemail",
+     "text": "A woman says the ankle you taped with a bar towel 'has never been better' and asks about her knee.",
+     "ask": "What did you tell her to do with the towel in the morning?"
+    },
+    {
+     "tag": "Toy stethoscope",
+     "text": "Red plastic, sticky, found in the umbrella stand with a child's name on a strip of tape.",
+     "ask": "Whose child's is it, and how did you get it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The real tab holder, an actual Dr. Kevin, has just walked in.",
+     "ask": "How do you greet him?"
+    },
+    {
+     "text": "The softball team has a playoff game tonight and they insist their doctor attend.",
+     "ask": "What is in your medical bag?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "night-008",
+   "title": "Sixteen Seats",
+   "charge": "You pedaled a sixteen-seat party bike onto the interstate.",
+   "brief": "A rented pedal pub left its approved route on Grant Avenue and took the Exit 31 ramp the wrong way up. Top recorded speed was nine miles an hour.",
+   "place": "Interstate 70, right shoulder",
+   "time": "Saturday, 4:20 p.m.",
+   "known": [
+    "Fourteen of the sixteen seats were empty.",
+    "The bike's driver was inside a gas station at the time.",
+    "A semi truck honked in what the report calls 'encouragement.'"
+   ],
+   "questions": [
+    "Who was steering?",
+    "What did the driver go into the gas station to buy?",
+    "How many miles did you pedal?",
+    "What music was playing from the speaker?",
+    "Who did you wave at?",
+    "What did you use as a turn signal?"
+   ],
+   "followUps": [
+    "What did the trooper say first?",
+    "What rolled off the bar top?",
+    "Which of you stopped pedaling, and when?",
+    "What exit were you trying to reach?"
+   ],
+   "evidence": [
+    {
+     "tag": "Fitness tracker",
+     "text": "Your watch congratulates you on a personal record and notes an elevated heart rate near a tanker truck.",
+     "ask": "What happened next to the tanker?"
+    },
+    {
+     "tag": "Cardboard sign",
+     "text": "Found zip-tied to the back: 'JUST MARRIED' crossed out, replaced with 'JUST MERGING.'",
+     "ask": "Where did you get the sign?"
+    },
+    {
+     "tag": "Traffic report",
+     "text": "A radio host described two riders, one eating a corn dog, both 'clearly committed.'",
+     "ask": "Where did the corn dog come from?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A hitchhiker climbed into seat nine around mile two and is still not accounted for.",
+     "ask": "What did you talk about with seat nine?"
+    },
+    {
+     "text": "The rental company wants the bike back by 5 p.m. It is 4:50 and you are uphill.",
+     "ask": "What is your route back?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "night-009",
+   "title": "Five Stars, Would Chase",
+   "charge": "You drove off in a taco truck, kept serving, and improved its reviews.",
+   "brief": "Tio Memo stepped out to buy limes. When he returned, the truck was gone. Over the next three hours its online rating rose from 3.9 to 4.8.",
+   "place": "Lot behind Fletcher Tire",
+   "time": "Friday, 7:15 p.m. to 10:30",
+   "known": [
+    "A new item appeared on the menu board.",
+    "The truck made stops at a church and a bowling alley.",
+    "The register is over by 63 dollars."
+   ],
+   "questions": [
+    "What was the new menu item?",
+    "Who cooked and who took orders?",
+    "What did you call yourselves at the window?",
+    "What did you run out of first?",
+    "Where did you park the longest?",
+    "What did you tell the customer who asked for Memo?"
+   ],
+   "followUps": [
+    "What price did you charge for the new item?",
+    "What did you burn?",
+    "Which reviewer mentioned you by name?",
+    "What did you do when you saw Memo on foot?"
+   ],
+   "evidence": [
+    {
+     "tag": "Online review",
+     "text": "Five stars: 'The one in the swim goggles cried over the onions and gave me extra cheese.'",
+     "ask": "Why were you wearing swim goggles?"
+    },
+    {
+     "tag": "Church bulletin",
+     "text": "The pastor thanks 'the young people with the truck' for a donation of 40 burritos.",
+     "ask": "What did the pastor give you in return?"
+    },
+    {
+     "tag": "Sticky note",
+     "text": "Left on the steering wheel in your handwriting: 'Memo, the salsa was too good to stop.'",
+     "ask": "What did you do with the salsa recipe?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Memo wants to hire you both, but only if you can recreate the new item right now.",
+     "ask": "What are the ingredients, in order?"
+    },
+    {
+     "text": "A food magazine is sending a photographer to shoot 'the two chefs' on Monday.",
+     "ask": "Where will you get a truck by Monday?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "night-010",
+   "title": "Keep Your Hands on the Hips",
+   "charge": "You started a conga line that ended in a different city.",
+   "brief": "A line that formed at a retirement dinner in Dayton was broken up eleven hours later outside a diner in Springfield. Forty-six people joined. Some have jobs.",
+   "place": "Dayton to Springfield, on foot",
+   "time": "Friday 9 p.m. to Saturday 8 a.m.",
+   "known": [
+    "The line crossed a car dealership and a creek.",
+    "A man joined in his bathrobe while taking out recycling.",
+    "The front of the line carried a floor lamp."
+   ],
+   "questions": [
+    "Who was at the front of the line?",
+    "What was in the leader's free hand at the start?",
+    "What did you chant to keep people moving?",
+    "Where did you stop to eat?",
+    "Who tried to leave the line, and how far did they get?",
+    "How did you cross the creek?"
+   ],
+   "followUps": [
+    "What did the man in the bathrobe do for a living?",
+    "Which turn was a mistake?",
+    "Who was directly behind your partner?",
+    "How did you get home from Springfield?"
+   ],
+   "evidence": [
+    {
+     "tag": "Diner check",
+     "text": "One table, 46 glasses of water, 45 plates of hash browns and one slice of lemon pie.",
+     "ask": "Who got the pie, and why them?"
+    },
+    {
+     "tag": "Missed calls",
+     "text": "A retiree's spouse called 29 times. The 30th call was answered by one of you.",
+     "ask": "What did you say to the spouse?"
+    },
+    {
+     "tag": "Overpass sighting",
+     "text": "At 3 a.m. the line is seen passing an overpass. Someone near the back is being carried on a cot.",
+     "ask": "Where did the cot come from?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The Springfield mayor wants to make it an annual event and needs a route by noon.",
+     "ask": "What is the route?"
+    },
+    {
+     "text": "Two people in the line have announced their engagement.",
+     "ask": "Who are they, and where were they standing?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "night-011",
+   "title": "Identical",
+   "charge": "You convinced a casino that you were identical twins, though you look nothing alike.",
+   "brief": "The Lucky Elk runs a Saturday Twins Night with half price buffet and a prize draw. Staff accepted your claim, then photographed you for the lobby wall.",
+   "place": "The Lucky Elk Casino, rewards desk",
+   "time": "Saturday, 7:45 p.m.",
+   "known": [
+    "You wore matching shirts that still have the fold creases.",
+    "Your birth dates are four years apart.",
+    "You won the grand prize, a sit-down water scooter."
+   ],
+   "questions": [
+    "What names did you register as twins?",
+    "How did you explain the height difference?",
+    "What matched besides the shirts?",
+    "What did you say was your twin thing?",
+    "What did your mother supposedly call you as a pair?",
+    "Where did you park the water scooter?"
+   ],
+   "followUps": [
+    "Who was born first, and by how many minutes?",
+    "What did you both order at the buffet?",
+    "Which question did the pit boss ask that stumped you?",
+    "What did you fill in as your family pet?"
+   ],
+   "evidence": [
+    {
+     "tag": "Lobby portrait",
+     "text": "A framed 16 by 20 of the two of you, cheek to cheek, over a brass plate: TWINS OF THE MONTH.",
+     "ask": "Who told you to stand like that?"
+    },
+    {
+     "tag": "Restroom eyebrow",
+     "text": "A single drawn-on eyebrow, smeared onto a paper towel, in the same shade as your partner's real one.",
+     "ask": "Whose face were you trying to copy, and how far did you get?"
+    },
+    {
+     "tag": "Twin affidavit",
+     "text": "A signed statement says you 'once felt the other stub a toe from Ohio.'",
+     "ask": "Whose toe, and what were they doing?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A real pair of twins is contesting the prize and demands a side by side mind reading.",
+     "ask": "What number is your partner thinking of, and why that one?"
+    },
+    {
+     "text": "The casino wants you in its television commercial next week, shirtless in the pool.",
+     "ask": "What do you tell them about your matching birthmark?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "night-012",
+   "title": "Final Answer",
+   "charge": "You swapped the answers on trivia night and defended every wrong one.",
+   "brief": "The Tuesday quizmaster's answer envelope was replaced. For six rounds, the county's strongest team was told that Canada has one lake. You argued it from your table.",
+   "place": "Finnegan's Pub, trivia night",
+   "time": "Tuesday, 8 p.m.",
+   "known": [
+    "The reigning champions, The Quizzards, finished last.",
+    "One of you stood on a chair to defend a date.",
+    "The quizmaster, Phil, now doubts himself about whales."
+   ],
+   "questions": [
+    "What was your team name?",
+    "Where was Phil when you took the envelope?",
+    "Which wrong answer did you fight hardest for?",
+    "Which relative did you say taught you the one about Canada's lake, and what is the lake called?",
+    "Who did the Quizzards' captain yell at?",
+    "What did the winners' certificate say under your team name?"
+   ],
+   "followUps": [
+    "What did you say whales are?",
+    "What did you do with the real answers?",
+    "Which question did you accidentally get right?",
+    "Who did you claim to have a degree from?"
+   ],
+   "evidence": [
+    {
+     "tag": "Phony encyclopedia",
+     "text": "A binder titled 'Facts, Official Edition' with your own handwriting on every page.",
+     "ask": "What is the entry under 'Napoleon'?"
+    },
+    {
+     "tag": "Bartender's tally",
+     "text": "Phil was served a free drink each time he agreed with you. He agreed seven times.",
+     "ask": "What was Phil drinking?"
+    },
+    {
+     "tag": "Chair footprint",
+     "text": "A clear sole print on a vinyl chair, beside a dropped index card reading 'say it with confidence.'",
+     "ask": "What were you saying from up there?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The regional finals have accepted your answers as correct and printed them in the program.",
+     "ask": "Which error are you most worried about?"
+    },
+    {
+     "text": "The Quizzards have a professor with them tonight and want a rematch on your whale claim.",
+     "ask": "What is your opening argument?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "night-013",
+   "title": "Lyle's Trophies",
+   "charge": "You woke up with thirty-one bowling trophies that belong to a man named Lyle.",
+   "brief": "Lyle Dombrowski came home from the night shift to a bare wall. The trophies were found in your living room, arranged by height, one wearing a hair net.",
+   "place": "Your living room rug",
+   "time": "Sunday, discovered 10 a.m.",
+   "known": [
+    "Lyle's front door was not forced.",
+    "Trophy number 14 is full of bean dip.",
+    "One of you is still wearing Lyle's league shirt."
+   ],
+   "questions": [
+    "Where did you meet Lyle?",
+    "How did you get the trophies home?",
+    "What did Lyle say you could have?",
+    "What is engraved on the biggest one?",
+    "What did you eat at Lyle's place?",
+    "What did you promise the trophies?"
+   ],
+   "followUps": [
+    "What name is stitched on the shirt?",
+    "Which trophy is missing its little bowler's arm?",
+    "Who let you into the house?",
+    "What is Lyle's cat called?"
+   ],
+   "evidence": [
+    {
+     "tag": "Bowling scoresheet",
+     "text": "A scoresheet from 3 a.m. shows Lyle wagering 'the whole wall' on one frame.",
+     "ask": "What happened in that frame?"
+    },
+    {
+     "tag": "Shopping cart",
+     "text": "A cart from a grocery twelve blocks away is parked in your hallway, lined with Lyle's bath mat.",
+     "ask": "Who pushed, and who rode?"
+    },
+    {
+     "tag": "Fridge whiteboard",
+     "text": "In shaky marker: 'Lyle is OK with this until Tuesday. Ask him about the ferret.'",
+     "ask": "What about the ferret?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Lyle does not remember any of it and says he only has thirty trophies.",
+     "ask": "Whose is the thirty-first?"
+    },
+    {
+     "text": "Lyle has asked to keep them at your place. His wife prefers the wall bare.",
+     "ask": "What terms do you agree to?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "night-014",
+   "title": "Strip of Four",
+   "charge": "You got locked in a photo booth overnight and used all the film.",
+   "brief": "The arcade manager opened up Monday to find 212 photo strips on the carpet. The booth takes only tokens. There were no tokens left in the building.",
+   "place": "Pinball Palace, photo booth",
+   "time": "Sunday closing to Monday 9 a.m.",
+   "known": [
+    "The booth curtain had been stapled shut from inside.",
+    "In several photos there are three pairs of shoes.",
+    "The last strip shows a handwritten will."
+   ],
+   "questions": [
+    "Who had the stapler when the curtain went shut?",
+    "Where did you get all the tokens?",
+    "What props did you have in there?",
+    "What did you eat overnight?",
+    "Which of you slept first?",
+    "What was the pose you did the most?"
+   ],
+   "followUps": [
+    "Who is named in the will, and what do they get?",
+    "What time did the panic start?",
+    "Whose shoes are the third pair?",
+    "What song did the arcade leave playing?"
+   ],
+   "evidence": [
+    {
+     "tag": "Photo strip 88",
+     "text": "Four frames: you, you, you holding a lit candle, an empty stool.",
+     "ask": "Where were the two of you when the fourth frame flashed?"
+    },
+    {
+     "tag": "Token trail",
+     "text": "The claw machine was tipped on its side and the change box pried with a plastic spork.",
+     "ask": "Where did the spork come from?"
+    },
+    {
+     "tag": "Stuffed walrus",
+     "text": "A prize walrus, value 900 tickets, found in the booth with a tie drawn on in eyeliner.",
+     "ask": "What role did the walrus play?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A local gallery wants to show all 212 strips and needs a title for the show.",
+     "ask": "What is it called, and what is the centerpiece?"
+    },
+    {
+     "text": "The night security guard says he let you out at midnight. You went back in.",
+     "ask": "What did you go back for?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "night-015",
+   "title": "The Lobby Awards",
+   "charge": "You held an unauthorized awards show in a hotel bar and gave out fourteen awards.",
+   "brief": "Guests of the Regency Motor Inn were handed envelopes at happy hour. There were speeches, a tribute montage and one walkout by a man passed over for Best Nodding.",
+   "place": "Regency Motor Inn lounge",
+   "time": "Thursday, 9:30 p.m.",
+   "known": [
+    "The statuettes were travel shampoo bottles on coasters.",
+    "A dental supply rep won twice.",
+    "The night auditor was enlisted to read nominees."
+   ],
+   "questions": [
+    "What was the show called?",
+    "What was the first award, and who won it?",
+    "Who hosted and who handed out trophies?",
+    "What did you use for the red carpet?",
+    "Which speech went longest?",
+    "What did the man who walked out say?"
+   ],
+   "followUps": [
+    "What was the final award of the night?",
+    "What did the winners receive besides a bottle?",
+    "Who was in the tribute montage?",
+    "What did you wear as formalwear?"
+   ],
+   "evidence": [
+    {
+     "tag": "Sealed envelope",
+     "text": "A fifteenth envelope, unopened, addressed to 'the woman by the ice machine.'",
+     "ask": "What was she going to win?"
+    },
+    {
+     "tag": "Front desk bill",
+     "text": "The inn charged room 309 for fourteen shampoos, eleven coasters and one bathrobe belt.",
+     "ask": "Whose room is 309, and what was the belt for?"
+    },
+    {
+     "tag": "Speech notes",
+     "text": "A winner's speech notes thank 'my late hamster, my chiropractor and these two legends.'",
+     "ask": "What did that winner win for?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The dental rep has put your award on his resume and listed you as a reference.",
+     "ask": "What will you say when his boss calls?"
+    },
+    {
+     "text": "The man who was passed over is back with a lawyer and a list of his nods.",
+     "ask": "What award do you invent to settle this?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "night-016",
+   "title": "Volunteer from the Audience",
+   "charge": "You performed a magic act, and the volunteer has not come back.",
+   "brief": "At open mic night, a Mr. Curtis Vail stepped into a refrigerator box. The sheet was lifted. The box was empty. That was nine days ago and his parking meter ran out.",
+   "place": "The Blue Lantern open mic",
+   "time": "Last Wednesday, 10:50 p.m.",
+   "known": [
+    "Your act had not been rehearsed past the first trick.",
+    "Curtis left his jacket and one half of a pretzel.",
+    "He has since liked one of your photos."
+   ],
+   "questions": [
+    "What were your stage names?",
+    "What was the magic word?",
+    "What did you use as a saw, or wand?",
+    "Where did you tell Curtis to go once the sheet dropped?",
+    "What did you say to the audience when he did not reappear?",
+    "What have you done with his jacket?"
+   ],
+   "followUps": [
+    "What trick came before this one?",
+    "What did Curtis whisper to you?",
+    "Where is the back door, and what is behind it?",
+    "How much did you get paid?"
+   ],
+   "evidence": [
+    {
+     "tag": "Postcard",
+     "text": "A card from a lake resort: 'Still waiting for the signal. Water is nice. C.V.'",
+     "ask": "What is the signal, and who was to give it?"
+    },
+    {
+     "tag": "Library book",
+     "text": "'Magic for Beginners,' with the vanishing chapter torn out and a chicken wing as a bookmark.",
+     "ask": "Which page did you stop at, and why?"
+    },
+    {
+     "tag": "Missing poster",
+     "text": "Curtis's wife has posted flyers. Under 'last seen with' is a detailed sketch of your cape.",
+     "ask": "What was the cape made of?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Curtis has reappeared inside your refrigerator box at home, a bit tanned.",
+     "ask": "What does he want for his trouble?"
+    },
+    {
+     "text": "Curtis's wife wants to volunteer next. She asks that it take longer.",
+     "ask": "How do you prepare the second act?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "night-017",
+   "title": "Three of Us Forever",
+   "charge": "You talked a bouncer into a matching tattoo, and there are three of you in the design.",
+   "brief": "Marcus, a doorman at Club Velour, had no tattoos at 11 p.m. By 1:30 he had a portrait of himself and two strangers on his calf, holding a banner.",
+   "place": "Needle and Thread Tattoo, open late",
+   "time": "Saturday, 1:10 a.m.",
+   "known": [
+    "Marcus had carded one of you twice earlier that night.",
+    "The banner is misspelled.",
+    "Marcus now calls you 'the cousins.'"
+   ],
+   "questions": [
+    "What does the banner say?",
+    "Where on your body is yours?",
+    "What are the three figures doing?",
+    "Who went first?",
+    "What did you say that finally convinced Marcus?",
+    "Who paid the artist?"
+   ],
+   "followUps": [
+    "How is the banner misspelled?",
+    "What is the extra animal in the corner?",
+    "Who held Marcus's hand?",
+    "What did you name the three of you?"
+   ],
+   "evidence": [
+    {
+     "tag": "Design sketch",
+     "text": "The first draft on a pizza box lid, with a note from the artist: 'Are you all SURE.'",
+     "ask": "What did you change from the first draft?"
+    },
+    {
+     "tag": "Aftercare sheet",
+     "text": "Three aftercare sheets, one signed with Marcus's full name and 'emergency contact: you two.'",
+     "ask": "Which of you did he list first, and why?"
+    },
+    {
+     "tag": "Club schedule",
+     "text": "Marcus has written you into Sunday's shift: 'cousins cover door, 9 to close.'",
+     "ask": "What will your door policy be?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Marcus's mother has seen it and wants to know which one of you is a bad influence.",
+     "ask": "What do you say to her?"
+    },
+    {
+     "text": "Marcus wants a second tattoo for the one-week anniversary.",
+     "ask": "What is the design this time?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "night-018",
+   "title": "Ticket Number 0042",
+   "charge": "You swapped every ticket at the coat check and sent two hundred people home in the wrong coat.",
+   "brief": "The Sterling Ballroom winter gala ended at midnight. A judge left in a letterman jacket. A college sophomore left in mink. The attendant has resigned by text.",
+   "place": "Sterling Ballroom coat check",
+   "time": "December 12, 11:15 p.m.",
+   "known": [
+    "The attendant stepped away for six minutes.",
+    "Forty-one sets of car keys went with the wrong coats.",
+    "One coat contained a live turtle."
+   ],
+   "questions": [
+    "How did you get behind the counter?",
+    "What did you tell the attendant to lure them away?",
+    "Who switched the tags and who watched?",
+    "Which coat did you keep?",
+    "What did you find in the best pocket?",
+    "When did you leave the ballroom?"
+   ],
+   "followUps": [
+    "What did you do about the turtle?",
+    "Whose coat were you wearing when you left?",
+    "What did you say to the woman looking for her mink?",
+    "Where did you put the spare tags?"
+   ],
+   "evidence": [
+    {
+     "tag": "Dry cleaning slip",
+     "text": "A dropped-off men's overcoat under your name, with 'contains soup' noted by the cleaner.",
+     "ask": "How did the soup get there?"
+    },
+    {
+     "tag": "Ticket stubs",
+     "text": "A pocketful of stubs, sorted into piles with rubber bands and labeled 'fancy' and 'less fancy.'",
+     "ask": "What made a coat fancy?"
+    },
+    {
+     "tag": "Fortune cookie",
+     "text": "A slip reading 'You will trade places with a stranger,' taped inside the coat check door.",
+     "ask": "Who taped it there, and after what meal?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Two guests who swapped coats found each other through them and are now dating. They want to meet you.",
+     "ask": "What story do you tell at their table?"
+    },
+    {
+     "text": "The judge has a hearing at nine and his reading glasses are in your coat.",
+     "ask": "How are you getting them to him?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "night-019",
+   "title": "Serenade Surveillance",
+   "charge": "You hired a mariachi band to follow an ex around for one evening.",
+   "brief": "Jordan P. reports that from 6 to 11 p.m. a five-piece band followed them to the pharmacy, a yoga class and a first date. The band says they were paid to stay ten feet back.",
+   "place": "All over the Eastgate district",
+   "time": "Tuesday, 6 p.m. to 11 p.m.",
+   "known": [
+    "The band accepted payment in three installments.",
+    "The trumpet player was told it was Jordan's birthday.",
+    "Jordan's date asked the band for one song and then stayed to chat."
+   ],
+   "questions": [
+    "Whose ex is Jordan?",
+    "What song were they told to play most?",
+    "What landmark did you put on the band's booking form?",
+    "What hat did you make the tuba player wear?",
+    "Which of you hid where during the yoga class?",
+    "What name did you book under?"
+   ],
+   "followUps": [
+    "What does Jordan still have of yours?",
+    "What did the band play in the pharmacy?",
+    "Who is Jordan's date?",
+    "What did you tell the band if Jordan asked who hired them?"
+   ],
+   "evidence": [
+    {
+     "tag": "Payment app memo",
+     "text": "A transfer of 140 dollars labeled 'for the thing about the blender.'",
+     "ask": "What is the thing about the blender?"
+    },
+    {
+     "tag": "Instrument case",
+     "text": "The yoga studio had a trumpet case at the lost and found with a class pass tucked under the handle.",
+     "ask": "What name did you put on the class pass?"
+    },
+    {
+     "tag": "Set list",
+     "text": "The band's paper has a fifth song added in your handwriting: 'encore if Jordan cries.'",
+     "ask": "Did Jordan cry, and what did you do?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Jordan loved it and wants to book the same band for your birthday.",
+     "ask": "What do you expect them to play at you?"
+    },
+    {
+     "text": "The band says you still owe for one hour and they are outside right now.",
+     "ask": "How are you paying?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "night-020",
+   "title": "Soup of the Day",
+   "charge": "You turned a hotel hot tub into soup.",
+   "brief": "The Palm Crest Hotel's rooftop tub was found at 104 degrees containing carrots, noodles and most of a ham. Guests describe it as good soup.",
+   "place": "Palm Crest Hotel, rooftop",
+   "time": "Saturday, 1 a.m. to 5 a.m.",
+   "known": [
+    "A canoe paddle was found leaning on the rail.",
+    "Seven guests had a bowl and two had seconds.",
+    "The hotel kitchen is short one sack of onions."
+   ],
+   "questions": [
+    "What did you put on top of each bowl?",
+    "What was the first ingredient in?",
+    "What did you serve it in?",
+    "Who seasoned it, and with what?",
+    "What did you wear as a chef?",
+    "What did you tell the man who wanted to get in?"
+   ],
+   "followUps": [
+    "Where did the ham come from?",
+    "What did the soup need more of?",
+    "Who was still sitting in the tub when you started?",
+    "What did you name the recipe?"
+   ],
+   "evidence": [
+    {
+     "tag": "Recipe on a robe",
+     "text": "A hotel robe sleeve lists measurements in pen, ending with '1 shoe? NO.'",
+     "ask": "Whose shoe was the question?"
+    },
+    {
+     "tag": "Noodle shipment",
+     "text": "Forty pounds of egg noodles, delivered to the lobby at 12:40 a.m. and signed for by 'Head Chef.'",
+     "ask": "Who signed, and how did you pay?"
+    },
+    {
+     "tag": "Comment from 512",
+     "text": "Room 512 rated the stay ten out of ten and asked whether the soup returns Tuesday.",
+     "ask": "What did you tell room 512 that night?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The hotel's own chef tasted it and is demanding the recipe under threat of charges.",
+     "ask": "What is the secret ingredient?"
+    },
+    {
+     "text": "The pool man added chlorine at 6 a.m. and a guest has arrived asking for leftovers.",
+     "ask": "What do you serve him instead?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "night-021",
+   "title": "She Said Table Nine",
+   "charge": "You got proposed to by mistake in a restaurant and said yes.",
+   "brief": "A nervous man named Brett got down on one knee at the wrong table at Luigi's. One of you accepted. The other one began crying and ordered champagne on his card.",
+   "place": "Luigi's Trattoria, table nine",
+   "time": "Friday, February 13, 8:15 p.m.",
+   "known": [
+    "Brett had removed his glasses to look sincere.",
+    "The ring is a size six and is still on a finger.",
+    "Brett's actual girlfriend watched from table four."
+   ],
+   "questions": [
+    "Which one of you said yes?",
+    "What did Brett say in the proposal?",
+    "What did the other one tell the waiter?",
+    "What dessert arrived?",
+    "Whose phone did you call to share the news?",
+    "What date did you set?"
+   ],
+   "followUps": [
+    "What did you say the story of how you met was?",
+    "What did the girlfriend at table four order?",
+    "When exactly did Brett put his glasses back on?",
+    "Which finger is the ring stuck on?"
+   ],
+   "evidence": [
+    {
+     "tag": "Dessert plate",
+     "text": "A plate reading 'Congratulations Brett and' followed by a smear where a name was rewritten twice.",
+     "ask": "What name did you give the kitchen?"
+    },
+    {
+     "tag": "Welcome video",
+     "text": "Brett's parents sent a tearful welcome to the family, mentioning your 'lovely career in falconry.'",
+     "ask": "What did you tell Brett about falconry?"
+    },
+    {
+     "tag": "Butter wrapper",
+     "text": "Three torn butter pats on the floor beside a ring box smeared with grease.",
+     "ask": "What were you trying to do with the butter?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Brett's girlfriend wants to be in the wedding party. She seems relieved.",
+     "ask": "What role do you give her?"
+    },
+    {
+     "text": "Brett's grandmother has sent her wedding dress by courier.",
+     "ask": "Who is wearing it, and when?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  }
+ ]
+}

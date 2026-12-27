@@ -1,0 +1,1185 @@
+{
+ "schema": 1,
+ "version": 1,
+ "lang": "en",
+ "category": "celebrity",
+ "pack": "celebrity",
+ "cases": [
+  {
+   "id": "celebrity-001",
+   "title": "Wrong Detail",
+   "charge": "You posed as a pop star's security team and guarded the wrong person all night.",
+   "brief": "Singer Kiki Valance walked into the Starlite Arena alone and unbothered. A dental hygienist named Marcy was escorted everywhere, including a bathroom, by two people in blazers.",
+   "place": "Starlite Arena, loading dock",
+   "time": "Friday, 6:30 p.m. to 1 a.m.",
+   "known": [
+    "Your earpieces were connected to nothing.",
+    "Marcy was told to keep her head down and did, for six hours.",
+    "One of you tackled a man holding a churro."
+   ],
+   "questions": [
+    "What made you think Marcy was Kiki?",
+    "What code name did you give her?",
+    "What did you say to the arena staff to get in?",
+    "Where did you take Marcy for dinner?",
+    "Who tackled the churro man?",
+    "What color were your blazers?"
+   ],
+   "followUps": [
+    "What did you make Marcy autograph?",
+    "Which car did you put her in, and whose was it?",
+    "What did you confiscate at the door?",
+    "Which of you cried during the encore?"
+   ],
+   "evidence": [
+    {
+     "tag": "Dental floss",
+     "text": "Marcy left each of you a sample box of floss with 'Thank you for keeping me safe, finally' written on top.",
+     "ask": "What did she mean by 'finally'?"
+    },
+    {
+     "tag": "Walkie log",
+     "text": "A radio check at 9:02 p.m. reads: 'Subject requests nachos. Subject says she can walk to the counter herself.'",
+     "ask": "What happened after the nachos?"
+    },
+    {
+     "tag": "Blazer lining",
+     "text": "One blazer still has a rental tag from a funeral home, due back Monday.",
+     "ask": "Which funeral home, and who did you tell them had died?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Kiki Valance saw how you treated Marcy and wants to hire you, starting tonight.",
+     "ask": "What is your first security rule?"
+    },
+    {
+     "text": "Marcy has declared she will only go to work with her detail.",
+     "ask": "What do you do while she cleans teeth?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-002",
+   "title": "Best Supporting Roll",
+   "charge": "You stole a major acting award, and it has been holding your toilet paper.",
+   "brief": "Actor Dashiell Crane's golden statuette vanished from the Gala after-party. It was recognized in a mirror selfie one of you posted from a very small bathroom.",
+   "place": "Your apartment bathroom",
+   "time": "Missing since 1:12 a.m. Sunday",
+   "known": [
+    "The statuette holds two rolls and a spare.",
+    "The nameplate has been covered with a sticker of a strawberry.",
+    "Your dinner guests have complimented it."
+   ],
+   "questions": [
+    "How did you get into the after-party?",
+    "What did you carry the award out in?",
+    "Who put the first roll on it?",
+    "Which speech did you give in the bathroom?",
+    "What is it standing on?",
+    "What did you tell guests it was?"
+   ],
+   "followUps": [
+    "What did Dashiell Crane say to you at the party?",
+    "Which of you held it in the rideshare?",
+    "What else from the party is in your apartment?",
+    "Where did the strawberry sticker come from?"
+   ],
+   "evidence": [
+    {
+     "tag": "Rideshare rating",
+     "text": "Your driver gave two stars: 'They thanked the Golden Laurel committee and a guy named Phil. Twice.'",
+     "ask": "Who is Phil?"
+    },
+    {
+     "tag": "Gala napkin",
+     "text": "A napkin in your coat reads 'IOU one (1) trophy' in the actor's handwriting, or a good copy of it.",
+     "ask": "What did you give him for the IOU?"
+    },
+    {
+     "tag": "Plumber's note",
+     "text": "Your plumber left a card: 'Nice trophy. Tightened the base. Also found an earring in the drain.'",
+     "ask": "Whose earring is that?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Crane has seen the selfie and says it has never looked more useful. He wants to visit.",
+     "ask": "What are you serving him?"
+    },
+    {
+     "text": "The awards committee needs it back by Monday, engraved with your names.",
+     "ask": "What does the engraving say?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-003",
+   "title": "Chef's Surprise",
+   "charge": "You told a famous chef on live television that you were his long-lost children.",
+   "brief": "Chef Marcel Dupont was browning butter for two million viewers when two audience members stood up holding a baby photo. He cried into the risotto.",
+   "place": "Studio 4, 'Dupont Tonight'",
+   "time": "Wednesday, 7:19 p.m., live",
+   "known": [
+    "The baby photo is of one baby, and there are two of you.",
+    "You claimed your mother was a fishmonger in Marseille.",
+    "He has since asked you to taste something on camera."
+   ],
+   "questions": [
+    "What was your mother's name?",
+    "What year did you say you were born?",
+    "Which dish did you claim to remember?",
+    "Who stood up first?",
+    "Which of you inherited his nose, according to you?",
+    "What did you say you wanted from him?"
+   ],
+   "followUps": [
+    "What accent did you attempt?",
+    "Where did the baby photo come from?",
+    "What did the floor manager mouth at you?",
+    "What French word did you get wrong?"
+   ],
+   "evidence": [
+    {
+     "tag": "Recipe tattoo",
+     "text": "Makeup staff say one of you drew his signature sauce recipe on your forearm in eyeliner before the show.",
+     "ask": "What did you leave out of the recipe?"
+    },
+    {
+     "tag": "Audience ticket",
+     "text": "Your ticket stubs for the taping are stapled to a printout of the chef's home address.",
+     "ask": "What were you planning at his house?"
+    },
+    {
+     "tag": "Gift knife",
+     "text": "The chef mailed a $400 knife engraved 'For my children' and the initials he believes are yours.",
+     "ask": "Who gets the knife?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A third long-lost child has come forward. She looks exactly like him.",
+     "ask": "What is your story for your new sister?"
+    },
+    {
+     "text": "The chef has booked a live DNA test for Sunday, between the fish and the soufflé.",
+     "ask": "How are you getting out of Sunday?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-004",
+   "title": "The Third Half",
+   "charge": "You sold a movie star's half-eaten sandwich, and then the other two halves.",
+   "brief": "Bidders paid for the pastrami on rye of actress Ramona Vale, abandoned at Izzy's Deli. Three separate buyers now own a half of the same sandwich.",
+   "place": "Izzy's Deli, booth 6",
+   "time": "Lunch on Monday, then ongoing",
+   "known": [
+    "All three halves have the same bite mark shape.",
+    "The third half is turkey.",
+    "A certificate of authenticity was stamped with a bottle cap."
+   ],
+   "questions": [
+    "How did you get the sandwich off the table?",
+    "What did the first half sell for?",
+    "Who made the third half?",
+    "Whose teeth made the bite mark on the fakes?",
+    "Where were the halves stored?",
+    "What did the certificate say?"
+   ],
+   "followUps": [
+    "What did you eat from the original while no one looked?",
+    "Which buyer showed up in person?",
+    "What name did you use as the authenticator?",
+    "What mustard did you use to match?"
+   ],
+   "evidence": [
+    {
+     "tag": "Deli order slip",
+     "text": "A slip in your handwriting: 'Pastrami, rye, make it look sad. No pickle, pickles look hopeful.'",
+     "ask": "What did the counter man say about 'sad'?"
+    },
+    {
+     "tag": "Freezer label",
+     "text": "A freezer bag is labeled 'Ramona 2,' and behind it is another labeled 'Ramona 7.'",
+     "ask": "Where are halves three through six?"
+    },
+    {
+     "tag": "Appraiser email",
+     "text": "A collector's appraiser says the lettuce on half one is from a chain that closed in 2019.",
+     "ask": "How do you explain the lettuce?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Ramona Vale says she was at a yoga retreat in Sedona all of Monday.",
+     "ask": "So who was in booth 6?"
+    },
+    {
+     "text": "A museum in Reno wants to display all halves together and has asked for your notes.",
+     "ask": "What is the plaque going to say?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-005",
+   "title": "His Life, Your Words",
+   "charge": "You wrote a country legend's memoir without telling him, and he says it is accurate.",
+   "brief": "'Boots on the Dashboard' by Hollis Ray Tate is a bestseller. Tate, 71, has not written a word. He has confirmed every page, including the ones you made up.",
+   "place": "Your kitchen table, one laptop",
+   "time": "January through April, nights",
+   "known": [
+    "Chapter four describes a mule he has never mentioned in public.",
+    "You mailed the manuscript with his home return address.",
+    "Tate has started telling your stories on stage."
+   ],
+   "questions": [
+    "What is the mule's name?",
+    "Who wrote the chapter about his first wife?",
+    "Where did you say he wrote his biggest hit?",
+    "What is the strangest thing you made up?",
+    "What did you do with the advance check?",
+    "What did you eat while writing?"
+   ],
+   "followUps": [
+    "Which chapter did you argue about longest?",
+    "What did you name the second mule?",
+    "Which of you does his voice, and say a line?",
+    "What did he thank you for, without knowing why?"
+   ],
+   "evidence": [
+    {
+     "tag": "Fan voicemail",
+     "text": "A woman from Amarillo says she was at the truck stop in chapter nine and you got the pie flavor wrong.",
+     "ask": "What flavor did you print?"
+    },
+    {
+     "tag": "Guitar pick",
+     "text": "A pick engraved 'thank you, ghosts' arrived at your door in a biscuit tin.",
+     "ask": "How did he find out where you live?"
+    },
+    {
+     "tag": "Draft margin note",
+     "text": "In the margin, one of you wrote 'too sad, give him a dog' and the other wrote 'THREE dogs.'",
+     "ask": "What happened to the dogs in the final draft?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Tate wants volume two, and he says this time he will supply nothing at all.",
+     "ask": "How does volume two begin?"
+    },
+    {
+     "text": "A film studio wants the mule. Tate says the mule is real and in his yard.",
+     "ask": "What will you tell them the mule can do?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-006",
+   "title": "Very Still",
+   "charge": "You stood in a wax museum as wax figures for six hours.",
+   "brief": "Hall C of the Marlowe Wax Museum gained two exhibits labeled 'Unknown Couple, 1990s.' A visitor posted a review of one of you, giving three stars for realism.",
+   "place": "Marlowe Wax Museum, Hall C",
+   "time": "Saturday, 10 a.m. to 4 p.m.",
+   "known": [
+    "A velvet rope was moved to include you.",
+    "A tour guide invented a biography for one of you.",
+    "One figure was seen scratching its ankle."
+   ],
+   "questions": [
+    "What pose did you each hold?",
+    "What were you wearing?",
+    "Who did the tour guide say you were?",
+    "Who scratched, and when?",
+    "Where did you go to the bathroom?",
+    "Which famous wax figure stood next to you?"
+   ],
+   "followUps": [
+    "What did the review complain about?",
+    "What did a child put in your hand?",
+    "Which of you sneezed, and what did you do about it?",
+    "What time did you finally move, and who saw?"
+   ],
+   "evidence": [
+    {
+     "tag": "Visitor photo",
+     "text": "A tourist's photo shows one of you being posed with a funnel cake against your shoulder.",
+     "ask": "Did you eat it, and how?"
+    },
+    {
+     "tag": "Janitor's log",
+     "text": "The janitor logged: 'Dusted new figure. Figure said thank you. Not paid enough to look into.'",
+     "ask": "What else did you say to the janitor?"
+    },
+    {
+     "tag": "Placard",
+     "text": "Your placard reads in marker: 'Do not touch. Very delicate. Has been through a lot.'",
+     "ask": "Who wrote the placard, and about whom?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The museum wants you back as permanent exhibits, with a lunch break of nine minutes.",
+     "ask": "What would you negotiate first?"
+    },
+    {
+     "text": "A real celebrity has bought your figure for her foyer.",
+     "ask": "Who is coming to pick you up, and what happens?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-007",
+   "title": "Alternate Ending",
+   "charge": "You leaked a fake movie ending so good the studio had to film it.",
+   "brief": "Your anonymous post claimed the space saga 'Orbit's Edge' ends with the captain opening a bakery. Fans loved it. Reshoots cost $31 million.",
+   "place": "A library computer, terminal 3",
+   "time": "Posted Tuesday, 3:02 a.m.",
+   "known": [
+    "The post was signed 'A Very Real Insider.'",
+    "It included a photo of a set made of cereal boxes.",
+    "The director now says the bakery was his idea."
+   ],
+   "questions": [
+    "What is the bakery called in your post?",
+    "Who says the last line, and what is it?",
+    "What did you claim your job was on the set?",
+    "Who typed, and who talked?",
+    "What did you use for the bakery's front window?",
+    "What happens to the alien in your version?"
+   ],
+   "followUps": [
+    "What did you drink at the library at 3 a.m.?",
+    "Which part did you delete before posting?",
+    "Which actor did you say cried?",
+    "What did you name yourself in the replies?"
+   ],
+   "evidence": [
+    {
+     "tag": "Library fine",
+     "text": "Your library account has a $6 fine and a note: 'Please stop printing the storyboards.'",
+     "ask": "What was on storyboard number one?"
+    },
+    {
+     "tag": "Studio bouquet",
+     "text": "A gift basket from the studio head holds a single croissant and a nondisclosure agreement.",
+     "ask": "What did you ask for before signing?"
+    },
+    {
+     "tag": "Cereal box set",
+     "text": "A box of bran flakes with a painted porthole was found in your recycling, labeled 'Scene 80.'",
+     "ask": "What happens in Scene 80?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The studio has bought the sequel and needs the plot from you by 9 a.m.",
+     "ask": "Where does the bakery expand?"
+    },
+    {
+     "text": "A man named Vernon says he wrote that ending in 2004 and has the napkin.",
+     "ask": "How did you meet Vernon?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-008",
+   "title": "Better Behaved Biscuit",
+   "charge": "You swapped a socialite's tiny dog for an identical, better-behaved tiny dog.",
+   "brief": "Countess Lulu von Harbor brought Biscuit to the charity tea. She left with a dog that sat when asked, which Biscuit has never done in nine years.",
+   "place": "Harbor Yacht Club, tea tent",
+   "time": "Sunday, 3:40 p.m.",
+   "known": [
+    "The new dog knows how to shake hands.",
+    "Your purse or backpack was seen moving on its own.",
+    "One of you bought a pink rhinestone collar that morning."
+   ],
+   "questions": [
+    "What is the replacement dog's real name?",
+    "Where did you find it?",
+    "What was Biscuit carried out in?",
+    "Who distracted the Countess, and how?",
+    "What did Biscuit chew at your place?",
+    "What treat did you use?"
+   ],
+   "followUps": [
+    "What did Biscuit do in your car?",
+    "Which of you got bitten, and where?",
+    "What did you tell the Countess about her dog's posture?",
+    "What side of the face has the little spot?"
+   ],
+   "evidence": [
+    {
+     "tag": "Bite report",
+     "text": "An urgent care form lists 'small dog bite to the thumb' under a name that belongs to a soap company.",
+     "ask": "Why did you give that name?"
+    },
+    {
+     "tag": "Grooming invoice",
+     "text": "A salon charged you $55 to dye one dog ear the exact shade of 'toasted almond.'",
+     "ask": "Which ear, and why was it needed?"
+    },
+    {
+     "tag": "Couch cushion",
+     "text": "A cushion with the Yacht Club crest is now in your living room, shredded.",
+     "ask": "How did the cushion get to your house?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The Countess says the new Biscuit is perfect and will not take the old one back.",
+     "ask": "What are you doing with the original Biscuit?"
+    },
+    {
+     "text": "The replacement dog has won a local show and is now insured for $80,000.",
+     "ask": "What is its winning trick?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-009",
+   "title": "Twenty-Two Minutes",
+   "charge": "You walked on stage and accepted somebody else's award, with a very long speech.",
+   "brief": "Best Sound Design went to a man in Norway who could not attend. Two strangers took the podium for twenty-two minutes and thanked their landlord.",
+   "place": "Regal Theater, center stage",
+   "time": "Saturday, 9:51 p.m.",
+   "known": [
+    "The orchestra tried to play you off four times.",
+    "One of you took a phone call during the speech.",
+    "The trophy was passed back and forth like a hot dish."
+   ],
+   "questions": [
+    "Who did you thank first?",
+    "What did you say the sound was?",
+    "Who was on the phone, and what did they want?",
+    "Which of you cried first?",
+    "What did you say to the man with the baton?",
+    "How did you get off the stage?"
+   ],
+   "followUps": [
+    "What did you claim your childhood was like?",
+    "Which actor in the front row did you call out?",
+    "What did you ask the audience to do?",
+    "What did your landlord get mentioned for?"
+   ],
+   "evidence": [
+    {
+     "tag": "Teleprompter log",
+     "text": "At minute fifteen, the prompter operator typed: PLEASE. MY DAUGHTER IS WAITING IN THE CAR.",
+     "ask": "How did you answer the prompter?"
+    },
+    {
+     "tag": "Crumpled speech",
+     "text": "A speech on a diner placemat lists 'Mom, the Norway guy, the pancakes' with a line through 'the Norway guy.'",
+     "ask": "What is the story with the pancakes?"
+    },
+    {
+     "tag": "Fan mail",
+     "text": "A man wrote that your speech got him to call his brother after nine years.",
+     "ask": "What did you say about brothers?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The Norwegian winner has flown in and would like to hear the whole speech again.",
+     "ask": "How does it begin?"
+    },
+    {
+     "text": "Your speech was nominated for Best Speech and you must accept it tonight.",
+     "ask": "What is your two-sentence acceptance?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-010",
+   "title": "Nobody Like Gordon",
+   "charge": "You started a fan club for a man who was not famous, and now he is.",
+   "brief": "Gordon Pfeiffer sold insurance in Dayton until your newsletter. He now has 80,000 fans, a tour bus and a restraining order against a lookalike.",
+   "place": "Dayton, outside Pfeiffer Insurance",
+   "time": "Since March 9",
+   "known": [
+    "You printed T-shirts that say 'Gordon Did That.'",
+    "Gordon was not informed until the second parade.",
+    "Your first meeting was in the back of a pancake house."
+   ],
+   "questions": [
+    "Where did you first see Gordon?",
+    "What is Gordon famous for, according to the club?",
+    "What is the club's handshake?",
+    "Who is president and who is treasurer?",
+    "What does Gordon order for lunch?",
+    "What did Gordon say when he found out?"
+   ],
+   "followUps": [
+    "What did the membership fee buy?",
+    "Which of you has Gordon's face somewhere permanent?",
+    "What is the fan club's song called?",
+    "What happened at the lookalike contest?"
+   ],
+   "evidence": [
+    {
+     "tag": "Newsletter #4",
+     "text": "Issue four reports that Gordon once parallel parked 'on the first attempt, in rain, with children watching.'",
+     "ask": "What is in issue five?"
+    },
+    {
+     "tag": "Parade permit",
+     "text": "A city permit for a 'procession honoring a man' is signed by one of you as 'Gordon's people.'",
+     "ask": "What floats were in the procession?"
+    },
+    {
+     "tag": "Gordon's note",
+     "text": "A sticky note from Gordon: 'My wife thinks you two are a religion. Please call her.'",
+     "ask": "What did you tell his wife?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Gordon has fired you as fan club heads and hired a professional.",
+     "ask": "What secret will you hold over Gordon?"
+    },
+    {
+     "text": "Gordon has been asked to host an awards show and cannot do anything without you.",
+     "ask": "What is Gordon's opening joke?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-011",
+   "title": "Wrong Address, Right Cake",
+   "charge": "You gave a rock band's tour bus the wrong address, and they played a birthday party.",
+   "brief": "The Molten Ferrets were booked for a stadium. They performed a 55-minute set in a backyard for Tyler, who turned seven and asked them to turn it down.",
+   "place": "88 Fern Way, beside the trampoline",
+   "time": "Saturday, 2:00 to 2:55 p.m.",
+   "known": [
+    "You were wearing crew vests with the price still on.",
+    "Tyler's mother thought she had hired a clown.",
+    "The drummer ate nine juice boxes."
+   ],
+   "questions": [
+    "How did you get onto the tour bus?",
+    "What did you tell the driver to look for at the curb?",
+    "What is Tyler to you?",
+    "What did you tell Tyler's mother?",
+    "What song did the band open with?",
+    "What did they eat afterward?"
+   ],
+   "followUps": [
+    "What did the singer autograph?",
+    "Which of you sang backup, and how did it go?",
+    "What did Tyler's grandmother do during the solo?",
+    "What did you promise the band's manager?"
+   ],
+   "evidence": [
+    {
+     "tag": "Set list",
+     "text": "The band's set list has 'Happy Birthday (heavy)' written in and 'Bouncy Castle Jam' underlined.",
+     "ask": "What happened during the castle song?"
+    },
+    {
+     "tag": "Juice box invoice",
+     "text": "The manager billed you $2,300 for tour delays, minus $8 for snacks provided by the child.",
+     "ask": "How are you paying it off?"
+    },
+    {
+     "tag": "School essay",
+     "text": "Tyler's 'My Best Day' essay says you told him the band 'owes you from before.'",
+     "ask": "What do they owe you?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The band loved the gig and is now only playing children's parties, with you as agents.",
+     "ask": "What is your booking fee?"
+    },
+    {
+     "text": "Tyler's friend Maya turns eight Saturday and her mom has already printed invitations.",
+     "ask": "What did you promise for Maya?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-012",
+   "title": "Not the Stunt Team",
+   "charge": "You let a film set believe you were stunt doubles until the helicopter showed up.",
+   "brief": "On the set of 'Fury Bridge,' two visitors on a lot tour were handed helmets and harnesses. They filled out waivers, ate lunch and only objected at 800 feet.",
+   "place": "Meridian Studios, lot 9",
+   "time": "Monday, 8 a.m. to 3:17 p.m.",
+   "known": [
+    "You claimed to have trained together in New Zealand.",
+    "One of you fell off a chair before any stunts began.",
+    "The lead actor asked for your advice."
+   ],
+   "questions": [
+    "What did you say your last film was?",
+    "What advice did you give the lead actor?",
+    "What name did you put on the waiver?",
+    "Who got the harness that fit?",
+    "What did you have for lunch at the catering table?",
+    "What did you say when you saw the helicopter?"
+   ],
+   "followUps": [
+    "What fake injury did you describe?",
+    "Which of you did a warm-up, and what did it look like?",
+    "What did the director shout through the megaphone?",
+    "What did you hold onto, and for how long?"
+   ],
+   "evidence": [
+    {
+     "tag": "Helmet camera",
+     "text": "Helmet audio records one of you saying, 'If we die, you have to tell them it was my idea.'",
+     "ask": "What did the other one answer?"
+    },
+    {
+     "tag": "Stunt pay stub",
+     "text": "A stub for $1,100 is made out to 'Chip and Rocco.' Neither of you is Chip.",
+     "ask": "Who is Rocco, and where is Chip?"
+    },
+    {
+     "tag": "Director's notes",
+     "text": "The dailies are marked 'Keep this. The screaming is incredible. Ask them for sequel.'",
+     "ask": "What did you scream?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The real stunt doubles have arrived and want to learn your technique.",
+     "ask": "What is your technique called?"
+    },
+    {
+     "text": "The next scene is underwater, and both of you have signed up.",
+     "ask": "Which of you admits you can't swim, and how?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-013",
+   "title": "Hall of Signatures",
+   "charge": "You signed three thousand autographs as a retired quarterback.",
+   "brief": "Card show fans lined up for Buck Danner, Hall of Famer, twelve seasons. The man at the table was one of you. The other one collected $40 a signature.",
+   "place": "Pinewood Convention Center, table 14",
+   "time": "Saturday, 9 a.m. to 6 p.m.",
+   "known": [
+    "The jersey was two sizes too large and had a mustard stain.",
+    "A fan asked about the '91 championship and got a long answer.",
+    "The real Buck Danner lives twelve minutes away."
+   ],
+   "questions": [
+    "Who was Buck, and who was the handler?",
+    "What did you say about the '91 championship?",
+    "Where did the jersey come from?",
+    "What did you say was your bad knee?",
+    "What did you use as a cash box?",
+    "What did you sign besides footballs?"
+   ],
+   "followUps": [
+    "Who was your longtime teammate, by name?",
+    "Which fan cried, and what did you tell them?",
+    "What did Buck order for lunch?",
+    "How did you spell Danner wrong?"
+   ],
+   "evidence": [
+    {
+     "tag": "Signed football",
+     "text": "A ball reads 'Go Team! Love, Buck' with a tiny drawing of a heart and the date of your anniversary.",
+     "ask": "Why did you write that date?"
+    },
+    {
+     "tag": "Physical therapy card",
+     "text": "A fan gave you the card of his therapist, who specializes in your made-up knee.",
+     "ask": "What injury did you describe to him?"
+    },
+    {
+     "tag": "Local news clip",
+     "text": "A reporter asks Buck to throw a pass. The ball lands in a nacho stand.",
+     "ask": "What did you blame the throw on?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The real Buck Danner is at the end of the line, holding a ball and $40.",
+     "ask": "What do you write on his ball?"
+    },
+    {
+     "text": "The high school wants Buck to coach Friday night.",
+     "ask": "What is the name of your first play?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-014",
+   "title": "Uncle Lou Rising",
+   "charge": "You convinced photographers that your uncle is a movie star, and now he has an agent.",
+   "brief": "Lou Marcucci, 64, sells aluminum siding. After your tip, eleven photographers followed him to a tire shop. He now wears sunglasses at dinner and 'does not do nights.'",
+   "place": "Valley Tire and outward",
+   "time": "Since the second week of May",
+   "known": [
+    "You gave the photographers the stage name 'Lucian.'",
+    "Uncle Lou practiced waving in your driveway.",
+    "A magazine reported he was 'spotted with a mystery woman,' his sister."
+   ],
+   "questions": [
+    "What movie is Lucian famous for?",
+    "Who made the call to the photographers?",
+    "What did Uncle Lou wear to the tire shop?",
+    "What is his catchphrase?",
+    "What did the agent want first?",
+    "What did your family pay you to stop?"
+   ],
+   "followUps": [
+    "What role does Lou say should've won him a Golden Laurel?",
+    "What did you tell his wife?",
+    "What did you teach him to say about his craft?",
+    "Which of you carries his bottled water?"
+   ],
+   "evidence": [
+    {
+     "tag": "Contract",
+     "text": "A contract for a denture commercial has a line reading 'nephew and niece, ten percent each.'",
+     "ask": "What did you do to earn ten percent?"
+    },
+    {
+     "tag": "Magazine cover",
+     "text": "A tabloid photo shows Lou feeding a goose with the headline 'STAR'S SECRET GRIEF.'",
+     "ask": "What was Lou grieving, according to you?"
+    },
+    {
+     "tag": "Makeup receipt",
+     "text": "A drugstore receipt for hair dye 'Midnight Walnut' is signed by one of you.",
+     "ask": "Who did the dyeing, and where?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A studio has cast Lou as the lead and needs to see his previous work.",
+     "ask": "What will you show them?"
+    },
+    {
+     "text": "Lou says he is moving to Los Angeles and taking you with him as assistants.",
+     "ask": "What excuse keeps you home?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-015",
+   "title": "Vote the Host",
+   "charge": "You rigged a reality show so that the host got voted off.",
+   "brief": "On 'Castaway Kitchen,' the contestants wrote one name on their coconuts. It was Chad Sterling, the host, who has been living in a tent since.",
+   "place": "Catalina set, tribal firepit",
+   "time": "Episode 11, at sunset",
+   "known": [
+    "You were working the craft services table.",
+    "Every coconut ballot was written with the same purple marker.",
+    "Chad's parking spot now has your name on it."
+   ],
+   "questions": [
+    "What did Chad do to deserve it?",
+    "How did you reach the contestants?",
+    "What did you bribe them with?",
+    "Who held the marker?",
+    "What did Chad say as he left?",
+    "Who is hosting now?"
+   ],
+   "followUps": [
+    "What was on the snack table that week?",
+    "Which contestant nearly told Chad?",
+    "What signal meant 'do it'?",
+    "What did you keep from Chad's trailer?"
+   ],
+   "evidence": [
+    {
+     "tag": "Purple marker",
+     "text": "A purple marker found in your apron still smells like grape and is labeled 'PROPERTY OF CHAD.'",
+     "ask": "When did you take Chad's marker?"
+    },
+    {
+     "tag": "Snack invoice",
+     "text": "Craft services billed $900 for 'emergency nachos, contestants only, after midnight.'",
+     "ask": "What did the contestants promise at midnight?"
+    },
+    {
+     "tag": "Tent note",
+     "text": "A note pinned to Chad's tent reads 'I know it was the two with the melon baller.'",
+     "ask": "Why a melon baller?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Ratings doubled. The network wants you to vote off the executive next.",
+     "ask": "How will you get the executive to the island?"
+    },
+    {
+     "text": "Chad has been invited back as a contestant and has asked to be your partner.",
+     "ask": "What did you promise Chad to keep quiet?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-016",
+   "title": "Her Own Tub",
+   "charge": "You auctioned your aunt's bathtub as a pop star's bathtub.",
+   "brief": "A clawfoot tub sold for $17,400 as the one in which Sunny Delacroix wrote 'Tell Me Tuesday.' It was in your aunt's house on Pine Road until last week.",
+   "place": "Pine Road, upstairs, then online",
+   "time": "Listed Monday at 11:59 p.m.",
+   "known": [
+    "The listing showed a candle and a notebook on the rim.",
+    "Your aunt believes the tub is being re-enameled.",
+    "A lock of blonde doll hair is taped under the faucet."
+   ],
+   "questions": [
+    "What color did you tell your aunt the tub would be when it came back?",
+    "Who carried the tub downstairs?",
+    "What did you say Sunny used to write the song title on the tub?",
+    "What is written on the fake certificate?",
+    "What did you buy with the money?",
+    "What is left in the bathroom now?"
+   ],
+   "followUps": [
+    "What broke on the stairs?",
+    "Whose handwriting is in the notebook?",
+    "What song lyric did you invent for the listing?",
+    "What did the winning bidder ask about the drain?"
+   ],
+   "evidence": [
+    {
+     "tag": "Moving truck photo",
+     "text": "A neighbor's photo shows the tub in the back of a flower delivery van, with one of you sitting in it.",
+     "ask": "Who was sitting in the tub, and why?"
+    },
+    {
+     "tag": "Buyer's letter",
+     "text": "The buyer writes that he bathes nightly and has 'felt her presence,' plus a sock that is not his.",
+     "ask": "Whose sock is that?"
+    },
+    {
+     "tag": "Aunt's postcard",
+     "text": "A postcard from your aunt asks: 'Is my tub enameled yet? The Hendersons are coming to shower.'",
+     "ask": "What did you write back?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Sunny Delacroix saw the news and says she has, in fact, bathed in it.",
+     "ask": "How did she know your aunt?"
+    },
+    {
+     "text": "The buyer is bringing it to Sunday dinner to show your aunt, who has been invited.",
+     "ask": "How will you introduce him?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-017",
+   "title": "Opening in May",
+   "charge": "You cast two hundred people in a movie that does not exist.",
+   "brief": "'The Last Ferry to Duluth' has posters, a release date, a catering bill and two hundred extras in period hats. It has no camera. Theaters are selling tickets.",
+   "place": "Armory building, Lakeside",
+   "time": "Auditions every Sunday, noon",
+   "known": [
+    "You charged $12 for headshots taken on a phone.",
+    "One extra has quit a dental practice.",
+    "The trailer is a slideshow with a foghorn."
+   ],
+   "questions": [
+    "What year is the movie set in?",
+    "Who is the director and who is the producer?",
+    "What happens at the end of the ferry ride?",
+    "Which actor did you say was attached?",
+    "What did you use as a camera?",
+    "What did you spend the headshot money on?"
+   ],
+   "followUps": [
+    "What is the extras' one line?",
+    "What did the dentist get promised?",
+    "Where did you get two hundred hats?",
+    "Which of you yells cut, and how?"
+   ],
+   "evidence": [
+    {
+     "tag": "Call sheet",
+     "text": "A call sheet for scene 44 asks for 'fog, one goat, anyone who can cry in Swedish.'",
+     "ask": "Who is the goat playing?"
+    },
+    {
+     "tag": "Catering bill",
+     "text": "The caterer wants $4,100 for soup delivered to 'the ferry,' which is your cousin's garage.",
+     "ask": "What do the extras think the garage is?"
+    },
+    {
+     "tag": "Screen test",
+     "text": "Audition tape number nine: your own mother, reading for the villain, very convincingly.",
+     "ask": "Why did you give your mother the villain?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A festival has accepted the film on the strength of the poster. It screens in two weeks.",
+     "ask": "What will you show for ninety minutes?"
+    },
+    {
+     "text": "A studio wants to buy it for $2 million and see one scene today.",
+     "ask": "Which scene do you act out?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-018",
+   "title": "The Desk",
+   "charge": "You stole a late-night host's desk while he was sitting at it.",
+   "brief": "During a commercial break on 'Late with Rex Harlan,' two stagehands rolled the desk out the loading dock. Rex, mid-sip, went with it for two blocks.",
+   "place": "Studio 4B, loading dock",
+   "time": "Thursday, 11:46 p.m.",
+   "known": [
+    "Your jumpsuits read 'FURNITURE SERVICES' in marker.",
+    "Rex's mug was recovered at a gas station.",
+    "The desk is now in your dining room and seats four."
+   ],
+   "questions": [
+    "What did you tell Rex was happening?",
+    "Who pushed and who steered?",
+    "Where did Rex get off?",
+    "What did you find in the top drawer?",
+    "What did the security guard hold the door with?",
+    "What did you eat at the desk that night?"
+   ],
+   "followUps": [
+    "What did you say on camera as you left?",
+    "Which of you sat in his chair first?",
+    "What did you ask Rex to interview you about?",
+    "How did the desk get through your front door?"
+   ],
+   "evidence": [
+    {
+     "tag": "Cue card",
+     "text": "A cue card found in your recycling reads 'So, you two have been WORKING on something?' with your names.",
+     "ask": "What were you working on?"
+    },
+    {
+     "tag": "Drawer contents",
+     "text": "An inventory of the drawer lists mints, a toupee brush and a sealed letter to Rex's high school rival.",
+     "ask": "What name did Rex put on the envelope?"
+    },
+    {
+     "tag": "Neighbor's text",
+     "text": "Your neighbor texted at midnight: 'Why is there a man in a suit on your porch asking for his desk?'",
+     "ask": "How did you get rid of him?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Rex now wants to do the whole show from your dining room, starting Monday.",
+     "ask": "Who is your first musical guest?"
+    },
+    {
+     "text": "Network lawyers say the desk is insured for $60,000 and have noted a new scratch.",
+     "ask": "How did the scratch happen?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-019",
+   "title": "Cold Front",
+   "charge": "You started a feud between two morning show weathermen.",
+   "brief": "Channel 5's Brock Summers and Channel 9's Stu Hale had been friendly for years. After your notes, Brock threw a rain gauge and Stu now refuses to say 'partly.'",
+   "place": "Two parking lots and a diner",
+   "time": "Weekdays, 5:40 a.m.",
+   "known": [
+    "Each man received a note signed with the other's initials.",
+    "You put a cartoon cloud on Stu's windshield.",
+    "Both weathermen take coffee from the same diner, from you."
+   ],
+   "questions": [
+    "What did the first note say?",
+    "Which weatherman did you start with?",
+    "What did you slip into Brock's coffee order?",
+    "Where did you hide to watch?",
+    "What did Stu call Brock on air?",
+    "What did you bet on the feud, and with whom?"
+   ],
+   "followUps": [
+    "What did you draw on the cloud?",
+    "Who wrote the note in the fake handwriting?",
+    "Which of you pretended to be a viewer on the phone?",
+    "What did the diner waitress overhear?"
+   ],
+   "evidence": [
+    {
+     "tag": "Forecast clip",
+     "text": "Stu draws a small, angry man under a storm cloud on the map and labels it 'BROCK.'",
+     "ask": "What did you tell Stu that morning?"
+    },
+    {
+     "tag": "Stationery receipt",
+     "text": "A print shop made notepads with each man's face, 200 sheets each, paid in coins.",
+     "ask": "Where did the coins come from?"
+    },
+    {
+     "tag": "Umbrella",
+     "text": "A broken umbrella with Brock's station logo is in your trunk, with a teeth mark.",
+     "ask": "How did it get broken, and whose teeth?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The feud tripled ratings. Both stations want to pay you to keep it going.",
+     "ask": "What is your next move?"
+    },
+    {
+     "text": "Brock and Stu have made up and want to discuss the notes over pancakes with you.",
+     "ask": "What do you tell them?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-020",
+   "title": "The Accidental Opener",
+   "charge": "You opened for a country singer because you were standing in the wrong place.",
+   "brief": "A stage manager mistook two people with a cooler for 'The Riverbend Duo.' They went out in front of 12,000 fans, played for thirty minutes and got an encore.",
+   "place": "Harvest Fest main stage",
+   "time": "Saturday, 7:05 p.m.",
+   "known": [
+    "Neither of you can play the instrument you were handed.",
+    "The real Riverbend Duo is still in traffic.",
+    "Headliner Jolene Tarver watched from the side holding a corn dog."
+   ],
+   "questions": [
+    "What instrument did each of you hold?",
+    "What was your first song about?",
+    "What was in the cooler?",
+    "What did you say between songs?",
+    "What was the encore?",
+    "What did Jolene say to you backstage?"
+   ],
+   "followUps": [
+    "What rhymed with 'truck' in your chorus?",
+    "Which of you did a harmony, and how high?",
+    "What did a fan throw on stage?",
+    "What did you sell at the merch table?"
+   ],
+   "evidence": [
+    {
+     "tag": "Sound check note",
+     "text": "The engineer wrote: 'Fiddle held like a baby. Do not mic it. Mic the baby talk.'",
+     "ask": "What were you saying into the fiddle?"
+    },
+    {
+     "tag": "Festival wristband",
+     "text": "A wristband marked 'ARTIST' was found on a turkey leg in your car.",
+     "ask": "Whose turkey leg is it?"
+    },
+    {
+     "tag": "Ringtone report",
+     "text": "Teenagers are using your second chorus as a ringtone. One has trademarked the hum.",
+     "ask": "How does the hum go?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A label offers a record deal if you can play the same set on Friday.",
+     "ask": "What do you practice first?"
+    },
+    {
+     "text": "The real Riverbend Duo has arrived and claims your song is theirs.",
+     "ask": "What proves you wrote it?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "celebrity-021",
+   "title": "Twins Forever",
+   "charge": "You got cast as long-lost twins on a soap opera and have refused to die.",
+   "brief": "The twins on 'Harbor Hearts' were booked for one episode. The writers have since pushed you off a yacht, into a volcano and down a well. You keep arriving at work.",
+   "place": "'Harbor Hearts' soundstage",
+   "time": "Episodes 4,012 to 4,061",
+   "known": [
+    "You improvised a line at your own funeral.",
+    "The head writer has started sleeping in her car.",
+    "Your characters share one long, dramatic mole."
+   ],
+   "questions": [
+    "What are your characters' names?",
+    "What did you say at your own funeral?",
+    "How did you survive the volcano?",
+    "Which twin is the evil one?",
+    "Who paints the mole, and on which cheek?",
+    "Where do the two of you sleep on set?"
+   ],
+   "followUps": [
+    "What did the writer offer to make you leave?",
+    "Which actor slapped which of you, and why?",
+    "What did you hide in the set's fireplace?",
+    "What amnesia story did you pitch?"
+   ],
+   "evidence": [
+    {
+     "tag": "Script page",
+     "text": "Page 30 reads 'TWINS DIE. TRULY. NO RETURNING.' Someone added in pen: 'unless.'",
+     "ask": "Unless what?"
+    },
+    {
+     "tag": "Fan petition",
+     "text": "Sixty thousand viewers demand the twins marry someone. Each of you has a separate list.",
+     "ask": "Who is on your partner's list?"
+    },
+    {
+     "tag": "Security tape",
+     "text": "Cameras show one of you crawling in through the doghouse prop at 6 a.m. the morning after the well.",
+     "ask": "How did you get past the gate?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The network has cut the show to a five-minute slot. Only the twins' scenes will air.",
+     "ask": "What is your pitch to the network?"
+    },
+    {
+     "text": "The writers have introduced triplets, and the third one is a real actor with a lawyer.",
+     "ask": "What do you do to the third twin?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  }
+ ]
+}

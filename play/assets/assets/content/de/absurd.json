@@ -1,0 +1,1241 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "de",
+  "category": "absurd",
+  "pack": "absurd",
+  "cases": [
+    {
+      "id": "absurd-001",
+      "title": "Operation Pinguin",
+      "charge": "Ihr habt einen Pinguin aus dem Zoo gestohlen und seid mit ihm durch den Haupteingang spaziert.",
+      "brief": "Zum Feierabend hielt ein Wärter zwei Erwachsenen und einem, wie er meinte, sehr stillen Kleinkind die Tür auf. Das Kleinkind war ein Pinguin namens Harald.",
+      "place": "Tierpark Mühlenbach, Haupteingang",
+      "time": "Sonntag, 17:52 Uhr",
+      "known": [
+        "Harald trug eine gelbe Kinderregenjacke und einen Fäustling.",
+        "Jemand hat drei Eintrittskarten gekauft, eine davon ermäßigt.",
+        "Laut Wärter hat einer von euch ihn „Meister“ genannt."
+      ],
+      "questions": [
+        "Wer hat den Pinguin getragen?",
+        "Was habt ihr dem Wärter am Ausgang erzählt?",
+        "Womit seid ihr heimgefahren, und wo saß der Pinguin?",
+        "Was habt ihr ihm an dem Abend zu essen gegeben?",
+        "Wie habt ihr ihn genannt, bevor ihr wusstet, dass er Harald heißt?",
+        "Wo in der Wohnung hat er geschlafen?"
+      ],
+      "followUps": [
+        "Woher kam die Regenjacke?",
+        "An welcher Hand war der Fäustling, und wo ist der andere?",
+        "Was hat der Pinguin als Erstes kaputt gemacht?",
+        "Wer musste überredet werden, und womit hat es geklappt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Kassenbon",
+          "text": "Fünf Kilo Sardinen und eine Geburtstagskerze, bar bezahlt, vierzig Minuten nach Zooschluss.",
+          "ask": "Wer hatte Geburtstag?"
+        },
+        {
+          "tag": "Lärmbeschwerde",
+          "text": "Die Nachbarin unter euch meldet „Klatschgeräusche, wie nasse Hausschuhe“ bis 3 Uhr nachts.",
+          "ask": "Was habt ihr der Nachbarin erzählt, was das sei?"
+        },
+        {
+          "tag": "Erinnerungsfoto",
+          "text": "Die Kamera an der Wildwasserbahn hat euch alle drei erwischt. Nur Harald schaut in die Linse.",
+          "ask": "Wer wollte auf die Wildwasserbahn, und wer saß wo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Zoo hat nachgezählt. Es fehlen zwei Pinguine.",
+          "ask": "Wo ist der zweite Pinguin jetzt?"
+        },
+        {
+          "text": "Harald wurde per Post zurückgeschickt, wohlauf und mit einer Dankeskarte.",
+          "ask": "Was stand auf der Karte?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-002",
+      "title": "Aufzug nicht inbegriffen",
+      "charge": "Ihr habt einem Touristen den Eiffelturm verkauft. Am nächsten Tag kam er wieder und wollte den Aufzug dazu.",
+      "brief": "Ein Besucher aus Gütersloh, Herr Günther Fiedler, hat euch einen eisernen Turm bezahlt. Am nächsten Morgen um neun stand er mit Scheckheft und Zollstock wieder da.",
+      "place": "Ein Klapptisch am Fuß des Turms",
+      "time": "Dienstag und Mittwoch, 9 Uhr",
+      "known": [
+        "Herr Fiedler besitzt eine Urkunde auf der Rückseite einer Crêpe-Karte.",
+        "Einer von euch trug das Umhängeband eines Zahnärztetags in Kassel.",
+        "Der Aufzug war teurer als der Turm."
+      ],
+      "questions": [
+        "Wie viel hat Herr Fiedler für den Turm bezahlt?",
+        "Welche Berufsbezeichnung habt ihr euch gegeben?",
+        "Was wollte Herr Fiedler nach eigener Aussage mit dem Turm machen?",
+        "Was habt ihr als amtlichen Stempel benutzt?",
+        "Wer hat beim Aufzug das Reden übernommen?",
+        "Wo habt ihr an dem Abend gegessen, und wer hat bezahlt?"
+      ],
+      "followUps": [
+        "Welche Farbe hatte der Hut von Herrn Fiedler?",
+        "Wofür darf der Turm laut Urkunde nicht benutzt werden?",
+        "Welches Stockwerk ist laut euch nicht im Preis enthalten?",
+        "Was habt ihr gratis draufgelegt, damit er unterschreibt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Durchschlag",
+          "text": "Eine handschriftliche Garantie: neunzig Tage gegen Rost, Quietschen und „größere Vögel“.",
+          "ask": "Wer von euch hat auf der Sache mit den Vögeln bestanden?"
+        },
+        {
+          "tag": "Mailbox-Nachricht",
+          "text": "Herr Fiedler fragt, ob der Souvenirladen mit in den Besitz übergeht. Er klang sehr glücklich.",
+          "ask": "Was habt ihr ihm beim Rückruf gesagt?"
+        },
+        {
+          "tag": "Kofferanhänger",
+          "text": "Am Geländer im zweiten Stock ist jetzt ein Anhänger befestigt: „Eigentum von G. Fiedler“.",
+          "ask": "Wer ist mit ihm hochgegangen, um das Ding anzubringen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Herr Fiedler hat einen Käufer. Er würde euch den Turm zurückverkaufen, mit Aufschlag.",
+          "ask": "Wie lautet euer Gegenangebot?"
+        },
+        {
+          "text": "Frau Fiedler ist gelandet. Sie hat die Garantie gelesen und hat eine Beanstandung.",
+          "ask": "Was beanstandet sie, und wie habt ihr das geregelt?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-003",
+      "title": "Bürgermeister kommissarisch",
+      "charge": "Ihr habt einen ganzen Ort elf Tage lang glauben lassen, einer von euch sei der Bürgermeister.",
+      "brief": "Unterkirchbach hat einen Bürgermeister. Keiner von euch ist es. Aufgefallen ist das erst, als der echte aus Mallorca zurückkam. Einige Bürger möchten den neuen behalten.",
+      "place": "Rathaus Unterkirchbach",
+      "time": "4. bis 14. Juni",
+      "known": [
+        "Die Zufriedenheit im Ort stieg um neunzehn Prozentpunkte.",
+        "Eine Waschstraße wurde mit einer Heckenschere eröffnet.",
+        "Jeden zweiten Freitag macht der Ort jetzt mittags Schluss."
+      ],
+      "questions": [
+        "Wer von euch war der Bürgermeister?",
+        "Welche offizielle Funktion hatte die andere Person?",
+        "Was hat der Bürgermeister als Erstes unterschrieben?",
+        "Was hing dem Bürgermeister um den Hals?",
+        "Wer aus dem Ort hat die meisten Fragen gestellt?",
+        "Was habt ihr zum Schlagloch in der Ulmenstraße versprochen?"
+      ],
+      "followUps": [
+        "Unter welchem Namen ist der Bürgermeister aufgetreten?",
+        "Was liegt jetzt in der obersten Schublade des Bürgermeisters?",
+        "Wen habt ihr auf einen Posten gesetzt, den die Person nicht wollte?",
+        "Mit welchem Satz hat der Bürgermeister jede Sitzung beendet?"
+      ],
+      "evidence": [
+        {
+          "tag": "Proklamation",
+          "text": "Ein gerahmtes Schreiben erklärt den 9. Juni zum „Tag der Gisela“, mit schwungvoller Unterschrift.",
+          "ask": "Wer ist Gisela, und womit hat sie das verdient?"
+        },
+        {
+          "tag": "Parkschild",
+          "text": "Vor dem Rathaus steht ein neues Schild: „RESERVIERT: BÜRGERMEISTER UND KUMPEL VOM BÜRGERMEISTER“.",
+          "ask": "Welches Auto stand dort?"
+        },
+        {
+          "tag": "Gemeindebrief",
+          "text": "Der Bürgermeister war Juror beim Kuchenwettbewerb und hat „zwei Bestechungen, beide Streusel“ angenommen.",
+          "ask": "Wer hat den Wettbewerb gewonnen, und warum?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der echte Bürgermeister möchte als euer Stellvertreter bleiben. Er hat einen Lebenslauf dabei.",
+          "ask": "Welchen Posten bekommt er?"
+        },
+        {
+          "text": "Im Ort läuft eine Unterschriftenliste, damit eure Amtszeit dauerhaft wird. Stand: 1400 Namen.",
+          "ask": "Was sagt ihr der Lokalzeitung?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-004",
+      "title": "Der dritte Gast",
+      "charge": "Ihr habt ein Lama im Hotelzimmer versteckt und als hochgewachsenen Cousin angemeldet.",
+      "brief": "Das Parkhotel Seeblick hat drei Gäste in Zimmer 214 eingecheckt. Das Zimmermädchen beschreibt den dritten so: „sehr groß, gibt kein Trinkgeld, stand die ganze Zeit.“",
+      "place": "Parkhotel Seeblick, Zimmer 214",
+      "time": "Freitagabend bis Montag zur Abreise",
+      "known": [
+        "Der Cousin trug eine Herrenstrickjacke in Größe XXL.",
+        "Der Zimmerservice hat sechs Beilagensalate gebracht und sonst nichts.",
+        "Er ist zweimal mit dem Aufzug zur Poolterrasse gefahren."
+      ],
+      "questions": [
+        "Welchen Namen habt ihr für den Cousin eingetragen?",
+        "Wie habt ihr an der Rezeption erklärt, dass er nicht spricht?",
+        "Welches Bett hat er bekommen?",
+        "Wie habt ihr ihn durch die Lobby gekriegt?",
+        "Was hat er im Badezimmer gemacht?",
+        "Was habt ihr mit ihm zusammen im Hotelfernseher geschaut?"
+      ],
+      "followUps": [
+        "Woher stammte die Strickjacke?",
+        "Worauf hat er gespuckt?",
+        "Was habt ihr gesagt, als der Nachtportier geklopft hat?",
+        "Wer von euch hat behauptet, blutsverwandt mit ihm zu sein?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bestellzettel",
+          "text": "Um 2 Uhr nachts eine zweite Bestellung: eine Schüssel Haferflocken „und was er sonst noch will“.",
+          "ask": "Was wollte er sonst noch?"
+        },
+        {
+          "tag": "Gästebewertung",
+          "text": "Zimmer 216 schreibt, euer Cousin habe fast den ganzen Samstag durch die Wand gesummt.",
+          "ask": "Zu welchem Lied hat er gesummt?"
+        },
+        {
+          "tag": "Poolhandtuch",
+          "text": "Ein Hotelhandtuch mit zwei großen Hufabdrücken und einem Geruch, den der Direktor „Landwirtschaftsschau“ nennt.",
+          "ask": "Ist euer Cousin geschwommen, und wer ist ihm hinterher?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ein Hof drei Kilometer weiter vermisst ein Lama. Es heißt Pudding und hasst Treppen.",
+          "ask": "Wie habt ihr das mit den Treppen herausgefunden?"
+        },
+        {
+          "text": "Am Samstag war im Hotel eine Hochzeit. Die Braut sagt, euer Cousin sei auf allen Fotos.",
+          "ask": "Auf welchem Foto steht er ganz vorne in der Mitte, und warum?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-005",
+      "title": "Die Kuh vom Dach",
+      "charge": "Ihr habt die vier Meter lange Kunststoffkuh vom Dach eines Steakhauses gestohlen.",
+      "brief": "Die Kuh, bei Stammgästen als Lore bekannt, stand 29 Jahre auf dem Dach vom Ochsenwirt. Am Donnerstagmorgen lagen dort vier Schrauben und ein zusammengeklappter Liegestuhl.",
+      "place": "Steakhaus Ochsenwirt, an der B9",
+      "time": "Donnerstag, 3:40 Uhr",
+      "known": [
+        "Ein Pritschenwagen wurde auf den Namen „Herr Molke“ gemietet.",
+        "Ein Zeuge sah eine Kuh „aufrecht durch die Waschstraße fahren“.",
+        "Der Wirt fand fünfzig Euro unter einem Stein an der Tür."
+      ],
+      "questions": [
+        "Wie habt ihr sie vom Dach bekommen?",
+        "Welches Werkzeug habt ihr mitgebracht, das dann nichts getaugt hat?",
+        "Wer hat den Pritschenwagen gefahren?",
+        "Womit habt ihr sie abgedeckt, falls überhaupt?",
+        "Wo steht Lore jetzt?",
+        "Welches Lied lief im Radio, als ihr losgefahren seid?"
+      ],
+      "followUps": [
+        "Welcher Teil der Kuh ist abgebrochen?",
+        "Was habt ihr zu der Streife auf dem Rastplatz gesagt?",
+        "Wer saß im Liegestuhl, und wozu war der da oben?",
+        "Wofür waren die fünfzig Euro?"
+      ],
+      "evidence": [
+        {
+          "tag": "Blitzerfoto",
+          "text": "Zu sehen ist das Führerhaus eines Pritschenwagens. Jemand hält ein großes rosa Euter auf dem Schoß.",
+          "ask": "Warum fuhr dieses Teil vorne mit?"
+        },
+        {
+          "tag": "Baumarkttüte",
+          "text": "Sechzig Meter Wäscheleine, eine Schwimmnudel und eine Flasche Spüli, gekauft um 1:15 Uhr.",
+          "ask": "Wofür war die Schwimmnudel?"
+        },
+        {
+          "tag": "Postkarte",
+          "text": "Eine Karte ans Steakhaus, unterschrieben mit „Liebe Grüße, eure Lore“, abgestempelt zwei Orte weiter.",
+          "ask": "Was macht Lore laut eigener Karte gerade?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Wirt sagt, Lore war hohl, und sein verstorbener Onkel habe etwas darin aufbewahrt.",
+          "ask": "Was habt ihr drinnen gefunden?"
+        },
+        {
+          "text": "Ein zweites Steakhaus will sie kaufen. Der erste Wirt bietet gleich viel, aber in Gutscheinen.",
+          "ask": "Wer bekommt die Kuh, und zu welchem Preis?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-006",
+      "title": "Die Tonspur",
+      "charge": "Ihr habt die Audioguides eines Museums gegen eure eigenen Kommentare ausgetauscht.",
+      "brief": "Seit April hören die Gäste im Kunstmuseum Aldenburg zwei unbekannte Stimmen über die Sammlung reden. Die Besucherzahl hat sich verdoppelt. Der Kurator hat sich nicht erholt.",
+      "place": "Kunstmuseum Aldenburg, Ostflügel",
+      "time": "Seit dem 3. April",
+      "known": [
+        "Station 12 handelt acht Minuten lang von einer eurer Tanten.",
+        "Vor dem Bild einer schlichten Schale Birnen bildet sich jetzt eine Traube.",
+        "Während der Renaissance isst hörbar jemand Chips."
+      ],
+      "questions": [
+        "Welches Gemälde ist laut euch das Selbstporträt eines Pferdes?",
+        "Wo habt ihr die Aufnahmen gemacht?",
+        "Welche Tatsache habt ihr über die Birnen erfunden?",
+        "Wessen Stimme begrüßt die Besucher?",
+        "Welche Hintergrundmusik habt ihr benutzt?",
+        "Wie habt ihr die Geräte wieder ins Regal bekommen?"
+      ],
+      "followUps": [
+        "Was habt ihr über die Tante erzählt?",
+        "Welcher Statue habt ihr einen Vornamen gegeben, und welchen?",
+        "An welcher Stelle habt ihr euch auf der Aufnahme gestritten?",
+        "Was sollen die Leute vor dem großen Landschaftsbild tun?"
+      ],
+      "evidence": [
+        {
+          "tag": "Gästebuch",
+          "text": "Jemand hat geschrieben: „Ich habe bei Station 7 geweint, und ich bin 61 Jahre alt.“",
+          "ask": "Was habt ihr bei Station 7 gesagt?"
+        },
+        {
+          "tag": "Verkaufsliste",
+          "text": "Das Museum hat 340 Postkarten eines Nebenwerks verkauft, die letztes Jahr niemand geschenkt haben wollte.",
+          "ask": "Welches Bild ist das, und wie habt ihr es genannt?"
+        },
+        {
+          "tag": "Versprecher-Datei",
+          "text": "Auf Gerät 19 sind eine Türklingel, ein kleiner Hund und jemand von euch mit „noch mal von vorn“ zu hören.",
+          "ask": "Wer hat geklingelt, und was wollte die Person?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Das Museum wünscht eine zweite Staffel, diesmal zum Skulpturengarten.",
+          "ask": "Was ist eure erste Station, und wer spricht sie?"
+        },
+        {
+          "text": "Ein Mann sagt, er habe eines der Werke gemalt und gehört, was ihr über seine Wolken gesagt habt.",
+          "ask": "Was habt ihr über seine Wolken gesagt?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-007",
+      "title": "Leihfrist überschritten",
+      "charge": "Ihr habt ein Buch 47 Jahre zu spät zurückgebracht und dann die Bücherei wegen seelischer Belastung verklagt.",
+      "brief": "Das Buch war 1979 fällig. Ihr habt es im Gefrierbeutel abgegeben, die Gebühr verweigert und neun Seiten eingereicht, wie sehr euch die Sache belastet hat.",
+      "place": "Stadtbücherei Niederfeld",
+      "time": "Montag, 10:05 Uhr",
+      "known": [
+        "Keiner von euch war bei der Ausleihe schon geboren.",
+        "Die Klage fordert 12.000 Euro und einen bequemen Sessel.",
+        "Das Buch handelt von der Bienenhaltung."
+      ],
+      "questions": [
+        "Auf wessen Leseausweis wurde das Buch ausgeliehen?",
+        "Wo war das Buch 47 Jahre lang?",
+        "Was habt ihr als Lesezeichen benutzt?",
+        "Was genau hat das Buch eurer Familie angetan?",
+        "Was hat die Bibliothekarin gesagt, als ihr es hingelegt habt?",
+        "Welche Seite ist beschädigt, und wodurch?"
+      ],
+      "followUps": [
+        "Wie heißt eure Anwältin, und wo ist ihre Kanzlei?",
+        "Wer in der Familie wollte nie über das Buch sprechen?",
+        "Welche Farbe soll der Sessel haben?",
+        "Wie seid ihr auf zwölftausend Euro gekommen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Picknickfoto",
+          "text": "Ein Familienpicknick von früher. Das Buch liegt sichtbar unter einer Platte mit russischen Eiern.",
+          "ask": "Wer auf dem Foto hält die Eier?"
+        },
+        {
+          "tag": "Randnotiz",
+          "text": "Auf Seite 84 steht mit Bleistift: „Auf keinen Fall Rainer erzählen.“",
+          "ask": "Wer ist Rainer, und was durfte er nicht erfahren?"
+        },
+        {
+          "tag": "Vorlesestunde",
+          "text": "Ein Vierjähriger aus der Vorlesestunde sagt, jemand von euch habe in der Kinderecke vorher das Weinen geübt.",
+          "ask": "Woran habt ihr gedacht, um weinen zu können?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Bibliothekarin von damals ist 91, arbeitet noch freitags und reicht Gegenklage ein.",
+          "ask": "Woran erinnert sie sich bei eurer Familie?"
+        },
+        {
+          "text": "Ein Sammler sagt, dieses Exemplar sei 30.000 Euro wert. Die Bücherei hätte es sehr gern wieder.",
+          "ask": "Welchen Handel bietet ihr der Bücherei an?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-008",
+      "title": "Ein Mann namens Uwe",
+      "charge": "Ihr habt das Denkmal des Stadtgründers gegen die Statue eines Mannes namens Uwe getauscht.",
+      "brief": "Seit 1891 stand Freiherr Eberhard von Harm auf dem Platz. Sein Nachfolger ist ein lebensgroßer Mann in Cargohosen mit Gartenschlauch. Auf der Tafel steht nur UWE.",
+      "place": "Brunnen am Harmplatz",
+      "time": "In der Nacht zum 3. Juli",
+      "known": [
+        "Uwes Hose hat elf ausmodellierte Taschen.",
+        "Anwohner stellen ihm inzwischen Dosenbier vor die Füße.",
+        "Den Freiherrn fand man in einer Sitzecke der Bäckerei."
+      ],
+      "questions": [
+        "Wer ist Uwe für euch?",
+        "Wie heißt Uwe mit Nachnamen?",
+        "Womit habt ihr Uwes Hosentaschen geformt?",
+        "Wie habt ihr den Freiherrn in die Bäckerei bekommen?",
+        "Was hat Uwe in der linken vorderen Tasche?",
+        "Wer hat das Gesicht gemacht, und nach welcher Vorlage?"
+      ],
+      "followUps": [
+        "Womit hat Uwe sich ein Denkmal verdient?",
+        "Was hat der Freiherr bestellt?",
+        "Was steht auf der Rückseite der Tafel?",
+        "Wo habt ihr Uwe zum Trocknen versteckt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Anrufbeantworter",
+          "text": "Ein Mann, der sich Uwe nennt, fühlt sich geschmeichelt, aber das linke Ohr sei völlig falsch.",
+          "ask": "Was ist euch am Ohr misslungen?"
+        },
+        {
+          "tag": "Materialbestellung",
+          "text": "Vierzig Kilo Gips, ein Gartenschlauch und ein Paar Herrensandalen in Größe 47.",
+          "ask": "Wer hat die Sandalen zuerst getragen?"
+        },
+        {
+          "tag": "Überwachungsbild",
+          "text": "Die Kamera der Apotheke zeigt zwei Leute, die einen Mann unter einem Spannbettlaken auf einer Sackkarre schieben.",
+          "ask": "Von wessen Bett stammt das Laken?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Stadtrat behält Uwe, wenn ihr am Samstag eine Rede auf ihn haltet.",
+          "ask": "Wie lautet der erste Satz der Rede?"
+        },
+        {
+          "text": "Eine Nachfahrin des Freiherrn findet Uwe eine Verbesserung, wünscht aber eine Änderung.",
+          "ask": "Was soll an Uwe geändert werden?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-009",
+      "title": "Bester seiner Rasse",
+      "charge": "Ihr habt ein sehr gepflegtes Schaf bei einer Hundeschau angemeldet, und es wurde Zweiter.",
+      "brief": "Der Kynologische Verein Südheide hat eine rote Schleife an einen „Norwegischen Wolkenterrier“ vergeben. Der Richter lobte die Gelassenheit. Es ist ein Schaf.",
+      "place": "Stadthalle Celle, Halle B",
+      "time": "Samstag, 11:20 Uhr",
+      "known": [
+        "Die Hufe des Schafs waren so bemalt, dass sie wie Pfoten aussahen.",
+        "Die Person an der Leine trug den Hosenanzug von jemandes Mutter.",
+        "Erster wurde ein Beagle, mit dem das Schaf kein Problem hat."
+      ],
+      "questions": [
+        "Unter welchem Namen lief das Schaf?",
+        "Wer hat die Leine gehalten?",
+        "Was habt ihr dem Richter gesagt, als der Hund „Mäh“ gemacht hat?",
+        "Welche Frisur hatte das Schaf?",
+        "Was habt ihr im Ring als Leckerli benutzt?",
+        "Wo ist die Schleife jetzt?"
+      ],
+      "followUps": [
+        "Wofür wurde die Rasse laut euch ursprünglich gezüchtet?",
+        "Welches Pflegemittel hat für diesen Glanz gesorgt?",
+        "Wer hat hinter den Kulissen wen gebissen?",
+        "Wie ist das Schaf zur Stadthalle gekommen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Salonrechnung",
+          "text": "Waschen, Föhnen, Ohren schneiden für eine Kundin namens „Frau von Pemberg“, plus 40 Euro Gefahrenzulage.",
+          "ask": "Was ist im Salon passiert, dass es Zulage gab?"
+        },
+        {
+          "tag": "Anmeldebogen",
+          "text": "Unter „Kommandos“ steht „Steht“. Unter „Hobbys“ steht ein ganzer Absatz.",
+          "ask": "Welche Hobbys habt ihr angegeben?"
+        },
+        {
+          "tag": "Programmheft",
+          "text": "Eine Konkurrentin hat auf Seite 3 gekritzelt: „Dieser Hund hat meine Ansteckblume gefressen.“",
+          "ask": "Was war das für eine Blume, und was habt ihr zu der Frau gesagt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Landesmeisterschaft hat euren Terrier eingeladen. Dort wird das Gebiss kontrolliert.",
+          "ask": "Was ist euer Plan fürs Gebiss?"
+        },
+        {
+          "text": "Eine Familie will zwei Welpen kaufen und hat schon angezahlt.",
+          "ask": "Was habt ihr zur Lieferung versprochen?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-010",
+      "title": "Die vierte Stufe",
+      "charge": "Ihr habt aus einer öffentlichen Treppe eine Stufe gestohlen. Genau eine.",
+      "brief": "Die Treppe zum Amtsgericht hat 26 Stufen. Seit Mittwoch sind es 25 und eine Lücke. Neun Personen sind schon gestolpert, eine davon die Richterin.",
+      "place": "Amtsgericht, Freitreppe",
+      "time": "Mittwoch, irgendwann vor 7 Uhr",
+      "known": [
+        "Es war die vierte Stufe von unten.",
+        "Um die Lücke standen ordentlich aufgestellte Pylonen.",
+        "Am Geländer klebte ein Zettel mit dem Wort „Entschuldigung“."
+      ],
+      "questions": [
+        "Wie schwer ist die Stufe?",
+        "Mit welchem Werkzeug habt ihr sie am Ende losbekommen?",
+        "Wo im Auto lag die Stufe?",
+        "Wozu dient die Stufe jetzt?",
+        "Was war auf der Unterseite?",
+        "Wer hat Schmiere gestanden, und was war das Zeichen?"
+      ],
+      "followUps": [
+        "Was hat mit der dritten Stufe nicht gestimmt?",
+        "Woher kamen die Pylonen?",
+        "Was hat euch der Mann mit dem Hund gefragt?",
+        "Wessen Handschrift ist auf dem Zettel?"
+      ],
+      "evidence": [
+        {
+          "tag": "Physiotherapie",
+          "text": "Ihr habt am Mittwoch um 9 Uhr zwei Termine hintereinander gebucht, mit derselben Ausrede.",
+          "ask": "Welche Ausrede habt ihr in der Praxis genannt?"
+        },
+        {
+          "tag": "Steinmetz-Notiz",
+          "text": "Ein Steinmetz meldet Kundschaft mit der Frage, ob man „rein theoretisch eine einzelne Stufe aufarbeiten“ könne.",
+          "ask": "Nach welcher Oberfläche habt ihr gefragt?"
+        },
+        {
+          "tag": "Familienfoto",
+          "text": "Auf einem Foto aus eurem Wohnzimmer sitzt ein Kind auf einem Block Gerichtsgranit.",
+          "ask": "Wessen Kind ist das, und was hält es in der Hand?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Landkreis erklärt die Stufe für historisch wertvoll. Ein Bundespräsident saß einmal darauf.",
+          "ask": "Was habt ihr seitdem mit ihr angestellt?"
+        },
+        {
+          "text": "Über Nacht wurde eine Ersatzstufe eingebaut. Nicht vom Landkreis. Sie ist aus Holz.",
+          "ask": "Wer hat sie gebaut?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-011",
+      "title": "Flugsteig B, bei den Brezeln",
+      "charge": "Ihr habt drei Tage lang ohne Genehmigung einen Flughafen auf dem Parkplatz eines Einkaufszentrums betrieben.",
+      "brief": "Kunden berichten von Bordkarten, Sicherheitskontrolle und Durchsagen. Vierzehn Sportflugzeuge sind gelandet. Ein Pilot ist noch da und wohnt jetzt beim Imbissbereich.",
+      "place": "Eichtal-Center, Parkplatz C",
+      "time": "Am Pfingstwochenende",
+      "known": [
+        "Als Tower diente ein Hochsitz vom Badesee.",
+        "Fluggäste mussten auf dem Asphalt die Schuhe ausziehen.",
+        "Ein kleines Flugzeug parkt noch in der Feuerwehrzufahrt."
+      ],
+      "questions": [
+        "Euer Flughafen hatte ein Kürzel aus drei Buchstaben. Welches?",
+        "Wer von euch saß im Tower?",
+        "Auf den Kassenrollen welches Ladens habt ihr die Bordkarten gedruckt?",
+        "Was wurde bei der Kontrolle am häufigsten eingezogen?",
+        "Wo war die Landebahn zu Ende?",
+        "Wer hatte das Megafon, und wie klang die Durchsage „verspätet“?"
+      ],
+      "followUps": [
+        "Woraus bestanden eure Uniformen?",
+        "Was habt ihr im Duty-free verkauft?",
+        "Welches Geschäft hat sich zuerst beschwert, und worüber?",
+        "Wo wurde das verlorene Gepäck gelagert?"
+      ],
+      "evidence": [
+        {
+          "tag": "Verlustanzeige",
+          "text": "Eine Reisende vermisst noch immer einen blauen Koffer mit Tortenfiguren und einer Klarinette.",
+          "ask": "Wo ist der Koffer gelandet?"
+        },
+        {
+          "tag": "Vielfliegerkarte",
+          "text": "Gefunden: eine Stempelkarte „9. Flug gratis, nach Kapitänin Moni fragen“ mit acht Stempeln.",
+          "ask": "Wer ist Kapitänin Moni?"
+        },
+        {
+          "tag": "Knicklichter",
+          "text": "Bei den Einkaufswagen wurden dreißig geknickte Leuchtstäbe und zwei Tischtennisschläger sichergestellt.",
+          "ask": "Wie habt ihr gelernt, ein Flugzeug einzuwinken?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Eine Fluggesellschaft hat euren Parkplatz in den Flugplan aufgenommen. Um 16:15 Uhr kommt ein Jet.",
+          "ask": "Wo wollt ihr den hinstellen?"
+        },
+        {
+          "text": "Das Center will die Hälfte der Einnahmen und den Flughafen bis Weihnachten offen halten.",
+          "ask": "Auf welche Bedingungen lasst ihr euch ein?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-012",
+      "title": "Stellplatz 14b",
+      "charge": "Ihr habt in der Hauptstraße einen zusätzlichen Parkplatz aufgemalt und zwei Jahre lang vermietet.",
+      "brief": "Laut Stadtplan gibt es in dem Abschnitt vierzehn Parkplätze. Es sind fünfzehn. Der fünfzehnte ist an einem Ende dreißig Zentimeter breit und hat einen Dauermieter.",
+      "place": "Hauptstraße, vor dem Lakritzladen",
+      "time": "Mai 2024 bis letzten Donnerstag",
+      "known": [
+        "Der Mieter zahlt 85 Euro im Monat per Überweisung.",
+        "Als Parkuhr dient eine Eieruhr auf einer Stange.",
+        "Die Stadt hat dort zweimal Knöllchen verteilt, ohne sich zu wundern."
+      ],
+      "questions": [
+        "Wie heißt der Mieter?",
+        "Welche Farbe habt ihr zum Aufmalen benutzt?",
+        "Um welche Uhrzeit habt ihr den Platz gemalt?",
+        "Was habt ihr dem Mann gesagt, der euch beim Malen zugesehen hat?",
+        "Was verbietet der Mietvertrag?",
+        "Wofür habt ihr die erste Monatsmiete ausgegeben?"
+      ],
+      "followUps": [
+        "Was für ein Auto fährt der Mieter?",
+        "Wen habt ihr angeheuert, um den alten Bordstein zu überstreichen?",
+        "Was habt ihr der Politesse erzählt?",
+        "Was passiert mit dem Platz beim Schützenumzug?"
+      ],
+      "evidence": [
+        {
+          "tag": "Weihnachtskarte",
+          "text": "Euer Mieter schreibt: „Die besten Vermieter, die ich je hatte. Sorry wegen dem Öl.“",
+          "ask": "Was habt ihr gegen das Öl unternommen?"
+        },
+        {
+          "tag": "Warteliste",
+          "text": "Ein Ringbuch listet 32 Leute, die den Platz mieten wollen. Ein Name ist doppelt eingekringelt.",
+          "ask": "Wessen Name ist eingekringelt, und warum?"
+        },
+        {
+          "tag": "Verkehrshütchen",
+          "text": "Ein Hütchen mit laminiertem Schild: „RESERVIERT. Falschparker werden angesprochen.“",
+          "ask": "Wer übernimmt das Ansprechen, und mit welchen Worten?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Stadt will den neuen Parkplatz mit Band und Schere einweihen. Ihr seid eingeladen.",
+          "ask": "Was sagt ihr in eurem Grußwort?"
+        },
+        {
+          "text": "Euer Mieter hat an eine Currywurstbude untervermietet und kassiert doppelt so viel wie ihr.",
+          "ask": "Wie stellt ihr euren Mieter zur Rede?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-013",
+      "title": "Pumpen hinter Gittern",
+      "charge": "Ihr seid in ein Gefängnis eingebrochen, um den Kraftraum zu benutzen.",
+      "brief": "In der JVA Steinfeld zählten die Wärter zwei Personen mehr als auf dem Papier. Beide lagen an der Beinpresse. Beim Gehen fragten beide nach einer Tageskarte.",
+      "place": "JVA Steinfeld, Sportbereich",
+      "time": "Montags und donnerstags, 6 Uhr",
+      "known": [
+        "Ihr seid hinten im Brotlaster hineingekommen.",
+        "Die Häftlinge sagen, jemand von euch räumt nie die Gewichte weg.",
+        "Auf der Fensterbank des Direktors stand ein Proteinshaker."
+      ],
+      "questions": [
+        "Was war eure erste Übung?",
+        "Wie seid ihr wieder rausgekommen?",
+        "Welchen Spitznamen haben euch die Häftlinge gegeben?",
+        "Welcher Häftling hat euch an der Hantel abgesichert?",
+        "Was habt ihr angezogen, um nicht aufzufallen?",
+        "Was habt ihr dem Wärter mit dem Schnurrbart erzählt?"
+      ],
+      "followUps": [
+        "Was habt ihr zum Tauschen mitgebracht?",
+        "Wie viel schafft dein Komplize beim Bankdrücken?",
+        "Was hat der Direktor zu eurer Haltung gesagt?",
+        "Was ist dort besser als im Studio bei euch um die Ecke?"
+      ],
+      "evidence": [
+        {
+          "tag": "Anwesenheitsliste",
+          "text": "Im Buch des Kraftraums stehen eure Kürzel 23-mal, jedes Mal mit dem Zusatz „nur zu Besuch“.",
+          "ask": "Wer hat euch gesagt, dass ihr unterschreiben sollt?"
+        },
+        {
+          "tag": "Brief",
+          "text": "Ein Häftling namens Manni fragt, warum ihr letzten Donnerstag gefehlt habt. Er habe sich Sorgen gemacht.",
+          "ask": "Wo wart ihr letzten Donnerstag?"
+        },
+        {
+          "tag": "Nasse Socke",
+          "text": "Eine klatschnasse Socke mit Rautenmuster, geborgen aus dem Wäscheschacht.",
+          "ask": "Wie konnte die Socke zurückbleiben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Direktor bietet euch eine Mitgliedschaft für dreißig Euro im Monat an, mit einer Bedingung.",
+          "ask": "Wie lautet die Bedingung, und macht ihr mit?"
+        },
+        {
+          "text": "Die Häftlinge haben euch aus der Donnerstagsgruppe gewählt.",
+          "ask": "Womit habt ihr euch den Rauswurf verdient?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-014",
+      "title": "Gans ohne Rückgaberecht",
+      "charge": "Ihr habt eine Gans als Geisel genommen, und der Besitzer hat gesagt, ihr sollt sie behalten.",
+      "brief": "Herr Otto Pracht erhielt am Sonntag eure Forderung über fünfhundert Euro. Er antwortete nach vier Minuten. Die Gans wohnt jetzt seit drei Wochen bei euch.",
+      "place": "Hauptsächlich eure Garage",
+      "time": "Seit Sonntag, dem 7. April",
+      "known": [
+        "Der Erpresserbrief besteht aus Buchstaben aus einem Saatgutkatalog.",
+        "Die Antwort von Herrn Pracht lautete vollständig: „Gott befohlen.“",
+        "Ihr habt jetzt beide blaue Flecken am Schienbein."
+      ],
+      "questions": [
+        "Wie heißt die Gans?",
+        "Wie viel habt ihr beim zweiten, niedrigeren Angebot verlangt?",
+        "Wo schläft die Gans?",
+        "Was hat euch die Gans weggenommen?",
+        "Wie habt ihr sie überhaupt eingefangen?",
+        "Was habt ihr versucht, damit Herr Pracht sie zurücknimmt?"
+      ],
+      "followUps": [
+        "Um wie viel Uhr weckt euch die Gans?",
+        "Wen von euch mag die Gans lieber?",
+        "Was hat die Gans am Drive-in-Schalter gemacht?",
+        "Was habt ihr Herrn Pracht vor die Tür gelegt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tierarztrechnung",
+          "text": "Neunzig Euro für die Untersuchung. Unter „Sorgen des Halters“ steht: „macht ständig den Gefrierschrank auf“.",
+          "ask": "Was hat die Gans aus dem Gefrierschrank geholt?"
+        },
+        {
+          "tag": "Lebenszeichen-Foto",
+          "text": "Die Gans in der Badewanne, mit der Zeitung von heute und offenbar einem Partyhütchen.",
+          "ask": "Wozu das Hütchen?"
+        },
+        {
+          "tag": "Geruchsprotokoll",
+          "text": "Die Hausverwaltung beschreibt den Geruch aus eurer Garage als „Ententeich, konzentriert“.",
+          "ask": "Was habt ihr der Frau von der Hausverwaltung erzählt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Herr Pracht schickt euch zweihundert Euro unter der Bedingung, das Tier nie wiederzusehen.",
+          "ask": "Nehmt ihr das Geld, und was kauft ihr davon?"
+        },
+        {
+          "text": "Die Gans hat ein Ei in den alten Hut von Herrn Pracht gelegt, den ihr auch habt.",
+          "ask": "Wo ist das Ei, und wer brütet es aus?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-015",
+      "title": "Unbekannt verzogen",
+      "charge": "Ihr habt eine Straße nach euch selbst benannt und lasst euch Post dorthin liefern.",
+      "brief": "Der Birkenweg heißt jetzt auf zwei Schildern, in einer Navi-App und auf einer Wasserrechnung anders. Der neue Name enthält eure beiden und das Wort „Allee“.",
+      "place": "Ehemals Birkenweg",
+      "time": "Schilder hängen seit dem 30. März",
+      "known": [
+        "Die Briefträgerin hat 212 Sendungen ohne Einwände zugestellt.",
+        "Ein Nachbar hat sich neues Briefpapier drucken lassen.",
+        "Die Straße ist achtzig Meter lang und hat keinen einzigen Baum in Reihe."
+      ],
+      "questions": [
+        "Wie lautet der komplette neue Straßenname?",
+        "Wessen Name steht vorne, und wer hat das entschieden?",
+        "Wie habt ihr die Schilder befestigt?",
+        "Welchen Stempel habt ihr auf den Brief an die Post gedrückt?",
+        "Was wurde als Erstes dorthin geliefert?",
+        "Was hat der Mann aus Nummer 6 vom Balkon gerufen?"
+      ],
+      "followUps": [
+        "Welche Schrift habt ihr für die Schilder genommen?",
+        "Was habt ihr bei der Einweihung statt eines Bandes durchgeschnitten?",
+        "Wen habt ihr bestochen, und mit welchem Gebäck?",
+        "Wie lautet der offizielle Wahlspruch der Allee?"
+      ],
+      "evidence": [
+        {
+          "tag": "Einschreiben",
+          "text": "Adressiert „An die Gründer“ in eurer neuen Straße. Jemand aus der Nachbarschaft beschwert sich über Bäume.",
+          "ask": "Was habt ihr wegen der Bäume unternommen?"
+        },
+        {
+          "tag": "Kühlschrankmagnet",
+          "text": "Ein Maklerbüro wirbt für Häuser „an der renommierten“ Straße mit eurem Namen.",
+          "ask": "Was hat euch der Makler dafür gegeben?"
+        },
+        {
+          "tag": "Leihleiter",
+          "text": "Eine vier Meter hohe Leiter, für vier Stunden geliehen, kam mit grüner Farbe auf der obersten Sprosse zurück.",
+          "ask": "Was wurde grün gestrichen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ein Mann aus der Parallelstraße hat seine Straße auch nach sich benannt, und sie ist schöner.",
+          "ask": "Wie reagiert ihr?"
+        },
+        {
+          "text": "Das Finanzamt merkt an, dass Grundstücke an einer Allee dreimal so hoch bewertet werden.",
+          "ask": "Wie erklärt ihr das den Nachbarn?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-016",
+      "title": "Ziehen und Drücken",
+      "charge": "Ihr habt in einer Nacht an 61 Türen in der Innenstadt die Schilder DRÜCKEN und ZIEHEN vertauscht.",
+      "brief": "Bis Freitagmittag waren 61 Türen betroffen. Verletzt wurden nur Nasen und der Stolz. Ein Mann stand zwanzig Minuten vor der Sparkasse und ging dann nach Hause.",
+      "place": "Innenstadt Mühlheim, sechs Straßen",
+      "time": "Freitag, zwischen 1 und 5 Uhr",
+      "known": [
+        "Gearbeitet wurde mit Buttermesser und Klebeband.",
+        "An einer Tür steht jetzt auf beiden Seiten DRÜCKEN.",
+        "Beim Bäcker hängt nun ein Schild mit der Aufschrift HEBEN."
+      ],
+      "questions": [
+        "Mit welcher Tür habt ihr angefangen?",
+        "Wo habt ihr die Schilder beim Arbeiten versteckt?",
+        "Wer ist links herum gegangen und wer rechts?",
+        "Was habt ihr während der Arbeit gegessen?",
+        "Welches Geschäft habt ihr ausgelassen, und warum?",
+        "Was habt ihr zu dem Mann gesagt, der vor dem Imbiss gefegt hat?"
+      ],
+      "followUps": [
+        "Was hat der Mann vor der Sparkasse mit seinem Umschlag gemacht?",
+        "Woher kam das Schild HEBEN?",
+        "Was habt ihr angezogen, damit keiner zweimal hinschaut?",
+        "Wen habt ihr als Ersten an einer Tür scheitern sehen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Stempelkarte",
+          "text": "Eine Kaffeekarte mit zehn Stempeln, alle vom Freitag vor 6 Uhr.",
+          "ask": "Wo bekommt ihr um diese Zeit Kaffee?"
+        },
+        {
+          "tag": "Notaufnahmebogen",
+          "text": "Ein Patient schreibt: „Mit vollem Tempo in die Apotheke gelaufen. Zwei junge Leute haben geklatscht.“",
+          "ask": "Wo habt ihr gestanden, als ihr das gesehen habt?"
+        },
+        {
+          "tag": "Büchereiausdruck",
+          "text": "Ein handgezeichneter Plan der Innenstadt, jede Tür mit einem bis fünf Sternen bewertet.",
+          "ask": "Welche Tür hat fünf Sterne bekommen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Gewerbeverein meldet mehr Kundschaft und will das Ganze zum Weihnachtsmarkt wiederholen.",
+          "ask": "Was würdet ihr zu Weihnachten vertauschen?"
+        },
+        {
+          "text": "Ein Schlüsseldienst meldet, dass eine Tür endgültig klemmt. Der Zahnarzt ist drinnen.",
+          "ask": "Wie holt ihr den Zahnarzt raus?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-017",
+      "title": "Abnehmender Mond",
+      "charge": "Ihr habt den Mond aus dem Planetarium gestohlen.",
+      "brief": "Das Mondmodell, 2,40 Meter Durchmesser, war bei der Vorführung um 16 Uhr da und um 17 Uhr weg. Der Vortragende machte weiter und zeigte auf die leere Stelle.",
+      "place": "Planetarium Gormsen, große Kuppel",
+      "time": "Samstag, 16:48 Uhr",
+      "known": [
+        "Der Mond passt durch keine Tür im Gebäude.",
+        "Eine Spur aus grauem Staub führt zur Laderampe.",
+        "Zwei Erwachsene kauften Karten für den Saturn und setzten sich nie hin."
+      ],
+      "questions": [
+        "Wie habt ihr ihn aus dem Gebäude bekommen?",
+        "Womit habt ihr ihn transportiert?",
+        "Was habt ihr darübergeworfen?",
+        "Wo ist der Mond in diesem Moment?",
+        "Welchen Krater habt ihr beschädigt?",
+        "Was habt ihr dem Mann an der Laderampe gesagt?"
+      ],
+      "followUps": [
+        "Wie habt ihr ihn ausgeschaltet?",
+        "Wer hat niesen müssen, und wann?",
+        "Was habt ihr an die Stelle des Mondes gestellt?",
+        "Wer von euch hat gesagt, er sei leichter, als er dann war?"
+      ],
+      "evidence": [
+        {
+          "tag": "Mitfahr-Bewertung",
+          "text": "Ein Fahrer gibt euch einen Stern: „Haben gesagt, es sei ein Gymnastikball.“",
+          "ask": "Was habt ihr gesagt, als er nicht reingepasst hat?"
+        },
+        {
+          "tag": "Sternwart-Logbuch",
+          "text": "Ein Rentner meldet einen zweiten Mond in eurem Garten, „sehr tief und leicht verbeult“.",
+          "ask": "Was habt ihr ihm gesagt, als er geklingelt hat?"
+        },
+        {
+          "tag": "Kabeltrommel",
+          "text": "Neunzig Meter oranges Verlängerungskabel, an beiden Enden verknotet, führen über euren Zaun.",
+          "ask": "Wozu braucht der Mond in eurem Garten Strom?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Am Montag will eine Schulklasse den Mond sehen. Dann lässt das Planetarium die Anzeige fallen.",
+          "ask": "Wie bekommen die Kinder ihn zu sehen?"
+        },
+        {
+          "text": "Ein Sammler bietet euch den Jupiter zum Tausch an.",
+          "ask": "Geht ihr darauf ein, und wohin käme der Jupiter?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-018",
+      "title": "Gefunden und verbessert",
+      "charge": "Ihr habt ein falsches Fundbüro betrieben, in dem die Leute schönere Sachen bekamen, als sie verloren hatten.",
+      "brief": "Ein Stand am Busbahnhof hat 140 Dinge ausgegeben. Eine Frau ohne Plastikschirm ging mit einem Seidenschirm. Ein Mann ohne Handschuh besitzt jetzt eine Uhr.",
+      "place": "Busbahnhof West, ein Tapeziertisch",
+      "time": "Im Oktober, werktags 16 bis 19 Uhr",
+      "known": [
+        "Der Stand hatte eine Messingklingel und ein handgemaltes Schild.",
+        "Niemand hat bisher seinen echten Gegenstand zurückverlangt.",
+        "Eure eigene Wohnung ist jetzt auffallend leer."
+      ],
+      "questions": [
+        "Was stand auf dem Schild?",
+        "Was war das Beste, das ihr verschenkt habt, und wem hatte es gehört?",
+        "Woher kam euer Vorrat?",
+        "Welche Frage mussten die Leute als Eigentumsnachweis beantworten?",
+        "Was habt ihr mit den echten Fundsachen gemacht?",
+        "Wovon wollte sich dein Komplize nicht trennen?"
+      ],
+      "followUps": [
+        "Wer ist ein zweites Mal gekommen?",
+        "Womit ist der Chef vom Busbahnhof abgezogen?",
+        "Wer hat die Stehlampe von der Oma bekommen?",
+        "Weswegen habt ihr jemanden abgewiesen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Dankeskarte",
+          "text": "Ein Fahrgast schreibt: „Ich hatte ein Pausenbrot verloren. Mit einem ganzen Grillofen habe ich nicht gerechnet.“",
+          "ask": "Woher hattet ihr einen Grillofen?"
+        },
+        {
+          "tag": "Pfandschein",
+          "text": "Ein Schein aus dem Leihhaus über einen Fernseher und zwei Barhocker, beides eures, von Mitte Oktober.",
+          "ask": "Wofür war das Geld?"
+        },
+        {
+          "tag": "Bestandsliste",
+          "text": "Eintrag 77 lautet „eine Zahnspange“ und daneben „aufgewertet auf Kajak“.",
+          "ask": "Wer hat das Kajak bekommen, und wie kam es in den Bus?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ein Mann sagt, der Mantel, den ihr ihm gegeben habt, gehört dem Bürgermeister. In der Tasche war etwas.",
+          "ask": "Was war in der Tasche?"
+        },
+        {
+          "text": "Die Fahrgäste verlieren jetzt absichtlich Sachen. Die Schlange geht um den ganzen Block.",
+          "ask": "Wie lautet eure neue Regel?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "absurd-019",
+      "title": "Drei sind noch drin",
+      "charge": "Ihr habt ein Maislabyrinth gebaut, das so gut ist, dass noch drei Leute drin sind.",
+      "brief": "Das Labyrinth wurde am Samstag eröffnet. Heute ist Mittwoch. Die drei Gäste sind guter Dinge und haben laut Zetteln, die über den Mais fliegen, eine Leitung gewählt.",
+      "place": "Hof Huber, hinterster Acker",
+      "time": "Seit Samstag, 14:15 Uhr",
+      "known": [
+        "Am Eingang steht: „Bitte 45 Minuten einplanen.“",
+        "Auf eurem Plan ist nirgends ein Ausgang eingezeichnet.",
+        "Eine Drohne hat eine Pizza ins Labyrinth geliefert."
+      ],
+      "questions": [
+        "Welche Form hat das Labyrinth von oben?",
+        "Womit habt ihr es geschnitten?",
+        "Wie heißen die drei Leute, soweit ihr wisst?",
+        "Was ist genau in der Mitte?",
+        "Welchen Hinweis habt ihr an der ersten Gabelung aufgehängt?",
+        "Was habt ihr ihnen gestern zugerufen?"
+      ],
+      "followUps": [
+        "Wo ist der Plan jetzt?",
+        "Wer von euch ist ihnen nachgegangen, und wie weit?",
+        "Was sollt ihr ihnen reinschicken?",
+        "Was habt ihr den Familien erzählt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Papierflieger",
+          "text": "Post von drinnen: „Wir haben jetzt ein System. Bitte sagt Kevins Chef, dass er nicht kommt.“",
+          "ask": "Wo arbeitet Kevin, und habt ihr da angerufen?"
+        },
+        {
+          "tag": "Serviettenskizze",
+          "text": "Der einzige Bauplan, im Gasthof gezeichnet, mit einem Kaffeerand quer über dem mittleren Drittel.",
+          "ask": "Was habt ihr unter dem Kaffeerand vermutet?"
+        },
+        {
+          "tag": "Haftungserklärung",
+          "text": "Ganz unten steht: „Dem Gast ist bekannt, dass der Mais ihn länger behalten kann.“",
+          "ask": "Wer hat den Satz eingefügt, und nach welchem Vorfall?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die drei teilen mit, dass sie nicht mehr rauswollen. Sie bauen einen Schuppen.",
+          "ask": "Wie viel Miete verlangt ihr?"
+        },
+        {
+          "text": "Am Freitag im Morgengrauen wird geerntet, und der Mähdrescherfahrer ist nicht erreichbar.",
+          "ask": "Wie sieht euer Rettungsplan aus?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-020",
+      "title": "Null Prozent Finanzierung",
+      "charge": "Ihr seid mit einem Heißluftballon in einem Autohaus gelandet und habt dann angefangen zu feilschen.",
+      "brief": "Ein gestreifter Ballon ging zwischen den Limousinen im Autohaus Brockmann nieder. Bevor jemand nach Verletzten fragen konnte, fragte einer von euch nach dem Listenpreis.",
+      "place": "Autohaus Brockmann, Vorplatz",
+      "time": "Sonntag, 12:12 Uhr",
+      "known": [
+        "Der Ballonkorb steht jetzt auf dem Dach eines Familienvans.",
+        "Ihr habt den Ballon in Zahlung geben wollen.",
+        "Ein Verkäufer namens Torsten weicht euch seitdem nicht von der Seite."
+      ],
+      "questions": [
+        "Wo wolltet ihr eigentlich landen?",
+        "Welches Auto wolltet ihr kaufen?",
+        "Welchen Wert habt ihr für den Ballon angesetzt?",
+        "Was habt ihr Torsten angeboten, um den Handel zu versüßen?",
+        "Was habt ihr beim Sinkflug über Bord geworfen?",
+        "Was hat euch das Autohaus beim Warten serviert?"
+      ],
+      "followUps": [
+        "Worüber habt ihr so getan, als würdet ihr gehen?",
+        "Was ist beim Aufprall kaputtgegangen?",
+        "Wer von euch hat gesteuert, und was hat die andere Person gesagt?",
+        "Auf welcher Farbe habt ihr bestanden?"
+      ],
+      "evidence": [
+        {
+          "tag": "Kreditantrag",
+          "text": "Unter „aktuelles Fahrzeug“ steht: „Ballon, ein Vorbesitzer, hauptsächlich Luft.“",
+          "ask": "Wen habt ihr als Arbeitgeber eingetragen?"
+        },
+        {
+          "tag": "Picknickkorb",
+          "text": "Aus dem Kies geborgen: kalte Frikadellen und ein Ringkästchen, noch ungeöffnet.",
+          "ask": "Für wen war der Ring?"
+        },
+        {
+          "tag": "Hofkamera",
+          "text": "Auf dem Video tritt jemand von euch gegen einen Reifen und trägt dabei noch einen Klettergurt.",
+          "ask": "Was habt ihr an dem Reifen bemängelt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Herr Brockmann nimmt den Ballon in Zahlung. Er gehört jetzt dem Autohaus, und ihr müsst heim.",
+          "ask": "Womit fahrt ihr vom Hof?"
+        },
+        {
+          "text": "Der eigentliche Besitzer des Ballons ist mit dem Fahrrad eingetroffen.",
+          "ask": "Wie seid ihr an seinen Ballon gekommen?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-021",
+      "title": "Lockvogel",
+      "charge": "Ihr habt die Enten im Stadtpark durch ferngesteuerte Enten ersetzt.",
+      "brief": "Am Laternenteich geht der Brotverkauf zurück. Rentner berichten, dass die Enten nicht mehr fressen, in perfekter Formation fahren und einmal wie ein Auto gehupt haben.",
+      "place": "Laternenteich im Stadtpark",
+      "time": "Seit der zweiten Aprilwoche",
+      "known": [
+        "Es sind zwölf Enten. Auf dem Teich waren früher neun.",
+        "Eine Ente dreht sich im Kreis, wenn Bundesliga im Radio läuft.",
+        "Zwei Leute sitzen täglich auf derselben Bank, Jacke über dem Schoß."
+      ],
+      "questions": [
+        "Wo sind die echten Enten?",
+        "Nach wem ist die Leitente benannt?",
+        "Wo in der Wohnung laden nachts zwölf Enten?",
+        "Welche Ente steuert dein Komplize, und welche ist deine?",
+        "Eine Ente ist vor einem Kleinkind gesunken. Welche, und wer ist reingewatet?",
+        "Was habt ihr der Frau mit dem Brot erzählt?"
+      ],
+      "followUps": [
+        "Was passiert beim roten Knopf?",
+        "Wie habt ihr die Enten zum Quaken gebracht?",
+        "In wessen Badewanne habt ihr sie getestet, und wer lag drin?",
+        "Was hat der Schwan zu der Sache unternommen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Motorenkarton",
+          "text": "Zwölf Modellbootmotoren, eine Tube Sanitärsilikon und ein Kinderfunkgerät.",
+          "ask": "Wer hat das zweite Funkgerät?"
+        },
+        {
+          "tag": "Vogelkundeblatt",
+          "text": "Ein Mitglied meldet die Erstsichtung im Landkreis: „eine Ente mit Blinklicht“.",
+          "ask": "Wozu war das Licht?"
+        },
+        {
+          "tag": "Wannenrand",
+          "text": "Euer Vermieter meldet grüne Farbe in der Wanne und einen kleinen orangen Schnabel im Abfluss.",
+          "ask": "Was habt ihr dem Vermieter gesagt, was ihr da bastelt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Eine echte Ente ist zurück und macht einer von euren den Hof.",
+          "ask": "Welcher Ente, und wie geht ihr damit um?"
+        },
+        {
+          "text": "Das Grünflächenamt möchte bis Juni fünfzig Schwäne bestellen.",
+          "ask": "Welchen Preis und welchen Liefertermin nennt ihr?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "absurd-022",
+      "title": "Der lange Mantel",
+      "charge": "Ihr habt als eine einzige Person ein Bratwurst-Wettessen gewonnen, und im Mantel wart ihr zu zweit.",
+      "brief": "Ein 2,10 Meter großer Teilnehmer namens „Dicker Lothar“ hat beim Schützenfest 58 Bratwürste gegessen. Zur Halbzeit verlangte laut Zeugen sein Bauch nach Senf.",
+      "place": "Schützenplatz, Festzelt",
+      "time": "Samstag, 15:00 Uhr",
+      "known": [
+        "Lothar trug bei 33 Grad einen Wintermantel.",
+        "An der Garderobe hat er vier Schuhe abgegeben.",
+        "Der Preis war eine Gefriertruhe und eine Schärpe."
+      ],
+      "questions": [
+        "Wer war oben?",
+        "Was hatte Lothar im Gesicht?",
+        "Wer hat die Würste wirklich gegessen?",
+        "Aus welchem Ort kommt Lothar laut eurer Angabe?",
+        "Welches Zeichen bedeutete „nicht mehr füttern“?",
+        "Wo steht die Gefriertruhe jetzt?"
+      ],
+      "followUps": [
+        "Was hat Lothar beim Empfang der Schärpe gesagt?",
+        "Wonach hat dein Komplize hinterher gerochen?",
+        "Was ist aus dem Mantel gefallen?",
+        "Was habt ihr dem Schiedsrichter gesagt, der euch die Hand geben wollte?"
+      ],
+      "evidence": [
+        {
+          "tag": "Zeitungsausschnitt",
+          "text": "Lothar erklärt dem Kreisblatt, er trainiere, indem er „an meine Exfrau denkt“.",
+          "ask": "Wie heißt die Exfrau?"
+        },
+        {
+          "tag": "Flohmarktzettel",
+          "text": "Ein überlanger Herrenmantel und ein Filzhut, am Freitag für zwölf Euro gekauft.",
+          "ask": "Wer hat den Mantel dort anprobiert, und was hat der Verkäufer gesagt?"
+        },
+        {
+          "tag": "Sanitätsprotokoll",
+          "text": "Die Sanitäterin behandelte „einen Mann mit zwei Pulsen“ und riet ihm, sich hinzulegen, beide Hälften.",
+          "ask": "Was habt ihr der Sanitäterin erzählt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Wettess-Bundesverband will Lothar nächsten Monat in Berlin sehen, Wiegen mit freiem Oberkörper.",
+          "ask": "Wie übersteht ihr das Wiegen?"
+        },
+        {
+          "text": "Eine Mitbewerberin legt Protest ein. Lothar habe ihr hinter der Mandelbude einen Antrag gemacht.",
+          "ask": "Was genau hat Lothar ihr versprochen?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    }
+  ]
+}

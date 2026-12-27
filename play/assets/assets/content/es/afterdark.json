@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "es",
+  "category": "afterdark",
+  "pack": "afterdark",
+  "cases": [
+    {
+      "id": "afterdark-001",
+      "title": "Demasiado abrigados",
+      "charge": "Los echaron de un complejo nudista por llevar demasiada ropa.",
+      "brief": "La administración de Sunny Acres informa que dos huéspedes llegaron con chaquetas de invierno, pantalones de esquí y un pasamontañas. Los demás socios dijeron que nunca se habían sentido tan observados por tanta ropa.",
+      "place": "Sunny Acres, cancha de tejo",
+      "time": "Sábado, 12:40 p. m., 33 grados",
+      "known": [
+        "Firmaron el descargo de responsabilidad para hacerse socios sin leerlo.",
+        "Uno de ustedes se dejó la bufanda puesta en el área del jacuzzi.",
+        "En recepción les ofrecieron una toalla y pidieron otra."
+      ],
+      "questions": [
+        "¿Qué los convenció de inscribirse?",
+        "¿Cuántas capas de ropa llevaba cada uno?",
+        "¿Qué prenda se negaron a quitarse?",
+        "¿Qué les dijo el gerente?",
+        "¿De qué hablaron con la pareja del tejo?",
+        "¿Dónde almorzaron?"
+      ],
+      "followUps": [
+        "¿Qué creían que anunciaba el folleto?",
+        "¿Cuál de ustedes estuvo a punto de ceder?",
+        "¿Quién se desmayó por el calor y sobre quién?",
+        "¿Qué llevaron en la bolsa de playa?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tarjeta de socio",
+          "text": "En la foto de la tarjeta de socio, uno de ustedes lleva un suéter de cuello alto. Sobre la foto estamparon «PENDIENTE».",
+          "ask": "¿Qué pasó a la hora de la foto?"
+        },
+        {
+          "tag": "Recibo de equipo",
+          "text": "En el camino compraron un conjunto de ropa térmica y calentadores de manos. Era julio.",
+          "ask": "¿Quién insistió en los calentadores de manos?"
+        },
+        {
+          "tag": "Carta de socio",
+          "text": "Walt, un jubilado, escribió: «En años no había visto a nadie mirar una cremallera con tanta intensidad».",
+          "ask": "¿Qué les preguntó Walt sobre la cremallera?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Sunny Acres los deja volver si asisten a la comida de los socios y respetan la costumbre del lugar.",
+          "ask": "¿Qué plato van a llevar y dónde lo van a poner?"
+        },
+        {
+          "text": "Su jefe es socio y reconoció su voz a través del pasamontañas.",
+          "ask": "¿Cuál es su coartada para el lunes?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-002",
+      "title": "El brindis",
+      "charge": "Se colaron en la boda de su ex y dieron un brindis que se ganó una ovación de pie.",
+      "brief": "Los invitados describen el discurso como emotivo, específico y demasiado bien informado. El novio pidió una copia. La novia no deja de mirar a su nuevo esposo.",
+      "place": "Granero Riverside, mesa principal",
+      "time": "Sábado, 7:30 p. m.",
+      "known": [
+        "Su invitación estaba a nombre de otra persona.",
+        "En el brindis mencionaron una marca de nacimiento y enseguida cambiaron de tema.",
+        "Uno de ustedes lloró sobre la canasta del pan."
+      ],
+      "questions": [
+        "¿Ex de quién?",
+        "¿Cómo empezó el brindis?",
+        "¿Qué detalle privado casi dicen en voz alta?",
+        "¿Quién sostuvo el micrófono?",
+        "¿Qué les dijo su ex moviendo los labios sin hacer ruido?",
+        "¿En qué mesa se sentaron?"
+      ],
+      "followUps": [
+        "¿Qué apodo se les escapó?",
+        "¿A cuál de ustedes sacaron a bailar y quién?",
+        "¿Qué susurró la madre del novio?",
+        "¿Qué se llevaron de la mesa de regalos?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tarjetas de notas",
+          "text": "Sus tarjetas incluyen «NO mencionar Cabo» subrayado, seguido de un relato largo de Cabo.",
+          "ask": "¿Qué pasó en Cabo?"
+        },
+        {
+          "tag": "Cuenta del bar",
+          "text": "Seis copas para darse valor, todas cargadas a una sola cuenta: «Amigo del padrino, supuestamente».",
+          "ask": "¿Quién dijo que eran amigos del padrino?"
+        },
+        {
+          "tag": "Video de la boda",
+          "text": "El video de la boda se queda nueve segundos en la cara del ex durante su frase «y esas manos».",
+          "ask": "¿Qué decían sobre las manos?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La pareja quiere que den el mismo brindis en su primer aniversario.",
+          "ask": "¿Qué van a omitir esta vez?"
+        },
+        {
+          "text": "El novio dice que ya había oído esa historia, y en su versión ustedes lloran.",
+          "ask": "¿Qué pasó de verdad en la versión del novio?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-003",
+      "title": "Chat equivocado",
+      "charge": "Le mandaron al chat del grupo una captura de ustedes dos hablando del chat del grupo.",
+      "brief": "A las 11:52 de la noche, el chat «Leyendas del desayuno» recibió una captura en la que ustedes ordenaban a sus siete miembros de mejor a peor. Tres se fueron. Alguien puso su puesto en la lista como foto del grupo.",
+      "place": "Su sofá, un teléfono",
+      "time": "Martes, 11:52 p. m.",
+      "known": [
+        "La captura muestra la batería al 4 por ciento.",
+        "En la lista, junto a uno de los nombres dice «Es un amor, pero agota».",
+        "El mensaje se borró después de que nueve personas lo vieran, en un chat de siete."
+      ],
+      "questions": [
+        "¿Quién quedó último?",
+        "¿Quién lo envió y desde el teléfono de quién?",
+        "¿Cuál fue la primera respuesta?",
+        "¿Para qué dijeron que habían hecho la lista?",
+        "¿Cómo llamaron a Priya en la captura?",
+        "¿Qué comieron mientras esperaban reacciones?"
+      ],
+      "followUps": [
+        "¿Cuál de ustedes escribió la línea más dura?",
+        "¿Quiénes son los dos lectores extra?",
+        "¿Qué mandaron después para arreglarlo?",
+        "¿En qué se basaron para ordenar a la gente?"
+      ],
+      "evidence": [
+        {
+          "tag": "Mensaje en espera",
+          "text": "Durante cuarenta y un minutos, el chat mostró que alguien estaba escribiendo. Al final, esa persona solo mandó «Ah. Bueno».",
+          "ask": "¿Quién era y qué le escribieron en privado?"
+        },
+        {
+          "tag": "Vale de spa",
+          "text": "Para disculparse con quien quedó en último lugar, compraron un vale de masaje de treinta minutos para una sola persona.",
+          "ask": "¿A quién se lo dieron y qué dijo?"
+        },
+        {
+          "tag": "Notas del celular",
+          "text": "Un borrador en sus notas se titula «Explicación v6 (la del hackeo)».",
+          "ask": "¿Qué dice la versión seis?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El grupo hizo un chat nuevo sin ustedes, y alguien los agregó por error.",
+          "ask": "¿Qué leyeron antes de que se dieran cuenta?"
+        },
+        {
+          "text": "El desayuno es el domingo y ya asignaron los lugares. A los dos les toca sentarse con la persona que quedó última en la lista.",
+          "ask": "¿Qué dicen primero?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-004",
+      "title": "Ocupado",
+      "charge": "Usaron el jacuzzi de sus vecinos durante cuatro meses, y la casa no estaba vacía.",
+      "brief": "Todo el mundo creía que los Whitmore estaban en Scottsdale desde enero. Estaban en el piso de arriba, con las luces apagadas y buena vista del jacuzzi. Por educación no dijeron nada.",
+      "place": "La terraza trasera de los Whitmore",
+      "time": "Miércoles y sábados, 10 p. m.",
+      "known": [
+        "Sus batas están en un gancho junto a la puerta corrediza de ellos.",
+        "Una vela y una bocina aparecieron bajo la cubierta.",
+        "La señora Whitmore conoce los apodos cariñosos que se ponen."
+      ],
+      "questions": [
+        "¿Qué los hizo pensar que se habían ido?",
+        "¿Qué pusieron en el altavoz?",
+        "¿Cómo se llaman allá afuera?",
+        "¿Qué dijeron de los Whitmore mientras se remojaban?",
+        "¿Qué llevaron para picar?",
+        "¿Cómo pasaron la cerca?"
+      ],
+      "followUps": [
+        "¿Cuál de ustedes cantó karaoke y qué canción?",
+        "¿Qué tomaron prestado de su refrigerador?",
+        "¿Qué discusión entre ustedes oyeron dos veces los Whitmore?",
+        "¿Qué hicieron cuando se encendió una luz arriba?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tarjeta de agradecimiento",
+          "text": "Los Whitmore dejaron una tarjeta bajo su puerta: «Creemos que deberían contárselo a su mamá. Ya saben a qué nos referimos».",
+          "ask": "¿Qué deben decirle a su mamá?"
+        },
+        {
+          "tag": "Factura de cloro",
+          "text": "Los Whitmore les pasaron la cuenta de cuatro meses de productos para el jacuzzi, más un cargo por tapones para los oídos.",
+          "ask": "¿Qué estaban tratando de no oír?"
+        },
+        {
+          "tag": "Pantalones de baño",
+          "text": "En el filtro del jacuzzi de los Whitmore apareció un bañador con el dibujo de un frasco de salsa picante.",
+          "ask": "¿De quién es el bañador y cómo regresó a casa?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Los Whitmore los extrañan. Quieren que vuelvan los sábados y se metan al jacuzzi con ellos.",
+          "ask": "¿Qué excusa dieron para este sábado?"
+        },
+        {
+          "text": "El señor Whitmore tiene un diario de sus conversaciones y quiere saber cómo terminó una de ellas.",
+          "ask": "¿Cómo terminó esa historia?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-005",
+      "title": "Bis en Sunset Manor",
+      "charge": "Enviaron al bailarín de una despedida de soltera a una residencia de jubilados. Los residentes lo contrataron otra vez.",
+      "brief": "El Oficial Trueno llegó a Sunset Manor a las dos de la tarde con un equipo de música portátil. Lo esperaban veintiséis residentes y ya había lista de espera. La novia sigue esperando.",
+      "place": "Sunset Manor, salón de actividades",
+      "time": "Sábado, 2:00 p. m.",
+      "known": [
+        "En el formulario de reserva figura el número de habitación de la abuela de uno de ustedes.",
+        "Una residente llamada Dot le pidió su licencia y una segunda canción.",
+        "El calendario de actividades ahora dice «Trueno, los jueves»."
+      ],
+      "questions": [
+        "¿Quién escribió la dirección?",
+        "¿Cuánto pagaron y con la tarjeta de quién?",
+        "¿Qué le dijeron a la novia?",
+        "¿Cuál fue la primera canción?",
+        "¿Dónde estaban sentados durante la presentación?",
+        "¿Con qué le dio propina la abuela?"
+      ],
+      "followUps": [
+        "¿Qué residente se unió?",
+        "¿Qué dijo la enfermera sobre la presión arterial?",
+        "¿Qué le ofrecieron a la novia en su lugar?",
+        "¿Qué les pidió Trueno después?"
+      ],
+      "evidence": [
+        {
+          "tag": "Factura de reserva",
+          "text": "Desde su celular aprobaron dos veces el mismo cargo: «Oficial Trueno, 90 minutos, con una canción extra».",
+          "ask": "¿Por qué lo aprobaron dos veces?"
+        },
+        {
+          "tag": "Cartón de bingo",
+          "text": "Un cartón de bingo con un billete de un dólar engrapado en el espacio libre apareció en su bolso o cartera.",
+          "ask": "¿Cómo terminaron jugando?"
+        },
+        {
+          "tag": "Reseña de residente",
+          "text": "Una residente escribe: «Mejor que el del acordeón. Los dos que lo contrataron parecían nerviosos y luego muy relajados».",
+          "ask": "¿Qué los relajó?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La novia llegó a Sunset Manor. Dot no está dispuesta a compartir al Oficial Trueno.",
+          "ask": "¿Qué trato hicieron entre ellas?"
+        },
+        {
+          "text": "El Oficial Trueno dice que lo contrataron de tiempo completo y los quiere como representantes.",
+          "ask": "¿Cuál es su nuevo nombre artístico para adultos mayores?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-006",
+      "title": "Su propia ventana",
+      "charge": "Para evitar una despedida incómoda, salieron al amanecer por la ventana de su propio apartamento.",
+      "brief": "Un vecino vio a uno de ustedes caer en las hortensias a las 6:10, con los zapatos en la mano. La otra persona seguía adentro haciendo dos cafés.",
+      "place": "Departamento 2C, ventana trasera",
+      "time": "Domingo, 6:10 a. m.",
+      "known": [
+        "El contrato de alquiler está a nombre de quien salió por la ventana.",
+        "Una nota en la almohada decía «Me divertí. Cierra con llave».",
+        "Quien saltó esperó dos horas en una gasolinera."
+      ],
+      "questions": [
+        "¿Cuál de ustedes salió por la ventana?",
+        "¿Con qué escribieron la nota?",
+        "¿Qué hicieron la noche anterior?",
+        "¿Qué le dijeron a la persona de la gasolinera?",
+        "¿Qué dejaron atrás que los delató?",
+        "¿Cómo volvieron a entrar?"
+      ],
+      "followUps": [
+        "¿Qué dijeron cuando se volvieron a ver?",
+        "¿Qué compraron en la gasolinera?",
+        "¿Cuál de los dos zapatos se perdió por el camino?",
+        "¿Para quién era el segundo café, en realidad?"
+      ],
+      "evidence": [
+        {
+          "tag": "Informe de hortensias",
+          "text": "El casero encontró una marca con forma de persona en los arbustos y un calcetín con tacos de caricatura.",
+          "ask": "¿De quién es el calcetín?"
+        },
+        {
+          "tag": "Historial de viajes",
+          "text": "Pidieron un auto para salir de su casa y volver a la misma dirección, con una parada de dos horas.",
+          "ask": "¿Qué hicieron en la parada?"
+        },
+        {
+          "tag": "Pedido de café",
+          "text": "El asistente de voz registró: «Agrega a la lista la crema buena para el café. Capaz que se queda».",
+          "ask": "¿Quién lo dijo y a quién se refería?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La otra persona también se fue por otra ventana, y se encontraron en la gasolinera.",
+          "ask": "¿Qué se dijeron junto al surtidor?"
+        },
+        {
+          "text": "Su casero añadió una cláusula que prohíbe salir por ventanas y quiere oír por qué.",
+          "ask": "¿Cuál es su razón oficial?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-007",
+      "title": "Cuarenta hombres llamados Josh",
+      "charge": "Organizaron una noche falsa de citas rápidas para encontrar a un hombre llamado Josh.",
+      "brief": "El volante decía «Solo para los que se llaman Josh. Ya saben por qué». Al bar The Tipsy Heron llegaron cuarenta hombres llamados Josh. Varios dicen que no sabían por qué y fueron igual.",
+      "place": "The Tipsy Heron, cuarto del fondo",
+      "time": "Jueves, 7 a 11 p. m.",
+      "known": [
+        "Lo único que sabían de él era «buenos antebrazos, tiene una escalera».",
+        "A cada Josh le pusieron una calcomanía numerada.",
+        "Uno de ustedes soplaba un silbato cada cuatro minutos."
+      ],
+      "questions": [
+        "¿Qué pasó la noche que conocieron a Josh?",
+        "¿Cuál de ustedes lo busca?",
+        "¿Qué pregunta le hicieron a cada Josh?",
+        "¿Qué Josh recibió la mejor puntuación?",
+        "¿Qué les dijeron a los participantes sobre el motivo de la reunión?",
+        "¿Qué tomaron para aguantarlo?"
+      ],
+      "followUps": [
+        "¿Qué trajo el Josh número 17 como regalo?",
+        "¿De quién se enamoró el otro de ustedes?",
+        "¿Qué detalle de Josh recordaron mal?",
+        "¿Cuánto cobraron en la entrada?"
+      ],
+      "evidence": [
+        {
+          "tag": "Hoja de puntaje",
+          "text": "Su hoja califica antebrazos del uno al diez. El Josh 23 tiene un diez, un círculo y un número de teléfono en labial.",
+          "ask": "¿De quién era el lápiz labial?"
+        },
+        {
+          "tag": "Foto de escalera",
+          "text": "Uno de los hombres llamados Josh les mandó una foto suya subido a una escalera. El mensaje decía: «¿Era esto lo que buscaban?».",
+          "ask": "¿Qué le respondieron?"
+        },
+        {
+          "tag": "Chaqueta de mezclilla",
+          "text": "Llevan una chaqueta de mezclilla de hombre, talla grande. En un bolsillo hay un recibo por unos protectores para canaletas.",
+          "ask": "¿De dónde salió la chaqueta?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El verdadero Josh se llama Josías y ha estado en el bar todo el tiempo.",
+          "ask": "¿Qué los oyó decir?"
+        },
+        {
+          "text": "Los hombres llamados Josh armaron un chat grupal. Ya planean volver a reunirse y quieren que ustedes sean los anfitriones.",
+          "ask": "¿Cuál es el tema?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-008",
+      "title": "El mago se llevó la llave",
+      "charge": "Los esposaron juntos en una fiesta, y la llave se fue con un mago.",
+      "brief": "El Gran Vincenzo los esposó el sábado a las diez de la noche para un truco. Luego se fue a Tulsa a otra función. Llevan treinta y nueve horas unidos.",
+      "place": "Un cumpleaños y, después, todas partes",
+      "time": "Desde el sábado, 10:00 p. m.",
+      "known": [
+        "Fueron juntos al trabajo el lunes.",
+        "Un suéter se cortó hasta hacer una prenda para dos.",
+        "Para arreglárselas en el baño, tienen que cantar."
+      ],
+      "questions": [
+        "¿Qué muñecas están esposadas?",
+        "¿Qué cantan en el baño?",
+        "¿Quién durmió del lado de afuera de la cama?",
+        "¿Qué le dijeron a su jefe?",
+        "¿Con qué intentaron cortar la cadena?",
+        "¿Qué comieron con una mano cada uno?"
+      ],
+      "followUps": [
+        "¿Cuál de ustedes tenía una cita esa noche y qué pasó?",
+        "¿Qué descubrieron del otro que ahora preferirían no saber?",
+        "¿Cómo se las arreglaron con los pantalones?",
+        "¿Qué dijo el cerrajero cuando los vio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Compra de ferretería",
+          "text": "Compraron cortapernos, una cortina de baño y una segunda almohada, todo de una vez.",
+          "ask": "¿Para qué era la cortina?"
+        },
+        {
+          "tag": "Mensaje de la cita",
+          "text": "La persona con la que uno de ustedes iba a cenar escribió: «Dije que podías venir con quien quisieras. No pensé que vendría pegado a ti».",
+          "ask": "¿Cómo les fue en la cena de tres?"
+        },
+        {
+          "tag": "Nota de voz del mago",
+          "text": "Vincenzo, desde un restaurante: «Digan la palabra que les enseñé. Se acuerdan de la palabra, ¿verdad?».",
+          "ask": "¿Cuál es la palabra?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Las esposas son de juguete. El botón para abrirlas estuvo ahí todo el tiempo.",
+          "ask": "¿Cuál de ustedes sabía del botón?"
+        },
+        {
+          "text": "Vincenzo no regresará hasta este viernes, justo el día en que uno de ustedes se reúne con sus excompañeros de secundaria.",
+          "ask": "¿Cómo se presentan entre sí?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-009",
+      "title": "La foto oficial del espejo",
+      "charge": "Publicaron una foto muy favorecedora, tomada frente al espejo, en la página oficial de su empresa.",
+      "brief": "A las 12:14 de la madrugada, la página de Pinnacle Gutter Solutions publicó una foto sugerente tomada en un baño. Decía «¿Sigues despierto?». Se compartió 6.001 veces, una de ellas por la madre del dueño.",
+      "place": "Un baño con buena luz",
+      "time": "Viernes, 12:14 a. m.",
+      "known": [
+        "Los dos figuran como administradores de la página.",
+        "En la foto se ve un bolígrafo de la empresa que usaron para posar.",
+        "Estuvo publicada cincuenta minutos."
+      ],
+      "questions": [
+        "¿Quién está en la foto?",
+        "¿Para quién era?",
+        "¿Quién tomó la foto?",
+        "¿Qué leyenda probaron antes de publicarla?",
+        "¿Quién se dio cuenta primero?",
+        "¿Qué publicaron para taparla?"
+      ],
+      "followUps": [
+        "¿Cuántas tomas hicieron falta?",
+        "¿Qué estaba colgado de la barra de la ducha?",
+        "¿A qué cliente le gustó y qué comentó?",
+        "¿Qué le dijeron a su jefe a las 8 a. m.?"
+      ],
+      "evidence": [
+        {
+          "tag": "Galería de fotos",
+          "text": "En la nube de la empresa se guardaron cuarenta y siete fotos descartadas. En la número 31 sale un tubo de desagüe de una canaleta.",
+          "ask": "¿Para qué usaron el tubo de desagüe?"
+        },
+        {
+          "tag": "Informe de ventas",
+          "text": "Los pedidos de presupuesto para instalar canaletas subieron un 300 por ciento. Nueve personas llamaron preguntando por «quien sale en el espejo».",
+          "ask": "¿Qué les dijeron a quienes llamaron?"
+        },
+        {
+          "tag": "Formulario de incidente",
+          "text": "Un formulario de recursos humanos llenado por uno de ustedes describe el evento como «una prueba de iluminación».",
+          "ask": "¿Para qué estaban probando la luz?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El dueño quiere la misma foto en el camión de la empresa, muy grande.",
+          "ask": "¿De qué lado del camión y qué dirá?"
+        },
+        {
+          "text": "La persona a quien iba dirigida acaba de verla en las noticias y ha mandado una sola palabra.",
+          "ask": "¿Cuál fue la palabra?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-010",
+      "title": "En memoria de lo nuestro",
+      "charge": "Hicieron un funeral, con servicio de comida, por una relación que nunca llegaron a definir.",
+      "brief": "Treinta personas vestidas de negro acudieron al funeral de «Lo que haya sido lo de Tyler y yo». Lo de Tyler duró cuatro meses. En el funeral hubo diapositivas, una bandeja de camarones y Tyler.",
+      "place": "Salón comunitario, Apartamentos The Palms",
+      "time": "Domingo, 5:00 p. m.",
+      "known": [
+        "El programa dice «Se acabó antes de que pudiéramos ponerle un nombre».",
+        "Tyler asistió porque vio comida gratis.",
+        "Una urna contenía un cargador de teléfono."
+      ],
+      "questions": [
+        "¿Cuál de ustedes salía con Tyler?",
+        "¿Qué había en la diapositiva final?",
+        "¿Quién dio el discurso de despedida?",
+        "¿Cuál fue el último mensaje de Tyler?",
+        "¿Qué quemaron o enterraron?",
+        "¿Qué canción sonó al salir la gente?"
+      ],
+      "followUps": [
+        "¿Qué dijo Tyler en el micrófono abierto?",
+        "¿Quién pidió los camarones y en qué cantidad?",
+        "¿Quién se fue con Tyler?",
+        "¿Qué costumbre de él tuvo su propio tributo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tarjeta de florería",
+          "text": "En la corona de flores decía «No estaba listo para nada serio». La floristería le cobró la mitad a cada uno.",
+          "ask": "¿Quién escribió esa línea?"
+        },
+        {
+          "tag": "Sudadera",
+          "text": "La sudadera con capucha que habían exhibido en un caballete apareció después en el sofá. Alguien la había usado para dormir.",
+          "ask": "¿Quién durmió con la sudadera?"
+        },
+        {
+          "tag": "Libro de visitas",
+          "text": "Tyler lo firmó: «Buen público. ¿Seguimos el viernes?».",
+          "ask": "¿Qué va a pasar el viernes?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Tyler quedó tan conmovido que pidió una relación de verdad, frente a todos.",
+          "ask": "¿Qué respondieron?"
+        },
+        {
+          "text": "Los invitados quieren que ahora hagan un funeral por lo que había entre ustedes dos, eso que nunca llegaron a definir.",
+          "ask": "¿Cómo anunciarían lo de ustedes en el programa del funeral?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-011",
+      "title": "Ropa en donación",
+      "charge": "Fueron a nadar a medianoche y su ropa fue donada a una obra de caridad.",
+      "brief": "Una voluntaria de la colecta puso etiquetas de donación en dos montones de ropa que alguien había dejado junto al lago. Ustedes volvieron a pie, cada uno envuelto en la lona de una canoa.",
+      "place": "Lago Loon, el muelle público",
+      "time": "Sábado, 12:35 a. m.",
+      "known": [
+        "Sus llaves del auto se fueron con los pantalones.",
+        "Un agente de patrulla se ofreció a llevarlos, pero cambió de opinión.",
+        "Al mediodía, sus pantalones de mezclilla ya estaban a la venta por tres dólares."
+      ],
+      "questions": [
+        "¿De quién fue la idea de nadar y cuál fue el reto?",
+        "¿Quién notó que faltaba la ropa?",
+        "¿Con qué evitó cada uno que se resbalara su lona?",
+        "¿Por qué calles volvieron a casa?",
+        "¿Con quién se cruzaron de camino a casa?",
+        "¿Cuánto costó recuperar su ropa?"
+      ],
+      "followUps": [
+        "¿Qué les dijo el oficial a través de la ventana?",
+        "¿Cuál de ustedes le gritó al pez?",
+        "¿Qué le gritaron al vecino?",
+        "¿Qué prenda sigue faltando y quién la tiene?"
+      ],
+      "evidence": [
+        {
+          "tag": "Etiqueta de perchero",
+          "text": "La etiqueta de una tienda de segunda mano dice: «Dos conjuntos, todavía mojados, con fuerte olor a pescado. Se venden juntos».",
+          "ask": "¿Qué más había en los bolsillos?"
+        },
+        {
+          "tag": "Cámara del vecino",
+          "text": "El video de un vecino muestra a dos lonas pasando a rastras y una lona deteniéndose a arreglarse el pelo.",
+          "ask": "¿Quién se detuvo a arreglarse el pelo?"
+        },
+        {
+          "tag": "Nota del diácono",
+          "text": "El diácono dejó una nota: «Tenemos su billetera. También leímos la tarjetita que tiene adentro».",
+          "ask": "¿Qué dice la tarjetita?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Su jefe compró su camisa y se la está poniendo para la junta del lunes.",
+          "ask": "¿Cómo la recuperan?"
+        },
+        {
+          "text": "La iglesia les pide modelar en el próximo desfile de la colecta.",
+          "ask": "¿Qué atuendo aceptaron?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-012",
+      "title": "Pérdidas detalladas",
+      "charge": "Perdieron al póker contra unos contadores. Apostaron prendas y los contadores anotaron cada pérdida.",
+      "brief": "Los contadores de Farber y Lund se llevaron sus calcetines, el cinturón, el reloj y un retenedor dental. Calcularon cuánto había perdido de valor cada cosa. Ustedes salieron envueltos en un mantel y con el recibo en la mano.",
+      "place": "Suite de conferencias 410 del hotel",
+      "time": "16 de abril, 1:00 a. m.",
+      "known": [
+        "Su recibo tiene doce partidas y un subtotal.",
+        "Un contador no se quitó ni los lentes.",
+        "Ustedes dijeron que eran «muy buenos para las cartas»."
+      ],
+      "questions": [
+        "¿Quién propuso el juego?",
+        "¿Qué perdieron primero?",
+        "¿Cuál fue su peor mano?",
+        "¿Qué contador resultó ser el mejor jugador?",
+        "¿Qué intentaron deducir de impuestos?",
+        "¿Qué llevaban todavía bajo el mantel?"
+      ],
+      "followUps": [
+        "¿En cuánto tasaron su ropa interior?",
+        "¿Cuál de ustedes faroleó con sus zapatos?",
+        "¿Para qué fue el cargo de servicio a la habitación?",
+        "¿Qué les ofrecieron auditar en su lugar?"
+      ],
+      "evidence": [
+        {
+          "tag": "Página de libro contable",
+          "text": "En el libro de cuentas figura «Calzoncillos con estampado de langostas. Valor de mercado: 40 centavos».",
+          "ask": "¿De quién eran los calzoncillos de langostas?"
+        },
+        {
+          "tag": "Cámara del ascensor",
+          "text": "La cámara del ascensor del vestíbulo los muestra con una maceta que sostienen entre los dos, justo donde hace falta.",
+          "ask": "¿En qué piso bajaron?"
+        },
+        {
+          "tag": "Formulario 1099",
+          "text": "Un formulario fiscal declara sus calcetines como ingreso de un hombre llamado Gerald.",
+          "ask": "¿Qué piensa hacer Gerald con ellos?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Los contadores devolverán todo si ustedes atienden su puesto en la feria de impuestos del condado.",
+          "ask": "¿Cuál es su disfraz para el puesto?"
+        },
+        {
+          "text": "El hotel avisa que falta el mantel y que encontraron el retenedor dental en la ponchera.",
+          "ask": "¿De quién era el retenedor y cómo llegó ahí?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-013",
+      "title": "Dos citas con Jordan",
+      "charge": "Los dos ligaron con la misma persona en una aplicación de citas y se presentaron a cenar con ella.",
+      "brief": "Jordan tiene 31 años y dice que le encantan las caminatas y la honestidad. Tenía dos citas confirmadas a las ocho en Olive and Oak. El personal preparó una mesa, una vela y una tercera silla.",
+      "place": "Olive and Oak, reservado de la esquina",
+      "time": "Viernes, 8:00 p. m.",
+      "known": [
+        "En los dos perfiles se lee «Hablo sarcasmo con fluidez».",
+        "Uno de ustedes usó una foto en la que habían recortado a la otra persona.",
+        "El camarero trajo el postre con dos cucharas para tres personas."
+      ],
+      "questions": [
+        "¿A cuál de ustedes le dio Jordan el primer «me gusta»?",
+        "¿Cuál fue la frase de apertura de cada uno?",
+        "¿Qué mentira dijeron sobre su trabajo?",
+        "¿Cuál de ustedes le gustó más a Jordan?",
+        "¿Qué se dijeron por debajo de la mesa?",
+        "¿Quién pagó la cena?"
+      ],
+      "followUps": [
+        "¿Qué inventaron sobre el otro para arruinarle la cita?",
+        "¿Quién tuvo una segunda cita?",
+        "¿Qué dijo Jordan al ir al baño?",
+        "¿Quién mandó un mensaje de buenas noches desde el estacionamiento?"
+      ],
+      "evidence": [
+        {
+          "tag": "Borrador compartido",
+          "text": "En sus celulares quedó un borrador que corrigieron entre los dos: «Hola. Si no te apetece, no pasa nada, jaja».",
+          "ask": "¿Quién agregó «jaja»?"
+        },
+        {
+          "tag": "Relato del camarero",
+          "text": "Un camarero dice que uno de ustedes le dio al otro una patada tan fuerte debajo de la mesa que se apagó la vela.",
+          "ask": "¿Qué acababan de decir?"
+        },
+        {
+          "tag": "Colonia",
+          "text": "Un frasco de muestra entero de colonia se vació en el baño. El secador de manos todavía huele a eso.",
+          "ask": "¿Quién se puso tanta colonia y dónde se la puso?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Jordan escribió: «Ustedes dos obviamente andan juntos. Me apunto, si se apuntan».",
+          "ask": "¿Qué le contestaron?"
+        },
+        {
+          "text": "Jordan es columnista de citas y la columna de hoy menciona a alguien con «manos sudorosas».",
+          "ask": "¿Cuál de ustedes es y por qué?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-014",
+      "title": "El ponche especial",
+      "charge": "Sirvieron ponche en la reunión de la asociación de padres, con una predicción pegada debajo de cada vaso.",
+      "brief": "La reunión para organizar la venta de pasteles duró seis horas. La tesorera leyó su predicción en voz alta y le pidió matrimonio al profesor de educación física. En el acta constan dos bailes lentos.",
+      "place": "Biblioteca de la Primaria Jefferson",
+      "time": "Martes, 6 p. m. a medianoche",
+      "known": [
+        "La ponchera tenía un cartel pegado: «Lee el papelito antes de servirte otro».",
+        "La presidenta dio un discurso con un solo zapato.",
+        "Cada miembro del comité de recaudación contó un secreto."
+      ],
+      "questions": [
+        "¿Qué dijeron que tenía el ponche?",
+        "¿A quién le tocó el papelito que anunciaba una propuesta de matrimonio?",
+        "¿Cuál fue el primer secreto que alguien contó?",
+        "¿Qué hizo la presidenta con el zapato?",
+        "¿Por cuál moción votaron?",
+        "¿A quién llevaron a casa?"
+      ],
+      "followUps": [
+        "¿Qué papá besó a qué mamá, en la mejilla?",
+        "¿Qué confesaron ustedes?",
+        "¿Qué respondió el profesor de educación física?",
+        "¿Qué pusieron en el acta de la reunión?"
+      ],
+      "evidence": [
+        {
+          "tag": "Acta de la reunión",
+          "text": "El acta dice: «Linda propuso cerrar la sesión a las 10:40. Su papelito le aconsejaba esperar una hora más».",
+          "ask": "¿A qué hora se fue Linda al final?"
+        },
+        {
+          "tag": "Bolsa del supermercado",
+          "text": "En el compartimento de equipaje del auto había una bolsa con jugo de arándano y varios borradores de predicciones, todos para la misma persona.",
+          "ask": "¿Para quién eran todos los borradores?"
+        },
+        {
+          "tag": "Videollamada",
+          "text": "La directora se conectó a distancia y grabó a uno de ustedes guiando un baile lento con el tono de prueba de la alarma.",
+          "ask": "¿Quién era su pareja de baile?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La asociación dice que fue su mejor reunión y votó para que ustedes se encarguen siempre de la comida.",
+          "ask": "¿Qué hay en el menú del próximo mes?"
+        },
+        {
+          "text": "La tesorera quiere retirar su propuesta de matrimonio. Necesita que ustedes digan que nunca ocurrió.",
+          "ask": "¿Qué historia le están dando?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-015",
+      "title": "Calor no autorizado",
+      "charge": "Hicieron las fotos de un calendario de bomberos sin avisarles a los bomberos.",
+      "brief": "«Estación 9 fuera de servicio» se agotó en dos días. En la estación 9 no saben nada del calendario. El modelo de marzo es el gerente de una tienda de neumáticos con un casco prestado.",
+      "place": "Un garaje alquilado con una escalera",
+      "time": "Un largo domingo de octubre",
+      "known": [
+        "Los modelos firmaron las autorizaciones sobre una caja de pizza. El de noviembre firmó con lápiz.",
+        "La manguera que usaron era la del patio de su casa.",
+        "Noviembre parece ser uno de ustedes."
+      ],
+      "questions": [
+        "¿Quién es Noviembre?",
+        "¿Qué usaron para el humo?",
+        "¿Qué sostiene Febrero?",
+        "¿De dónde salieron los uniformes?",
+        "¿Con qué mantuvieron el aceite fuera de los uniformes?",
+        "¿Con qué les pagaron a los modelos?"
+      ],
+      "followUps": [
+        "¿Qué mes es su tío?",
+        "¿Quién se negó a quitarse la camisa?",
+        "¿Para qué les dijeron que era el calendario?",
+        "¿Qué foto se quedaron para ustedes?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pedido de aceite de bebé",
+          "text": "Entregaron una caja de aceite para bebés y una máquina de humo en casa de su mamá.",
+          "ask": "¿Qué le dijeron a su mamá?"
+        },
+        {
+          "tag": "Dálmata",
+          "text": "En la foto de julio sale un dálmata. Parte de la pintura de sus manchas quedó en el pecho del modelo.",
+          "ask": "¿Con qué pintaron las manchas?"
+        },
+        {
+          "tag": "Correo del jefe",
+          "text": "El jefe escribe: «Mi esposa compró dos. Tenemos que hablar de Marzo. Ella no para de hablar de Marzo».",
+          "ask": "¿Qué le dirán al jefe sobre Marzo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Los bomberos de verdad quieren hacer el del año que entra y preguntaron quién es el director creativo.",
+          "ask": "¿Qué le prometieron al jefe para diciembre?"
+        },
+        {
+          "text": "La imprenta pide copias legibles de las autorizaciones para volver a imprimir el calendario. En la caja de pizza ya no se ve la firma del modelo de noviembre.",
+          "ask": "¿Qué quiere Noviembre a cambio?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-016",
+      "title": "El fotógrafo",
+      "charge": "Se instalaron en la suite de luna de miel haciéndose pasar por recién casados. Su tercer huésped era el fotógrafo.",
+      "brief": "El Grand Lakeside puso champán y pétalos de rosa para la feliz pareja. Dennis llegó sin cámara y pidió tres desayunos.",
+      "place": "Grand Lakeside, suite 800",
+      "time": "Del viernes por la noche al domingo a las 12",
+      "known": [
+        "La foto de boda que mostraron en recepción era de un baile de graduación.",
+        "Dennis durmió en la bañera.",
+        "El hotel cobró extra por un segundo juego de batas."
+      ],
+      "questions": [
+        "¿Quién es Dennis?",
+        "¿Qué dijeron que era su canción de boda?",
+        "¿Quién durmió de qué lado?",
+        "¿Qué usaron como cámara de Dennis?",
+        "¿Qué les pidió la recepcionista para probarlo?",
+        "¿Qué entró en la cuenta de servicio a la habitación?"
+      ],
+      "followUps": [
+        "¿Qué pasó con los pétalos de rosa?",
+        "¿Quién besó a quién delante del gerente y cuánto duró el beso?",
+        "¿Qué encontró Dennis escrito en el espejo del baño?",
+        "¿Qué apodo inventaron en el registro?"
+      ],
+      "evidence": [
+        {
+          "tag": "Nota del desayuno",
+          "text": "Dennis dejó una nota: «Huevos para mí. Gofres para la feliz pareja, que no se dirige la palabra».",
+          "ask": "¿Por qué no se hablaban?"
+        },
+        {
+          "tag": "Informe de limpieza",
+          "text": "El personal de limpieza encontró un muro de almohadas que dividía la cama en dos. Encima había una banderita.",
+          "ask": "¿Quién cruzó el muro de almohadas?"
+        },
+        {
+          "tag": "Oferta de aniversario",
+          "text": "El hotel mandó un cupón por su primer aniversario, dirigido a ustedes dos y a Dennis.",
+          "ask": "¿Qué hará cada uno para el aniversario?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Sus familias vieron la publicación en la que el hotel los felicitaba. Ya están organizando una recepción de boda.",
+          "ask": "¿Qué le dijeron a su mamá?"
+        },
+        {
+          "text": "Dennis mandó una factura por fotografía y adjuntó una foto.",
+          "ask": "¿Qué sale en la foto?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-017",
+      "title": "Una sudadera",
+      "charge": "Entraron a la casa de su ex para recuperar una sudadera y se fueron con el sofá.",
+      "brief": "Cuando Brandon volvió, en la alfombra solo quedaban las marcas del sofá y dos etiquetas de los cojines. La sudadera seguía en el gancho junto a la puerta, donde siempre ha estado.",
+      "place": "Departamento de Brandon, tercer piso",
+      "time": "Miércoles, 9:00 p. m.",
+      "known": [
+        "Un vecino les sostuvo la puerta y le ofrecieron una barra de granola.",
+        "Vieron un sofá sobre el techo de un auto compacto, con uno de ustedes sentado encima.",
+        "A las 9:04 le escribieron a Brandon: «¿Estás en casa? Pregunto por nada»."
+      ],
+      "questions": [
+        "¿Ex de quién es Brandon?",
+        "¿Cómo bajaron el sofá?",
+        "¿Por qué no se llevaron la sudadera?",
+        "¿Qué cojín todavía tenía la etiqueta de la tienda?",
+        "¿Dónde está el sofá ahora?",
+        "¿Qué les preguntó el vecino?"
+      ],
+      "followUps": [
+        "¿Qué dijeron mientras estaban sentados en el sofá, antes de levantarlo?",
+        "¿Cuál de ustedes se sentó a llorar y por cuánto tiempo?",
+        "¿Qué más del departamento se vino con ustedes?",
+        "¿Qué dejaron en su lugar?"
+      ],
+      "evidence": [
+        {
+          "tag": "Copia de llave",
+          "text": "Una ferretería les copió una llave con una etiqueta que dice «Casa de B, emergencias y también por si acaso».",
+          "ask": "¿Qué cuenta como «por si acaso»?"
+        },
+        {
+          "tag": "Hallazgo en el cojín",
+          "text": "Entre los cojines apareció un arete. No es de Brandon y, según esperan ustedes, tampoco es de ninguno de los dos.",
+          "ask": "¿De quién es el arete?"
+        },
+        {
+          "tag": "Anuncio",
+          "text": "A las diez de la noche apareció un anuncio: «Sofá gratis. Viene con mucha historia. Si te llamas Brandon, no escribas».",
+          "ask": "¿Quién escribió el anuncio?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Brandon dice que odiaba ese sofá y les pagará por llevarse también el sillón reclinable.",
+          "ask": "¿Cuál es su precio?"
+        },
+        {
+          "text": "La nueva pareja de Brandon dice que el sofá era suyo, y va en camino.",
+          "ask": "¿Qué les dicen sobre el sofá?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-018",
+      "title": "Elección del club de lectura",
+      "charge": "Publicaron una novela subida de tono sobre sus vecinos. Ellos la eligieron para su club de lectura.",
+      "brief": "Greg y Sheila son los protagonistas de «Calor en la calle Birchwood», con los nombres de Craig y Shayla. Los vecinos de verdad les pidieron que dirijan la charla sobre el capítulo once.",
+      "place": "El solárium de los Pruitt",
+      "time": "Primer jueves, 7 p. m.",
+      "known": [
+        "El héroe tiene la misma sopladora de hojas que Greg.",
+        "Su seudónimo combina el nombre de su primera mascota con el de su calle.",
+        "Sheila ha subrayado muchísimo."
+      ],
+      "questions": [
+        "¿Cuál es su seudónimo?",
+        "¿Con qué tarea doméstica empieza el capítulo once?",
+        "¿Cuál de ustedes escribió las escenas del garaje?",
+        "¿Cuál es la frase característica de Craig?",
+        "¿Qué dijeron que les pareció el libro?",
+        "¿Qué llevaron al club?"
+      ],
+      "followUps": [
+        "¿Qué inventaron que resultó ser verdad?",
+        "¿Qué vecino es el villano?",
+        "¿Qué palabra usaron demasiadas veces?",
+        "¿Qué compraron con las regalías?"
+      ],
+      "evidence": [
+        {
+          "tag": "Binoculares",
+          "text": "Unos binoculares en su alféizar tienen una nota adhesiva: «Investigación. No juzgar».",
+          "ask": "¿Qué vieron que terminó en el libro?"
+        },
+        {
+          "tag": "Edición del manuscrito",
+          "text": "La editora escribió: «Nadie se entusiasma tanto por unas astillas para cubrir la tierra del jardín». Uno de ustedes le respondió: «Él sí».",
+          "ask": "¿Quién defendió la escena de las astillas del jardín?"
+        },
+        {
+          "tag": "Carta de Greg",
+          "text": "Greg escribe: «No me molesta el trabajo de jardín sin camisa. Me molesta que me pusieran cola de caballo».",
+          "ask": "¿Por qué la cola de caballo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un estudio quiere comprar los derechos para adaptar la novela al cine. Greg y Sheila quieren interpretarse a sí mismos.",
+          "ask": "¿Qué escena les van a pedir que interpreten en la prueba?"
+        },
+        {
+          "text": "Otro vecino publicó una secuela. Trata de ustedes dos.",
+          "ask": "¿Qué creen que hay en el capítulo uno?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-019",
+      "title": "Manos a la obra",
+      "charge": "Dieron una clase de masaje para parejas sin preparación, y cuatro parejas se comprometieron.",
+      "brief": "La clase «Toque del Destino» se daba en un estudio de yoga después del cierre. Los alumnos pagaron 60 dólares por aprender la técnica «Lasaña lenta». Hubo cuatro propuestas de matrimonio y una queja.",
+      "place": "Lotus Loft, el estudio del fondo",
+      "time": "Tres domingos, 7 p. m.",
+      "known": [
+        "Usaron aceite de cocina comprado en una tienda mayorista.",
+        "Su certificado tiene una calcomanía dorada de un dentista.",
+        "Uno de ustedes hizo la demostración con un saco de arroz."
+      ],
+      "questions": [
+        "¿Cuáles son los pasos de la Lasaña Lenta?",
+        "¿En qué dijeron que se habían capacitado y dónde?",
+        "¿Qué música pusieron?",
+        "¿Cuál de ustedes era el modelo de demostración?",
+        "¿Qué dijeron para empezar la clase?",
+        "¿Qué decía la queja?"
+      ],
+      "followUps": [
+        "¿Qué hicieron cuando alguien preguntó por el nervio ciático?",
+        "¿Qué pareja empezó a discutir y por los codos de quién?",
+        "¿Qué derramaron y sobre quién?",
+        "¿Cómo fue la cuarta propuesta?"
+      ],
+      "evidence": [
+        {
+          "tag": "Plan de clase",
+          "text": "En las notas de la segunda semana dice: «Antes de empezar, pregunten dónde duele. Si les dicen que por todas partes, traigan otra almohada».",
+          "ask": "¿Cuántas almohadas necesitó el alumno de la mesa tres?"
+        },
+        {
+          "tag": "Conteo de toallas",
+          "text": "La dueña del estudio reporta cuarenta toallas que huelen fuerte a romero y ajo.",
+          "ask": "¿Por qué huele a ajo el aceite?"
+        },
+        {
+          "tag": "Invitación de boda",
+          "text": "Una pareja comprometida quiere que den una «bendición con las manos» en el altar.",
+          "ask": "¿Qué harán en el altar?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un spa quiere franquiciar su método y mandará a un terapeuta certificado a observar.",
+          "ask": "¿Qué van a demostrar y en quién?"
+        },
+        {
+          "text": "Una de las cuatro parejas rompió. Cada integrante culpa a una persona distinta de ustedes.",
+          "ask": "¿Qué les dijeron en privado?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-020",
+      "title": "Voz a través de la pared",
+      "charge": "Escucharon la cita de su vecino por un monitor para bebés y usaron el mismo aparato para darle consejos.",
+      "brief": "A las 9:15, del monitor para bebés que estaba sobre el refrigerador de Kyle salió un susurro: «Pregúntale por su hermana». Kyle preguntó. La cita duró cinco horas, con dos voces que le decían qué hacer.",
+      "place": "La cocina de Kyle, a través de su pared",
+      "time": "Sábado, 8 p. m. a 1 a. m.",
+      "known": [
+        "Ustedes no tienen hijos.",
+        "Kyle cree que fue su conciencia.",
+        "Se siguió el consejo «haz lo de la vela»."
+      ],
+      "questions": [
+        "¿Cómo llegó el monitor para bebés a la cocina de Kyle?",
+        "¿Cuál fue su primer consejo?",
+        "¿Quién susurraba?",
+        "¿Qué comieron mientras escuchaban?",
+        "¿Cuál de ustedes estaba en contra de lo de la vela?",
+        "¿Qué dijo la persona que salió con Kyle para que ustedes soltaran un grito?"
+      ],
+      "followUps": [
+        "¿Qué le dijeron que dijera sobre su trabajo?",
+        "¿Qué voz usaron?",
+        "¿Cuándo lo apagaron y por qué no antes?",
+        "¿Qué dijo la invitada de Kyle al monitor para bebés?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tazón de palomitas",
+          "text": "Un tazón grande y dos cojines aparecieron apretados contra la pared compartida, con un vaso.",
+          "ask": "¿A quién le tocaba escuchar con el vaso pegado a la pared?"
+        },
+        {
+          "tag": "Canasta de regalo",
+          "text": "Kyle mandó una canasta a «el universo, a cargo del apartamento 4B», con una vela aromática.",
+          "ask": "¿Por qué cree Kyle que el universo vive aquí?"
+        },
+        {
+          "tag": "Evaluación de la cita",
+          "text": "Una tarjeta califica la cita en tres categorías: «Contacto visual», «Elección de aperitivos» y «Honestidad en el baño».",
+          "ask": "¿Cuánto sacó Kyle a medianoche?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La invitada de Kyle lo supo desde el primer minuto. Les siguió el juego para escuchar sus consejos.",
+          "ask": "¿Qué les preguntó directamente?"
+        },
+        {
+          "text": "Kyle quiere la ayuda del universo para la segunda cita, en persona, escondido bajo la mesa.",
+          "ask": "¿Quién va bajo la mesa?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-021",
+      "title": "Los dos",
+      "charge": "Despertaron en Reno y descubrieron que los dos se habían casado con la misma persona.",
+      "brief": "El condado tiene dos certificados de matrimonio expedidos con una hora de diferencia. En ambos figura Sam Ruiz. Sam tiene una quemadura de sol, dos anillos y ninguna prisa por irse.",
+      "place": "Little Chapel of the Sierra",
+      "time": "Sábado, 2 a. m. y otra vez a las 3 a. m.",
+      "known": [
+        "El mismo testigo firmó los dos, registrado como «Dave el cantinero».",
+        "Quien ofició la primera boda llevaba una capa de pedrería. Quien ofició la segunda llevaba una credencial que decía «APRENDIZ».",
+        "Sam usó como ramo el perejil que adornaba los platos del bufé del desayuno."
+      ],
+      "questions": [
+        "¿Quién se casó con Sam primero?",
+        "¿Quién fue el padrino en la segunda boda?",
+        "¿De qué material es su anillo?",
+        "¿Dónde pasaron la noche de bodas?",
+        "¿Qué dijo Sam en los votos?",
+        "¿Con qué le pagaron a la capilla?"
+      ],
+      "followUps": [
+        "¿Qué se tatuaron y en el brazo de quién?",
+        "¿Cuál de ustedes objetó en la boda de la otra persona?",
+        "¿Qué te ha contado Sam del otro?",
+        "¿Qué pasó con su zapato izquierdo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foto de la capilla",
+          "text": "En la foto de la segunda boda, el primer cónyuge tira arroz, llora y sigue con velo.",
+          "ask": "¿Por qué lloraba?"
+        },
+        {
+          "tag": "Recibo del bufet",
+          "text": "En la cuenta del bufé de las cuatro de la madrugada figuran «Tres personas en luna de miel» y un recargo por «La discusión de la langosta».",
+          "ask": "¿Cuál fue la discusión de la langosta?"
+        },
+        {
+          "tag": "Mensaje de la mamá de Sam",
+          "text": "La mamá de Sam dice que está encantada y pregunta cuál de ustedes es de verdad, porque solo tiene una vajilla.",
+          "ask": "¿Qué le dijeron a la mamá de Sam?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El segundo certificado de matrimonio es válido. El primero es un contrato para usar un alojamiento vacacional por turnos.",
+          "ask": "¿Quién firmó el contrato del alojamiento vacacional?"
+        },
+        {
+          "text": "Sam presentó una solicitud para permanecer en el matrimonio con quien pueda nombrar su comida favorita.",
+          "ask": "¿Cuál es la comida favorita de Sam?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "mature"
+    }
+  ]
+}

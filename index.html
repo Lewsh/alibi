@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ALIBI: Two suspects. One story.</title>
+<meta name="description" content="A party game for one phone. Two of you invent an alibi for a ridiculous crime, then get questioned apart. Free in your browser, no sign-up.">
+<link rel="canonical" href="https://lewsh.github.io/alibi/">
+<meta name="theme-color" content="#F6B71C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ALIBI">
+<meta property="og:title" content="ALIBI: Two suspects. One story.">
+<meta property="og:description" content="A party game for one phone. Two of you invent an alibi for a ridiculous crime, then get questioned apart. Free in your browser, no sign-up.">
+<meta property="og:url" content="https://lewsh.github.io/alibi/">
+<meta property="og:image" content="https://lewsh.github.io/alibi/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ALIBI. The two letters I are suspects with shifty eyes, in front of a yellow height chart.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preload" href="assets/fonts/alibi-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<g id="el"><ellipse cx="-21.5" cy="50" rx="17" ry="19" fill="#FFFBF0"/><g clip-path="url(#cel)"><g class="pupil"><circle cx="-21.5" cy="50" r="8.2" fill="#17130F"/><circle cx="-18.9" cy="47.2" r="2.1" fill="#FFFBF0"/></g></g><g clip-path="url(#del)"><rect class="lid" x="-40.5" y="29" width="38" height="41" style="transform-origin:-21.5px 30px"/></g><path class="shut" d="M-36 53q14.500 6 29 0"/></g><clipPath id="cel"><ellipse cx="-21.5" cy="50" rx="17" ry="19"/></clipPath><clipPath id="del"><ellipse cx="-21.5" cy="50" rx="18.3" ry="20.3"/></clipPath>
+<g id="er"><ellipse cx="21.5" cy="50" rx="18.5" ry="20.5" fill="#FFFBF0"/><g clip-path="url(#cer)"><g class="pupil"><circle cx="21.5" cy="50" r="8.2" fill="#17130F"/><circle cx="24.1" cy="47.2" r="2.1" fill="#FFFBF0"/></g></g><g clip-path="url(#der)"><rect class="lid" x="1.0" y="27.5" width="41.0" height="44.0" style="transform-origin:21.5px 28.5px"/></g><path class="shut" d="M6 53q15.500 6 31 0"/></g><clipPath id="cer"><ellipse cx="21.5" cy="50" rx="18.5" ry="20.5"/></clipPath><clipPath id="der"><ellipse cx="21.5" cy="50" rx="19.8" ry="21.8"/></clipPath>
+<path id="m-flat" class="ln" d="M-11 91 12 89.5"/>
+<path id="m-smug" class="ln" d="M-13 92Q6 97 17 84"/>
+<path id="m-sad" class="ln" d="M-15 97Q0 83 15 97"/>
+<path id="m-nervous" class="ln" d="M-19 92Q-13 83-7 91-1 99 5 91 11 83 18 92"/>
+<ellipse id="m-shocked" class="lf" cx="0" cy="96" rx="9" ry="11.5"/>
+<path id="m-happy" class="lf" d="M-22 86Q0 90 22 86 16 109 0 109-16 109-22 86Z"/>
+<g id="worry"><path class="ln" d="M-34.500 28-8.500 22M8.500 20 34.500 26"/><path fill="#8FC3D6" d="M39 9Q48 23 39 27 30 23 39 9ZM-41 63Q-32 77-41 81-50 77-41 63Z"/></g>
+<path id="lift" class="ln" d="M-34 21-9 21M9 19 34 19"/>
+<g id="beret"><path class="ac" d="M-50 6C-74-30 20-50 60-16 64 2 40 8 40 7Z"/><path class="ac" d="M-6-44H0V-29H-6Z"/></g>
+<g id="chef"><g fill="#F3E9D2"><circle cx="-24" cy="-37" r="23"/><circle cx="24" cy="-38" r="23"/><circle cx="0" cy="-49" r="23"/><path d="M-37-36 37-37 36 4-36 5Z"/></g><path fill="#DCCFB0" d="M-37-9 37-10 37 6-37 7Z"/></g>
+<g id="fedora"><path class="ac" d="M-37 0-31-47-12-40 6-51 30-45 37 0Z"/><path class="bn" d="M-36-13 35-14 37 2-37 2Z"/><path class="ac" d="M-71 1-40-7 40-7 72-3 62 10-60 11Z"/></g>
+<g id="beanie"><path class="ac" d="M-48 6C-48-52 48-54 48 5Z"/><path class="bn" d="M-54-5 53-7 54 13-53 14Z"/><circle class="bn" cx="0" cy="-43" r="13"/></g>
+<g id="bowler"><path class="ac" d="M-38 1C-41-56 41-57 38 0Z"/><path class="bn" d="M-38-11 38-12 38 1-38 1Z"/><path class="ac" d="M-64-6 64-7 58 8-58 9Z"/></g>
+<g id="party"><path class="ac" d="M-34 4 6-66 33 3Z"/><path class="bn" d="M-23-15-14-31 24-21 29-8Z"/><circle cx="6" cy="-66" r="9" fill="#F3E9D2"/></g>
+<g id="cowboy"><path class="ac" d="M-31 2-27-52-9-42 9-55 28-50 32 1Z"/><path class="ac" d="M-76-20C-46 10 46 9 77-23 66 24-64 26-76-20Z"/><path class="bn" d="M-30-10 31-11 33 0-32 1Z"/></g>
+<g id="propeller"><path class="ac" d="M-44 5C-44-44 44-46 44 4Z"/><path class="bn" d="M-15 5C-15-46 15-46 15 4Z"/><path fill="#17130F" d="M-3-50H3V-34H-3ZM-38-57 0-50 38-58 38-47 0-51-38-45Z"/></g>
+<g id="patch" fill="#17130F"><path d="M-50 23-50 29 5 41 50 53 50 46 8 32Z"/><path d="M2 32 42 36 38 64 21 75 5 63Z"/></g>
+<path id="monocle" class="acl" d="M46.500 50A25 25 0 1 1-3.500 50 25 25 0 1 1 46.500 50M44 62Q54 100 40 132"/>
+<path id="specs" class="acl" d="M1 50A22.500 22.500 0 1 1-44 50 22.500 22.500 0 1 1 1 50M45 50A23.500 23.500 0 1 1-2 50 23.500 23.500 0 1 1 45 50"/>
+<path id="bandit" class="ac" d="M-54 27 53 25 54 70 9 73 0 63-9 73-53 71Z"/>
+<path id="tache" class="ac" d="M0 75C14 67 22 85 40 70 38 93 12 92 0 85-12 92-38 93-40 70-22 85-14 67 0 75Z"/>
+<g id="badge"><path class="acl" d="M-30 108 0 142 30 108"/><path fill="#F3E9D2" d="M-13 142 13 141 14 169-12 170Z"/><path fill="#17130F" d="M-7 148H6V157H-7ZM-7 161H7V164H-7Z"/></g>
+<g id="buttons"><circle class="ac" cx="0" cy="124" r="6"/><circle class="ac" cx="0" cy="150" r="6"/><circle class="ac" cx="0" cy="176" r="6"/></g>
+<path id="tie" class="ac" d="M-9 111 9 111 6 123-6 123ZM-6 123 6 123 13 169 1 180-12 169Z"/>
+<symbol id="alibi" viewBox="0 0 1969 1230"><path d="M392 721Q348 721 296 710Q289 691 274 630Q259 568 250 548L230 547L213 548Q209 560 200 607Q193 646 186 670Q179 695 166 715Q156 717 136 717Q127 717 97 715Q10 711 0 711Q0 706 2 688Q4 669 8 646L30 520Q56 365 80 250Q103 135 141 7Q155 5 179 5H185Q250 5 312 0Q324 47 334 92Q344 138 352 174Q384 313 395 359L461 714Q429 721 392 721ZM231 220 230 210Q230 210 228 234Q225 309 219 353L210 420H252Q230 220 231 220Z" transform="translate(0 509)"/><path d="M453 680Q453 701 450 710Q446 718 439 720Q432 722 415 722H408L392 721L366 722Q304 724 183 724Q68 724 0 723V700Q7 535 7 368Q7 319 5 199V175V138Q4 121 4 77L3 12Q17 7 42 4Q67 0 92 0Q120 0 148 4Q176 8 193 15Q191 87 191 130Q191 190 193 310Q194 370 194 487V552Q227 552 275 555L328 557Q370 560 407 560Q433 560 453 558Q453 581 452 588V587Q450 614 451 626L452 645Q453 657 453 680Z" transform="translate(493 506)"/><path d="M455 539Q455 556 452 576Q436 665 369 698Q302 730 197 730Q166 730 3 718Q0 643 0 478Q0 299 1 155V25Q89 0 170 0Q283 0 356 50Q428 99 428 212Q428 285 377 371V370Q375 374 375 376Q375 379 381 385V386Q419 434 437 466Q455 497 455 539ZM232 178Q216 176 207 176Q181 174 168 171Q171 188 171 223V259Q171 284 172 298H201Q245 298 261 268Q274 244 274 229Q274 220 270 212Q255 184 232 178ZM264 482V483Q259 472 250 463Q241 454 232 452Q216 448 185 446Q182 446 178 446Q175 447 171 446Q161 488 161 519Q161 555 172 575Q208 576 228 572Q249 569 263 552Q270 542 270 519Q270 502 264 482Z" transform="translate(1261 500)"/>
+<path d="M971 6 1090 0 1203 8 1205 1230H969ZM1735 4 1850 0 1967 9 1969 1230H1733Z"/><g fill="#FFFBF0"><ellipse cx="1036" cy="118" rx="40" ry="45"/><ellipse cx="1138" cy="118" rx="44" ry="48"/><ellipse cx="1800" cy="118" rx="40" ry="45"/><ellipse cx="1902" cy="118" rx="44" ry="48"/></g><g fill="#17130F"><circle cx="1058" cy="122" r="20"/><circle cx="1160" cy="122" r="20"/><circle cx="1778" cy="122" r="20"/><circle cx="1880" cy="122" r="20"/></g><path d="M1062 216H1112M1826 216H1876" stroke="#F3E9D2" stroke-width="12"/></symbol>
+</defs></svg>
+<a class="skip" href="#case">Skip to the case</a>
+<header class="hero field" id="top">
+  <div class="lines" aria-hidden="true"></div>
+  <h1 class="logo"><span class="sr">ALIBI</span><svg class="A" viewBox="0 0 461 715" aria-hidden="true"><path d="M392 721Q348 721 296 710Q289 691 274 630Q259 568 250 548L230 547L213 548Q209 560 200 607Q193 646 186 670Q179 695 166 715Q156 717 136 717Q127 717 97 715Q10 711 0 711Q0 706 2 688Q4 669 8 646L30 520Q56 365 80 250Q103 135 141 7Q155 5 179 5H185Q250 5 312 0Q324 47 334 92Q344 138 352 174Q384 313 395 359L461 714Q429 721 392 721ZM231 220 230 210Q230 210 228 234Q225 309 219 353L210 420H252Q230 220 231 220Z"/></svg><svg class="L" viewBox="0 0 453 720" aria-hidden="true"><path d="M453 680Q453 701 450 710Q446 718 439 720Q432 722 415 722H408L392 721L366 722Q304 724 183 724Q68 724 0 723V700Q7 535 7 368Q7 319 5 199V175V138Q4 121 4 77L3 12Q17 7 42 4Q67 0 92 0Q120 0 148 4Q176 8 193 15Q191 87 191 130Q191 190 193 310Q194 370 194 487V552Q227 552 275 555L328 557Q370 560 407 560Q433 560 453 558Q453 581 452 588V587Q450 614 451 626L452 645Q453 657 453 680Z"/></svg><span class="I"><svg class="sus" viewBox="-50 -1 100 2400" style="--gx:0.9" data-mood="flat"><path class="bd" d="M-49 4-10-1 48 3 50 900 49 2400H-49Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-flat" data-m="flat"/><use href="#m-shocked" data-m="shocked"/><use href="#lift" data-m="shocked"/></svg></span><svg class="B" viewBox="0 0 455 720" aria-hidden="true"><path d="M455 539Q455 556 452 576Q436 665 369 698Q302 730 197 730Q166 730 3 718Q0 643 0 478Q0 299 1 155V25Q89 0 170 0Q283 0 356 50Q428 99 428 212Q428 285 377 371V370Q375 374 375 376Q375 379 381 385V386Q419 434 437 466Q455 497 455 539ZM232 178Q216 176 207 176Q181 174 168 171Q171 188 171 223V259Q171 284 172 298H201Q245 298 261 268Q274 244 274 229Q274 220 270 212Q255 184 232 178ZM264 482V483Q259 472 250 463Q241 454 232 452Q216 448 185 446Q182 446 178 446Q175 447 171 446Q161 488 161 519Q161 555 172 575Q208 576 228 572Q249 569 263 552Q270 542 270 519Q270 502 264 482Z"/></svg><span class="I"><svg class="sus" viewBox="-50 -1 100 2400" style="--gx:-0.9" data-mood="flat"><path class="bd" d="M-49 4-10-1 48 3 50 900 49 2400H-49Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-flat" data-m="flat"/><use href="#m-shocked" data-m="shocked"/><use href="#lift" data-m="shocked"/></svg></span></h1>
+  <p class="tag"><span>Two suspects.</span> <span>One story.</span> <span>Zero room for mistakes.</span></p>
+  <div class="floor">
+    <a class="btn" href="play/">Play it now</a>
+    <p>Free, in your browser. No sign-up.<br>One phone, 3 to 20 friends.</p>
+  </div>
+</header>
+
+<main>
+  <section class="charge field cut" id="case" style="--m:64%">
+    <h2>You stole a penguin from the city zoo and walked him out the front gate.</h2>
+    <div class="harold"><svg viewBox="0 0 400 600" role="img" aria-label="Harold, a penguin in a yellow child's raincoat and one red mitten, walking out.">
+<path fill="#E07A12" d="M120 545 186 538 196 566 238 584 104 588Z"/><path fill="#E07A12" d="M236 520 292 508 316 536 364 546 238 566Z"/>
+<path fill="#17130F" d="M118 196 88 300 82 470 132 552 250 556 306 480 304 300 276 190Z"/>
+<path fill="#D99A0C" d="M96 116 128 40 206 8 284 38 312 118 296 214 110 216Z"/>
+<path fill="#17130F" d="M136 118 160 60 216 40 274 66 294 122 280 194 210 214 146 192Z"/>
+<path fill="#F3E9D2" d="M196 134 226 108 280 112 290 160 270 196 214 200 190 172Z"/>
+<path fill="#F6B71C" d="M104 206 204 222 300 200 330 330 352 486 214 506 58 492 74 340Z"/>
+<path fill="#D99A0C" d="M232 218 246 216 262 500 246 502Z"/>
+<g fill="#17130F"><path d="M206 262 222 260 224 276 208 278Z"/><path d="M212 330 228 328 230 344 214 346Z"/><path d="M218 398 234 396 236 412 220 414Z"/></g>
+<path fill="#F6B71C" d="M108 222 152 240 122 380 52 366Z"/><path fill="#D99A0C" d="M52 358 124 372 121 386 50 372Z"/><path fill="#17130F" d="M58 376 112 386 88 452 62 440Z"/>
+<path fill="#D99A0C" d="M292 214 326 238 382 330 336 366 282 290Z"/><path fill="#C92316" d="M340 362 382 326 400 352 396 392 368 404 356 388 338 392 332 376Z"/>
+<path fill="#E07A12" d="M262 132 344 150 268 170Z"/><path fill="#B85C08" d="M264 152 344 150 268 172Z"/>
+<ellipse cx="232" cy="122" rx="21" ry="24" fill="#FFFBF0"/><circle cx="243" cy="124" r="10" fill="#17130F"/><circle cx="246" cy="120" r="3" fill="#FFFBF0"/>
+</svg></div>
+    <div class="file">
+      <div class="sheet tilt">
+        <span class="stamp" aria-hidden="true">Confidential</span>
+        <h3>The Penguin Job</h3>
+        <dl><dt>Scene:</dt><dd>Mill Creek Zoo, main gate</dd><dt>Time:</dt><dd>Sunday, 5:52 p.m.</dd></dl>
+        <p>At closing time a guard held the door for two adults and what he took to be a very quiet toddler. The toddler was a penguin named Harold.</p>
+        <div class="known"><b>What we already know</b>
+          <ul>
+            <li>Harold was wearing a yellow child's raincoat and one mitten.</li><li>Someone bought three admission tickets, one of them half price.</li><li>The guard says one of you called him 'sport.'</li>
+          </ul>
+        </div>
+      </div>
+      <p class="orders"><span>You two get one minute to agree on a story.</span> <span>Then one of you leaves the room.</span></p>
+    </div>
+  </section>
+
+  <section class="room field cut" id="interrogation" style="--m:22%;--r:10px">
+    <h2><span>Same question.</span> <span>Different room.</span></h2>
+    <p class="brief">You are the detective. Ask them both. If the stories do not match, use the stamp.</p>
+    <div class="stage">
+      <div class="cell dave"><svg class="lamp" viewBox="0 0 400 400" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path class="cone" d="M172 62 230 60 372 400H26Z"/><path d="M198 0H202V34H198Z" fill="#F3E9D2"/><path class="shade" d="M172 30 228 28 256 64 144 66Z"/></svg><svg class="sus" viewBox="-80 -84 160 350" style="--body:#A97B43;--line:#F3E9D2;--a:#DDB56C;--b:#F6B71C;--gx:0.7;--gy:0.1" data-mood="nervous" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 104 47 258-10 255-50 259-47 130ZM-41 252H-8L-7 266H-47ZM8 252H41L47 266H7Z"/><g class="eyes"><use href="#el"/></g><use href="#m-flat" data-m="flat"/><use href="#m-nervous" data-m="nervous"/><use href="#m-shocked" data-m="shocked"/><use href="#m-sad" data-m="sad"/><use href="#m-happy" data-m="happy"/><use href="#m-smug" data-m="smug"/><use href="#worry" data-m="nervous sad"/><use href="#lift" data-m="shocked"/><use href="#patch"/><use href="#beret"/></svg></div>
+      <div class="cell tess"><svg class="lamp" viewBox="0 0 400 400" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path class="cone" d="M172 62 230 60 372 400H26Z"/><path d="M198 0H202V34H198Z" fill="#F3E9D2"/><path class="shade" d="M172 30 228 28 256 64 144 66Z"/></svg><svg class="sus" viewBox="-80 -84 160 350" style="--body:#17130F;--line:#F3E9D2;--a:#1C5A49;--b:#F6B71C;--gx:-0.7;--gy:0.1" data-mood="nervous" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 104 47 258-10 255-50 259-47 130ZM-41 252H-8L-7 266H-47ZM8 252H41L47 266H7Z"/><use href="#badge"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-flat" data-m="flat"/><use href="#m-nervous" data-m="nervous"/><use href="#m-shocked" data-m="shocked"/><use href="#m-sad" data-m="sad"/><use href="#m-happy" data-m="happy"/><use href="#m-smug" data-m="smug"/><use href="#worry" data-m="nervous sad"/><use href="#lift" data-m="shocked"/><use href="#monocle"/><use href="#chef"/></svg></div>
+      <div class="wall" aria-hidden="true"></div>
+      <div class="bars" aria-hidden="true"></div>
+    </div>
+    <div class="desk">
+      <ol class="rounds">
+        <li class="round sheet" data-no="That is one hole in the story." data-yes="Generous. A tote bag and a walk are not the same thing.">
+          <h3>Who carried the penguin?</h3>
+          <div class="answers">
+            <div class="ans" data-who="dave"><p class="who">Big Dave:</p><p class="said">I did, in a tote bag.</p></div>
+            <div class="ans" data-who="tess"><p class="who">Tess:</p><p class="said">Nobody. He walked.</p></div>
+          </div>
+          <p class="hit"><span class="stamp">Contradiction</span></p>
+        </li>
+        <li class="round sheet" data-no="They agree. Tess would like that on the record." data-yes="Annoyingly consistent. They rehearsed that one.">
+          <h3>What did you tell the guard at the gate?</h3>
+          <div class="answers">
+            <div class="ans" data-who="dave"><p class="who">Big Dave:</p><p class="said">That he was my nephew.</p></div>
+            <div class="ans" data-who="tess"><p class="who">Tess:</p><p class="said">That he was Dave's nephew.</p></div>
+          </div>
+          <p class="hit"><span class="stamp green">Checks out</span></p>
+        </li>
+        <li class="round sheet" data-no="Another hole, and it smells of fish." data-yes="You let that one go. Noted.">
+          <h3>What did you feed him that night?</h3>
+          <div class="answers">
+            <div class="ans" data-who="dave"><p class="who">Big Dave:</p><p class="said">Fish sticks.</p></div>
+            <div class="ans" data-who="tess"><p class="who">Tess:</p><p class="said">Pizza. He picked off the anchovies.</p></div>
+          </div>
+          <p class="hit"><span class="stamp">Contradiction</span></p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="crimes field cut" style="--m:80%;--l:6px">
+    <h2><span>254 crimes.</span> <span>You did all of them.</span></h2>
+    <p class="lead">Every round opens a new file. Here are six from the cabinet.</p>
+    <div class="drawer">
+      <details class="folder" name="crime" style="--t:5%;--s:clamp(3rem,10vw,11rem);--mr:3vw;--in:0" open>
+        <summary><span class="tab">Office Chaos</span><h3>You expensed a horse.</h3><span class="pull" aria-hidden="true"></span></summary>
+        <div class="inside">
+          <div class="sheet">
+            <div>
+              <h3>Line Item Nine</h3>
+              <dl><dt>Scene:</dt><dd>Accounts Payable, and a barn</dd><dt>Time:</dt><dd>Submitted October 4</dd></dl>
+              <p>Your October report lists taxi, lunch, parking and one quarter horse at 4,800 dollars, filed under 'client travel.' It was approved.</p>
+            </div>
+            <div class="qs">
+              <b>What we already know</b>
+              <ul class="known" style="margin:0">
+                <li>The horse's name is on the receipt: Pretzel.</li>
+                <li>A saddle was filed separately as 'ergonomic seating.'</li>
+                <li>Pretzel has a company lanyard.</li>
+              </ul>
+              <b>What they will ask you</b>
+              <ul>
+                <li>What was the business reason for the horse?</li>
+                <li>Who signed the approval?</li>
+                <li>Where is Pretzel stabled?</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+      <details class="folder" name="crime" style="--t:40%;--f:var(--paper);--ml:5vw;--in:14vw">
+        <summary><span class="tab">Impossible</span><h3>You stole Tuesday, and the whole country went from Monday to Wednesday.</h3><span class="pull" aria-hidden="true"></span></summary>
+        <div class="inside">
+          <div class="sheet">
+            <div>
+              <h3>Missing Tuesday</h3>
+              <dl><dt>Scene:</dt><dd>Nationwide, but mainly your garage</dd><dt>Time:</dt><dd>Monday, 11:59 p.m.</dd></dl>
+              <p>Calendars show a gap. Trash pickup is in dispute. Forty thousand dentist appointments did not occur. You were seen Monday night with a large, soft suitcase.</p>
+            </div>
+            <div class="qs">
+              <b>What we already know</b>
+              <ul class="known" style="margin:0">
+                <li>One of you had a dentist appointment that Tuesday.</li>
+                <li>Your garage is now warm and smells of coffee.</li>
+                <li>A man named Stu says it was his birthday.</li>
+              </ul>
+              <b>What they will ask you</b>
+              <ul>
+                <li>Where is Tuesday now?</li>
+                <li>What kind of suitcase did you zip it into?</li>
+                <li>What did it weigh?</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+      <details class="folder" name="crime" style="--t:12%;--f:#C99A55;--mr:7vw;--in:4vw">
+        <summary><span class="tab">Family Friendly</span><h3>You put googly eyes on absolutely everything in a grocery store.</h3><span class="pull" aria-hidden="true"></span></summary>
+        <div class="inside">
+          <div class="sheet">
+            <div>
+              <h3>Googly Night</h3>
+              <dl><dt>Scene:</dt><dd>Hadley's Market, all nine aisles</dd><dt>Time:</dt><dd>Friday, between 9 and 10 p.m.</dd></dl>
+              <p>Hadley's Market opened Saturday to find 4,000 pairs of eyes looking back. Cantaloupes, mops, the pharmacy window. A manager is standing very still in frozen foods.</p>
+            </div>
+            <div class="qs">
+              <b>What we already know</b>
+              <ul class="known" style="margin:0">
+                <li>One egg has three eyes.</li>
+                <li>A craft store sold its entire googly eye shelf to someone on a bike.</li>
+                <li>The lobsters were also given eyebrows.</li>
+              </ul>
+              <b>What they will ask you</b>
+              <ul>
+                <li>Which aisle did you start in?</li>
+                <li>What got the biggest eyes?</li>
+                <li>How many bags of eyes did you buy?</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+      <details class="folder" name="crime" style="--t:46%;--ml:2vw">
+        <summary><span class="tab">Detective Stories</span><h3>You broke into a bank vault and only reorganized it.</h3><span class="pull" aria-hidden="true"></span></summary>
+        <div class="inside">
+          <div class="sheet">
+            <div>
+              <h3>Alphabetical Heist</h3>
+              <dl><dt>Scene:</dt><dd>Lakewood Savings, vault</dd><dt>Time:</dt><dd>Sunday, 2:00 to 6:00 a.m.</dd></dl>
+              <p>Monday at 8 a.m. the Lakewood Savings vault was open, nothing missing, with deposit boxes arranged by color and a label maker still warm on the floor.</p>
+            </div>
+            <div class="qs">
+              <b>What we already know</b>
+              <ul class="known" style="margin:0">
+                <li>Every bill now faces the same direction.</li>
+                <li>A list titled 'Things That Bother Us' was left behind.</li>
+                <li>The manager's chair was moved six inches toward the light.</li>
+              </ul>
+              <b>What they will ask you</b>
+              <ul>
+                <li>Which color did you put nearest the vault door?</li>
+                <li>How did you get the vault door open?</li>
+                <li>What was item one on the list?</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+      <details class="folder" name="crime" style="--t:4%;--f:var(--paper);--mr:4vw;--in:2vw">
+        <summary><span class="tab">Road Trip</span><h3>You drove off with a gas station's hot dog roller while the hot dogs were still turning.</h3><span class="pull" aria-hidden="true"></span></summary>
+        <div class="inside">
+          <div class="sheet">
+            <div>
+              <h3>Still Turning</h3>
+              <dl><dt>Scene:</dt><dd>Milepost Pantry, Exit 298</dd><dt>Time:</dt><dd>Sunday, 2:17 a.m.</dd></dl>
+              <p>The clerk at an all-night station outside Elko looked up to find a clean square on the counter. A hatchback left with an orange cord trailing from the back.</p>
+            </div>
+            <div class="qs">
+              <b>What we already know</b>
+              <ul class="known" style="margin:0">
+                <li>The roller held seven hot dogs and one egg roll.</li>
+                <li>The clerk was offered a twenty and a mixtape.</li>
+                <li>A power inverter was bought at the same station ten minutes earlier.</li>
+              </ul>
+              <b>What they will ask you</b>
+              <ul>
+                <li>Where in the car did the roller ride?</li>
+                <li>What else did you unplug to keep the roller going?</li>
+                <li>Which of you carried it out?</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+      <details class="folder" name="crime" style="--t:34%;--f:#C99A55;--in:10vw">
+        <summary><span class="tab">Awkwardness</span><h3>You hid in the bathroom at a party so long that the owners sold the house.</h3><span class="pull" aria-hidden="true"></span></summary>
+        <div class="inside">
+          <div class="sheet">
+            <div>
+              <h3>Still in There</h3>
+              <dl><dt>Scene:</dt><dd>27 Cherry Hill, hall bathroom</dd><dt>Time:</dt><dd>March 9 to August 2</dd></dl>
+              <p>You went in during the Feldmans' housewarming in March. The Feldmans listed, showed and closed. In August a new family opened the door and you said 'occupied.'</p>
+            </div>
+            <div class="qs">
+              <b>What we already know</b>
+              <ul class="known" style="margin:0">
+                <li>Food was passed under the door by a neighbor.</li>
+                <li>Your initials are carved in the soap.</li>
+                <li>Three open houses took place around you.</li>
+              </ul>
+              <b>What they will ask you</b>
+              <ul>
+                <li>Why did you first go in?</li>
+                <li>What did you eat on the first night?</li>
+                <li>How did you sleep, and who got the tub?</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="phone field cut" style="--m:46%">
+    <h2>The phone does the paperwork.</h2>
+    <p class="lead">It picks the suspects, times the whispering, counts the holes and remembers who lies best. Everything else happens in the room.</p>
+    <div class="shots" tabindex="0" role="group" aria-label="Screens from the game">
+      <figure><img src="assets/shots/guilty.webp" width="640" height="1387" loading="lazy" decoding="async" alt="Verdict screen. Guilty, in large letters, with Big Dave and Tess behind bars and 2 holes in the story."><figcaption>How it usually ends</figcaption></figure>
+      <figure><img src="assets/shots/separate.webp" width="640" height="1387" loading="lazy" decoding="async" alt="Get Tess out of here. The two suspects stand on either side of a wall."><figcaption>No whispering through the wall</figcaption></figure>
+      <figure class="mount"><img src="assets/shots/vote.webp" width="640" height="1387" loading="lazy" decoding="async" alt="On three, thumbs. Each detective votes thumbs up or thumbs down."><figcaption>Friendship, tested</figcaption></figure>
+      <figure><img src="assets/shots/scores.webp" width="640" height="1387" loading="lazy" decoding="async" alt="Tonight's lineup. Players stand against a height chart, taller with more points, with titles such as World-class liar."><figcaption>Your score is your height</figcaption></figure>
+    </div>
+    <div class="chat">
+      <div><h3>Then it goes in the group chat.</h3><p>Certificates, rankings and criminal profiles, ready to send. Nothing is shared unless you share it.</p></div>
+      <div class="fan"><img src="assets/shots/card-ranking.webp" width="640" height="1138" loading="lazy" decoding="async" alt="Share card: Tonight's best liars, a ranked line-up of five suspects."><img src="assets/shots/card-certificate.webp" width="640" height="1138" loading="lazy" decoding="async" alt="Share card: Certificate of getting away with it, for Tess and Lefty, stamped Not guilty."><img src="assets/shots/card-profile.webp" width="640" height="1138" loading="lazy" decoding="async" alt="Share card: mug shot of Marcus, known around here as Folds like a lawn chair."></div>
+    </div>
+  </section>
+
+  <section class="modes" aria-label="Six ways to play">
+    <div class="mode field m-title"><div><h2>Pick your trouble</h2><p>Six ways to ruin a friendship by midnight.</p></div></div>
+    <article class="mode field m-classic"><div><h3>Classic Alibi</h3><p>Two suspects, one story. Everyone else takes it apart.</p><p class="terms">3 or more players.<br>Free.</p></div>
+      <svg class="sus s1" viewBox="-80 -84 160 510" style="--body:#17130F;--line:#F3E9D2;--a:#C92316;--b:#F6B71C;--gx:0.9;--gy:0.1" data-mood="flat" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 168 47 418-10 415-50 419-47 210ZM-41 412H-8L-7 426H-47ZM8 412H41L47 426H7Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-flat" data-m="flat"/></svg><svg class="sus s2" viewBox="-80 -84 160 450" style="--body:#17130F;--line:#F3E9D2;--a:#C92316;--b:#F6B71C;--gx:-0.8;--gy:-0.2" data-mood="nervous" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 144 47 358-10 355-50 359-47 180ZM-41 352H-8L-7 366H-47ZM8 352H41L47 366H7Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-nervous" data-m="nervous"/><use href="#worry" data-m="nervous"/></svg></article>
+    <article class="mode field m-double"><div><h3>Double Agent</h3><p>One suspect may be working for the detectives. Your own partner could sink you.</p><p class="terms">4 or more players.<br>First round free.</p></div>
+      <svg class="sus s1" viewBox="-80 -84 160 450" style="--body:#F3E9D2;--line:#17130F;--a:#C92316;--b:#F6B71C;--gx:0.6;--gy:0" data-mood="happy" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 144 47 358-10 355-50 359-47 180ZM-41 352H-8L-7 366H-47ZM8 352H41L47 366H7Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-happy" data-m="happy"/></svg><svg class="sus s2" viewBox="-80 -84 160 510" style="--body:#17130F;--line:#F3E9D2;--a:#C92316;--b:#C92316;--gx:-0.9;--gy:0.2;--lid:.42" data-mood="smug" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 168 47 418-10 415-50 419-47 210ZM-41 412H-8L-7 426H-47ZM8 412H41L47 426H7Z"/><use href="#bandit"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-smug" data-m="smug"/><use href="#fedora"/></svg></article>
+    <article class="mode field m-imp"><div><h3>Impossible Alibi</h3><p>Crimes nobody can explain, half the time to try.</p><p class="terms">3 or more players.<br>First round free.</p></div>
+      <svg class="sus s1" viewBox="-80 -84 160 420" style="--body:#17130F;--line:#F3E9D2;--a:#C92316;--b:#F6B71C;--gx:0.3;--gy:0.8" data-mood="shocked" aria-hidden="true" data-flip><path class="bd" d="M-49 4-10-1 48 3 50 132 47 328-10 325-50 329-47 165ZM-41 322H-8L-7 336H-47ZM8 322H41L47 336H7Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-shocked" data-m="shocked"/><use href="#lift" data-m="shocked"/></svg><svg class="sus s2" viewBox="-80 -84 160 470" style="--body:#C92316;--line:#F3E9D2;--a:#F6B71C;--b:#C92316;--gx:-0.3;--gy:-0.9" data-mood="flat" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 152 47 378-10 375-50 379-47 190ZM-41 372H-8L-7 386H-47ZM8 372H41L47 386H7Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-flat" data-m="flat"/><use href="#propeller"/></svg></article>
+    <article class="mode field m-couples"><div><h3>Couples</h3><p>Two people, one phone. The app asks, you match or you go down.</p><p class="terms">2 players.<br>First round free.</p></div>
+      <svg class="sus s1" viewBox="-80 -84 160 510" style="--body:#17130F;--line:#F3E9D2;--a:#F6B71C;--b:#F3E9D2;--gx:0.9;--gy:0.1;--lid:.42" data-mood="smug" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 168 47 418-10 415-50 419-47 210ZM-41 412H-8L-7 426H-47ZM8 412H41L47 426H7Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-smug" data-m="smug"/><use href="#beanie"/></svg><svg class="sus s2" viewBox="-80 -84 160 510" style="--body:#F3E9D2;--line:#17130F;--a:#1C5A49;--b:#F6B71C;--gx:-0.9;--gy:0.1" data-mood="nervous" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 168 47 418-10 415-50 419-47 210ZM-41 412H-8L-7 426H-47ZM8 412H41L47 426H7Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-nervous" data-m="nervous"/><use href="#worry" data-m="nervous"/><use href="#bowler"/></svg></article>
+    <article class="mode field m-court"><div><h3>Courtroom</h3><p>One prosecutor, one defense lawyer, a jury full of friends.</p><p class="terms">3 or more players.<br>First round free.</p></div>
+      <svg class="sus j j1" viewBox="-80 -84 160 290" style="--body:#C92316;--line:#F3E9D2;--a:#C92316;--b:#F6B71C" data-mood="flat" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 80 47 198-10 195-50 199-47 100ZM-41 192H-8L-7 206H-47ZM8 192H41L47 206H7Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-flat" data-m="flat"/></svg><svg class="sus j j2" viewBox="-80 -84 160 290" style="--body:#F6B71C;--line:#17130F;--a:#17130F;--b:#F6B71C" data-mood="shocked" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 80 47 198-10 195-50 199-47 100ZM-41 192H-8L-7 206H-47ZM8 192H41L47 206H7Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-shocked" data-m="shocked"/><use href="#lift" data-m="shocked"/><use href="#specs"/></svg><svg class="sus j j3" viewBox="-80 -84 160 290" style="--body:#A97B43;--line:#F3E9D2;--a:#C92316;--b:#F6B71C;--lid:.42" data-mood="smug" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 80 47 198-10 195-50 199-47 100ZM-41 192H-8L-7 206H-47ZM8 192H41L47 206H7Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-smug" data-m="smug"/></svg><svg class="sus j j4" viewBox="-80 -84 160 290" style="--body:#F3E9D2;--line:#17130F;--a:#C92316;--b:#F6B71C" data-mood="flat" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 80 47 198-10 195-50 199-47 100ZM-41 192H-8L-7 206H-47ZM8 192H41L47 206H7Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-flat" data-m="flat"/><use href="#tache"/></svg>
+      <svg class="sus s1" viewBox="-80 -84 160 390" style="--body:#17130F;--line:#F3E9D2;--a:#C92316;--b:#F6B71C;--gx:0.9;--gy:0" data-mood="flat" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 120 47 298-10 295-50 299-47 150ZM-41 292H-8L-7 306H-47ZM8 292H41L47 306H7Z"/><use href="#tie"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-flat" data-m="flat"/><use href="#bowler"/></svg><svg class="sus s2" viewBox="-80 -84 160 390" style="--body:#23439B;--line:#F3E9D2;--a:#F6B71C;--b:#F6B71C;--gx:-0.9;--gy:0" data-mood="nervous" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 120 47 298-10 295-50 299-47 150ZM-41 292H-8L-7 306H-47ZM8 292H41L47 306H7Z"/><use href="#tie"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-nervous" data-m="nervous"/><use href="#worry" data-m="nervous"/><use href="#specs"/></svg>
+      <svg class="bench" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path fill="#A97B43" d="M0 1.200 38 .2 100 1V10H0Z"/><path fill="#17130F" d="M0 2.600 100 2.300V3H0Z"/></svg></article>
+    <article class="mode field m-dark"><div><h3>Party After Dark</h3><p>The cases you do not read out loud at Thanksgiving. For adults, never explicit.</p><p class="terms">3 or more players.<br>First round free.</p></div>
+      <svg class="sus eyes-dark" viewBox="-50 20 100 90" style="--body:#17130F;--x:6%;--y:17rem;--w:6.5rem;--dx:45%;--dy:20%;--dw:12vw;--lid:.42" data-mood="smug" aria-hidden="true"><use href="#el"/><use href="#er"/><use href="#m-smug" data-m="smug"/></svg><svg class="sus eyes-dark" viewBox="-50 20 100 90" style="--body:#17130F;--x:38%;--y:20.500rem;--w:4.500rem;--dx:64%;--dy:56%;--dw:7vw" data-mood="flat" aria-hidden="true"><use href="#el"/><use href="#er"/><use href="#m-flat" data-m="flat"/></svg><svg class="sus eyes-dark" viewBox="-50 20 100 90" style="--body:#17130F;--x:62%;--y:16.500rem;--w:8.500rem;--dx:76%;--dy:8%;--dw:19vw" data-mood="shocked" aria-hidden="true"><use href="#el"/><use href="#er"/><use href="#m-shocked" data-m="shocked"/></svg></article>
+  </section>
+
+  <section class="money field cut" style="--m:30%">
+    <div class="left">
+      <h2><span>The game is free.</span> <span>The whole cabinet is $7.99, once.</span></h2>
+      <p class="struck"><span class="sr">There is no subscription, no ads and no account, and the app needs no internet connection.</span><span aria-hidden="true"><s>Subscription</s><br><s>Ads</s><br><s>Account</s><br><s>Internet connection</s></span></p>
+      <p class="note">The version in your browser is the free demo. The locked files and modes come with the phone app, and the app works offline.</p>
+    </div>
+    <div class="receipt">
+      <h3>Receipt</h3>
+      <dl>
+        <div><dt>Classic Alibi, with two full case files</dt><dd>$0.00</dd></div>
+        <div><dt>Two sample cases in every other file</dt><dd>$0.00</dd></div>
+        <div><dt>First round of each paid mode</dt><dd>$0.00</dd></div>
+        <div><dt>One more case file, if you want it</dt><dd>$1.99</dd></div>
+        <div><dt>One more mode, if you want it</dt><dd>$2.99</dd></div>
+        <div class="sum"><dt>Everything, once</dt><dd>$7.99</dd></div>
+      </dl>
+      <span class="stamp" aria-hidden="true">Paid once</span>
+    </div>
+  </section>
+
+  <section class="last field cut" style="--m:58%">
+    <h2>Get your story straight.</h2>
+    <div class="do"><a class="btn" href="play/">Play it now</a>
+      <p class="facts">3 to 20 players, or 2 in Couples. In English, Italian, Spanish, French, German and Brazilian Portuguese.</p></div>
+    <div class="lineup">
+      <svg class="sus wide" viewBox="-80 -84 160 320" style="--body:#C92316;--line:#F3E9D2;--a:#F3E9D2;--b:#C92316" data-mood="flat" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 92 47 228-10 225-50 229-47 115ZM-41 222H-8L-7 236H-47ZM8 222H41L47 236H7Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-flat" data-m="flat"/><use href="#specs"/><use href="#beanie"/></svg><svg class="sus" viewBox="-80 -84 160 420" style="--body:#17130F;--line:#F3E9D2;--a:#C92316;--b:#F3E9D2" data-mood="flat" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 132 47 328-10 325-50 329-47 165ZM-41 322H-8L-7 336H-47ZM8 322H41L47 336H7Z"/><use href="#buttons"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-flat" data-m="flat"/><use href="#cowboy"/></svg><svg class="sus" viewBox="-80 -84 160 340" style="--body:#A97B43;--line:#F3E9D2;--a:#DDB56C;--b:#F6B71C" data-mood="nervous" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 100 47 248-10 245-50 249-47 125ZM-41 242H-8L-7 256H-47ZM8 242H41L47 256H7Z"/><g class="eyes"><use href="#el"/></g><use href="#m-nervous" data-m="nervous"/><use href="#worry" data-m="nervous"/><use href="#patch"/><use href="#beret"/></svg><svg class="sus wide" viewBox="-80 -84 160 390" style="--body:#1C5A49;--line:#F3E9D2;--a:#F3E9D2;--b:#C92316" data-mood="flat" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 120 47 298-10 295-50 299-47 150ZM-41 292H-8L-7 306H-47ZM8 292H41L47 306H7Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-flat" data-m="flat"/><use href="#tache"/><use href="#party"/></svg>
+      <p class="gap"><svg viewBox="-80 -84 160 370" aria-hidden="true"><path d="M-49 4-10-1 48 3 50 112 47 278H-50L-47 140Z" fill="none" stroke="#17130F" stroke-width="5" stroke-dasharray="14 11"/></svg><span>you</span></p>
+      <svg class="sus" viewBox="-80 -84 160 380" style="--body:#17130F;--line:#F3E9D2;--a:#1C5A49;--b:#F6B71C" data-mood="flat" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 116 47 288-10 285-50 289-47 145ZM-41 282H-8L-7 296H-47ZM8 282H41L47 296H7Z"/><use href="#badge"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-flat" data-m="flat"/><use href="#monocle"/><use href="#chef"/></svg><svg class="sus wide" viewBox="-80 -84 160 460" style="--body:#F3E9D2;--line:#17130F;--a:#17130F;--b:#C92316" data-mood="flat" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 148 47 368-10 365-50 369-47 185ZM-41 362H-8L-7 376H-47ZM8 362H41L47 376H7Z"/><use href="#tie"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-flat" data-m="flat"/><use href="#bowler"/></svg><svg class="sus" viewBox="-80 -84 160 330" style="--body:#23439B;--line:#F3E9D2;--a:#C92316;--b:#F6B71C;--lid:.42" data-mood="smug" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 96 47 238-10 235-50 239-47 120ZM-41 232H-8L-7 246H-47ZM8 232H41L47 246H7Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-smug" data-m="smug"/><use href="#fedora"/></svg><svg class="sus" viewBox="-80 -84 160 400" style="--body:#C92316;--line:#F3E9D2;--a:#17130F;--b:#F6B71C" data-mood="flat" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 124 47 308-10 305-50 309-47 155ZM-41 302H-8L-7 316H-47ZM8 302H41L47 316H7Z"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-flat" data-m="flat"/><use href="#specs"/><use href="#propeller"/></svg><svg class="sus wide" viewBox="-80 -84 160 350" style="--body:#17130F;--line:#F3E9D2;--a:#C92316;--b:#F6B71C" data-mood="sad" aria-hidden="true"><path class="bd" d="M-49 4-10-1 48 3 50 104 47 258-10 255-50 259-47 130ZM-41 252H-8L-7 266H-47ZM8 252H41L47 266H7Z"/><use href="#bandit"/><g class="eyes"><use href="#el"/><use href="#er"/></g><use href="#m-sad" data-m="sad"/><use href="#worry" data-m="sad"/></svg>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <a class="home" href="#top" aria-label="ALIBI, back to the top"><svg viewBox="0 0 1969 1230" fill="#F3E9D2" aria-hidden="true"><use href="#alibi"/></svg></a>
+  <p>Coming to the App Store and Google Play.</p>
+  <a href="privacy/">Privacy</a>
+  <a href="support/">Support</a>
+</footer>
+<script src="site.js" defer></script>
+</body>
+</html>

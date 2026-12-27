@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "de",
+  "category": "night",
+  "pack": "night",
+  "cases": [
+    {
+      "id": "night-001",
+      "title": "Ein Lied",
+      "charge": "Ihr habt euch als DJ-Duo auf eine Feier geschlichen und vier Stunden lang mit einem einzigen Lied aufgelegt.",
+      "brief": "Familie Nowak hatte zum fünfzigsten Geburtstag ein Duo gebucht. Zwei andere waren früher da. Dasselbe Lied lief 71-mal, und die Gäste sind gespalten.",
+      "place": "Saal des Gasthofs Zur Post",
+      "time": "Samstag, 20 Uhr bis Mitternacht",
+      "known": [
+        "Eure Anlage war ein Laptop auf einem Bügelbrett.",
+        "Die echten DJs saßen an Tisch sechs und aßen Kuchen.",
+        "In der dritten Stunde verlangte eine Großtante das Lied namentlich."
+      ],
+      "questions": [
+        "Welches Lied war es?",
+        "Wie lautete euer DJ-Name?",
+        "Wie habt ihr das Lied beim zehnten Mal angesagt?",
+        "Wer wollte etwas anderes hören, und was habt ihr geantwortet?",
+        "Was habt ihr der Familie berechnet?",
+        "Was hattet ihr auf dem Kopf?"
+      ],
+      "followUps": [
+        "Was habt ihr mit dem Lied gemacht, damit es anders klingt?",
+        "Welcher Gast hat sich das Mikrofon geschnappt?",
+        "Woher stammte das Bügelbrett?",
+        "Was hat dein Komplize während der Klopause gemacht?"
+      ],
+      "evidence": [
+        {
+          "tag": "Wunschserviette",
+          "text": "Auf einer Serviette steht: „BITTE. IRGENDWAS. Ich habe Geburtstag.“",
+          "ask": "Was habt ihr zurückgeschrieben?"
+        },
+        {
+          "tag": "Handyvideo",
+          "text": "Ein Neffe hat die ganze Gesellschaft gefilmt, in einer Reihe, bei jedem Refrain dieselbe Bewegung.",
+          "ask": "Welche Bewegung ist das, und wer hat damit angefangen?"
+        },
+        {
+          "tag": "Trinkgeldglas",
+          "text": "Ein Gurkenglas mit 214 Euro, einem Gebiss und einem Gutschein für eine Autowäsche.",
+          "ask": "Wie habt ihr den Inhalt aufgeteilt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Nowaks buchen euch für die Hochzeit der Tochter und wünschen sich etwas Neues.",
+          "ask": "Was ist euer zweites Lied?"
+        },
+        {
+          "text": "Der Komponist des Liedes saß an Tisch zwei. Er ist früh gegangen.",
+          "ask": "Was hat er an der Tür zu euch gesagt?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "night-002",
+      "title": "Lieferung in Stretch",
+      "charge": "Ihr habt eine Stretchlimousine gemietet, um eine mittelgroße Pizza auszuliefern.",
+      "brief": "Vor dem Haus Ahornhof 88 hielt eine weiße Limousine. Ein Chauffeur in Uniform trug einen einzigen Karton auf einem Samtkissen zur Tür. Die Fahrt kostete 310 Euro.",
+      "place": "Ahornhof 88",
+      "time": "Freitag, 23:40 Uhr",
+      "known": [
+        "Die Pizza fuhr allein hinten, angeschnallt.",
+        "Der Mann an der Tür sagt, er habe nichts bestellt.",
+        "Der Chauffeur, ein Herr Kloppke, möchte aus der Sache rausgehalten werden."
+      ],
+      "questions": [
+        "Was war auf der Pizza?",
+        "Wer wohnt im Ahornhof 88?",
+        "Wo seid ihr beide mitgefahren?",
+        "Wie viele Stücke sind angekommen?",
+        "Was ist laut eurer Auskunft an Herrn Kloppke in dem Karton?",
+        "Wie viel Trinkgeld habt ihr gegeben, und von wessen Geld?"
+      ],
+      "followUps": [
+        "Welche Musik habt ihr für die Pizza ausgesucht?",
+        "Was habt ihr gesagt, als die Tür aufging?",
+        "Bei welcher Pizzeria habt ihr bestellt?",
+        "Was ist an der roten Ampel in der Goethestraße passiert?"
+      ],
+      "evidence": [
+        {
+          "tag": "Buchung",
+          "text": "Als Fahrgast ist „Herr Peter Peperoni“ eingetragen, dazu der Wunsch „bitte kein Blickkontakt“.",
+          "ask": "Wer hat angerufen, und mit was für einer Stimme?"
+        },
+        {
+          "tag": "Sektkühler",
+          "text": "Im Kühler der Limousine liegen zwei Dosen Orangenlimo und der abgerissene Deckel eines Knoblauchdips.",
+          "ask": "Wer hat den Dip vor der Ankunft geöffnet?"
+        },
+        {
+          "tag": "Türkamera",
+          "text": "Man sieht jemanden von euch hinter einem Briefkasten kauern und lautlos eine Rede mitsprechen.",
+          "ask": "Was war das für eine Rede?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Mann an der Tür nennt es das Beste, was ihm dieses Jahr passiert ist, und will sich schriftlich bedanken.",
+          "ask": "Was hat er wohl gerade durchgemacht?"
+        },
+        {
+          "text": "Herr Kloppke sagt, die hinterlegte Karte gehört einem eurer Väter.",
+          "ask": "Was sagt ihr ihm, wofür die Abbuchung war?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-003",
+      "title": "Sperrstunde bei Kalle",
+      "charge": "Ihr habt mit einem einzigen Lied eine Karaokebar zum Schließen gebracht.",
+      "brief": "Kalles Eck hat nach einem Auftritt um 22:14 Uhr zugemacht. Der Wirt wiederholt den Titel nicht. Eine Thekenkraft bittet um Versetzung in die Frühschicht.",
+      "place": "Karaokebar Kalles Eck, an der B4",
+      "time": "Donnerstag, 22:14 Uhr",
+      "known": [
+        "Das Lied dauerte elf Minuten.",
+        "Vierzig Gäste gingen, ohne zu zahlen.",
+        "In der dritten Nische saß jemand vom Gesundheitsamt und machte Notizen."
+      ],
+      "questions": [
+        "Welches Lied war es?",
+        "Wer hatte das Mikrofon?",
+        "Was hat die andere Person während des Liedes gemacht?",
+        "Welche Farbe hatte das Getränk, das ihr kurz davor geleert habt?",
+        "Welches gerahmte Foto von Kalle ist von der Wand gefallen?",
+        "Was hat Kalle zuerst ausgestöpselt?"
+      ],
+      "followUps": [
+        "Bei welcher Zeile sind die Ersten gegangen?",
+        "Wem war das Lied gewidmet?",
+        "Was habt ihr als Requisit benutzt?",
+        "Wer hat trotzdem geklatscht?"
+      ],
+      "evidence": [
+        {
+          "tag": "Hausverbot",
+          "text": "Neben der Kasse klebt ein Sofortbild von euch beiden, mit Filzstift: „NICHT MAL FÜR WASSER“.",
+          "ask": "Was für ein Gesicht macht ihr auf dem Foto?"
+        },
+        {
+          "tag": "Scherben",
+          "text": "Sieben Weingläser und ein Brillenglas, alles aus der ersten Reihe zusammengekehrt.",
+          "ask": "Welcher Ton war das?"
+        },
+        {
+          "tag": "Taxiquittung",
+          "text": "Eine Fahrt von Kalle zu einem Nachtwaschsalon, mit Vermerk: „Fahrgäste singen weiter.“",
+          "ask": "Wessen Kleidung kam in die Maschine, und was war darauf?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Eine Talentsucherin war da. Ihr sollt das Ganze beim Erzrivalen ihres Bruders wiederholen.",
+          "ask": "Was ändert ihr an der Nummer?"
+        },
+        {
+          "text": "Kalle sagt, seine Musikbox spielt seitdem nur noch dieses eine Lied.",
+          "ask": "Was habt ihr mit der Musikbox angestellt?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "night-004",
+      "title": "Die Schlange",
+      "charge": "Ihr habt das Absperrseil eines Clubs gestohlen und vor einem Waschsalon aufgebaut.",
+      "brief": "Sechzig Leute standen bis 2 Uhr vor dem Waschsalon Blitzblank an. Wer reinkam, fand Wäschetrockner vor. Einige nennen es trotzdem den besten Abend seit Wochen.",
+      "place": "Waschsalon Blitzblank, Gehweg",
+      "time": "Samstag, 23 bis 2 Uhr",
+      "known": [
+        "Jemand von euch trug als Funkknopf ein Ladekabel im Ohr.",
+        "Der Eintritt von acht Euro wurde in Münzen kassiert.",
+        "Einem Mann mit echter Wäsche wurde gesagt, er stehe nicht auf der Liste."
+      ],
+      "questions": [
+        "Wie habt ihr den Club genannt?",
+        "Wie habt ihr das Seil beim ursprünglichen Besitzer mitgehen lassen?",
+        "Wer durfte den Türsteher machen?",
+        "Was war die Kleiderordnung?",
+        "Was ist laut eurer Werbung drinnen los?",
+        "Wen habt ihr gratis reingelassen?"
+      ],
+      "followUps": [
+        "Was habt ihr den Leuten auf die Hand gestempelt, und womit?",
+        "Was gab es im VIP-Bereich?",
+        "Wer wollte euch bestechen, und womit?",
+        "Wo ist das Seil am Ende gelandet?"
+      ],
+      "evidence": [
+        {
+          "tag": "Gästeliste",
+          "text": "Eine Liste auf der Rückseite eines Lieferzettels. Ein Name ist unterstrichen: „NIE WIEDER“.",
+          "ask": "Wessen Name ist das, und was hat die Person getan?"
+        },
+        {
+          "tag": "Münzsocke",
+          "text": "Vierhundertachtzig Euromünzen in einem Tennissocken, so schwer wie ein kleiner Schinken.",
+          "ask": "Was habt ihr von den Münzen gekauft?"
+        },
+        {
+          "tag": "Pailletten-Selfie",
+          "text": "Eine Frau im Paillettenkleid posiert neben Trockner 9, Bildunterschrift: „Flaschenservice“.",
+          "ask": "Was habt ihr ihr serviert?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Salonbesitzer will euch jeden Samstag. Der Waschmittelverkauf hat sich verdreifacht.",
+          "ask": "Was verlangt ihr, und was ist das Motto?"
+        },
+        {
+          "text": "Der Club hat weder Seil noch Schlange. Der Besitzer bietet Finderlohn, ohne Rückfragen.",
+          "ask": "Was verlangt ihr für das Seil?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-005",
+      "title": "Acht Sekunden",
+      "charge": "Ihr habt die Steuerung des Bullenreitens übernommen, während der Türsteher drauf saß.",
+      "brief": "Der große Ronny, 130 Kilo, stieg auf den Bullen, um die richtige Technik zu zeigen. Er blieb neunzehn Minuten oben, auf einer Stufe, die nicht in der Anleitung steht.",
+      "place": "Westernkneipe Hufeisen, Hinterzimmer",
+      "time": "Freitag, 0:30 Uhr",
+      "known": [
+        "Der Schlüssel zum Steuerkasten hing an einem Band, das jetzt fehlt.",
+        "Ronny hat einen Stiefel und seine Brille verloren.",
+        "Die Menge hat ein Wort skandiert, das nicht sein Name war."
+      ],
+      "questions": [
+        "Wie seid ihr an den Schlüssel gekommen?",
+        "Wer war am Hebel?",
+        "Auf welche Stufe habt ihr gestellt?",
+        "Was hat die Menge gerufen?",
+        "Was hat Ronny zuerst gebrüllt?",
+        "Wie seid ihr am Ende aus dem Laden gekommen?"
+      ],
+      "followUps": [
+        "Wo ist der Stiefel gelandet?",
+        "Womit habt ihr Ronny auf den Bullen gelockt?",
+        "Wer hat die Ansage gemacht, und wie hieß Ronny darin?",
+        "Was habt ihr gemacht, während er noch kreiste?"
+      ],
+      "evidence": [
+        {
+          "tag": "Ein Stiefel",
+          "text": "Ein Cowboystiefel, Größe 50, Straußenleder, geborgen von der Lampe über dem Billardtisch.",
+          "ask": "Wessen Getränk hat er unterwegs abgeräumt?"
+        },
+        {
+          "tag": "Kreidetafel",
+          "text": "Jemand hat Ronny auf Platz eins der ewigen Reiterliste geschrieben, mit Krönchen.",
+          "ask": "Wen hat er von Platz eins verdrängt?"
+        },
+        {
+          "tag": "Handynachricht",
+          "text": "An deine Mutter, 0:44 Uhr: „er ist immer noch drauf mama. immer noch.“",
+          "ask": "Was hat sie zurückgeschrieben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ronny sagt, sein Rückenleiden seit sechs Jahren sei weg. Er will Sonntag noch eine Runde.",
+          "ask": "Was verlangt ihr von ihm?"
+        },
+        {
+          "text": "Der Wirt sagt, der Bulle ging nie über Stufe drei. Er lief mit etwas anderem.",
+          "ask": "Was habt ihr da eingestöpselt?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-006",
+      "title": "Trauzeugin auf Zeit",
+      "charge": "Ihr seid in den Junggesellinnenabschied einer Fremden geraten und habt am Ende die Leitung übernommen.",
+      "brief": "Kaylas Abschied begann mit einer Trauzeugin namens Jenny. Um 23 Uhr war Jenny für die Jacken zuständig, jemand von euch trug eine Schärpe, und es galt ein neuer Ablaufplan.",
+      "place": "Weinbar Feige, Nebenzimmer",
+      "time": "Samstag, 21 Uhr bis zum Frühstück",
+      "known": [
+        "Der neue Ablaufplan ist laminiert.",
+        "Kayla hat jemanden von euch als „älteste Freundschaft“ vorgestellt.",
+        "Jenny hat sich mit dem Erinnerungsalbum auf dem Klo eingeschlossen."
+      ],
+      "questions": [
+        "Wie seid ihr ins Nebenzimmer gekommen?",
+        "Wer von euch führt jetzt das Amt der Trauzeugin?",
+        "Was habt ihr Kayla geschenkt?",
+        "Was habt ihr um Mitternacht in den Ablaufplan geschrieben?",
+        "Welche erfundene Erinnerung kam in eurem Trinkspruch vor?",
+        "Was habt ihr Jenny durch die Klotür gesagt?"
+      ],
+      "followUps": [
+        "Wie heißt der Bräutigam, soweit ihr wisst?",
+        "Welche Farbe haben die Schärpen?",
+        "Wer hat geweint, und was war der Auslöser?",
+        "Was habt ihr für die Hochzeit versprochen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Gruppenchat",
+          "text": "Ihr wurdet in „KAYLAS LETZTE RUNDE“ aufgenommen und habt seitdem 44-mal geschrieben, meist über Snacks.",
+          "ask": "Für welchen Snack habt ihr gekämpft?"
+        },
+        {
+          "tag": "Wellness-Anzahlung",
+          "text": "600 Euro, nicht erstattbar, für acht Personen, auf den vollen Namen deines Komplizen.",
+          "ask": "Wer zahlt das deinem Komplizen zurück?"
+        },
+        {
+          "tag": "Albumseite",
+          "text": "Eine neue Seite zeigt euch beide, über Jenny geklebt, offenbar bei Kaylas Abifeier.",
+          "ask": "Woher hattet ihr Kleber und das Abifoto?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Kayla möchte, dass jemand von euch die freie Trauung hält. Sie ist nächsten Freitag.",
+          "ask": "Wer von euch, und wie lautet der erste Satz?"
+        },
+        {
+          "text": "Der Bräutigam hat die Fotos gesehen und sagt, eine Person von euch kenne er irgendwoher.",
+          "ask": "Woher kennt er euch?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "night-007",
+      "title": "Fragen Sie Doktor Kevin",
+      "charge": "Ihr habt an der Bar 1900 Euro auf den Namen Doktor Kevin anschreiben lassen.",
+      "brief": "Im Kapitänszimmer hat ein Barmann einem Arzt namens Kevin den ganzen Abend Kredit gegeben. Die Unterschrift ist ein Kreis. Die Klinik hat nie von ihm gehört.",
+      "place": "Hafenbar Kapitänszimmer",
+      "time": "Mittwoch, 18 bis 1 Uhr",
+      "known": [
+        "Auf dem Deckel stehen dreißig Portionen Garnelen.",
+        "Jemand hat einer Altherrenmannschaft eine Runde spendiert.",
+        "Doktor Kevin wurde zu einem Ausschlag befragt und hat beraten."
+      ],
+      "questions": [
+        "Für welche Klinik hat Kevin laut eigener Aussage Bereitschaft?",
+        "Wer von euch war Kevin?",
+        "Wer sollte die andere Person sein?",
+        "Was habt ihr zum Ausschlag geraten?",
+        "Welches Getränk war das Markenzeichen des Abends?",
+        "Welche Geschichte aus der Notaufnahme habt ihr erzählt?"
+      ],
+      "followUps": [
+        "Was trug Doktor Kevin um den Hals?",
+        "Was hat euch die Altherrenmannschaft geschenkt?",
+        "Wie seid ihr am Barmann vorbei rausgekommen?",
+        "Wie heißt Kevin mit Nachnamen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Visitenkarte",
+          "text": "Selbstgemacht aus einer Müslipackung: „Dr. med. Kevin. Knochen und auch Gefühle.“",
+          "ask": "Wem habt ihr die erste gegeben?"
+        },
+        {
+          "tag": "Mailbox-Nachricht",
+          "text": "Eine Frau sagt, der mit dem Geschirrtuch verbundene Knöchel sei „wie neu“, und fragt wegen ihres Knies.",
+          "ask": "Was soll sie morgens mit dem Tuch machen?"
+        },
+        {
+          "tag": "Kinderstethoskop",
+          "text": "Rotes Plastik, klebrig, im Schirmständer gefunden, mit einem Kindernamen auf Kreppband.",
+          "ask": "Von welchem Kind ist das, und wie kam es zu euch?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Stammgast mit dem Deckel, ein echter Doktor Kevin, ist gerade hereingekommen.",
+          "ask": "Wie begrüßt ihr ihn?"
+        },
+        {
+          "text": "Die Altherren haben heute ein Entscheidungsspiel und bestehen darauf, dass ihr Arzt kommt.",
+          "ask": "Was ist in eurer Arzttasche?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-008",
+      "title": "Sechzehn Plätze",
+      "charge": "Ihr seid mit einem Bierbike für sechzehn Personen auf die Autobahn geradelt.",
+      "brief": "Ein gemietetes Bierbike verließ an der Schillerstraße die genehmigte Route und nahm Ausfahrt 31 als Auffahrt. Höchstgeschwindigkeit: vierzehn Stundenkilometer.",
+      "place": "A2, Standstreifen",
+      "time": "Samstag, 16:20 Uhr",
+      "known": [
+        "Vierzehn der sechzehn Plätze waren leer.",
+        "Der Fahrer des Bierbikes stand zu der Zeit in der Tankstelle.",
+        "Ein Lastwagen hupte, laut Bericht „aufmunternd“."
+      ],
+      "questions": [
+        "Wer hat gelenkt?",
+        "Was wollte der Fahrer in der Tankstelle kaufen?",
+        "Wie viele Kilometer habt ihr gestrampelt?",
+        "Welche Musik lief aus dem Lautsprecher?",
+        "Wem habt ihr gewunken?",
+        "Was habt ihr als Blinker benutzt?"
+      ],
+      "followUps": [
+        "Was hat die Autobahnpolizei als Erstes gesagt?",
+        "Was ist vom Tresen gerollt?",
+        "Wer von euch hat aufgehört zu treten, und wann?",
+        "Welche Ausfahrt wolltet ihr erreichen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fitnessuhr",
+          "text": "Deine Uhr gratuliert zur persönlichen Bestleistung und vermerkt hohen Puls neben einem Tanklaster.",
+          "ask": "Was ist als Nächstes beim Tanklaster passiert?"
+        },
+        {
+          "tag": "Pappschild",
+          "text": "Hinten mit Kabelbindern befestigt: „JUST MARRIED“, durchgestrichen und ersetzt durch „JUST EINGEFÄDELT“.",
+          "ask": "Woher hattet ihr das Schild?"
+        },
+        {
+          "tag": "Verkehrsfunk",
+          "text": "Im Radio werden zwei Personen beschrieben, eine mit Bockwurst, beide „fest entschlossen“.",
+          "ask": "Woher kam die Bockwurst?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Bei Kilometer drei ist ein Anhalter auf Platz neun gestiegen. Sein Verbleib ist ungeklärt.",
+          "ask": "Worüber habt ihr mit Platz neun gesprochen?"
+        },
+        {
+          "text": "Der Verleih will das Rad bis 17 Uhr zurück. Es ist 16:50 Uhr, und es geht bergauf.",
+          "ask": "Welchen Weg zurück nehmt ihr?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-009",
+      "title": "Fünf Sterne auf der Flucht",
+      "charge": "Ihr seid mit einem Dönerwagen davongefahren, habt weiterverkauft und die Bewertungen verbessert.",
+      "brief": "Onkel Cem stieg aus, um Zitronen zu kaufen. Als er zurückkam, war der Wagen weg. In den nächsten drei Stunden stieg die Online-Note von 3,9 auf 4,8 Sterne.",
+      "place": "Parkplatz hinter dem Reifenhandel",
+      "time": "Freitag, 19:15 bis 22:30 Uhr",
+      "known": [
+        "Auf der Tafel stand plötzlich ein neues Gericht.",
+        "Der Wagen hielt an einer Kirche und an einer Kegelbahn.",
+        "In der Kasse sind 63 Euro zu viel."
+      ],
+      "questions": [
+        "Was war das neue Gericht?",
+        "Wer hat gebrutzelt und wer kassiert?",
+        "Wie habt ihr euch am Verkaufsfenster genannt?",
+        "Was war zuerst ausverkauft?",
+        "Wo habt ihr am längsten gestanden?",
+        "Was habt ihr der Kundschaft gesagt, die nach Cem gefragt hat?"
+      ],
+      "followUps": [
+        "Was hat das neue Gericht gekostet?",
+        "Was ist euch angebrannt?",
+        "Welche Bewertung erwähnt euch mit Namen?",
+        "Was habt ihr getan, als ihr Cem zu Fuß gesehen habt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Online-Bewertung",
+          "text": "Fünf Sterne: „Die Person mit der Schwimmbrille hat über den Zwiebeln geweint und mir extra Käse gegeben.“",
+          "ask": "Warum hattet ihr eine Schwimmbrille auf?"
+        },
+        {
+          "tag": "Gemeindebrief",
+          "text": "Der Pfarrer dankt „den jungen Leuten mit dem Wagen“ für eine Spende von 40 Dürüm.",
+          "ask": "Was hat euch der Pfarrer dafür gegeben?"
+        },
+        {
+          "tag": "Klebezettel",
+          "text": "Am Lenkrad, in deiner Schrift: „Cem, die Soße war zu gut zum Aufhören.“",
+          "ask": "Was habt ihr mit dem Soßenrezept gemacht?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Cem will euch beide einstellen, aber nur, wenn ihr das neue Gericht sofort nachkocht.",
+          "ask": "Welche Zutaten, in welcher Reihenfolge?"
+        },
+        {
+          "text": "Ein Kochmagazin schickt am Montag jemanden, der „die zwei Chefs“ fotografiert.",
+          "ask": "Woher nehmt ihr bis Montag einen Wagen?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-010",
+      "title": "Hände an die Hüften",
+      "charge": "Ihr habt eine Polonaise gestartet, die in einer anderen Stadt geendet hat.",
+      "brief": "Eine Polonaise, gebildet bei einer Verabschiedung in die Rente in Gütersloh, wurde elf Stunden später vor einem Imbiss in Bielefeld aufgelöst. 46 Leute waren dabei. Manche haben Jobs.",
+      "place": "Gütersloh bis Bielefeld, zu Fuß",
+      "time": "Freitag 21 Uhr bis Samstag 8 Uhr",
+      "known": [
+        "Die Schlange querte ein Autohaus und einen Bach.",
+        "Ein Mann im Bademantel stieg beim Altpapier-Rausbringen ein.",
+        "Die Spitze trug eine Stehlampe."
+      ],
+      "questions": [
+        "Wer ging ganz vorne?",
+        "Was hielt die Spitze anfangs in der freien Hand?",
+        "Was habt ihr gerufen, damit die Leute weiterlaufen?",
+        "Wo habt ihr zum Essen angehalten?",
+        "Wer wollte aussteigen, und wie weit ist die Person gekommen?",
+        "Wie seid ihr über den Bach gekommen?"
+      ],
+      "followUps": [
+        "Was macht der Mann im Bademantel beruflich?",
+        "Welches Abbiegen war ein Fehler?",
+        "Wer ging direkt hinter deinem Komplizen?",
+        "Wie seid ihr aus Bielefeld heimgekommen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Imbissrechnung",
+          "text": "Ein Tisch, 46 Gläser Wasser, 45-mal Bratkartoffeln und ein Stück Zitronenkuchen.",
+          "ask": "Wer hat den Kuchen bekommen, und warum gerade die Person?"
+        },
+        {
+          "tag": "Verpasste Anrufe",
+          "text": "Die Frau eines Rentners hat 29-mal angerufen. Beim 30. Mal ging jemand von euch ran.",
+          "ask": "Was habt ihr ihr gesagt?"
+        },
+        {
+          "tag": "Brückenkamera",
+          "text": "Um 3 Uhr zieht die Schlange über eine Brücke. Weiter hinten wird jemand auf einer Liege getragen.",
+          "ask": "Woher kam die Liege?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Bürgermeister von Bielefeld will ein Jahresfest daraus machen und braucht bis Mittag eine Route.",
+          "ask": "Wie lautet die Route?"
+        },
+        {
+          "text": "Zwei Leute aus der Schlange haben ihre Verlobung verkündet.",
+          "ask": "Wer ist es, und wo sind die beiden gelaufen?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "night-011",
+      "title": "Eineiig",
+      "charge": "Ihr habt eine Spielbank überzeugt, dass ihr eineiige Zwillinge seid, obwohl ihr euch null ähnlich seht.",
+      "brief": "Die Spielbank Goldener Elch hat samstags Zwillingsabend mit halbem Buffetpreis und Verlosung. Das Personal hat euch geglaubt und dann für die Wand im Foyer fotografiert.",
+      "place": "Spielbank Goldener Elch, Empfang",
+      "time": "Samstag, 19:45 Uhr",
+      "known": [
+        "Ihr trugt gleiche Hemden, noch mit den Faltkanten.",
+        "Eure Geburtsdaten liegen vier Jahre auseinander.",
+        "Ihr habt den Hauptpreis gewonnen, einen Jetski."
+      ],
+      "questions": [
+        "Unter welchen Namen habt ihr euch als Zwillinge angemeldet?",
+        "Wie habt ihr den Größenunterschied erklärt?",
+        "Was passte außer den Hemden noch zusammen?",
+        "Was ist laut euch euer Zwillingsding?",
+        "Wie hat eure Mutter euch angeblich im Doppelpack genannt?",
+        "Wo habt ihr den Jetski geparkt?"
+      ],
+      "followUps": [
+        "Wer kam zuerst zur Welt, und wie viele Minuten früher?",
+        "Was habt ihr beide am Buffet genommen?",
+        "Bei welcher Frage vom Saalchef seid ihr ins Schwimmen geraten?",
+        "Was habt ihr als Familienhaustier angegeben?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foyerporträt",
+          "text": "Ein gerahmtes Großfoto von euch beiden, Wange an Wange, mit Messingschild: ZWILLINGE DES MONATS.",
+          "ask": "Wer hat gesagt, dass ihr euch so hinstellen sollt?"
+        },
+        {
+          "tag": "Augenbraue",
+          "text": "Eine aufgemalte Augenbraue, auf ein Papiertuch verschmiert, im Farbton der echten deines Komplizen.",
+          "ask": "Wessen Gesicht wolltet ihr nachmachen, und wie weit kamt ihr?"
+        },
+        {
+          "tag": "Zwillingserklärung",
+          "text": "Unterschrieben: „Ich habe einmal von Kassel aus gespürt, wie die andere Person sich den Zeh stieß.“",
+          "ask": "Wessen Zeh war das, und was hat die Person da gemacht?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ein echtes Zwillingspaar ficht den Preis an und verlangt Gedankenlesen nebeneinander.",
+          "ask": "An welche Zahl denkt dein Komplize, und warum gerade die?"
+        },
+        {
+          "text": "Die Spielbank will euch nächste Woche im Werbespot, oben ohne im Becken.",
+          "ask": "Was sagt ihr zu eurem gleichen Muttermal?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-012",
+      "title": "Endgültige Antwort",
+      "charge": "Ihr habt beim Kneipenquiz die Lösungen vertauscht und jede falsche verteidigt.",
+      "brief": "Der Umschlag mit den Lösungen wurde ausgetauscht. Sechs Runden lang erfuhr das stärkste Team im Kreis, dass Kanada genau einen See hat. Ihr habt das vom Tisch aus bekräftigt.",
+      "place": "Pub Zum Kleeblatt, Quizabend",
+      "time": "Dienstag, 20 Uhr",
+      "known": [
+        "Die Titelverteidiger, die Quizlinge, wurden Letzte.",
+        "Jemand von euch stieg auf einen Stuhl, um eine Jahreszahl zu verteidigen.",
+        "Quizmaster Volker ist sich seither bei Walen unsicher."
+      ],
+      "questions": [
+        "Wie hieß euer Team?",
+        "Wo war Volker, als ihr den Umschlag genommen habt?",
+        "Für welche falsche Antwort habt ihr am härtesten gekämpft?",
+        "Welche Verwandtschaft hat euch das mit Kanadas See beigebracht, und wie heißt der See?",
+        "Wen hat der Kapitän der Quizlinge angebrüllt?",
+        "Was stand auf der Siegerurkunde unter eurem Teamnamen?"
+      ],
+      "followUps": [
+        "Was sind Wale laut euch?",
+        "Was habt ihr mit den echten Lösungen gemacht?",
+        "Welche Frage habt ihr aus Versehen richtig beantwortet?",
+        "Von welcher Hochschule habt ihr angeblich einen Abschluss?"
+      ],
+      "evidence": [
+        {
+          "tag": "Falsches Lexikon",
+          "text": "Ein Ordner mit dem Titel „Fakten, amtliche Ausgabe“, auf jeder Seite eure Handschrift.",
+          "ask": "Was steht unter „Napoleon“?"
+        },
+        {
+          "tag": "Strichliste",
+          "text": "Volker bekam jedes Mal ein Freigetränk, wenn er euch zustimmte. Er stimmte siebenmal zu.",
+          "ask": "Was hat Volker getrunken?"
+        },
+        {
+          "tag": "Stuhlabdruck",
+          "text": "Ein klarer Sohlenabdruck auf dem Polster, daneben eine Karteikarte: „mit Überzeugung sagen“.",
+          "ask": "Was habt ihr von da oben gerufen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Kreismeisterschaft hat eure Antworten als richtig übernommen und ins Programmheft gedruckt.",
+          "ask": "Welcher Fehler macht euch am meisten Sorgen?"
+        },
+        {
+          "text": "Die Quizlinge haben heute einen Professor dabei und wollen Revanche wegen der Wale.",
+          "ask": "Wie lautet euer erstes Argument?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "night-013",
+      "title": "Manfreds Pokale",
+      "charge": "Ihr seid mit 31 Kegelpokalen aufgewacht, die einem Mann namens Manfred gehören.",
+      "brief": "Manfred Dombrowski kam von der Nachtschicht zu einer leeren Schrankwand. Die Pokale standen in eurem Wohnzimmer, nach Größe sortiert, einer mit Haarnetz.",
+      "place": "Euer Wohnzimmerteppich",
+      "time": "Sonntag, entdeckt um 10 Uhr",
+      "known": [
+        "Manfreds Wohnungstür wurde nicht aufgebrochen.",
+        "Pokal Nummer 14 ist voll mit Kräuterquark.",
+        "Jemand von euch trägt noch Manfreds Kegelhemd."
+      ],
+      "questions": [
+        "Wo habt ihr Manfred kennengelernt?",
+        "Wie habt ihr die Pokale nach Hause gebracht?",
+        "Was dürft ihr laut Manfred haben?",
+        "Was ist in den größten eingraviert?",
+        "Was habt ihr bei Manfred gegessen?",
+        "Was habt ihr den Pokalen versprochen?"
+      ],
+      "followUps": [
+        "Welcher Name ist auf das Hemd gestickt?",
+        "Welchem Pokal fehlt der kleine Keglerarm?",
+        "Wer hat euch ins Haus gelassen?",
+        "Wie heißt Manfreds Katze?"
+      ],
+      "evidence": [
+        {
+          "tag": "Kegelzettel",
+          "text": "Auf einem Zettel von 3 Uhr setzt Manfred bei einem Wurf „die ganze Schrankwand“.",
+          "ask": "Was ist bei dem Wurf passiert?"
+        },
+        {
+          "tag": "Einkaufswagen",
+          "text": "In eurem Flur steht ein Wagen aus einem Supermarkt zwölf Straßen weiter, ausgelegt mit Manfreds Badvorleger.",
+          "ask": "Wer hat geschoben, und wer saß drin?"
+        },
+        {
+          "tag": "Kühlschranktafel",
+          "text": "In zittriger Schrift: „Manfred ist bis Dienstag einverstanden. Fragt ihn nach dem Frettchen.“",
+          "ask": "Was ist mit dem Frettchen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Manfred erinnert sich an nichts und sagt, er habe nur dreißig Pokale.",
+          "ask": "Wem gehört der einunddreißigste?"
+        },
+        {
+          "text": "Manfred möchte sie bei euch lassen. Seiner Frau gefällt die Wand leer besser.",
+          "ask": "Auf welche Bedingungen lasst ihr euch ein?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-014",
+      "title": "Viererstreifen",
+      "charge": "Ihr wart über Nacht in einem Fotoautomaten eingeschlossen und habt den ganzen Film verbraucht.",
+      "brief": "Am Montag fand der Chef der Spielhalle 212 Fotostreifen auf dem Teppich. Der Automat nimmt nur Wertmarken. Im ganzen Gebäude gab es keine einzige mehr.",
+      "place": "Spielhalle Flipperpalast, Fotoautomat",
+      "time": "Sonntag Feierabend bis Montag 9 Uhr",
+      "known": [
+        "Der Vorhang war von innen zugetackert.",
+        "Auf mehreren Fotos sind drei Paar Schuhe zu sehen.",
+        "Der letzte Streifen zeigt ein handgeschriebenes Testament."
+      ],
+      "questions": [
+        "Wer hatte den Tacker, als der Vorhang zuging?",
+        "Woher hattet ihr die vielen Wertmarken?",
+        "Welche Requisiten hattet ihr dabei?",
+        "Was habt ihr in der Nacht gegessen?",
+        "Wer von euch hat zuerst geschlafen?",
+        "Welche Pose habt ihr am häufigsten gemacht?"
+      ],
+      "followUps": [
+        "Wer steht im Testament, und was bekommt die Person?",
+        "Um wie viel Uhr begann die Panik?",
+        "Wem gehört das dritte Paar Schuhe?",
+        "Welches Lied lief in der Halle in Dauerschleife?"
+      ],
+      "evidence": [
+        {
+          "tag": "Streifen 88",
+          "text": "Vier Bilder: du, du, du mit brennender Kerze, ein leerer Hocker.",
+          "ask": "Wo wart ihr beide, als es beim vierten Bild geblitzt hat?"
+        },
+        {
+          "tag": "Markenspur",
+          "text": "Der Greifautomat lag auf der Seite, die Münzkassette wurde mit einer Plastikgabel aufgehebelt.",
+          "ask": "Woher kam die Gabel?"
+        },
+        {
+          "tag": "Plüschwalross",
+          "text": "Ein Walross, Gewinnwert 900 Tickets, saß im Automaten, mit aufgemalter Krawatte aus Kajal.",
+          "ask": "Welche Rolle hat das Walross gespielt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Eine Galerie will alle 212 Streifen ausstellen und braucht einen Titel.",
+          "ask": "Wie heißt die Schau, und was hängt in der Mitte?"
+        },
+        {
+          "text": "Der Nachtwächter sagt, er habe euch um Mitternacht rausgelassen. Ihr seid wieder rein.",
+          "ask": "Was wolltet ihr noch holen?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-015",
+      "title": "Die Foyer-Gala",
+      "charge": "Ihr habt ohne Genehmigung eine Preisverleihung an einer Hotelbar veranstaltet und vierzehn Preise vergeben.",
+      "brief": "Gäste im Motel Regent bekamen zur Happy Hour Umschläge. Es gab Reden, einen Rückblick und einen Mann, der ging, weil er bei „Bestes Nicken“ leer ausging.",
+      "place": "Lounge im Motel Regent",
+      "time": "Donnerstag, 21:30 Uhr",
+      "known": [
+        "Die Trophäen waren Reiseshampoos auf Bierdeckeln.",
+        "Ein Vertreter für Zahnarztbedarf hat zweimal gewonnen.",
+        "Der Nachtportier wurde zum Verlesen der Nominierten verpflichtet."
+      ],
+      "questions": [
+        "Wie hieß die Veranstaltung?",
+        "Was war der erste Preis, und wer hat ihn bekommen?",
+        "Wer hat moderiert, und wer hat die Preise überreicht?",
+        "Was diente als roter Teppich?",
+        "Welche Dankesrede war am längsten?",
+        "Was hat der Mann gesagt, der gegangen ist?"
+      ],
+      "followUps": [
+        "Was war der letzte Preis des Abends?",
+        "Was gab es außer dem Fläschchen noch?",
+        "Wer kam im Rückblick vor?",
+        "Was habt ihr als Abendgarderobe getragen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Verschlossener Umschlag",
+          "text": "Ein fünfzehnter Umschlag, ungeöffnet, adressiert an „die Frau an der Eismaschine“.",
+          "ask": "Was sollte sie gewinnen?"
+        },
+        {
+          "tag": "Zimmerrechnung",
+          "text": "Zimmer 309 zahlt für vierzehn Shampoos, elf Bierdeckel und einen Bademantelgürtel.",
+          "ask": "Wessen Zimmer ist 309, und wozu der Gürtel?"
+        },
+        {
+          "tag": "Redezettel",
+          "text": "Ein Preisträger dankt laut Notizen „meinem verstorbenen Hamster, meinem Osteopathen und diesen zwei Legenden“.",
+          "ask": "Wofür hat diese Person den Preis bekommen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Vertreter hat euren Preis in seinen Lebenslauf geschrieben und euch als Referenz genannt.",
+          "ask": "Was sagt ihr, wenn sein Chef anruft?"
+        },
+        {
+          "text": "Der übergangene Mann ist zurück, mit Anwalt und einer Liste seiner Nicker.",
+          "ask": "Welchen Preis erfindet ihr, um das beizulegen?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "night-016",
+      "title": "Freiwillige aus dem Publikum",
+      "charge": "Ihr habt eine Zaubernummer aufgeführt, und der Freiwillige ist nicht zurückgekommen.",
+      "brief": "Bei der offenen Bühne stieg ein Herr Kurt Feil in einen Kühlschrankkarton. Das Tuch ging hoch. Der Karton war leer. Das ist neun Tage her, und seine Parkuhr ist abgelaufen.",
+      "place": "Offene Bühne Blaue Laterne",
+      "time": "Letzten Mittwoch, 22:50 Uhr",
+      "known": [
+        "Geprobt war eure Nummer nur bis zum ersten Trick.",
+        "Kurt ließ seine Jacke und eine halbe Brezel zurück.",
+        "Er hat seitdem eines eurer Fotos mit „Gefällt mir“ markiert."
+      ],
+      "questions": [
+        "Wie lauteten eure Künstlernamen?",
+        "Wie hieß das Zauberwort?",
+        "Was habt ihr als Säge oder Zauberstab benutzt?",
+        "Wohin sollte Kurt gehen, sobald das Tuch fällt?",
+        "Was habt ihr dem Publikum gesagt, als er nicht wiederkam?",
+        "Was habt ihr mit seiner Jacke gemacht?"
+      ],
+      "followUps": [
+        "Welcher Trick kam davor?",
+        "Was hat Kurt euch zugeflüstert?",
+        "Wo ist die Hintertür, und was liegt dahinter?",
+        "Wie viel Gage habt ihr bekommen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Postkarte",
+          "text": "Karte aus einem Ferienort am See: „Warte noch auf das Zeichen. Wasser ist schön. K. F.“",
+          "ask": "Was ist das Zeichen, und wer sollte es geben?"
+        },
+        {
+          "tag": "Büchereibuch",
+          "text": "„Zaubern für Anfänger“, das Kapitel übers Verschwinden fehlt, als Lesezeichen dient ein Hähnchenflügel.",
+          "ask": "Auf welcher Seite habt ihr aufgehört, und warum?"
+        },
+        {
+          "tag": "Suchplakat",
+          "text": "Kurts Frau hat Zettel aufgehängt. Unter „zuletzt gesehen mit“ ist euer Umhang genau gezeichnet.",
+          "ask": "Woraus war der Umhang gemacht?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Kurt ist in eurem Kühlschrankkarton zu Hause wieder aufgetaucht, leicht gebräunt.",
+          "ask": "Was verlangt er für seine Mühe?"
+        },
+        {
+          "text": "Kurts Frau will sich als Nächste melden. Sie bittet, dass es länger dauert.",
+          "ask": "Wie bereitet ihr den zweiten Akt vor?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "night-017",
+      "title": "Drei für immer",
+      "charge": "Ihr habt einen Türsteher zu einem Partnertattoo überredet, und auf dem Motiv seid ihr zu dritt.",
+      "brief": "Markus, Türsteher im Club Samt, hatte um 23 Uhr kein Tattoo. Um 1:30 Uhr hatte er auf der Wade sich selbst und zwei Fremde, mit Spruchband.",
+      "place": "Tattoostudio Nadelöhr, Spätbetrieb",
+      "time": "Samstag, 1:10 Uhr",
+      "known": [
+        "Markus hatte vorher zweimal den Ausweis von jemandem von euch verlangt.",
+        "Auf dem Spruchband ist ein Schreibfehler.",
+        "Markus nennt euch jetzt „die Cousins“."
+      ],
+      "questions": [
+        "Was steht auf dem Spruchband?",
+        "Wo am Körper ist dein Tattoo?",
+        "Was machen die drei Figuren?",
+        "Wer war zuerst dran?",
+        "Mit welchem Satz habt ihr Markus am Ende überzeugt?",
+        "Wer hat das Studio bezahlt?"
+      ],
+      "followUps": [
+        "Worin besteht der Schreibfehler?",
+        "Welches Tier ist zusätzlich in der Ecke?",
+        "Wer hat Markus die Hand gehalten?",
+        "Wie habt ihr euch zu dritt genannt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Entwurfsskizze",
+          "text": "Der erste Entwurf auf einem Pizzakartondeckel, mit Notiz vom Tätowierer: „Seid ihr SICHER.“",
+          "ask": "Was habt ihr am ersten Entwurf geändert?"
+        },
+        {
+          "tag": "Pflegezettel",
+          "text": "Drei Pflegeanleitungen, eine unterschrieben mit Markus' vollem Namen und „im Notfall: ihr zwei“.",
+          "ask": "Wen von euch hat er zuerst genannt, und warum?"
+        },
+        {
+          "tag": "Dienstplan",
+          "text": "Markus hat euch für Sonntag eingetragen: „Cousins machen die Tür, 21 Uhr bis Schluss.“",
+          "ask": "Wie lautet eure Türpolitik?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Mutter von Markus hat es gesehen und will wissen, wer von euch der schlechte Einfluss ist.",
+          "ask": "Was sagt ihr ihr?"
+        },
+        {
+          "text": "Markus will zum einwöchigen Jubiläum ein zweites Tattoo.",
+          "ask": "Welches Motiv diesmal?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "night-018",
+      "title": "Garderobenmarke 42",
+      "charge": "Ihr habt an der Garderobe alle Marken vertauscht und zweihundert Leute im falschen Mantel heimgeschickt.",
+      "brief": "Der Winterball endete um Mitternacht. Eine Richterin ging in einer College-Jacke, ein Student im Nerz. Die Garderobenkraft hat per SMS gekündigt.",
+      "place": "Garderobe im Festsaal Silberstern",
+      "time": "12. Dezember, 23:15 Uhr",
+      "known": [
+        "Die Garderobenkraft war sechs Minuten weg.",
+        "41 Autoschlüssel gingen mit den falschen Mänteln mit.",
+        "In einem Mantel war eine lebende Schildkröte."
+      ],
+      "questions": [
+        "Wie seid ihr hinter den Tresen gekommen?",
+        "Womit habt ihr die Garderobenkraft weggelockt?",
+        "Wer hat die Marken vertauscht, und wer hat aufgepasst?",
+        "Welchen Mantel habt ihr behalten?",
+        "Was habt ihr in der besten Tasche gefunden?",
+        "Wann habt ihr den Saal verlassen?"
+      ],
+      "followUps": [
+        "Was habt ihr wegen der Schildkröte unternommen?",
+        "Wessen Mantel hattet ihr beim Gehen an?",
+        "Was habt ihr der Frau gesagt, die ihren Nerz suchte?",
+        "Wohin mit den übrigen Marken?"
+      ],
+      "evidence": [
+        {
+          "tag": "Reinigungszettel",
+          "text": "Ein Herrenmantel, unter deinem Namen abgegeben, Vermerk der Reinigung: „enthält Suppe“.",
+          "ask": "Wie ist die Suppe da reingekommen?"
+        },
+        {
+          "tag": "Markenstapel",
+          "text": "Eine Tasche voller Abschnitte, mit Gummis gebündelt und beschriftet: „schick“ und „weniger schick“.",
+          "ask": "Was machte einen Mantel schick?"
+        },
+        {
+          "tag": "Glückskeks",
+          "text": "Innen an der Garderobentür klebt der Zettel: „Du wirst mit einem Fremden tauschen.“",
+          "ask": "Wer hat ihn hingeklebt, und nach welchem Essen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Zwei Gäste haben sich über die vertauschten Mäntel gefunden, sind ein Paar und wollen euch treffen.",
+          "ask": "Welche Geschichte erzählt ihr an ihrem Tisch?"
+        },
+        {
+          "text": "Die Richterin hat um neun Verhandlung, und ihre Lesebrille ist in eurem Mantel.",
+          "ask": "Wie bekommt sie die Brille?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-019",
+      "title": "Ständchen mit Verfolgung",
+      "charge": "Ihr habt eine Blaskapelle angeheuert, die eine Verflossene oder einen Verflossenen einen Abend lang verfolgt.",
+      "brief": "Sascha P. berichtet: Von 18 bis 23 Uhr folgte eine fünfköpfige Kapelle in die Apotheke, zum Yoga und zu einem ersten Date. Die Kapelle sagt, bezahlt war: drei Meter Abstand.",
+      "place": "Quer durchs ganze Ostviertel",
+      "time": "Dienstag, 18 bis 23 Uhr",
+      "known": [
+        "Die Kapelle wurde in drei Raten bezahlt.",
+        "Dem Trompeter wurde gesagt, Sascha habe Geburtstag.",
+        "Das Date hat sich ein Lied gewünscht und ist dann zum Plaudern geblieben."
+      ],
+      "questions": [
+        "Mit wem von euch war Sascha mal zusammen?",
+        "Welches Lied sollte die Kapelle am häufigsten spielen?",
+        "Welchen Treffpunkt habt ihr ins Buchungsformular geschrieben?",
+        "Welchen Hut musste die Tuba tragen?",
+        "Wer von euch hat sich während der Yogastunde wo versteckt?",
+        "Unter welchem Namen habt ihr gebucht?"
+      ],
+      "followUps": [
+        "Was hat Sascha noch von dir?",
+        "Was hat die Kapelle in der Apotheke gespielt?",
+        "Wer ist Saschas Date?",
+        "Was sollte die Kapelle sagen, wenn Sascha nach dem Auftraggeber fragt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Verwendungszweck",
+          "text": "Eine Überweisung über 140 Euro mit dem Betreff „für die Sache mit dem Mixer“.",
+          "ask": "Was ist die Sache mit dem Mixer?"
+        },
+        {
+          "tag": "Instrumentenkoffer",
+          "text": "Im Yogastudio liegt bei den Fundsachen ein Trompetenkoffer, unterm Griff klemmt eine Zehnerkarte.",
+          "ask": "Welchen Namen habt ihr auf die Karte geschrieben?"
+        },
+        {
+          "tag": "Liederzettel",
+          "text": "Auf dem Zettel der Kapelle steht in deiner Schrift als fünftes Lied: „Zugabe, falls Sascha weint“.",
+          "ask": "Hat Sascha geweint, und was habt ihr gemacht?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Sascha fand es wunderbar und will dieselbe Kapelle für deinen Geburtstag buchen.",
+          "ask": "Was erwartest du, was sie dir vorspielen?"
+        },
+        {
+          "text": "Die Kapelle sagt, eine Stunde sei noch offen, und steht gerade vor der Tür.",
+          "ask": "Womit bezahlt ihr?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-020",
+      "title": "Tagessuppe",
+      "charge": "Ihr habt den Whirlpool eines Hotels in Suppe verwandelt.",
+      "brief": "Der Whirlpool auf dem Dach des Hotels Palmenhof wurde bei 40 Grad vorgefunden, mit Möhren, Nudeln und einem fast ganzen Schinken. Gäste nennen es eine gute Suppe.",
+      "place": "Hotel Palmenhof, Dachterrasse",
+      "time": "Samstag, 1 bis 5 Uhr",
+      "known": [
+        "Am Geländer lehnte ein Paddel.",
+        "Sieben Gäste aßen einen Teller, zwei nahmen Nachschlag.",
+        "Der Hotelküche fehlt ein Sack Zwiebeln."
+      ],
+      "questions": [
+        "Was kam obendrauf auf jeden Teller?",
+        "Was war die erste Zutat im Wasser?",
+        "Worin habt ihr serviert?",
+        "Wer hat gewürzt, und womit?",
+        "Was hattet ihr als Kochkleidung an?",
+        "Was habt ihr dem Mann gesagt, der reinsteigen wollte?"
+      ],
+      "followUps": [
+        "Woher stammte der Schinken?",
+        "Wovon hätte die Suppe mehr gebraucht?",
+        "Wer saß noch im Becken, als ihr angefangen habt?",
+        "Wie habt ihr das Rezept genannt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Rezept am Ärmel",
+          "text": "Auf dem Ärmel eines Hotelbademantels stehen Mengenangaben, am Ende: „1 Schuh? NEIN.“",
+          "ask": "Um wessen Schuh ging es?"
+        },
+        {
+          "tag": "Nudellieferung",
+          "text": "Zwanzig Kilo Eiernudeln, um 0:40 Uhr an die Rezeption geliefert, quittiert mit „Küchenchef“.",
+          "ask": "Wer hat unterschrieben, und wie habt ihr bezahlt?"
+        },
+        {
+          "tag": "Bewertung von 512",
+          "text": "Zimmer 512 gibt zehn von zehn Punkten und fragt, ob es die Suppe dienstags wieder gibt.",
+          "ask": "Was habt ihr Zimmer 512 in der Nacht erzählt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Hotelkoch hat probiert und verlangt das Rezept, sonst erstattet er Anzeige.",
+          "ask": "Was ist die geheime Zutat?"
+        },
+        {
+          "text": "Um 6 Uhr kam Chlor ins Becken, und jetzt will ein Gast die Reste.",
+          "ask": "Was serviert ihr ihm stattdessen?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "night-021",
+      "title": "Sie sagte: Tisch neun",
+      "charge": "Ihr habt im Restaurant aus Versehen einen Antrag bekommen und Ja gesagt.",
+      "brief": "Ein nervöser Mann namens Björn ging bei Luigi am falschen Tisch auf die Knie. Jemand von euch nahm an. Die andere Person fing an zu weinen und bestellte Sekt auf seine Karte.",
+      "place": "Trattoria Luigi, Tisch neun",
+      "time": "Freitag, 13. Februar, 20:15 Uhr",
+      "known": [
+        "Björn hatte die Brille abgesetzt, um aufrichtig zu wirken.",
+        "Der Ring hat Größe 52 und steckt noch an einem Finger.",
+        "Björns echte Freundin hat von Tisch vier aus zugesehen."
+      ],
+      "questions": [
+        "Wer von euch hat Ja gesagt?",
+        "Was hat Björn beim Antrag gesagt?",
+        "Was hat die andere Person dem Kellner erzählt?",
+        "Welcher Nachtisch kam?",
+        "Wen habt ihr angerufen, um die Nachricht zu verkünden?",
+        "Welchen Hochzeitstermin habt ihr festgelegt?"
+      ],
+      "followUps": [
+        "Wie habt ihr euch laut eurer Geschichte kennengelernt?",
+        "Was hat die Freundin an Tisch vier bestellt?",
+        "Wann genau hat Björn die Brille wieder aufgesetzt?",
+        "An welchem Finger klemmt der Ring?"
+      ],
+      "evidence": [
+        {
+          "tag": "Dessertteller",
+          "text": "Auf dem Teller steht „Glückwunsch Björn und“, dahinter ein Fleck, wo zweimal ein Name korrigiert wurde.",
+          "ask": "Welchen Namen habt ihr der Küche genannt?"
+        },
+        {
+          "tag": "Videogruß",
+          "text": "Björns Eltern heißen dich unter Tränen in der Familie willkommen und loben deine „schöne Laufbahn als Falkner“.",
+          "ask": "Was hast du Björn über die Falknerei erzählt?"
+        },
+        {
+          "tag": "Butterfolie",
+          "text": "Am Boden liegen drei aufgerissene Butterportionen neben einer fettigen Ringschachtel.",
+          "ask": "Was wolltet ihr mit der Butter erreichen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Björns Freundin möchte bei der Hochzeit mitwirken. Sie wirkt erleichtert.",
+          "ask": "Welche Aufgabe gebt ihr ihr?"
+        },
+        {
+          "text": "Björns Großmutter hat ihr Brautkleid per Kurier geschickt.",
+          "ask": "Wer trägt es, und wann?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    }
+  ]
+}

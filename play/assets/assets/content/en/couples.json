@@ -1,0 +1,1185 @@
+{
+ "schema": 1,
+ "version": 1,
+ "lang": "en",
+ "category": "couples",
+ "pack": "couples",
+ "cases": [
+  {
+   "id": "couples-001",
+   "title": "The Album",
+   "charge": "You replaced every photo in your friends' wedding album with selfies of the two of you.",
+   "brief": "The Kowalskis opened their album for a tenth anniversary brunch. All 212 pages show the two of you, mostly from below, in what appears to be their guest bathroom.",
+   "place": "The Kowalski den, bottom bookshelf",
+   "time": "Saturday, between mimosas and quiche",
+   "known": [
+    "The original photos were found in a labeled freezer bag, alphabetized by aunt.",
+    "In the selfie on page one, one of you is holding the bride's bouquet, now dried.",
+    "A drugstore printed 212 glossy photos under the name 'Mrs. Kowalski.'"
+   ],
+   "questions": [
+    "What are you both doing in the cover selfie?",
+    "Where exactly was the album when you first opened it?",
+    "What is the bride doing in the photo you replaced last?",
+    "Which of you held the phone?",
+    "What did you say you were doing in the bathroom for so long?",
+    "What color are the album's pages?"
+   ],
+   "followUps": [
+    "What face are you both making on page fifty?",
+    "Which original photo did you keep for yourselves?",
+    "Who paid at the drugstore, and with what?",
+    "What did you use to get the old photos out without tearing them?"
+   ],
+   "evidence": [
+    {
+     "tag": "Glue stick",
+     "text": "A purple school glue stick, worn to a nub, was found in one of your coat pockets with a long gray hair stuck to it.",
+     "ask": "Whose gray hair is that?"
+    },
+    {
+     "tag": "Brunch RSVP",
+     "text": "Your reply card for the brunch has 'arriving 40 minutes early, do not get up' written across the bottom.",
+     "ask": "What did you tell them you needed the extra time for?"
+    },
+    {
+     "tag": "Page 88",
+     "text": "One selfie includes a third person in the mirror, in a bathrobe, giving a thumbs up.",
+     "ask": "Who is in the bathrobe?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Mrs. Kowalski says she prefers the new album and has ordered a second volume.",
+     "ask": "What theme did she request for volume two?"
+    },
+    {
+     "text": "The freezer bag has thawed. One photo of the groom's grandmother is missing.",
+     "ask": "Where is Grandma now?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-002",
+   "title": "Twenty-Three Yeses",
+   "charge": "You got engaged in twenty-three different restaurants for the free dessert.",
+   "brief": "Between January and May, one couple proposed, cried and accepted in twenty-three dining rooms across the county. The servers have a group chat. They compared photos.",
+   "place": "Chain and family restaurants, Route 30",
+   "time": "Weeknights, about 7:40 p.m.",
+   "known": [
+    "The same ring appears in every photo, and it has begun to turn one finger green.",
+    "At one restaurant the whole staff sang, and one of you asked them to start over.",
+    "The last three desserts were boxed to go."
+   ],
+   "questions": [
+    "Who usually got down on one knee?",
+    "Where did the ring come from, and what did it cost?",
+    "What was the best dessert, and at which place?",
+    "What were the first words of the proposal?",
+    "Where was the ring hidden before it came out?",
+    "Which restaurant will you never go back to?"
+   ],
+   "followUps": [
+    "What did you do the night someone you knew was at the next table?",
+    "Which knee is the bad one now?",
+    "What did you name each other when you gave a fake name to the host?",
+    "How many times did the one proposing actually cry?"
+   ],
+   "evidence": [
+    {
+     "tag": "Chalkboard photo",
+     "text": "A diner posted you on its Wall of Love with a heart and the date. A steakhouse posted the same pose two days later.",
+     "ask": "What was one of you wearing in both pictures?"
+    },
+    {
+     "tag": "Gift card",
+     "text": "A touched manager mailed you $50 toward the rehearsal dinner. It was spent the next afternoon.",
+     "ask": "What did you buy with it?"
+    },
+    {
+     "tag": "Server's note",
+     "text": "A server named Marisol wrote on your check: 'Third time, hon. The fried ice cream is still on me.'",
+     "ask": "What did you say to Marisol?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "One of the restaurants has offered to host the actual wedding, on the house, this Saturday.",
+     "ask": "What did you pick for the menu?"
+    },
+    {
+     "text": "A jeweler confirms the ring is real and worth $9,000.",
+     "ask": "How did a ring like that end up in your pocket?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-003",
+   "title": "Model Home",
+   "charge": "You lived in a furniture showroom for four days.",
+   "brief": "Employees of Big Ed's Sofa Warehouse found a toothbrush in the Tuscany Bedroom Set and a slow cooker in the dining display. They had assumed you were very serious shoppers.",
+   "place": "Big Ed's Sofa Warehouse, back third",
+   "time": "Monday open to Friday, 9:14 a.m.",
+   "known": [
+    "A framed photo of the two of you now sits on a display nightstand.",
+    "The store's security guard says one of you wished him goodnight by name.",
+    "Someone rearranged the living room, and it sold the same day."
+   ],
+   "questions": [
+    "Which bed did you sleep in, and who took the left side?",
+    "Where did you shower?",
+    "What did you cook in the slow cooker?",
+    "Where did you go when the store opened each morning?",
+    "What is the security guard's name?",
+    "What did you two argue about on night two?"
+   ],
+   "followUps": [
+    "What was on the television, given that it is cardboard?",
+    "Which price tag did you wear by accident?",
+    "Who came to visit, and where did they sit?",
+    "What did you break, and which cushion is hiding it?"
+   ],
+   "evidence": [
+    {
+     "tag": "Pizza delivery",
+     "text": "A driver brought one large pepperoni to 'the blue sectional' and reports he was tipped with a decorative pear.",
+     "ask": "Who answered the door, and was there a door?"
+    },
+    {
+     "tag": "Comment card",
+     "text": "Store comment card, your handwriting: 'Mattress excellent. Please turn off the parking lot lights by ten.'",
+     "ask": "What else did you complain about?"
+    },
+    {
+     "tag": "Laundry ticket",
+     "text": "A wash-and-fold across the street lists your order: two bathrobes, one tablecloth with the store's tag still on.",
+     "ask": "What got spilled on the tablecloth?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Big Ed wants to hire you both as live-in mannequins, starting with the holiday sale.",
+     "ask": "What is your one condition?"
+    },
+    {
+     "text": "A second couple says they have been in the recliner section since August.",
+     "ask": "What deal did you make with them?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-004",
+   "title": "Session Nine",
+   "charge": "You were asked to leave couples therapy, and afterward the therapist retired.",
+   "brief": "Dr. Ferris practiced for twenty-six years. She ended your ninth session early, canceled her afternoon and now sells birdhouses two counties over.",
+   "place": "Lakeview Counseling, Suite 2B",
+   "time": "Tuesday, 4:23 p.m.",
+   "known": [
+    "A poster board with a pie chart was left in the office.",
+    "The receptionist heard one of you say, 'Show her the slides.'",
+    "Dr. Ferris left her reading glasses, her diploma and a half-eaten yogurt."
+   ],
+   "questions": [
+    "What did one of you put in the dishwasher that started it?",
+    "What was on the biggest slice of the pie chart?",
+    "Where did each of you sit?",
+    "What was the last thing Dr. Ferris said to you?",
+    "What did you bring to the session in a bag?",
+    "Whose side did she take first?"
+   ],
+   "followUps": [
+    "Which relative did you call on speakerphone?",
+    "What object did one of you use to act out the other?",
+    "What time did she start crying, and why then?",
+    "Where did you go to eat right after?"
+   ],
+   "evidence": [
+    {
+     "tag": "Session notes",
+     "text": "Her notes for session nine are one line, underlined three times: 'The dishwasher. Again. With witnesses.'",
+     "ask": "Who were the witnesses?"
+    },
+    {
+     "tag": "Birdhouse",
+     "text": "A birdhouse arrived at your door. It has two separate entrances and a wall down the middle.",
+     "ask": "What did you write back?"
+    },
+    {
+     "tag": "Parking lot video",
+     "text": "Camera footage shows Dr. Ferris leaving at a jog while one of you follows, holding up a large spoon.",
+     "ask": "Whose spoon is it, and what was it for?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Dr. Ferris will come out of retirement for one more hour if you can agree on one thing.",
+     "ask": "What is the one thing you agree on?"
+    },
+    {
+     "text": "She has written a book. Chapter nine is about a couple called 'D. and R.'",
+     "ask": "What is chapter nine titled?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-005",
+   "title": "The Top Tier",
+   "charge": "You walked out of a stranger's wedding with the top tier of the cake.",
+   "brief": "The Delgado reception came up one tier short before the cutting. Two guests nobody recognized went out the side door with a hatbox held very level.",
+   "place": "Juniper Social Hall, side door",
+   "time": "Saturday, 8:51 p.m.",
+   "known": [
+    "The bride's uncle says you introduced yourselves as 'the cake people.'",
+    "The little plastic couple was left behind, standing in the butter dish.",
+    "Your car has a smear of white buttercream on the passenger seat belt."
+   ],
+   "questions": [
+    "What flavor was it?",
+    "Who carried it to the car?",
+    "Where did the hatbox come from?",
+    "What did you say to the person who held the door?",
+    "Where did you eat it, and with what utensils?",
+    "What color were the flowers on top?"
+   ],
+   "followUps": [
+    "What name did you sign in the guest book?",
+    "Which of you caught the bouquet on the way out?",
+    "What happened to the cake at the first hard stop?",
+    "How much is left, and whose refrigerator is it in?"
+   ],
+   "evidence": [
+    {
+     "tag": "Disposable camera",
+     "text": "A table camera holds one photo of you both at table nine, wearing place cards for 'Gary' and 'Gary's Guest.'",
+     "ask": "Which of you was Gary?"
+    },
+    {
+     "tag": "Thank-you card",
+     "text": "The newlyweds thanked you for a slow cooker. The card adds, 'We found the note inside.' You did not bring a gift.",
+     "ask": "What was written on the note in the slow cooker?"
+    },
+    {
+     "tag": "Bakery ticket",
+     "text": "A bakery across town took a rush order that night for one small tier. The customer drew it from memory.",
+     "ask": "What did you get wrong in the drawing?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The couple was saving that tier for their first anniversary. It is in eleven months.",
+     "ask": "What is your plan for the anniversary?"
+    },
+    {
+     "text": "There was an engraved ring baked inside the top tier. The groom's mother would like it.",
+     "ask": "What does the engraving say?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-006",
+   "title": "Credentials Pending",
+   "charge": "You posed as marriage counselors at an all-inclusive resort and took appointments.",
+   "brief": "Guests at the Coral Palms report booking sessions in Cabana 6 with a couple who wore matching lanyards. Fees were paid in drink tickets.",
+   "place": "Coral Palms Resort, Cabana 6",
+   "time": "All week, 10 a.m. to happy hour",
+   "known": [
+    "A sign-up sheet at the towel desk lists fourteen couples and a waiting list.",
+    "The lanyards hold laminated gym membership cards.",
+    "One husband now ends every sentence with 'and I hear you.'"
+   ],
+   "questions": [
+    "What was the name of your practice?",
+    "Which of you played the doctor, and doctor of what?",
+    "What was your one signature exercise?",
+    "What advice did you give the Hendersons?",
+    "How many drink tickets did a session cost?",
+    "What did you use as a clipboard?"
+   ],
+   "followUps": [
+    "Which couple did you tell to break up?",
+    "What did you two fight about in front of a client?",
+    "Where did you say you studied?",
+    "What did the hand signal between you mean?"
+   ],
+   "evidence": [
+    {
+     "tag": "Napkin diagram",
+     "text": "A bar napkin shows a triangle labeled 'Trust,' 'Snacks' and 'Who Drives.'",
+     "ask": "What goes in the middle of the triangle?"
+    },
+    {
+     "tag": "Excursion log",
+     "text": "You led six couples on a 'healing paddleboard' trip. Five paddleboards came back.",
+     "ask": "What happened out there?"
+    },
+    {
+     "tag": "Video testimonial",
+     "text": "A retired woman tells the camera your advice saved her marriage. She gestures to a man who is not her husband.",
+     "ask": "Who is the man?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The resort wants you back in June as headline speakers. They need a topic today.",
+     "ask": "What is the title of your talk?"
+    },
+    {
+     "text": "One of your clients turns out to be an actual marriage counselor. She took notes.",
+     "ask": "What did she correct you on?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-007",
+   "title": "Wrong Couple",
+   "charge": "You launched a forty-person flash mob proposal at the wrong couple, and they said yes.",
+   "brief": "A client paid for a surprise by the food court fountain. The dancers surrounded a different couple on a second date. Deposits have been requested by two families.",
+   "place": "Ridgeway Mall, food court fountain",
+   "time": "Saturday, 1:15 p.m.",
+   "known": [
+    "The banner read 'Jessica, It's Always Been You.' The woman is named Pam.",
+    "A man in a yellow windbreaker stood nearby holding a ring box and waiting.",
+    "One of you gave the thumbs up that started the music."
+   ],
+   "questions": [
+    "What song did they dance to?",
+    "What were you two wearing as your signal?",
+    "What did the client look like?",
+    "Who gave the thumbs up?",
+    "What did Pam say right after yes?",
+    "Where were you standing when you realized?"
+   ],
+   "followUps": [
+    "What did you offer the man in the windbreaker?",
+    "Which dancer quit on the spot?",
+    "What did the second-date man whisper to you?",
+    "Where is the rest of the banner now?"
+   ],
+   "evidence": [
+    {
+     "tag": "Text thread",
+     "text": "A message from your phone at 1:02 p.m. reads: 'Found them. Blue shirt. Pretty sure. 70 percent.'",
+     "ask": "Who sent it, and what was the other 30 percent?"
+    },
+    {
+     "tag": "Soft pretzel receipt",
+     "text": "Two pretzels and a lemonade bought at 1:09 p.m., a few steps from the client's marked spot.",
+     "ask": "Whose idea was the pretzel stop?"
+    },
+    {
+     "tag": "Save the date",
+     "text": "Pam mailed you a save-the-date. Under your names it says 'Without whom.'",
+     "ask": "What gift are you bringing?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Jessica has seen the video. She is asking who the man in the windbreaker was.",
+     "ask": "What did you tell Jessica?"
+    },
+    {
+     "text": "The mall has invoiced you for one fountain repair.",
+     "ask": "What went into the fountain?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-008",
+   "title": "Dry Dock",
+   "charge": "You bought a boat and hid it in your neighbor's driveway so your families would not find out.",
+   "brief": "Mr. Tran returned from three weeks in Tucson to a nineteen-foot pontoon boat under a king-size floral bedsheet. You told him it had always been there.",
+   "place": "14 Birchwood Court, the neighbor's side",
+   "time": "June 3, sometime after midnight",
+   "known": [
+    "The boat's name is half painted on the side.",
+    "Your mother-in-law asked about the sheet and was told it was 'a tall car.'",
+    "Neither of you has ever been on a lake together."
+   ],
+   "questions": [
+    "What name were you painting on the boat?",
+    "What did it cost, and whose account paid?",
+    "Who did you say had parked the boat there?",
+    "Who backed it into the driveway?",
+    "What is stored in the boat right now?",
+    "Which family member came closest to finding out?"
+   ],
+   "followUps": [
+    "What color is the bedsheet's biggest flower?",
+    "Which of you has been sneaking out to sit in it?",
+    "What did the seller throw in for free?",
+    "What is your story for the life jackets in the hall closet?"
+   ],
+   "evidence": [
+    {
+     "tag": "Captain's hat",
+     "text": "A captain's hat with one of your names stitched inside was found on your pillow.",
+     "ask": "Who calls who 'Captain'?"
+    },
+    {
+     "tag": "HOA letter",
+     "text": "The HOA has fined Mr. Tran $40 per day. An envelope of cash keeps appearing under his mat.",
+     "ask": "How much is in the envelope?"
+    },
+    {
+     "tag": "Cooler",
+     "text": "A cooler on deck holds juice boxes, a jar of olives and a list titled 'Things to say if caught.'",
+     "ask": "What is number one on the list?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Mr. Tran has taken the boat out. He says it handles well and he is keeping weekends.",
+     "ask": "What schedule did you agree to?"
+    },
+    {
+     "text": "Both families are coming Sunday for a cookout. The driveway is in full view.",
+     "ask": "What are you covering it with this time?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-009",
+   "title": "Fifty Golden Years",
+   "charge": "You crashed a cruise line's golden anniversary dinner claiming fifty years of marriage.",
+   "brief": "The dinner was for couples married half a century. You are thirty. You wore gray spray-on hair color and told the captain the secret is separate blankets.",
+   "place": "Deck 9 dining room, the Seabreeze Duchess",
+   "time": "Night four, second seating",
+   "known": [
+    "You told table two you met at a bowling alley and table six at a hurricane shelter.",
+    "One of you walked with a tennis racket as a cane.",
+    "You won a crystal clock for Longest Slow Dance."
+   ],
+   "questions": [
+    "Where did you meet, according to you?",
+    "What year did you get married?",
+    "How many grandchildren do you have, and what is the oldest one's name?",
+    "What did one of you wear to look older?",
+    "What song did you slow dance to?",
+    "What did you tell the captain you fight over every Sunday?"
+   ],
+   "followUps": [
+    "What was the first apartment like?",
+    "Which grandchild is the disappointment?",
+    "What did you tell them one of you did in the war you were not in?",
+    "Which of you nearly moved to Ohio in 1988?"
+   ],
+   "evidence": [
+    {
+     "tag": "Stained pillowcase",
+     "text": "Your cabin pillowcase is solid gray. The steward has added a note: 'Congratulations on both of you.'",
+     "ask": "What did you buy the color from, and where?"
+    },
+    {
+     "tag": "Ship newsletter",
+     "text": "The daily newsletter quotes one of you: 'We had nothing back then but each other and a ham.'",
+     "ask": "What is the ham story?"
+    },
+    {
+     "tag": "Dinner invitation",
+     "text": "A real couple, married 54 years, has invited you to Sunday dinner to meet their daughter.",
+     "ask": "What are you bringing, and who are you bringing as?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The captain offers to renew your vows at sunrise. He needs your wedding date for the certificate.",
+     "ask": "What date did you give him?"
+    },
+    {
+     "text": "A photo of you is now on the cruise line's brochure. Your boss collects brochures.",
+     "ask": "What will you say on Monday?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-010",
+   "title": "Two Blenders",
+   "charge": "You registered for gifts for a wedding that was never going to happen, and kept two blenders.",
+   "brief": "Sixty-one guests shopped your registry for a June wedding. No venue was booked. The county finds one blender in the kitchen and one, unexplained, in the bedroom.",
+   "place": "Your apartment, mostly the hall closet",
+   "time": "February through 'the big day'",
+   "known": [
+    "Your engagement website lists the venue as 'a barn, details soon.'",
+    "A great-aunt sent a gravy boat and has already bought her dress.",
+    "The registry included a kayak."
+   ],
+   "questions": [
+    "What date did you put on the invitations?",
+    "What was the most expensive thing anyone bought you?",
+    "Why is there a blender in the bedroom?",
+    "What story did you give for calling it off?",
+    "Who was supposed to be the best man?",
+    "Which store held the registry?"
+   ],
+   "followUps": [
+    "What did you make in the first blender?",
+    "Which gift did one of you secretly return?",
+    "What did you do with the kayak in a second-floor apartment?",
+    "Who sent nothing but a card, and what did it say?"
+   ],
+   "evidence": [
+    {
+     "tag": "Dress fitting slip",
+     "text": "A bridal shop has one of you down for a second fitting next week, paid in full by someone's mother.",
+     "ask": "Who is keeping that appointment?"
+    },
+    {
+     "tag": "Waffle iron",
+     "text": "A monogrammed waffle iron has arrived. The monogram includes a third initial.",
+     "ask": "Whose initial is it?"
+    },
+    {
+     "tag": "Best man speech",
+     "text": "Your friend Trevor has emailed an eleven-minute draft and asks you to confirm the story about the ferry.",
+     "ask": "What happened on the ferry?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The families have pooled money and booked a real barn as a surprise. It is in nine days.",
+     "ask": "What do you do in nine days?"
+    },
+    {
+     "text": "Great-aunt June wants the gravy boat back and has named a replacement gift she will accept.",
+     "ask": "What did Aunt June ask for?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-011",
+   "title": "Flight 6 to Lisbon",
+   "charge": "You told each family the other one was hosting Thanksgiving, and then left the country.",
+   "brief": "At 2 p.m. your parents stood on his porch and the other parents stood on theirs, all holding casseroles. You were eating grilled sardines 3,400 miles away.",
+   "place": "Two porches in Ohio, one cafe in Portugal",
+   "time": "Thanksgiving, 2:00 p.m.",
+   "known": [
+    "Both families received the same text with one name changed.",
+    "A turkey was delivered to an address that belongs to a dentist.",
+    "Your vacation was booked in August."
+   ],
+   "questions": [
+    "What did the text say, word for word?",
+    "Who pressed send, and from where?",
+    "What did you post that gave you away?",
+    "What side dish did you order with the sardines?",
+    "Which parent called first?",
+    "What was your excuse when you answered?"
+   ],
+   "followUps": [
+    "What did you pretend the ocean noise was?",
+    "Which casserole did you hear about most?",
+    "What souvenir did you bring each mother?",
+    "Who is watering your plants, and do they know?"
+   ],
+   "evidence": [
+    {
+     "tag": "Porch camera",
+     "text": "Doorbell audio records one mother saying, 'Well, they TOLD me it was you,' followed by forty seconds of silence.",
+     "ask": "What happened after the silence?"
+    },
+    {
+     "tag": "Postcard",
+     "text": "A postcard reading 'Wish you were here' was mailed to both sets of parents before you even boarded.",
+     "ask": "What is pictured on the front?"
+    },
+    {
+     "tag": "Customs form",
+     "text": "Your return form declares one wheel of cheese and 'one apology gift, large.'",
+     "ask": "What is the large apology gift?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The two families ate together at a truck stop, had a wonderful time and did not invite you to Christmas.",
+     "ask": "How are you getting back in for Christmas?"
+    },
+    {
+     "text": "One grandmother has bought a ticket to Lisbon. She lands tonight.",
+     "ask": "Where is Grandma sleeping?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-012",
+   "title": "Game Night Wire",
+   "charge": "You cheated at couples game night with a pair of earpieces.",
+   "brief": "After a three-year losing streak, you won Saturday's game by forty points. Then the Nguyens' dog ate something small off the carpet and it kept talking.",
+   "place": "The Nguyens' rec room",
+   "time": "First Saturday, 9:37 p.m.",
+   "known": [
+    "One of you guessed 'the Treaty of Ghent' from a drawing of a single boot.",
+    "A third voice was on the line, reading from somewhere quiet.",
+    "Both of you wore knit caps indoors, in July."
+   ],
+   "questions": [
+    "Who was on the other end of the earpiece?",
+    "What were you paying that person?",
+    "What was your code word for trouble?",
+    "What game were you playing?",
+    "Where did you buy the earpieces?",
+    "Which answer gave you away?"
+   ],
+   "followUps": [
+    "What did the dog say, exactly?",
+    "Which of you practiced in the bathroom mirror?",
+    "What was the prize, and where is it now?",
+    "What did your helper order to eat while on the clock?"
+   ],
+   "evidence": [
+    {
+     "tag": "Vet invoice",
+     "text": "The Nguyens have forwarded a $610 vet bill with the item listed as 'electronic, chatty, one of two.'",
+     "ask": "Who is paying, and in how many installments?"
+    },
+    {
+     "tag": "Practice flashcards",
+     "text": "Eighty index cards in your glove box. One reads 'If they draw a boot, say something smart.'",
+     "ask": "What does card number one say?"
+    },
+    {
+     "tag": "Library log",
+     "text": "Your helper signed out a study room for 'urgent marriage matter' from 7 to 11 p.m.",
+     "ask": "What did you tell the helper was at stake?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The Nguyens admit they have been using a mirror behind your chair since last spring.",
+     "ask": "What deal did you strike with them?"
+    },
+    {
+     "text": "Game night is being moved to a lake cabin with no cell service, and the trophy is on the line.",
+     "ask": "What is the new system?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-013",
+   "title": "It's a Cat",
+   "charge": "You threw a full baby shower for your cat and did not tell the guests until the cake.",
+   "brief": "Twenty-two people brought onesies, a stroller and advice about sleep. At 3:30 the cake came out with a frosting portrait of Pudding, age nine.",
+   "place": "Your living room, streamers",
+   "time": "Sunday, 3:30 p.m.",
+   "known": [
+    "The invitations said 'our little one' and requested no questions about names.",
+    "Pudding attended under a blanket in a bassinet for ninety minutes.",
+    "One of you described a long wait and a lot of paperwork."
+   ],
+   "questions": [
+    "What did the invitation say the due date was?",
+    "Who cut the cake?",
+    "What gift are you actually using?",
+    "What did you say when someone asked to hold the baby?",
+    "What games did the guests play?",
+    "Who left first?"
+   ],
+   "followUps": [
+    "What flavor was under Pudding's face?",
+    "Which guest had already knitted something by hand?",
+    "What did your mother say in the kitchen?",
+    "Which of you wore the maternity sash?"
+   ],
+   "evidence": [
+    {
+     "tag": "Guessing jar",
+     "text": "Guests wrote down their guesses for birth weight. One slip reads 'fourteen pounds, I saw the tail.'",
+     "ask": "Who wrote that, and when did they catch on?"
+    },
+    {
+     "tag": "Stroller box",
+     "text": "A $300 stroller is assembled in your hallway. Pudding will only ride it backward, at night.",
+     "ask": "Who takes Pudding out, and where do you go?"
+    },
+    {
+     "tag": "Gift envelope",
+     "text": "Grandpa's envelope holds a $500 savings bond made out to a child named after him.",
+     "ask": "What did you tell Grandpa the name was?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Your coworkers were not at the party. They have just scheduled your parental leave.",
+     "ask": "How are you spending the six weeks?"
+    },
+    {
+     "text": "The guests have decided to throw Pudding a first birthday and are billing you for it.",
+     "ask": "What is the theme they picked?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-014",
+   "title": "The Keys",
+   "charge": "You broke into your own house for forty minutes rather than admit who lost the keys.",
+   "brief": "Neighbors reported two people in dress clothes working on a basement window with a spatula. Each of you told police the other one 'has it handled.'",
+   "place": "Your own side yard",
+   "time": "Friday, 11:06 p.m.",
+   "known": [
+    "A ladder was borrowed from a neighbor who was asleep.",
+    "One of you is missing the seat of a good pair of pants.",
+    "The spare key was in your car the whole time, under a parking pass."
+   ],
+   "questions": [
+    "Where had you been that evening?",
+    "Who had the keys last?",
+    "What did you try first?",
+    "Who went through the window?",
+    "What did that person land on inside?",
+    "What did you tell the officer you did for a living?"
+   ],
+   "followUps": [
+    "Where did the keys finally turn up?",
+    "What exact words did you say at the window?",
+    "Which of you suggested calling someone, and was shot down?",
+    "What did the spatula look like afterward?"
+   ],
+   "evidence": [
+    {
+     "tag": "Dog door",
+     "text": "Your dog door now has a belt buckle wedged in it. You do not own a dog.",
+     "ask": "Why do you have a dog door, and whose buckle is that?"
+    },
+    {
+     "tag": "Police notebook",
+     "text": "Officer Bell wrote: 'Couple insists this is a date night activity. One is crying a little.'",
+     "ask": "Who was crying, and about what?"
+    },
+    {
+     "tag": "Coat check tag",
+     "text": "A restaurant still has an unclaimed coat, ticket number 17, jingling.",
+     "ask": "Whose coat is it, and what else is in the pocket?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The front door was unlocked the entire time.",
+     "ask": "Who was supposed to check the front door?"
+    },
+    {
+     "text": "The window you pried open belongs to the identical house next door.",
+     "ask": "What did you eat before you noticed?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-015",
+   "title": "Short-Term Rental",
+   "charge": "You rented out your in-laws' house while they were out at dinner.",
+   "brief": "Bev and Ron left at 6 for the early-bird prime rib. By 6:20 a family of five from Denmark was unpacking in their guest room. You had posted the listing as 'Grandma Chic.'",
+   "place": "Bev and Ron's split-level",
+   "time": "Wednesday, 6:20 to 8:45 p.m.",
+   "known": [
+    "The listing used a photo of Bev's bathroom with the good towels out.",
+    "A lockbox shaped like a garden frog appeared on the porch.",
+    "Ron came home to a stranger in his recliner and was asked to take his shoes off."
+   ],
+   "questions": [
+    "What did you charge per night?",
+    "What house rules did you post?",
+    "What did you tell the guests about Bev and Ron?",
+    "How were you going to get them out?",
+    "Which room did you lock, and why that one?",
+    "What did you buy to make the place look nicer?"
+   ],
+   "followUps": [
+    "What did the Danish father cook?",
+    "What rating did the guests give you?",
+    "Which of you stalled the in-laws with dessert?",
+    "What did you call Ron's recliner in the listing?"
+   ],
+   "evidence": [
+    {
+     "tag": "Welcome basket",
+     "text": "A basket on the counter holds Ron's own golf balls, tied with ribbon and labeled 'local treats.'",
+     "ask": "What else of Ron's was in the basket?"
+    },
+    {
+     "tag": "Restaurant call",
+     "text": "A server says a young voice phoned to order Bev and Ron three more courses, 'taken slowly.'",
+     "ask": "What did you order them?"
+    },
+    {
+     "tag": "Guest review",
+     "text": "Five stars: 'Lovely home. The old couple who came at night added authenticity.'",
+     "ask": "What did Bev do that the guests liked?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Bev wants to keep hosting. She has raised your price and cut you to ten percent.",
+     "ask": "What new rule did Bev add?"
+    },
+    {
+     "text": "The family has stayed. The youngest is now enrolled at the local school.",
+     "ask": "Where are Bev and Ron sleeping?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-016",
+   "title": "Nine Courses",
+   "charge": "You smuggled a rotisserie chicken into a nine-course tasting menu.",
+   "brief": "At course four, described by the menu as 'a single pea, remembered,' staff at Maison Verdure noticed the smell of lemon pepper coming from under your table.",
+   "place": "Maison Verdure, table by the window",
+   "time": "Anniversary night, 8:58 p.m.",
+   "known": [
+    "The dinner cost $410 and was a gift.",
+    "One of you carried an unusually large and warm evening bag.",
+    "A drumstick bone was found folded into a linen napkin."
+   ],
+   "questions": [
+    "Where did you buy the chicken?",
+    "Who kept the bag under their chair?",
+    "Who got the first piece, and which piece?",
+    "What did you say to the waiter about the smell?",
+    "Who bought you the dinner?",
+    "Which course finally broke you?"
+   ],
+   "followUps": [
+    "What did you wipe your hands on?",
+    "Which other table asked for some?",
+    "What sides did you bring, if any?",
+    "What did the chef say when he came out?"
+   ],
+   "evidence": [
+    {
+     "tag": "Coat check report",
+     "text": "The attendant logged your coat as 'greasy, heavy, smells great' and found two forks from home in the lining.",
+     "ask": "Why did you bring your own forks?"
+    },
+    {
+     "tag": "Chef's sketch",
+     "text": "The chef has sketched a new course based on what he saw under your table. It includes the plastic dome.",
+     "ask": "What is he calling it?"
+    },
+    {
+     "tag": "Gratitude text",
+     "text": "You texted the person who paid: 'So filling. We could not eat another bite.' It was sent at 8:12, before course one.",
+     "ask": "What did you tell them the best dish was?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A food critic was at the next table and has given the restaurant a rave for its chicken.",
+     "ask": "What will you tell the chef to do when he can't make it?"
+    },
+    {
+     "text": "The person who bought the dinner wants to take you back, with them, next Friday.",
+     "ask": "What are you sneaking in this time?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-017",
+   "title": "Communicate With Us",
+   "charge": "You started a relationship podcast, and six couples who listen have broken up.",
+   "brief": "'Us, Talking' records in a closet lined with beach towels. It has 900 listeners. Six of the couples among them have filed statements, separately, from separate addresses.",
+   "place": "The hall closet studio",
+   "time": "Thursdays, 9 p.m. sharp-ish",
+   "known": [
+    "Episode 12 is titled 'If They Loved You, They'd Know.'",
+    "One episode ends mid-sentence with the sound of a closet door.",
+    "Your sponsor is a local mattress outlet that now sells twin sizes."
+   ],
+   "questions": [
+    "What is the opening line of every episode?",
+    "What is your most famous rule for couples?",
+    "What happened right before the closet door slammed?",
+    "What do you call your listeners?",
+    "What nickname did one of you use on air that the other hates?",
+    "How many beach towels are on the closet walls?"
+   ],
+   "followUps": [
+    "Which friend's problem did you use without changing the name?",
+    "What is the rating of your worst review?",
+    "What sound effect do you overuse?",
+    "Which episode did you delete, and what was in it?"
+   ],
+   "evidence": [
+    {
+     "tag": "Raw audio",
+     "text": "An unedited file has one of you whispering, 'Say you like my mother or I'm not leaving that in.'",
+     "ask": "What got cut after that?"
+    },
+    {
+     "tag": "Listener mail",
+     "text": "A man named Curtis writes that your 'weekly grievance hour' ended his engagement. He enclosed the ring box.",
+     "ask": "What did you tell Curtis to do?"
+    },
+    {
+     "tag": "Merch order",
+     "text": "Two hundred mugs reading 'Us, Talking' arrived with one of your faces scratched off every single one.",
+     "ask": "Whose face, and who scratched it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A streaming company offers $80,000 if you stay together for two more seasons. They want a sworn statement.",
+     "ask": "What is the one thing you each swear to stop doing?"
+    },
+    {
+     "text": "The six couples have started their own podcast about you. Episode one is out.",
+     "ask": "What is their show called?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-018",
+   "title": "Curb Appeal",
+   "charge": "You sabotaged the neighbors' home makeover show so your house would look better.",
+   "brief": "The crew of 'Porch to Palace' arrived to reveal the Ostroms' new yard. It contained forty-four plastic flamingos and a toilet planted with petunias.",
+   "place": "Maple Run Drive, numbers 22 and 24",
+   "time": "Reveal day, 4:50 a.m.",
+   "known": [
+    "Your own lawn was mowed in diagonal stripes the night before.",
+    "The host was given wrong directions and ended up on your porch with a camera.",
+    "Fresh potting soil was found in your bathtub."
+   ],
+   "questions": [
+    "What did you add to their yard first?",
+    "Where did the toilet come from?",
+    "What did you say to the host on your porch?",
+    "What time did you set the alarm for?",
+    "Who was the lookout, and from which window?",
+    "What did the Ostroms do to you that started this?"
+   ],
+   "followUps": [
+    "How did you get forty-four flamingos home unnoticed?",
+    "What did you call each other on the walkie-talkies?",
+    "Which of you stepped in the koi pond?",
+    "What did you offer the landscaper to look away?"
+   ],
+   "evidence": [
+    {
+     "tag": "Gnome camera",
+     "text": "A garden gnome with a hidden camera caught two figures in matching bathrobes, one eating cereal while digging.",
+     "ask": "Who brought the cereal?"
+    },
+    {
+     "tag": "Classified reply",
+     "text": "A 'free toilet, must take tonight' reply was sent from an email address containing your wedding date.",
+     "ask": "What did you tell the seller it was for?"
+    },
+    {
+     "tag": "Episode preview",
+     "text": "The trailer shows one of you in tears on camera, saying, 'Those poor people. Who would do this?'",
+     "ask": "Whose tears, and how were they produced?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Viewers love the flamingo yard. The network wants to know who the designer is.",
+     "ask": "What is your design firm called?"
+    },
+    {
+     "text": "The Ostroms have applied to redo your house as season two. You signed something on the porch.",
+     "ask": "What are they allowed to change?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-019",
+   "title": "The Last Couple Standing",
+   "charge": "You won a couples' dance competition, and nobody can prove you injured anyone.",
+   "brief": "Fourteen pairs entered the Harvest Ball. Twelve withdrew with minor sprains within one song. No judge saw contact. You scored a 6 and a trophy.",
+   "place": "Alder Social Hall, the waxed half",
+   "time": "Saturday, during the second rumba",
+   "known": [
+    "A bag of dried lentils was found near the punch table, open.",
+    "One of you wore tap shoes to a ballroom event.",
+    "Your routine included a move the program calls 'the Wide Elbow.'"
+   ],
+   "questions": [
+    "What was your dance number called?",
+    "What color was the outfit on whoever led?",
+    "Who went down first?",
+    "How did the lentils get on the floor?",
+    "Where did you learn the Wide Elbow?",
+    "What did you say to the reigning champions before the music?"
+   ],
+   "followUps": [
+    "What did the judges write on your score card?",
+    "Which of you rehearsed with a floor lamp?",
+    "What song were you dancing to when the third couple fell?",
+    "Where is the trophy, and what is in it?"
+   ],
+   "evidence": [
+    {
+     "tag": "Dance lesson bill",
+     "text": "You took one lesson. The instructor wrote 'please do not come back' and underlined your shared last name.",
+     "ask": "What happened at the lesson?"
+    },
+    {
+     "tag": "Ice bag",
+     "text": "The champions, the Pattersons, mailed you a melted ice bag with a note: 'Regionals. We'll be there.'",
+     "ask": "What did you write back?"
+    },
+    {
+     "tag": "Phone video",
+     "text": "A grandson's video shows one of you mouthing 'now' just before a sharp turn.",
+     "ask": "What did 'now' mean?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Regionals has a floor monitor whose only job is watching your feet.",
+     "ask": "What is your new strategy?"
+    },
+    {
+     "text": "All twelve injured couples are at your door with a sheet cake and questions.",
+     "ask": "What is written on the cake?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-020",
+   "title": "Hired Friends",
+   "charge": "You hired actors to play your friends at your own housewarming.",
+   "brief": "Your mother met six close friends with detailed shared memories. All six are members of the same community theater. One of them did not stop being British.",
+   "place": "Your new townhouse, kitchen island",
+   "time": "Saturday, 6 to 9 p.m. by contract",
+   "known": [
+    "A rate of $22 an hour plus snacks was written on the back of a moving box.",
+    "Two of the friends had a loud breakup that was not in the script.",
+    "At 9 p.m. exactly, all six put on their coats mid-sentence."
+   ],
+   "questions": [
+    "What was the British friend's name?",
+    "Where did you all 'meet,' according to the script?",
+    "Which friend was supposedly your maid of honor or best man?",
+    "What was the inside joke you wrote?",
+    "What did your mother ask that nobody had an answer for?",
+    "How did you pay them?"
+   ],
+   "followUps": [
+    "Which actor did your mother try to set up with a cousin?",
+    "What did one friend claim to have survived with you?",
+    "What did you cut from the script for budget?",
+    "Who ran over, and what did it cost you?"
+   ],
+   "evidence": [
+    {
+     "tag": "Script binder",
+     "text": "A binder tabbed 'Brunch Memories' has a note in red: 'Devin is allergic to shellfish now. Commit.'",
+     "ask": "What happened when the shrimp came out?"
+    },
+    {
+     "tag": "Playbill",
+     "text": "Your mother has bought front-row seats to a local play. The lead is your 'friend from med school.'",
+     "ask": "How will you explain the doctor's career change?"
+    },
+    {
+     "tag": "Guest book",
+     "text": "One friend signed: 'Great stay. If you need a grandfather for Easter, I have range.'",
+     "ask": "What do you need them for next?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Your mother has invited all six to Christmas and bought stockings with their character names.",
+     "ask": "What names are on the stockings?"
+    },
+    {
+     "text": "The actors have raised their rate and say they know a lot about you now.",
+     "ask": "What exactly do they know?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "couples-021",
+   "title": "Returns Counter",
+   "charge": "You each returned the other's anniversary gift, and met in the line at the returns counter.",
+   "brief": "At 9:05 the morning after your fifth anniversary, one of you stood behind the other at a department store. Each was holding a box and a very fresh thank-you story.",
+   "place": "Dunmore's Department Store, register 3",
+   "time": "The day after, 9:05 a.m.",
+   "known": [
+    "Last night both gifts were called 'perfect' on video.",
+    "One box was rewrapped as a present 'for my mother.'",
+    "The clerk, Denise, has worked there nineteen years and called a manager."
+   ],
+   "questions": [
+    "What did each of you give?",
+    "What did you each say when you opened it?",
+    "Who got in line first?",
+    "What excuse did you give for being at the store?",
+    "What were you going to buy with the refund?",
+    "Where did you have dinner last night?"
+   ],
+   "followUps": [
+    "What did the card say?",
+    "What did Denise say to the manager?",
+    "Which gift cost more, and by how much?",
+    "Who noticed the other first, and tried to hide where?"
+   ],
+   "evidence": [
+    {
+     "tag": "Store audio",
+     "text": "The counter microphone records one of you saying, 'I'm returning a different one that looks exactly like it.'",
+     "ask": "What did the other one say back?"
+    },
+    {
+     "tag": "Credit statement",
+     "text": "Both gifts were bought on your joint card, nine minutes apart, at the same register.",
+     "ask": "How did you miss each other the first time?"
+    },
+    {
+     "tag": "Anniversary video",
+     "text": "The clip shows one of you wearing the gift backward and saying it is 'how they wear it in Europe.'",
+     "ask": "What was the gift supposed to do?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The store only offers exchanges. You must leave with one shared item of equal value.",
+     "ask": "What did you both leave with?"
+    },
+    {
+     "text": "Your families are coming tonight to see the gifts they chipped in for.",
+     "ask": "What will you show them?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  }
+ ]
+}

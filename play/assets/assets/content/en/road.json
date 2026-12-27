@@ -1,0 +1,1185 @@
+{
+ "schema": 1,
+ "version": 1,
+ "lang": "en",
+ "category": "road",
+ "pack": "road",
+ "cases": [
+  {
+   "id": "road-001",
+   "title": "Still Turning",
+   "charge": "You drove off with a gas station's hot dog roller while the hot dogs were still turning.",
+   "brief": "The clerk at an all-night station outside Elko looked up to find a clean square on the counter. A hatchback left with an orange cord trailing from the back.",
+   "place": "Milepost Pantry, Exit 298",
+   "time": "Sunday, 2:17 a.m.",
+   "known": [
+    "The roller held seven hot dogs and one egg roll.",
+    "The clerk was offered a twenty and a mixtape.",
+    "A power inverter was bought at the same station ten minutes earlier."
+   ],
+   "questions": [
+    "Where in the car did the roller ride?",
+    "What else did you unplug to keep the roller going?",
+    "Which of you carried it out?",
+    "What did you tell the clerk on the way out?",
+    "Who ate the egg roll?",
+    "Where is the roller now?"
+   ],
+   "followUps": [
+    "What condiments did you take with you?",
+    "What did the roller burn?",
+    "How far did the cord drag before you noticed?",
+    "What did you call it on the road?"
+   ],
+   "evidence": [
+    {
+     "tag": "Scorched floor mat",
+     "text": "A driver's side floor mat with seven evenly spaced grease lines, airing out on a motel railing.",
+     "ask": "What happened on the turn?"
+    },
+    {
+     "tag": "Trucker's log",
+     "text": "A trucker reports a 'traveling diner' selling franks out a window at a scenic overlook.",
+     "ask": "What did you charge the trucker?"
+    },
+    {
+     "tag": "Mixtape",
+     "text": "Track one is labeled 'For Darrell, Sorry About Your Machine.'",
+     "ask": "Who is Darrell to you, and what is track two?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The station has installed a new roller and Darrell says you can keep the old one if you train him.",
+     "ask": "What do you teach him?"
+    },
+    {
+     "text": "A state health inspector has found your car and wants to see its food license.",
+     "ask": "What do you show the inspector?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "road-002",
+   "title": "Loose Ends",
+   "charge": "You unwound the World's Largest Ball of Yarn trying to find the end.",
+   "brief": "The attraction in Cawley, Nebraska weighed four tons on Monday morning. By dusk, yarn covered two pickups and the ice cream stand's walk-up window.",
+   "place": "Cawley, Nebraska, town pavilion",
+   "time": "Monday, 7 a.m. to dusk",
+   "known": [
+    "One of you was found asleep inside a loop.",
+    "The end was never located.",
+    "The town's only knitting circle is not speaking to you."
+   ],
+   "questions": [
+    "Who pulled the first strand?",
+    "What color was the yarn in the middle?",
+    "What did you find inside the ball?",
+    "What did you use to rewind it?",
+    "How long did you work before the other one quit?",
+    "What did you say to the woman with the needles?"
+   ],
+   "followUps": [
+    "Which building was wrapped first?",
+    "Which of you got tangled, and where?",
+    "What did you pay at the donation box?",
+    "What did you do when the wind picked up?"
+   ],
+   "evidence": [
+    {
+     "tag": "Time capsule",
+     "text": "A 1968 coffee can from the core of the ball holds a note: 'Whoever you are, shame.'",
+     "ask": "What else was in the can?"
+    },
+    {
+     "tag": "Blunt scissors",
+     "text": "A pair of kindergarten scissors with tooth marks on the handle, found near the county line.",
+     "ask": "Whose teeth, and what were they cutting?"
+    },
+    {
+     "tag": "Cat tracker",
+     "text": "A neighbor's cat collar GPS shows it traveled four miles that afternoon, in a spiral.",
+     "ask": "What did you do about the cat?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The town has voted to remake it as the World's Longest Scarf and you have been elected.",
+     "ask": "Who is going to wear it?"
+    },
+    {
+     "text": "A rival town in Kansas has offered cash for the yarn, delivered by Friday.",
+     "ask": "How will you get it to Kansas?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "road-003",
+   "title": "Passenger Three",
+   "charge": "You left your friend at a rest stop and did not notice for three states.",
+   "brief": "Your friend Tasha got out to use the vending machine. A bearded man in her hoodie got back in. You drove from Missouri to Colorado discussing her personal life with him.",
+   "place": "Boone County rest area, I-70",
+   "time": "Friday, 1:30 a.m. to 10 a.m.",
+   "known": [
+    "The man says his name is Gus and he was also waiting for a ride.",
+    "You bought 'Tasha' a breakfast she says she hates.",
+    "The real Tasha has 31 percent battery and a long memory."
+   ],
+   "questions": [
+    "Who was driving when Tasha got out?",
+    "What did you believe she said when she got back in?",
+    "What did you talk about for the longest stretch?",
+    "What did you order her for breakfast?",
+    "In which town did you finally notice?",
+    "What did you do with Gus?"
+   ],
+   "followUps": [
+    "What secret about Tasha did you tell Gus?",
+    "What advice did Gus give?",
+    "What was the last thing Tasha texted?",
+    "What did you buy her as an apology, and at what store?"
+   ],
+   "evidence": [
+    {
+     "tag": "Friendship bracelet",
+     "text": "Gus is now wearing a braided bracelet matching two others, one of which is on your mirror.",
+     "ask": "Which one of you gave him Tasha's spot?"
+    },
+    {
+     "tag": "Rest stop poem",
+     "text": "A trucker saw a woman write on the map case: 'THEY KNOW MY NAME. THEY CHOSE HIM.'",
+     "ask": "What did you tell Tasha you thought had happened?"
+    },
+    {
+     "tag": "Sing-along clip",
+     "text": "A dashboard video shows all three of you harmonizing through a power ballad at sunrise.",
+     "ask": "Who took the high part?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Tasha has beaten you to Denver in Gus's brother's car. They are engaged.",
+     "ask": "What will you say in your toast?"
+    },
+    {
+     "text": "Gus says he is not getting out. He considers this a group now and has split gas three ways.",
+     "ask": "What do you agree to?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "road-004",
+   "title": "Best Float",
+   "charge": "You turned into a small-town parade by accident and won Best Float.",
+   "brief": "A 2011 hatchback with a mattress strapped to the roof entered the Pawnee Harvest Days parade between the fire truck and the tuba section. Judges gave it first prize.",
+   "place": "Main Street, Pawnee, Iowa",
+   "time": "Saturday, 10:12 a.m.",
+   "known": [
+    "One of you stood up through the sunroof and waved.",
+    "A child handed you a bouquet of soybeans.",
+    "The mayor believes your theme was 'Rest.'"
+   ],
+   "questions": [
+    "What was your float's theme when you explained it?",
+    "What did you throw to the crowd?",
+    "Who waved and who drove?",
+    "What prize did you receive?",
+    "Where is the mattress headed?",
+    "What did you say in your acceptance?"
+   ],
+   "followUps": [
+    "What did the tuba player say to you?",
+    "What was on your dashboard at the judges' table?",
+    "Which street did you try to escape down?",
+    "Who kissed a baby?"
+   ],
+   "evidence": [
+    {
+     "tag": "Trophy plaque",
+     "text": "A walnut plaque engraved 'BEST FLOAT: THE DREAMERS' with your license plate number.",
+     "ask": "Who came up with 'The Dreamers'?"
+    },
+    {
+     "tag": "Laundry bag",
+     "text": "Sixty pairs of rolled socks, mostly missing, last seen being lobbed at spectators.",
+     "ask": "Whose socks were in the bag?"
+    },
+    {
+     "tag": "Local radio",
+     "text": "The announcer read your interview: 'We have been working on this since February.'",
+     "ask": "What did you say you started on in February?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Pawnee is requiring its winners to build next year's float and has given you a 300 dollar budget.",
+     "ask": "What will you build?"
+    },
+    {
+     "text": "The county quilt guild came in second. Its members have filed a protest over your mattress tags.",
+     "ask": "How do you prove it is handmade?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "road-005",
+   "title": "Passenger on Paper",
+   "charge": "You drove nine hundred miles in the carpool lane with a department store mannequin.",
+   "brief": "Highway cameras from Tulsa to Phoenix show the same front passenger, not moving. She has since appeared with sunglasses, a neck pillow and a punch card.",
+   "place": "I-40, westbound carpool lane",
+   "time": "Wednesday through Friday",
+   "known": [
+    "The mannequin has a loyalty card with nine stamps.",
+    "You asked a drive-through for three meals.",
+    "A trooper wished her a nice day."
+   ],
+   "questions": [
+    "What did you name her?",
+    "Where did you get her?",
+    "What was she wearing when you crossed into Arizona?",
+    "What did you do when the trooper walked up?",
+    "Who did her voice?",
+    "Where does she sleep at the motel?"
+   ],
+   "followUps": [
+    "What did she order at the drive-through?",
+    "Which of you got jealous, and why?",
+    "What did she lose along the way?",
+    "What job did you say she had?"
+   ],
+   "evidence": [
+    {
+     "tag": "Goodbye note",
+     "text": "A letter to the department store, signed in lipstick: 'I am not coming back.'",
+     "ask": "Who wrote it, and whose lipstick?"
+    },
+    {
+     "tag": "Sunburn lotion",
+     "text": "An empty bottle of SPF 50 and a smeared handprint on a plastic shoulder.",
+     "ask": "Why did she need sunscreen?"
+    },
+    {
+     "tag": "Jewelry box",
+     "text": "A friendship necklace, two halves, one found on the passenger and one missing.",
+     "ask": "Which of you has the other half?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The mannequin has been approved for a credit card in the name you gave her.",
+     "ask": "What is her first purchase?"
+    },
+    {
+     "text": "A highway patrol recruit wants to ask your passenger on a date.",
+     "ask": "What do you tell the recruit about her?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "road-006",
+   "title": "Upgrade",
+   "charge": "You returned a rental car that was a different car, and it was nicer.",
+   "brief": "You signed out a gray compact with a cracked cup holder. You handed back a cream luxury sedan with heated seats and a monogrammed umbrella. The clerk gave you a discount.",
+   "place": "Skyway Rent-A-Car, Lot 2",
+   "time": "Monday, 6:30 a.m.",
+   "known": [
+    "The new car's vanity plate says GOLFDAD.",
+    "The mileage was lower than at pickup.",
+    "Both of you were smiling in a way the clerk noted."
+   ],
+   "questions": [
+    "Where did you leave the original car?",
+    "Who got the keys to the new one?",
+    "What was in the trunk?",
+    "What radio station was preset to number one?",
+    "What did you tell the clerk about the color?",
+    "What did the car smell like?"
+   ],
+   "followUps": [
+    "What was in the glove box?",
+    "Which button did you never figure out?",
+    "Who is GOLFDAD, as far as you know?",
+    "Which of you noticed the switch first?"
+   ],
+   "evidence": [
+    {
+     "tag": "Valet ticket",
+     "text": "A stub from a country club Saturday night, listing 'two guests, one in flip-flops.'",
+     "ask": "What were you doing at the country club?"
+    },
+    {
+     "tag": "Golf glove",
+     "text": "A left-handed glove found in your overnight bag, with a phone number inked on the palm.",
+     "ask": "Whose number is it, and did you call?"
+    },
+    {
+     "tag": "Rental paperwork",
+     "text": "Under 'damage' the clerk wrote 'none. In fact, less.'",
+     "ask": "What did you fix while you had it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "GOLFDAD has your compact and says he loves it. His wife disagrees.",
+     "ask": "What do you say to his wife?"
+    },
+    {
+     "text": "The rental company wants you to take another car next week and see what comes back.",
+     "ask": "What do you aim to return?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "road-007",
+   "title": "Exact Change",
+   "charge": "You opened your own toll booth on a county road, and you gave correct change.",
+   "brief": "A garden shed appeared across one lane of County Road 12 with a broom for a gate arm. It took in 1,190 dollars. Drivers describe the staff as courteous.",
+   "place": "County Road 12, mile marker 6",
+   "time": "Labor Day weekend",
+   "known": [
+    "The toll was three dollars for cars and a pie for trucks.",
+    "You wore matching reflective vests.",
+    "A school bus was waved through free."
+   ],
+   "questions": [
+    "What did your booth sign say?",
+    "How did you raise the gate arm?",
+    "What was in the change box?",
+    "What did you do with the pies?",
+    "Who had the night shift?",
+    "What did you say the money was for?"
+   ],
+   "followUps": [
+    "Who refused to pay, and what did you do?",
+    "What did you print on the receipts?",
+    "Which of you was the supervisor?",
+    "What did you do when the sheriff stopped?"
+   ],
+   "evidence": [
+    {
+     "tag": "Ink stamp",
+     "text": "A homemade stamp carved from a potato reads OFFICIAL, backwards.",
+     "ask": "What did you stamp with it before noticing?"
+    },
+    {
+     "tag": "Commuter's note",
+     "text": "A regular writes: 'Thank you for asking about my mother. She is doing better.'",
+     "ask": "What is wrong with the commuter's mother?"
+    },
+    {
+     "tag": "Thermos",
+     "text": "A dented plaid thermos holding cold chowder and three rolls of quarters.",
+     "ask": "Who packed lunch, and what else was in it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The county commissioner has offered to hire you, at a lower wage than you were making.",
+     "ask": "What is your salary demand?"
+    },
+    {
+     "text": "A second toll booth has opened two miles down the road, and it has a heater.",
+     "ask": "How do you deal with the competition?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "road-008",
+   "title": "Cold Front",
+   "charge": "You emptied every motel ice machine between Reno and Salt Lake City.",
+   "brief": "Nineteen motels on a 520 mile stretch reported a bare bin on the same night. A night manager in Winnemucca describes two people with a kiddie pool.",
+   "place": "Interstate 80, nineteen motels",
+   "time": "Night of August 9",
+   "known": [
+    "Your car's back end was riding six inches low.",
+    "You booked no rooms.",
+    "A man at a diner says something in your back seat slapped the window."
+   ],
+   "questions": [
+    "What was in the kiddie pool?",
+    "Which of you carried buckets and which one watched the office door?",
+    "Which motel gave you the most trouble?",
+    "What did you tell the manager in Winnemucca?",
+    "What name did the thing in the pool answer to?",
+    "What did you do with the water?"
+   ],
+   "followUps": [
+    "What was printed on the beach towel?",
+    "What did you say when the thing in the pool shifted?",
+    "What did you buy at 4 a.m.?",
+    "Who got frostbite on which finger?"
+   ],
+   "evidence": [
+    {
+     "tag": "Fishing license",
+     "text": "A one-day license, bought in Lovelock, listing 'species: one big one' under intended catch.",
+     "ask": "How long is the big one, in car terms?"
+    },
+    {
+     "tag": "Waterlogged map",
+     "text": "A road map with motels circled and a note: 'MELTING FASTER. GO.'",
+     "ask": "What happened when you reached the last one?"
+    },
+    {
+     "tag": "Frozen pea bags",
+     "text": "Nine bags of frozen peas and one thermometer from a truck stop in Wendover.",
+     "ask": "Whose temperature were you taking?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A snow cone vendor at the Utah line says you owe him, since he watched you take his.",
+     "ask": "What do you offer him?"
+    },
+    {
+     "text": "The motel chain has sent a bill for 4,000 pounds and a request to hear the reason.",
+     "ask": "What reason do you give in writing?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "road-009",
+   "title": "Somebody's Grandparents",
+   "charge": "You drove off in the wrong RV with somebody's grandparents asleep in the back.",
+   "brief": "Two nearly identical camper vans were parked at Lake Miller. You took the one with Roy and Bev in it. Roy woke up in Montana and asked if you were the new nephews.",
+   "place": "Lake Miller campground, loop C",
+   "time": "Saturday, 5:45 a.m.",
+   "known": [
+    "Your own van was left unlocked with a sleeping bag in it.",
+    "Bev has since taught one of you to crochet.",
+    "A granddaughter has filed the only complaint."
+   ],
+   "questions": [
+    "When did you find out they were aboard?",
+    "What did you tell Roy you were?",
+    "Where did you take them?",
+    "What did Bev cook?",
+    "What did Roy let you do that he should not have?",
+    "Who did you call first?"
+   ],
+   "followUps": [
+    "What is the dog's name?",
+    "Which of you did Bev like better?",
+    "What did Roy put on the radio?",
+    "What did you promise the granddaughter?"
+   ],
+   "evidence": [
+    {
+     "tag": "Crochet project",
+     "text": "A half-finished orange afghan with your initials worked into one corner, very unevenly.",
+     "ask": "Who was it for?"
+    },
+    {
+     "tag": "Pill organizer",
+     "text": "A seven-day organizer with handwritten notes: 'Kids, he gets the blue one at noon.'",
+     "ask": "What happened on the day you forgot?"
+    },
+    {
+     "tag": "Gift shop mugs",
+     "text": "Three mugs from a roadside dinosaur park reading ROY, BEV and HONORARY GRANDKID.",
+     "ask": "Which of you did not get a mug?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Roy and Bev refuse to go home. They want to see Canada.",
+     "ask": "How do you break it to the granddaughter?"
+    },
+    {
+     "text": "Roy has added you both to his will, in place of a nephew named Todd.",
+     "ask": "What did you do that Todd did not?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "road-010",
+   "title": "Now on the Schedule",
+   "charge": "You told a ghost town tour group that you were the ghosts, and now you are on the schedule.",
+   "brief": "Eleven tourists in Copper Gulch met two figures in period dress outside the old assay office. They report a long, detailed account of a death. The tour now runs at 2 and 4.",
+   "place": "Copper Gulch Historic Town",
+   "time": "Daily since May 22",
+   "known": [
+    "Your costumes are a lace curtain and a borrowed bathrobe.",
+    "The gift shop sells a mug with your ghost names.",
+    "One tourist, a retired teacher, comes every week with follow-ups."
+   ],
+   "questions": [
+    "What are your ghost names?",
+    "What year did you die?",
+    "How did each of you die?",
+    "Who owed whom money back then?",
+    "Where do you eat lunch between shows?",
+    "What do you do when your phone rings during the act?"
+   ],
+   "followUps": [
+    "What did you haunt, specifically?",
+    "What does the retired teacher think you got wrong?",
+    "Who gets more tips?",
+    "What did your ghost leave unfinished?"
+   ],
+   "evidence": [
+    {
+     "tag": "Tip hat",
+     "text": "A felt hat holding 83 dollars, a poker chip and a note: 'For your eternal rest.'",
+     "ask": "What did you spend it on?"
+    },
+    {
+     "tag": "County archive",
+     "text": "The county historian says no one by your ghost names ever lived there, or anywhere.",
+     "ask": "What is your explanation for the missing records?"
+    },
+    {
+     "tag": "Punch clock",
+     "text": "Punch card stamped daily under 'Deceased' with a note about overtime.",
+     "ask": "Who negotiated the overtime?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A paranormal show arrives tomorrow with heat sensors.",
+     "ask": "How are you going to read cold on the sensors?"
+    },
+    {
+     "text": "A third ghost has started showing up on the 4 o'clock and nobody hired them.",
+     "ask": "What do you say to them backstage?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "road-011",
+   "title": "Forty Feet",
+   "charge": "You moved the state line sign forty feet, and Ohio would like it back.",
+   "brief": "The WELCOME TO OHIO sign now stands in Indiana, on the far side of a gas station. The station's owner has started receiving different lottery tickets.",
+   "place": "Ohio and Indiana border, Route 36",
+   "time": "Thursday, 3 a.m.",
+   "known": [
+    "The post holes were dug with a soup ladle and a tire iron.",
+    "A retiree's mailbox changed states, and he has already registered to vote.",
+    "The sign was polished before reinstalling."
+   ],
+   "questions": [
+    "Which way did you move it?",
+    "Who held the sign and who dug?",
+    "What did you use to carry it?",
+    "Whose side of a bar bet was this, and what was the stake?",
+    "Which lottery numbers did the station owner play that morning?",
+    "What did you say when headlights came?"
+   ],
+   "followUps": [
+    "How did you fill the old holes?",
+    "What did the gas station owner give you?",
+    "What broke the soup ladle?",
+    "Which state do you root for now?"
+   ],
+   "evidence": [
+    {
+     "tag": "Surveyor's stake",
+     "text": "Pink flagged stakes rearranged into the shape of a heart near the pumps.",
+     "ask": "Who was the heart for?"
+    },
+    {
+     "tag": "Demand from Ohio",
+     "text": "The Department of Transportation asks for the sign back 'and all 40 feet.'",
+     "ask": "How do you plan to return the feet?"
+    },
+    {
+     "tag": "Muddy boots",
+     "text": "Two pairs of boots on the motel balcony, caked in clay from both states.",
+     "ask": "Whose boots are bigger, and why does it matter?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Indiana has refused to take the land back and wants to make you honorary governors of it.",
+     "ask": "What is your first law?"
+    },
+    {
+     "text": "A couple was married on the line yesterday and now does not know which state they did it in.",
+     "ask": "What do you tell the couple?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "road-012",
+   "title": "Fair Trade",
+   "charge": "You traded the car for a canoe in the middle of the desert.",
+   "brief": "A man named Skeeter at a roadside stand now drives your sedan. You were found walking down Route 95 carrying a green canoe overhead, 160 miles from water.",
+   "place": "Route 95, near Skeeter's Jerky",
+   "time": "Tuesday, 1 p.m., 108 degrees",
+   "known": [
+    "The car was two payments from paid off.",
+    "You also received a paddle and a jar of pickles.",
+    "Skeeter says you seemed thrilled."
+   ],
+   "questions": [
+    "Who shook Skeeter's hand?",
+    "What was the pitch for the canoe?",
+    "Where did you put the paddle while you carried the canoe?",
+    "Who carried the front of the canoe?",
+    "Where were you headed with it?",
+    "What did you leave in the glove box?"
+   ],
+   "followUps": [
+    "Who cried first, and where?",
+    "What did you name the canoe?",
+    "What did the pickles taste like?",
+    "What did you try before walking?"
+   ],
+   "evidence": [
+    {
+     "tag": "Bill of sale",
+     "text": "Written on a jerky bag: 'One sedan for one boat. No backsies.' Two signatures.",
+     "ask": "Who added 'no backsies'?"
+    },
+    {
+     "tag": "Sunburn",
+     "text": "A clinic notes identical rectangular pale stripes across both of your heads.",
+     "ask": "What did you tell the nurse you were doing?"
+    },
+    {
+     "tag": "Postcard",
+     "text": "A card to your mother from the canoe: 'Sailing is going well. Send sunscreen.'",
+     "ask": "Who mailed it, and from where?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "A flash flood warning has been issued for Route 95 this afternoon.",
+     "ask": "What is your plan for the canoe?"
+    },
+    {
+     "text": "Skeeter wants to trade back, but he now wants the canoe and fifty dollars.",
+     "ask": "What is your counteroffer?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "road-013",
+   "title": "Little Boom",
+   "charge": "You smuggled a crate of fireworks across the state line dressed as a baby.",
+   "brief": "At the checkpoint outside Sioux City an officer peeked into a car seat and said the child had a very square head. You agreed. He waved you through.",
+   "place": "Sioux City agriculture checkpoint",
+   "time": "July 1, 6 p.m.",
+   "known": [
+    "The baby wore a sun bonnet and one bootie.",
+    "A fuse was tucked into a pacifier.",
+    "You asked the officer to keep his voice down."
+   ],
+   "questions": [
+    "What is the baby's name?",
+    "How many weeks old did you say?",
+    "Who sat in the back with it?",
+    "What did you hum to keep it calm?",
+    "Where did you buy the crate?",
+    "What did you say about the square head?"
+   ],
+   "followUps": [
+    "What brand of diaper was on it?",
+    "What did the officer offer the baby?",
+    "Where did you change the baby?",
+    "Who does the baby take after?"
+   ],
+   "evidence": [
+    {
+     "tag": "Diaper bag",
+     "text": "The bag holds four sparklers, a lighter in a mitten and a bottle of grape soda.",
+     "ask": "Who packed the bag?"
+    },
+    {
+     "tag": "Baby announcement",
+     "text": "Printed cards announce 'Our Little Boom, 14 pounds, 2 ounces.'",
+     "ask": "Who did you mail them to?"
+    },
+    {
+     "tag": "Roadside camera",
+     "text": "You are seen rocking the crate at a rest stop while a stranger coos at it.",
+     "ask": "What did you tell the stranger about the delivery?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Your mother has seen the announcement and is driving in to meet her grandchild.",
+     "ask": "What will you show her?"
+    },
+    {
+     "text": "The officer is on the same campground and wants to hold the baby during the fireworks.",
+     "ask": "How do you get out of it?"
+    }
+   ],
+   "difficulty": 3,
+   "rating": "teen"
+  },
+  {
+   "id": "road-014",
+   "title": "Expert Witnesses",
+   "charge": "You faked one Bigfoot photo and got hired as the experts on the TV special.",
+   "brief": "A blurry picture of a large figure at a Washington truck stop reached a cable network. You are now credited as 'Field Researchers' and have been paid for two episodes.",
+   "place": "Cascade Pines Motel and set",
+   "time": "Taping Wednesdays through March",
+   "known": [
+    "The figure in the photo is wearing a wristwatch.",
+    "Your business cards have the word Bigfoot spelled two ways.",
+    "A producer keeps asking to see your footprint cast."
+   ],
+   "questions": [
+    "Who was in the costume?",
+    "What was the costume made of?",
+    "What is your research organization called?",
+    "What did you say Bigfoot eats?",
+    "What call do you do for the cameras?",
+    "Where was the photo taken from?"
+   ],
+   "followUps": [
+    "How did you make the footprint cast?",
+    "What did the watch say, and why was it on?",
+    "What is your scariest encounter, as told on air?",
+    "What did you say your degrees were in?"
+   ],
+   "evidence": [
+    {
+     "tag": "Costume shop ledger",
+     "text": "A gorilla suit and a size 18 pair of rubber feet, rented for one day, never returned.",
+     "ask": "Where are the feet now?"
+    },
+    {
+     "tag": "Outtake reel",
+     "text": "Footage of one of you whispering 'just say scat' before a serious answer.",
+     "ask": "What did you say about the scat?"
+    },
+    {
+     "tag": "Fan mail",
+     "text": "A man in Oregon says your Bigfoot call is his missing wife's ringtone.",
+     "ask": "How do you answer him?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The producer wants a live night search on Friday and has a thermal drone.",
+     "ask": "What are you going to have the drone find?"
+    },
+    {
+     "text": "A second, larger figure appears in your own photo, behind your Bigfoot.",
+     "ask": "What do you say on camera about that?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "road-015",
+   "title": "Assisting an Officer",
+   "charge": "You locked a state trooper inside his own car, while helping.",
+   "brief": "Trooper Alvarez pulled over to help with your flat. Ten minutes later he was in his back seat, the keys were in the ignition, and you were offering him crackers.",
+   "place": "Highway 14 shoulder, Wyoming",
+   "time": "Sunday, 4:05 p.m.",
+   "known": [
+    "The radio was left on a country station.",
+    "The window is open one inch.",
+    "One of you is wearing the trooper's hat."
+   ],
+   "questions": [
+    "What were you helping with when the door shut?",
+    "Who pushed the door closed?",
+    "What did the trooper say through the window?",
+    "What did you pass through the gap?",
+    "How did you finally get him out?",
+    "How long was he in there?"
+   ],
+   "followUps": [
+    "What did you say into his radio?",
+    "Why are you wearing the hat?",
+    "What did the trooper ask you never to tell?",
+    "Which tool did you try on the lock first?"
+   ],
+   "evidence": [
+    {
+     "tag": "Coat hanger",
+     "text": "A wire hanger bent into a shape resembling a swan, recovered from the gravel.",
+     "ask": "Why does it look like a swan?"
+    },
+    {
+     "tag": "Dispatch log",
+     "text": "A voice identifying as 'Officer Helper' reported 'all is well, mostly' at 4:19 p.m.",
+     "ask": "What else did Officer Helper report?"
+    },
+    {
+     "tag": "Cracker sleeve",
+     "text": "A sleeve of peanut butter crackers, partially fed through the window, with crumbs on the hat.",
+     "ask": "Who fed him and who kept watch?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The trooper's sergeant is arriving in five minutes. Alvarez wants a story that is not his.",
+     "ask": "What story do the three of you agree on?"
+    },
+    {
+     "text": "You also got the hood up and pulled a part out of his engine.",
+     "ask": "What did you think you were fixing?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "road-016",
+   "title": "Scooter Safari",
+   "charge": "You took a grocery store's motorized shopping cart through a drive-through safari.",
+   "brief": "A red grocery cart with a motor, a basket and two riders entered at Gate 1. It crossed the baboon section at five miles an hour.",
+   "place": "Wild Trails Safari Park, Texas",
+   "time": "Sunday, 11:30 a.m.",
+   "known": [
+    "A giraffe has the scooter's bicycle horn.",
+    "A baboon rode in the basket for most of the zebra area.",
+    "The cart belongs to a grocer who thinks it is in for a new battery."
+   ],
+   "questions": [
+    "Whose scooter was it?",
+    "Who sat in the seat and who stood?",
+    "Which animal slowed you down most?",
+    "What did you name the baboon?",
+    "Where did the battery die?",
+    "What did the ranger say over the loudspeaker?"
+   ],
+   "followUps": [
+    "What did the ostrich take from you?",
+    "What did you feed the bison?",
+    "How did the giraffe get the horn?",
+    "What did you tell the owner afterward?"
+   ],
+   "evidence": [
+    {
+     "tag": "Gate ticket",
+     "text": "One ticket marked 'vehicle: large golf cart,' with two thumbprints and a smear of peanut butter.",
+     "ask": "What did you tell the gate person?"
+    },
+    {
+     "tag": "Visitor video",
+     "text": "A family in a minivan filmed one of you arm wrestling an emu for a hat.",
+     "ask": "Who won the hat?"
+    },
+    {
+     "tag": "Stuffed souvenir",
+     "text": "A stuffed baboon was bought with the scooter owner's own credit card.",
+     "ask": "Who did you give it to?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The park reports the baboon is not in the park. Your car is missing a granola bar.",
+     "ask": "Where is the baboon now?"
+    },
+    {
+     "text": "The scooter's owner has seen the video and wants to go again, as a team.",
+     "ask": "What role do you assign the owner?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "road-017",
+   "title": "Recalculating",
+   "charge": "You recorded yourselves as the GPS voice in an entire rental fleet.",
+   "brief": "Three hundred airport rental cars now give directions in two unfamiliar voices. Drivers report being told to turn left, apologize and call their mothers.",
+   "place": "Runway Auto Hire, airport lot",
+   "time": "Discovered Monday, ongoing",
+   "known": [
+    "The voices argue about the route for forty seconds.",
+    "Arrivals are now greeted with a short song.",
+    "One driver has written to say thank you."
+   ],
+   "questions": [
+    "How did you get into the cars?",
+    "What did you say for 'recalculating'?",
+    "What do you say when a driver misses a turn?",
+    "Which voice plays in the Canadian cars?",
+    "What song plays at arrival?",
+    "What was your recording booth?"
+   ],
+   "followUps": [
+    "What did you say about the nearest rest stop?",
+    "Which argument made it into the final recording?",
+    "What name did you give the voice?",
+    "What did you say on the toll road?"
+   ],
+   "evidence": [
+    {
+     "tag": "Blank audio drive",
+     "text": "A thumb drive labeled 'FINAL FINAL (no yelling)' containing forty minutes of yelling.",
+     "ask": "What set off the yelling?"
+    },
+    {
+     "tag": "Customer complaint",
+     "text": "A man says the car told him to 'pull over and think about what you said to Linda.'",
+     "ask": "What did you know about Linda?"
+    },
+    {
+     "tag": "Closet blanket",
+     "text": "A comforter pinned over a closet door, smelling of fast food and lozenges.",
+     "ask": "Whose closet, and who ate in it?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The rental company's commercial team wants to sell your voices to a boat maker.",
+     "ask": "How would you say 'iceberg ahead'?"
+    },
+    {
+     "text": "A driver says the voice told them to propose and they did. She said yes.",
+     "ask": "What exactly did the voice say?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "road-018",
+   "title": "Call Now",
+   "charge": "You put your own faces on a personal injury lawyer's billboard.",
+   "brief": "The sign for attorney Rick Savoy on Route 80 now shows the two of you pointing at traffic. Calls to his office are up forty percent. Rick is not sure what to do with them.",
+   "place": "Route 80 billboard, mile 44",
+   "time": "Sometime between April 1 and 2",
+   "known": [
+    "The new photo was taken in a bathroom.",
+    "One of you wears Rick's signature suspenders.",
+    "The phone number was left unchanged, but the slogan was not."
+   ],
+   "questions": [
+    "What is the new slogan?",
+    "Where did you get the suspenders?",
+    "How did you get up to the billboard?",
+    "Who is pointing with which hand?",
+    "What did you use as a brush or glue?",
+    "What did you tell Rick's secretary?"
+   ],
+   "followUps": [
+    "Who was afraid of heights?",
+    "Where was the bathroom photo taken?",
+    "Which caller asked for you by face?",
+    "What did you charge for an autograph?"
+   ],
+   "evidence": [
+    {
+     "tag": "Ladder wax",
+     "text": "A wallpaper paste bucket with two handprints and a sandwich crust stuck to the rim.",
+     "ask": "Who ate on the ladder?"
+    },
+    {
+     "tag": "Client letter",
+     "text": "A woman writes that your faces 'looked like they truly understood a fall in a parking lot.'",
+     "ask": "What did you tell her on the phone?"
+    },
+    {
+     "tag": "Printer's proof",
+     "text": "A proof with a sticky note: 'Make my forehead smaller. No, bigger. Honest.'",
+     "ask": "Who wanted the forehead change, and which way?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Rick wants to keep you as faces of the firm, if you can describe an injury on camera.",
+     "ask": "What happened to you?"
+    },
+    {
+     "text": "A rival lawyer has hired someone to put a mustache on your billboard.",
+     "ask": "What do you do in response?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  },
+  {
+   "id": "road-019",
+   "title": "Trim the Legs",
+   "charge": "You built the World's Largest Chair by quietly sawing the legs off the current one.",
+   "brief": "A furniture store's giant chair is now fourteen inches shorter. Your own chair, assembled behind a gas station across town, has four new extensions. A woman from a record book arrives Friday.",
+   "place": "Dutton's Furniture, Route 30",
+   "time": "Five nights in September",
+   "known": [
+    "Sawdust was found in your trunk.",
+    "Your chair creaks when the wind comes from the west.",
+    "Dutton's owner thinks the ground is sinking."
+   ],
+   "questions": [
+    "What kind of saw did you use?",
+    "How much did you take off per night?",
+    "What did you attach the pieces with?",
+    "Where did you store the pieces in daylight?",
+    "Which scientific word did you use to explain the sinking to Dutton?",
+    "Who sat in your chair first, and what were they eating up there?"
+   ],
+   "followUps": [
+    "What color did you paint the seat?",
+    "What did you find carved on a leg?",
+    "Which leg is the crooked one?",
+    "What did you name your chair?"
+   ],
+   "evidence": [
+    {
+     "tag": "Tape measure",
+     "text": "A 100 foot tape with a pencil mark at 'FOURTEEN INCHES, do not tell Mom.'",
+     "ask": "Why should Mom not know?"
+    },
+    {
+     "tag": "Urgent care note",
+     "text": "An urgent care visit for a splinter 'the size of a chopstick' in a thumb.",
+     "ask": "Whose thumb, and how did it happen?"
+    },
+    {
+     "tag": "Rooftop selfie",
+     "text": "Both of you atop your chair at sunset, holding a banner that says WE DID IT OURSELVES.",
+     "ask": "What else was up there with you?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "Dutton has started sawing your chair in return. He has taken two inches.",
+     "ask": "What is your defense?"
+    },
+    {
+     "text": "The record judge says the chair counts only if someone eats a full meal on it.",
+     "ask": "What is the menu and how do you serve it?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "road-020",
+   "title": "Diesel and Devotion",
+   "charge": "You performed eleven weddings at a truck stop with no license.",
+   "brief": "At the Big Rig Travel Plaza, couples waited in line beside the showers. Each received vows, a certificate printed on a receipt and a free coffee.",
+   "place": "Big Rig Travel Plaza, fuel island 3",
+   "time": "Saturday, noon to 9 p.m.",
+   "known": [
+    "The officiant's robe was a shower curtain.",
+    "Rings were hex nuts from the hardware aisle.",
+    "Two of the couples had met that morning."
+   ],
+   "questions": [
+    "What title did you give yourselves?",
+    "What did you charge per wedding?",
+    "What did you use as an altar?",
+    "What did you say instead of 'you may kiss'?",
+    "Which couple did you almost refuse?",
+    "Who played the music, and on what?"
+   ],
+   "followUps": [
+    "What did you say for vows?",
+    "Who objected at the fifth wedding?",
+    "What did the manager want from you?",
+    "Which couple came back to complain?"
+   ],
+   "evidence": [
+    {
+     "tag": "Pump certificate",
+     "text": "A certificate reading 'Married for Real' with a pump number and a car wash code.",
+     "ask": "Whose car got the wash?"
+    },
+    {
+     "tag": "Hex nut",
+     "text": "A ring too large for anyone, found on the gear shift of a rig headed to Maine.",
+     "ask": "Whose ring was it, and where is that trucker?"
+    },
+    {
+     "tag": "Guest book",
+     "text": "A trucker writes: 'Best ceremony. The lady cried. So did the minister, loudly.'",
+     "ask": "Why did the minister cry?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "One groom has called to say he was already married, in Tennessee, and would like a refund.",
+     "ask": "What is your refund policy?"
+    },
+    {
+     "text": "The state says your weddings are legal after all. You must now handle divorces.",
+     "ask": "How does the divorce ceremony go?"
+    }
+   ],
+   "difficulty": 2,
+   "rating": "teen"
+  },
+  {
+   "id": "road-021",
+   "title": "Store-Bought",
+   "charge": "You won a pie contest in a town you were only passing through, with a pie you bought there.",
+   "brief": "Entry 17 took the blue ribbon at the Millfield Founders Fair. The judge is the woman who baked it. She runs the bakery on the corner and has noticed.",
+   "place": "Millfield Fairgrounds, pie tent",
+   "time": "Saturday, 2:30 p.m.",
+   "known": [
+    "The price sticker was on the bottom of the tin.",
+    "You gave a long interview about your grandmother's method.",
+    "The prize was a year of free pies from that bakery."
+   ],
+   "questions": [
+    "What kind of pie was it?",
+    "What did you say was the secret ingredient?",
+    "What name did you enter it under?",
+    "What did you do to the crust to disguise it?",
+    "What did you pay for it?",
+    "Where were you headed before the contest?"
+   ],
+   "followUps": [
+    "What did you call your grandmother in the story?",
+    "What was on the ribbon table besides ribbons?",
+    "Who gave the speech?",
+    "What did the baker say to you by the cash register?"
+   ],
+   "evidence": [
+    {
+     "tag": "Bakery receipt",
+     "text": "Time stamped 9:04 a.m., with a second line item for 'powdered sugar, one shaker.'",
+     "ask": "Why did you need the sugar?"
+    },
+    {
+     "tag": "Recipe card",
+     "text": "A card in your handwriting that lists 'love' and 'one can of something.'",
+     "ask": "What was in the can?"
+    },
+    {
+     "tag": "Fair newspaper",
+     "text": "A quote: 'We drive through every year just for this.' The town had never seen you.",
+     "ask": "Why did you say every year?"
+    }
+   ],
+   "twists": [
+    {
+     "text": "The bakery will keep your secret if you work the counter for a week.",
+     "ask": "How do you fit that into your trip?"
+    },
+    {
+     "text": "The state fair has invited you to bake it again, live, on an electric oven, on Saturday.",
+     "ask": "What is your plan for the oven?"
+    }
+   ],
+   "difficulty": 1,
+   "rating": "teen"
+  }
+ ]
+}

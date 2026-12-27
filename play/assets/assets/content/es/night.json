@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "es",
+  "category": "night",
+  "pack": "night",
+  "cases": [
+    {
+      "id": "night-001",
+      "title": "Una sola canción",
+      "charge": "Se colaron en una fiesta haciéndose pasar por los DJ y pusieron la misma canción durante cuatro horas.",
+      "brief": "La familia Noguera contrató a un dúo para una fiesta de cincuenta años. Otras dos personas llegaron antes y ocuparon su lugar. La canción sonó 71 veces y los invitados no se ponen de acuerdo sobre si les gustó.",
+      "place": "Salón de celebraciones de la Finca de los Enebros",
+      "time": "Sábado, de 20 a 24",
+      "known": [
+        "Su equipo era una computadora sobre una tabla de planchar.",
+        "Los DJ de verdad se sentaron en la mesa seis y comieron tarta.",
+        "A la tercera hora, una tía abuela pedía la canción por su nombre."
+      ],
+      "questions": [
+        "¿Cuál era la canción?",
+        "¿Cuál era tu nombre de DJ?",
+        "¿Cómo presentaste la canción la décima vez?",
+        "¿Quién pidió otra cosa y qué le dijiste?",
+        "¿Cuánto le cobraste a la familia?",
+        "¿Qué llevabas puesto en la cabeza?"
+      ],
+      "followUps": [
+        "¿Qué le hiciste a la canción para que sonara distinta?",
+        "¿Qué invitado tomó el micrófono?",
+        "¿De dónde salió la tabla de planchar?",
+        "¿Qué hizo tu cómplice mientras fuiste al baño?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pedido en servilleta",
+          "text": "Una servilleta de bar dice: «POR FAVOR. CUALQUIER COSA. Es mi cumpleaños».",
+          "ask": "¿Qué le escribiste por detrás?"
+        },
+        {
+          "tag": "Video del teléfono",
+          "text": "Un sobrino grabó a todos los invitados bailando en fila y repitiendo el mismo paso en cada estribillo.",
+          "ask": "¿Cuál es el paso y quién lo empezó?"
+        },
+        {
+          "tag": "Tarro de propinas",
+          "text": "Un tarro de pepinillos con 214 dólares, una dentadura postiza y un cupón para un lavado de coche gratis.",
+          "ask": "¿Cómo repartieron el contenido?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Los Noguera los han contratado para la boda de la hija y quieren algo nuevo.",
+          "ask": "¿Cuál es tu segunda canción?"
+        },
+        {
+          "text": "El hombre que escribió la canción estaba en la mesa dos. Se marchó pronto.",
+          "ask": "¿Qué te dijo en la puerta?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "night-002",
+      "title": "Treinta minutos o menos",
+      "charge": "Alquilaron una limusina larga para repartir una sola pizza mediana.",
+      "brief": "Una limusina blanca paró en el 88 de la Calle del Plátano. Un chófer de uniforme llevó una sola caja hasta la puerta sobre un cojín de terciopelo. La limusina costó 310 dólares.",
+      "place": "Calle del Plátano 88",
+      "time": "Viernes, 23:40",
+      "known": [
+        "La pizza viajó sola en la parte de atrás, con el cinturón puesto.",
+        "El hombre de la puerta dice que no la había pedido.",
+        "El chófer, un tal señor Campana, ha pedido que no lo metan en esto."
+      ],
+      "questions": [
+        "¿Qué llevaba la pizza?",
+        "¿Quién vive en el número 88?",
+        "¿Dónde iban los dos?",
+        "¿Cuántos trozos llegaron?",
+        "¿Qué le dijiste al señor Campana que había dentro de la caja?",
+        "¿Cuánto dejaron de propina y de quién era el dinero?"
+      ],
+      "followUps": [
+        "¿Qué música eligieron para la pizza?",
+        "¿Qué dijiste cuando se abrió la puerta?",
+        "¿En qué pizzería pidieron?",
+        "¿Qué pasó en el semáforo rojo de la Quinta?"
+      ],
+      "evidence": [
+        {
+          "tag": "Reserva de limusina",
+          "text": "La reserva registra al pasajero como «señor Pimiento Anís» y pide «nada de contacto visual».",
+          "ask": "¿Quién hizo la llamada y con qué voz?"
+        },
+        {
+          "tag": "Cubitera",
+          "text": "En el recipiente del hielo había dos latas de refresco de naranja y la tapa arrancada de un envase de salsa de ajo.",
+          "ask": "¿Quién abrió la salsa antes de llegar?"
+        },
+        {
+          "tag": "Cámara del timbre",
+          "text": "En el video se ve a uno de ustedes ensayando un discurso en silencio, agachado detrás de un buzón.",
+          "ask": "¿Qué discurso era?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El hombre de la puerta dice que es lo mejor que le ha pasado en todo el año y quiere darles las gracias por escrito.",
+          "ask": "¿Qué quieren que diga la nota de agradecimiento?"
+        },
+        {
+          "text": "El señor Campana dice que la tarjeta con la que se pagó la limusina es de uno de sus padres.",
+          "ask": "¿Qué le dices a tu familia cuando vea el cobro?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-003",
+      "title": "Última ronda en lo de Lou",
+      "charge": "Consiguieron cerrar un bar de karaoke con una sola canción.",
+      "brief": "El Lucky Lou's cerró a las 22:14 tras una actuación. El dueño no repite el título. Un camarero ha pedido pasar al turno de día.",
+      "place": "Karaoke Lucky Lou's, ruta 4",
+      "time": "Jueves, 22:14",
+      "known": [
+        "La canción duró once minutos.",
+        "Cuarenta personas se marcharon sin pagar su cuenta.",
+        "Un inspector de sanidad estaba en el tercer reservado y tomó notas."
+      ],
+      "questions": [
+        "¿Qué canción era?",
+        "¿Quién sostenía el micrófono?",
+        "¿Qué hizo el otro durante la canción?",
+        "¿De qué color era la bebida que terminaste justo antes?",
+        "¿Qué foto enmarcada de Lou se cayó de la pared?",
+        "¿Qué desenchufó Lou primero?"
+      ],
+      "followUps": [
+        "¿En qué verso empezó la gente a marcharse?",
+        "¿A quién estaba dedicada la canción?",
+        "¿Qué objeto usaste como parte del número?",
+        "¿Quién aplaudió igualmente?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foto junto a la caja",
+          "text": "Junto a la caja hay una foto instantánea de los dos. Alguien escribió encima: «No atenderlos. Ni agua».",
+          "ask": "¿Qué cara pusieron para la foto?"
+        },
+        {
+          "tag": "Cristales",
+          "text": "Siete copas de vino y el cristal de unas gafas, recogidos todos de la primera fila.",
+          "ask": "¿Qué nota rompió las copas?"
+        },
+        {
+          "tag": "Recibo del viaje",
+          "text": "Un viaje del karaoke de Lou a una lavandería abierta las 24 horas. El conductor dejó una nota: «Los pasajeros siguen cantando».",
+          "ask": "¿De quién era la ropa de la lavadora y qué se le derramó?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Había una cazatalentos en el bar. Quiere que repitas en el local del rival de su hermano.",
+          "ask": "¿Qué cambios le harás al número?"
+        },
+        {
+          "text": "Lou dice que desde entonces su máquina de discos no pone otra cosa que esa canción.",
+          "ask": "¿Qué le hiciste a la máquina de discos?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "night-004",
+      "title": "La fila",
+      "charge": "Robaron la cuerda de terciopelo de una discoteca y la pusieron a la puerta de una lavandería.",
+      "brief": "Sesenta personas hicieron fila frente a Aguas y Burbujas hasta las dos de la madrugada. Quienes entraron se encontraron con secadoras. Aun así, varios dijeron que fue su mejor noche en semanas.",
+      "place": "Lavandería Aguas y Burbujas, acera",
+      "time": "Sábado, de 23 a 2",
+      "known": [
+        "Uno de ustedes llevaba un auricular hecho con un cargador de celular.",
+        "Cobraban ocho dólares de entrada y recibían el pago en monedas de 25 centavos.",
+        "A un hombre que de verdad lavaba su ropa le dijeron que no estaba en la lista."
+      ],
+      "questions": [
+        "¿Cómo llamaron al local?",
+        "¿Cómo sacaron la cuerda de su sitio?",
+        "¿Quién hizo de portero?",
+        "¿Cuál era el código de vestimenta?",
+        "¿Qué le dijeron a la gente que iba a encontrar adentro?",
+        "¿A quién dejaron entrar gratis?"
+      ],
+      "followUps": [
+        "¿Qué marca les pusieron en la mano a los invitados y con qué la hicieron?",
+        "¿Qué había en la zona VIP?",
+        "¿Quién intentó sobornarte y con qué?",
+        "¿Dónde acabó la cuerda?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lista de invitados",
+          "text": "Una lista en el dorso de un menú de comida para llevar. Un nombre está subrayado con la nota «NUNCA MÁS».",
+          "ask": "¿De quién es y qué hizo?"
+        },
+        {
+          "tag": "Calcetín con monedas",
+          "text": "Un calcetín con 480 monedas de 25 centavos pesa lo mismo que un jamón pequeño.",
+          "ask": "¿Qué compraron con las monedas?"
+        },
+        {
+          "tag": "Foto con lentejuelas",
+          "text": "Una mujer vestida de lentejuelas posó junto a la secadora 9. Al publicar la foto, escribió: «Botella a la mesa».",
+          "ask": "¿Qué le serviste?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El dueño de la lavandería los quiere todos los sábados. La venta de detergente se ha triplicado.",
+          "ask": "¿Cuál es su tarifa y cuál es el tema?"
+        },
+        {
+          "text": "La discoteca se quedó sin cuerda y sin gente en la fila. El dueño ofrece una recompensa, sin hacer preguntas.",
+          "ask": "¿Qué pides a cambio de la cuerda?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-005",
+      "title": "Ocho segundos",
+      "charge": "Se hicieron con los mandos del toro mecánico mientras el portero estaba subido.",
+      "brief": "Ramiro, el portero de 130 kilos, se subió al toro para demostrar cómo se monta. Aguantó diecinueve minutos en un modo que no figura en el manual.",
+      "place": "La Espuela Oxidada, salón del fondo",
+      "time": "Viernes, 0:30",
+      "known": [
+        "La llave de la caja de mandos estaba en un cordón que ahora falta.",
+        "Ramiro perdió una bota y sus gafas.",
+        "Un grupo coreó una palabra que no era su nombre."
+      ],
+      "questions": [
+        "¿Cómo consiguieron la llave?",
+        "¿Quién manejaba la palanca?",
+        "¿En qué modo pusieron el toro?",
+        "¿Qué coreaba la gente?",
+        "¿Qué gritó Ramiro primero?",
+        "¿Cómo salieron por fin del edificio?"
+      ],
+      "followUps": [
+        "¿Dónde aterrizó la bota?",
+        "¿Qué le dijiste para que se subiera?",
+        "¿Quién anunciaba y cómo lo llamaba?",
+        "¿Qué hiciste mientras él seguía girando?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pieza: una bota",
+          "text": "Una bota de piel de avestruz, del 49, recuperada encima de la lámpara de la mesa de billar.",
+          "ask": "¿A quién le tumbó la bebida la bota?"
+        },
+        {
+          "tag": "Tiza del marcador",
+          "text": "Alguien puso a Ramiro a la cabeza de la lista de récords del toro mecánico y dibujó una corona junto a su nombre.",
+          "ask": "¿A quién sacó del primer puesto?"
+        },
+        {
+          "tag": "Mensaje de texto",
+          "text": "Mensaje enviado a tu mamá a las 0:44: «Mamá, todavía no se ha caído del toro. Todavía».",
+          "ask": "¿Qué te contestó?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ramiro dice que el toro le quitó un dolor de espalda que llevaba seis años soportando. Quiere volver a montarlo el domingo.",
+          "ask": "¿Cuánto le cobras?"
+        },
+        {
+          "text": "El dueño dice que el toro nunca ha funcionado por encima del nivel tres. Algo más lo estaba moviendo.",
+          "ask": "¿Qué enchufaste?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-006",
+      "title": "Dama de honor interina",
+      "charge": "Entraron por casualidad en la despedida de soltera de una desconocida y acabaron dirigiendo la fiesta.",
+      "brief": "La fiesta de Cayetana Ostrowski empezó con una dama de honor llamada Yen. A las 23, Yen cuidaba los abrigos, uno de ustedes llevaba banda y había un itinerario nuevo.",
+      "place": "La Higuera de Cobre, sala privada",
+      "time": "Del sábado a las 21 al domingo a media mañana",
+      "known": [
+        "El itinerario nuevo está plastificado.",
+        "Cayetana presentó a uno de ustedes como su «amiga de toda la vida».",
+        "Yen se encerró con el álbum de recuerdos en uno de los baños del local."
+      ],
+      "questions": [
+        "¿Cómo entraron en la sala privada?",
+        "¿Cuál de ustedes es ahora la dama de honor?",
+        "¿Qué regalo le diste a Cayetana?",
+        "¿Qué pusiste en el itinerario nuevo a medianoche?",
+        "¿Qué recuerdo falso contaste en el brindis?",
+        "¿Qué le dijiste a Yen a través de la puerta del baño?"
+      ],
+      "followUps": [
+        "¿Cómo se llama el novio, que tú sepas?",
+        "¿De qué color son las bandas?",
+        "¿Quién lloró y qué lo provocó?",
+        "¿Qué prometiste hacer en la boda?"
+      ],
+      "evidence": [
+        {
+          "tag": "Chat de grupo",
+          "text": "Te añadieron a «EL ÚLTIMO VIAJE DE CAYETANA» y desde entonces has escrito 44 veces, casi siempre sobre aperitivos.",
+          "ask": "¿Qué aperitivo defendiste a capa y espada?"
+        },
+        {
+          "tag": "Reserva del spa",
+          "text": "Una reserva para ocho personas en un spa, por 600 dólares no reembolsables, a nombre de tu cómplice.",
+          "ask": "¿Quién le va a devolver el dinero a tu cómplice?"
+        },
+        {
+          "tag": "Página del álbum",
+          "text": "En una página nueva del álbum hay una foto que parece ser de la graduación de Cayetana. Recortaron sus caras y las pegaron encima de la de Yen.",
+          "ask": "¿De dónde sacaron el pegamento y la foto de la graduación?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Cayetana le pidió a uno de ustedes que oficie la boda. Es el próximo viernes.",
+          "ask": "¿Cuál de los dos y con qué primera frase?"
+        },
+        {
+          "text": "El novio ha visto las fotos y dice que reconoce a uno de ustedes de algún sitio.",
+          "ask": "¿De dónde los conoce?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "night-007",
+      "title": "Pregunte por el doctor Kevin",
+      "charge": "Firmaron una cuenta de bar de 1.900 dólares a nombre del doctor Kevin.",
+      "brief": "Un camarero del Salón del Puerto dio crédito toda la noche a un médico llamado Kevin. La firma es un círculo. En el hospital jamás oyeron hablar de él.",
+      "place": "Bar del Salón del Puerto",
+      "time": "Miércoles, de 18 a 1",
+      "known": [
+        "En la cuenta figuran treinta porciones de camarones.",
+        "Alguien pagó una ronda a un equipo de sóftbol.",
+        "Alguien le mostró al doctor Kevin una erupción en la piel. Él le recomendó un tratamiento."
+      ],
+      "questions": [
+        "¿En qué hospital dijo Kevin que estaba de guardia?",
+        "¿Cuál de ustedes era Kevin?",
+        "¿Quién se suponía que era el otro?",
+        "¿Qué consejo diste sobre la erupción?",
+        "¿Cuál fue la bebida estrella de la noche?",
+        "¿Qué historia contaste sobre la sala de emergencias?"
+      ],
+      "followUps": [
+        "¿Qué llevaba el doctor Kevin al cuello?",
+        "¿Qué les dio el equipo de sóftbol?",
+        "¿Cómo salieron sin que el camarero se diera cuenta?",
+        "¿Cuál es el apellido de Kevin?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tarjeta de visita",
+          "text": "Una tarjeta casera hecha con cartón de una caja de cereal. Dice: «Doctor Kevin. Huesos y también sentimientos».",
+          "ask": "¿A quién le diste la primera?"
+        },
+        {
+          "tag": "Buzón de voz",
+          "text": "Una mujer dice que el tobillo que vendaste con un paño de bar «nunca estuvo mejor» y pregunta por su rodilla.",
+          "ask": "¿Qué le dijiste que hiciera con el paño por la mañana?"
+        },
+        {
+          "tag": "Estetoscopio de juguete",
+          "text": "Plástico rojo, pegajoso, aparecido en el paragüero con el nombre de un niño en un trozo de cinta.",
+          "ask": "¿De quién es y cómo lo conseguiste?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El verdadero titular de la cuenta, un doctor Kevin de verdad, acaba de entrar.",
+          "ask": "¿Cómo lo saludas?"
+        },
+        {
+          "text": "El equipo de sóftbol juega esta noche un partido de eliminación e insiste en que su médico esté presente.",
+          "ask": "¿Qué llevas en el maletín médico?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-008",
+      "title": "Dieciséis asientos",
+      "charge": "Entraron a la autopista pedaleando en un bar sobre ruedas con dieciséis asientos.",
+      "brief": "El bar a pedales se desvió de su ruta autorizada en la avenida Gran y subió en sentido contrario por la rampa de la salida 31. Su velocidad máxima fue de catorce kilómetros por hora.",
+      "place": "Autopista 70, al borde del carril derecho",
+      "time": "Sábado, 16:20",
+      "known": [
+        "Catorce de los dieciséis asientos estaban vacíos.",
+        "En ese momento, el conductor del bar a pedales estaba dentro de una gasolinera.",
+        "Un camión tocó el claxon en lo que el parte llama «señal de ánimo»."
+      ],
+      "questions": [
+        "¿Quién iba al manillar?",
+        "¿Qué entró a comprar el conductor a la gasolinera?",
+        "¿Cuántos kilómetros pedalearon?",
+        "¿Qué música salía del altavoz?",
+        "¿A quién saludaron con la mano?",
+        "¿Cómo indicaron que iban a girar?"
+      ],
+      "followUps": [
+        "¿Qué dijo el guardia primero?",
+        "¿Qué rodó por la barra y se cayó?",
+        "¿Cuál de ustedes dejó de pedalear y cuándo?",
+        "¿A qué salida intentaban llegar?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pulsera de actividad",
+          "text": "Tu reloj te felicita por un récord personal y anota el pulso elevado cerca de un camión cisterna.",
+          "ask": "¿Qué pasó junto a la cisterna?"
+        },
+        {
+          "tag": "Cartel de cartón",
+          "text": "En la parte de atrás encontraron un cartel que decía «RECIÉN CASADOS». Lo habían tachado y debajo escribieron «RECIÉN INCORPORADOS AL TRÁFICO».",
+          "ask": "¿De dónde sacaron el cartel?"
+        },
+        {
+          "tag": "Boletín de tráfico",
+          "text": "Un locutor describió a dos ciclistas «muy concentrados en lo suyo». Uno iba comiendo una salchicha frita en un palito.",
+          "ask": "¿De dónde salió la salchicha?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Una persona que pedía que la llevaran se subió al asiento nueve cerca del kilómetro tres. Nadie sabe dónde está ahora.",
+          "ask": "¿De qué hablaron con quien se subió al asiento nueve?"
+        },
+        {
+          "text": "Tienen que devolver el bar a pedales a las cinco. Son las 16:50 y todavía van cuesta arriba.",
+          "ask": "¿Cuál es su camino de vuelta?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-009",
+      "title": "Cinco estrellas. Lo seguiría.",
+      "charge": "Se marcharon con un camión de tacos, siguieron sirviendo y mejoraron sus reseñas.",
+      "brief": "El Tío Memo salió a comprar limas. Cuando volvió, el camión no estaba. En las tres horas siguientes, la calificación del camión en internet subió de 3,9 a 4,8.",
+      "place": "Estacionamiento detrás del taller de don Fidel",
+      "time": "Viernes, de 19:15 a 22:30",
+      "known": [
+        "Apareció un plato nuevo en la pizarra del menú.",
+        "El camión paró en una iglesia y en una bolera.",
+        "La caja registradora tiene 63 dólares de más."
+      ],
+      "questions": [
+        "¿Cuál era el plato nuevo?",
+        "¿Quién cocinaba y quién tomaba los pedidos?",
+        "¿Qué nombres usaban al atender en la ventanilla?",
+        "¿Qué se les acabó primero?",
+        "¿Dónde se estacionaron más tiempo?",
+        "¿Qué le dijiste al cliente que preguntó por Memo?"
+      ],
+      "followUps": [
+        "¿Qué precio le pusieron al plato nuevo?",
+        "¿Qué quemaron?",
+        "¿Qué cliente los mencionó por su nombre en una reseña?",
+        "¿Qué hicieron cuando vieron a Memo a pie?"
+      ],
+      "evidence": [
+        {
+          "tag": "Reseña en internet",
+          "text": "Cinco estrellas: «El de las gafas de natación lloró por las cebollas y me dio queso de más».",
+          "ask": "¿Por qué llevabas gafas de natación?"
+        },
+        {
+          "tag": "Boletín de la iglesia",
+          "text": "El párroco da las gracias «a los jóvenes del camión» por donar 40 burritos.",
+          "ask": "¿Qué les dio el párroco a cambio?"
+        },
+        {
+          "tag": "Nota adhesiva",
+          "text": "En el volante dejaron una nota escrita con tu letra: «Memo, con una salsa tan buena no podíamos dejar de servir tacos».",
+          "ask": "¿Qué hicieron con la receta de la salsa?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Memo quiere contratar a los dos, pero solo si pueden preparar el plato nuevo ahora mismo.",
+          "ask": "¿Cuáles son los ingredientes, en orden?"
+        },
+        {
+          "text": "Una revista de comida va a enviar un fotógrafo para retratar «a los dos chefs» el lunes.",
+          "ask": "¿De dónde sacan un camión para el lunes?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-010",
+      "title": "Manos en las caderas",
+      "charge": "Empezaron una conga que terminó en otra ciudad.",
+      "brief": "La fila de conga empezó en una cena de jubilación en Medinilla y se disolvió once horas después frente a una cafetería de El Rebollar. Se sumaron 46 personas. Algunas tienen trabajo.",
+      "place": "De Medinilla a El Rebollar, a pie",
+      "time": "Del viernes a las 21 al sábado a las 8",
+      "known": [
+        "La conga cruzó un concesionario y un arroyo.",
+        "Un hombre se sumó en bata mientras sacaba la basura para reciclar.",
+        "Quien iba al frente de la fila llevaba una lámpara de pie."
+      ],
+      "questions": [
+        "¿Quién iba delante de la fila?",
+        "¿Qué llevaba el guía en la mano libre al principio?",
+        "¿Qué coreabas para que la gente no parara?",
+        "¿Dónde se detuvieron a comer?",
+        "¿Quién intentó salirse y hasta dónde llegó?",
+        "¿Cómo cruzaron el arroyo?"
+      ],
+      "followUps": [
+        "¿A qué se dedicaba el hombre de la bata?",
+        "¿Qué giro fue un error?",
+        "¿Quién iba justo detrás de tu cómplice?",
+        "¿Cómo volvieron a casa desde El Rebollar?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cuenta de la cafetería",
+          "text": "Una mesa, 46 vasos de agua, 45 platos de papas ralladas y doradas, y una porción de pastel de limón.",
+          "ask": "¿A quién le tocó el pastel y por qué?"
+        },
+        {
+          "tag": "Llamadas perdidas",
+          "text": "La esposa de un jubilado llamó 29 veces. A la trigésima contestó uno de ustedes.",
+          "ask": "¿Qué le dijiste a la esposa?"
+        },
+        {
+          "tag": "Avistamiento en el puente",
+          "text": "A las tres de la madrugada vieron pasar la fila junto a un puente. Cerca del final llevaban a alguien en un catre.",
+          "ask": "¿De dónde salió el catre?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El alcalde de El Rebollar quiere repetirlo cada año. Necesita saber cuál será el recorrido antes del mediodía.",
+          "ask": "¿Cuál es la ruta?"
+        },
+        {
+          "text": "Dos personas de la conga han anunciado su compromiso.",
+          "ask": "¿Quiénes son y en qué parte de la fila iban?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "night-011",
+      "title": "Idénticos",
+      "charge": "Convencieron a un casino de que eran gemelos idénticos, aunque no se parecen en nada.",
+      "brief": "Los sábados, el Ciervo de la Suerte ofrece un bufé a mitad de precio y un sorteo en su Noche de Gemelos. El personal les creyó y les tomó una foto para colgarla en el vestíbulo.",
+      "place": "Casino Ciervo de la Suerte, mostrador de premios",
+      "time": "Sábado, 19:45",
+      "known": [
+        "Llevaban camisetas iguales que todavía conservan las marcas del doblez.",
+        "Hay cuatro años de diferencia entre sus fechas de nacimiento.",
+        "Ganaron el premio mayor: una moto acuática con asiento."
+      ],
+      "questions": [
+        "¿Con qué nombres se registraron como gemelos?",
+        "¿Cómo explicaron la diferencia de altura?",
+        "¿Qué más coincidía además de las camisetas?",
+        "¿Qué dijeron que era su manía de gemelos?",
+        "¿Qué apodo les ponía su mamá cuando se refería a los dos juntos?",
+        "¿Dónde dejaron estacionada la moto acuática?"
+      ],
+      "followUps": [
+        "¿Quién nació primero y con cuántos minutos de diferencia?",
+        "¿Qué pidieron los dos en el bufé?",
+        "¿Qué pregunta del jefe de sala les dejó en blanco?",
+        "¿Qué pusieron como mascota familiar?"
+      ],
+      "evidence": [
+        {
+          "tag": "Retrato del vestíbulo",
+          "text": "Un marco de 40 por 50 con los dos, mejilla contra mejilla, sobre una placa de latón: GEMELOS DEL MES.",
+          "ask": "¿Quién les pidió que posaran así?"
+        },
+        {
+          "tag": "Rastro de maquillaje",
+          "text": "Una toalla de papel tiene la marca borrosa de una ceja dibujada con maquillaje. Es del mismo color que la ceja de tu cómplice.",
+          "ask": "¿Qué cara intentaban copiar y hasta dónde llegaron?"
+        },
+        {
+          "tag": "Declaración de gemelos",
+          "text": "Según una declaración firmada, uno de ustedes sintió desde Ohio el golpe que se dio el otro en un dedo del pie.",
+          "ask": "¿Quién se golpeó el dedo y qué estaba haciendo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Dos gemelos de verdad impugnan el premio y exigen que demuestren, uno frente al otro, que pueden leerse la mente.",
+          "ask": "¿En qué número está pensando tu pareja y por qué ese?"
+        },
+        {
+          "text": "El casino los quiere en su anuncio de televisión la semana que viene, sin camiseta en la piscina.",
+          "ask": "¿Qué les dicen sobre la marca de nacimiento que supuestamente tienen los dos?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-012",
+      "title": "Respuesta final",
+      "charge": "Cambiaron las respuestas del concurso de preguntas y defendieron todas las que estaban mal.",
+      "brief": "Alguien cambió el sobre con las respuestas del concurso del martes. Durante seis rondas, al mejor equipo del condado le dijeron que Canadá tiene un solo lago. Ustedes defendieron esa respuesta desde su mesa.",
+      "place": "Bar de Finnegan, concurso de preguntas",
+      "time": "Martes, 20",
+      "known": [
+        "Los campeones reinantes, los Preguntones, quedaron últimos.",
+        "Uno de ustedes se subió a una silla para defender una fecha.",
+        "El presentador, Fidel, ahora duda de sí mismo en lo de las ballenas."
+      ],
+      "questions": [
+        "¿Cuál era el nombre de su equipo?",
+        "¿Dónde estaba Fidel cuando tomaron el sobre?",
+        "¿Qué respuesta incorrecta defendieron con más ganas?",
+        "¿Qué pariente dijeron que les enseñó lo del lago de Canadá y cómo se llama el lago?",
+        "¿A quién le gritó el capitán de los Preguntones?",
+        "¿Qué ponía el certificado de ganadores bajo el nombre de su equipo?"
+      ],
+      "followUps": [
+        "¿Qué dijeron que son las ballenas?",
+        "¿Qué hicieron con las respuestas de verdad?",
+        "¿Qué pregunta acertaron sin querer?",
+        "¿De qué universidad dijeron que tenían un título?"
+      ],
+      "evidence": [
+        {
+          "tag": "Enciclopedia falsa",
+          "text": "Un archivador titulado «Datos, edición oficial» con su letra en todas las páginas.",
+          "ask": "¿Qué pone en la entrada de «Napoleón»?"
+        },
+        {
+          "tag": "Registro del camarero",
+          "text": "El camarero le invitó a Fidel una bebida cada vez que les dio la razón. Fueron siete bebidas.",
+          "ask": "¿Qué estaba bebiendo Fidel?"
+        },
+        {
+          "tag": "Huella de silla",
+          "text": "Una huella de suela clara en una silla de vinilo, junto a una ficha caída que dice «dilo con seguridad».",
+          "ask": "¿Qué estabas diciendo desde arriba?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Los organizadores de la final regional dieron por correctas sus respuestas y las imprimieron en el programa.",
+          "ask": "¿Qué error te preocupa más?"
+        },
+        {
+          "text": "Los Preguntones traen hoy a un profesor y quieren revancha por lo de las ballenas.",
+          "ask": "¿Cuál es tu argumento inicial?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "night-013",
+      "title": "Los trofeos de Lyle",
+      "charge": "Se despertaron con treinta y un trofeos de bolos que pertenecen a un hombre llamado Lyle.",
+      "brief": "Lyle Dombrowski volvió del turno de noche y encontró su pared vacía. Los trofeos aparecieron en la sala de ustedes, ordenados por altura. Uno llevaba una red para el pelo.",
+      "place": "Alfombra de la sala de su casa",
+      "time": "Hallazgo: domingo, 10 de la mañana",
+      "known": [
+        "La puerta de Lyle no había sido forzada.",
+        "El trofeo número 14 está lleno de salsa de frijoles.",
+        "Uno de ustedes todavía lleva la camiseta de la liga de Lyle."
+      ],
+      "questions": [
+        "¿Dónde conocieron a Lyle?",
+        "¿Cómo llevaron los trofeos a casa?",
+        "¿Qué dijo Lyle que podían quedarse?",
+        "¿Qué hay grabado en el más grande?",
+        "¿Qué comieron en casa de Lyle?",
+        "¿Qué les prometieron a los trofeos?"
+      ],
+      "followUps": [
+        "¿Qué nombre está bordado en la camiseta?",
+        "¿A qué trofeo le falta un brazo de la figura del jugador?",
+        "¿Quién les dejó entrar en la casa?",
+        "¿Cómo se llama el gato de Lyle?"
+      ],
+      "evidence": [
+        {
+          "tag": "Hoja de puntuación",
+          "text": "Una hoja de las 3 de la madrugada muestra a Lyle apostándose «toda la pared» en una jugada.",
+          "ask": "¿Qué pasó en esa jugada?"
+        },
+        {
+          "tag": "Carrito de supermercado",
+          "text": "En su pasillo hay un carrito de un supermercado a doce cuadras. Dentro lleva la alfombra del baño de Lyle.",
+          "ask": "¿Quién empujaba y quién iba montado?"
+        },
+        {
+          "tag": "Pizarra del refrigerador",
+          "text": "Con letra temblorosa: «Lyle dice que está bien hasta el martes. Pregúntenle por el hurón».",
+          "ask": "¿Qué pasa con el hurón?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Lyle no recuerda nada y dice que solo tiene treinta trofeos.",
+          "ask": "¿De quién es el trigésimo primero?"
+        },
+        {
+          "text": "Lyle les pidió que dejen los trofeos en casa de ustedes. Su esposa prefiere la pared vacía.",
+          "ask": "¿A qué condiciones llegan?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-014",
+      "title": "Tira de cuatro",
+      "charge": "Se quedaron encerrados toda la noche en una cabina de fotos y gastaron todo el carrete.",
+      "brief": "El encargado del local abrió el lunes y encontró 212 tiras de fotos en la alfombra. La cabina solo acepta fichas. No quedaba ninguna ficha en el edificio.",
+      "place": "Palacio del Pinball, cabina de fotos",
+      "time": "Del cierre del domingo al lunes a las 9",
+      "known": [
+        "La cortina de la cabina había sido grapada desde dentro.",
+        "En varias fotos hay tres pares de zapatos.",
+        "La última tira muestra un testamento escrito a mano."
+      ],
+      "questions": [
+        "¿Quién tenía la grapadora cuando se cerró la cortina?",
+        "¿De dónde sacaron todas las fichas?",
+        "¿Qué accesorios tenían en la cabina para las fotos?",
+        "¿Qué comieron durante la noche?",
+        "¿Cuál de ustedes durmió primero?",
+        "¿Qué pose repitieron más veces?"
+      ],
+      "followUps": [
+        "¿Quién sale en el testamento y qué le toca?",
+        "¿A qué hora empezó el pánico?",
+        "¿De quién es el tercer par de zapatos?",
+        "¿Qué canción dejó sonando el local?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tira de fotos 88",
+          "text": "Cuatro fotos: tú en la primera, tú en la segunda, tú con una vela encendida en la tercera y un taburete vacío en la cuarta.",
+          "ask": "¿Dónde estaban los dos cuando se tomó la cuarta foto?"
+        },
+        {
+          "tag": "Rastro de fichas",
+          "text": "La máquina de premios con garra estaba de lado. Forzaron la caja de monedas con una cuchara de plástico que también hacía de tenedor.",
+          "ask": "¿De dónde salió la cuchara con dientes?"
+        },
+        {
+          "tag": "Morsa de peluche",
+          "text": "En la cabina apareció una morsa de peluche que cuesta 900 boletos en el mostrador de premios. Le dibujaron una corbata con delineador de ojos.",
+          "ask": "¿Qué papel jugaba la morsa?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Una galería local quiere exponer las 212 tiras y necesita un título para la muestra.",
+          "ask": "¿Cómo se llama y cuál es la pieza central?"
+        },
+        {
+          "text": "El vigilante nocturno dice que les dejó salir a medianoche. Volvieron a entrar.",
+          "ask": "¿A qué volvieron?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-015",
+      "title": "Los premios del vestíbulo",
+      "charge": "Celebraron una gala de premios no autorizada en el bar de un hotel y repartieron catorce premios.",
+      "brief": "En el bar del Motel Regina repartieron sobres a los huéspedes durante la oferta de bebidas. Hubo discursos y un video de homenaje. Un hombre se fue furioso porque no ganó el premio al que mejor asiente con la cabeza.",
+      "place": "Bar del Motel Regina",
+      "time": "Jueves, 21:30",
+      "known": [
+        "Las estatuillas eran botes de champú de viaje sobre posavasos.",
+        "Un representante de material dental ganó dos veces.",
+        "Le pidieron al encargado del turno nocturno que leyera los nombres de los nominados."
+      ],
+      "questions": [
+        "¿Cómo se llamaba la gala?",
+        "¿Cuál fue el primer premio y quién lo ganó?",
+        "¿Quién presentaba y quién entregaba los trofeos?",
+        "¿Qué usaron de alfombra roja?",
+        "¿Qué discurso se alargó más?",
+        "¿Qué dijo el hombre que se marchó?"
+      ],
+      "followUps": [
+        "¿Cuál fue el último premio de la noche?",
+        "¿Qué recibieron los ganadores además del frasco de champú?",
+        "¿Quién salía en el montaje de homenaje?",
+        "¿Qué se pusieron para ir de gala?"
+      ],
+      "evidence": [
+        {
+          "tag": "Sobre sellado",
+          "text": "Un decimoquinto sobre, sin abrir, dirigido «a la mujer de la máquina de hielo».",
+          "ask": "¿Qué iba a ganar ella?"
+        },
+        {
+          "tag": "Cuenta de recepción",
+          "text": "El motel cargó a la habitación 309 catorce frascos de champú, once posavasos y el cinturón de una bata de baño.",
+          "ask": "¿De quién es la 309 y para qué era el cinturón?"
+        },
+        {
+          "tag": "Apuntes del discurso",
+          "text": "En sus apuntes, un ganador le da las gracias «a mi difunto hámster, a mi quiropráctico y a este par de leyendas».",
+          "ask": "¿Por qué le dieron el premio a esa persona?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El representante dental ha puesto su premio en su currículum y les ha dejado como referencia.",
+          "ask": "¿Qué dirás cuando llame su jefe?"
+        },
+        {
+          "text": "El hombre que se fue sin premio volvió con un abogado y una lista de todas las veces que asintió con la cabeza.",
+          "ask": "¿Qué premio inventas para zanjarlo?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "night-016",
+      "title": "Voluntario del público",
+      "charge": "Hicieron un número de magia y el voluntario no ha vuelto.",
+      "brief": "En la noche de micrófono abierto, Curro Valle se metió en la caja de cartón de un refrigerador. Al levantar la sábana, la caja estaba vacía. Ya pasaron nueve días y se le venció el tiempo de estacionamiento.",
+      "place": "Micrófono abierto del Farol Azul",
+      "time": "Miércoles, 22:50, hace nueve días",
+      "known": [
+        "No habían ensayado el número más allá del primer truco.",
+        "Curro dejó la chaqueta y media galleta salada.",
+        "Desde que desapareció, Curro le dio «me gusta» a una de sus fotos."
+      ],
+      "questions": [
+        "¿Cuáles eran sus nombres artísticos?",
+        "¿Cuál era la palabra mágica?",
+        "¿Qué usaron de sierra o de varita?",
+        "¿A dónde le dijiste a Curro que fuera cuando cayó la sábana?",
+        "¿Qué le dijiste al público cuando no reapareció?",
+        "¿Qué han hecho con su chaqueta?"
+      ],
+      "followUps": [
+        "¿Qué truco vino antes de este?",
+        "¿Qué te susurró Curro?",
+        "¿Dónde está la puerta trasera y qué hay detrás?",
+        "¿Cuánto les pagaron?"
+      ],
+      "evidence": [
+        {
+          "tag": "Postal",
+          "text": "Una postal de un hotel junto a un lago: «Sigo esperando la señal. El agua está agradable. C. V.».",
+          "ask": "¿Cuál es la señal y quién debía darla?"
+        },
+        {
+          "tag": "Libro de la biblioteca",
+          "text": "«Magia para principiantes», con el capítulo de la desaparición arrancado y un ala de pollo de marcapáginas.",
+          "ask": "¿En qué página paraste y por qué?"
+        },
+        {
+          "tag": "Cartel de búsqueda",
+          "text": "La esposa de Curro repartió carteles. Bajo «La última vez se le vio con...» hay un dibujo detallado de la capa que usaron en el número.",
+          "ask": "¿De qué estaba hecha la capa?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Curro reapareció un poco bronceado, dentro de la caja del refrigerador, en casa de ustedes.",
+          "ask": "¿Qué pide por las molestias?"
+        },
+        {
+          "text": "La mujer de Curro quiere ser voluntaria la próxima vez. Pide que tarde más.",
+          "ask": "¿Cómo preparan el segundo número?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "night-017",
+      "title": "Los tres para siempre",
+      "charge": "Convencieron a un portero para que se hiciera un tatuaje a juego y en el dibujo son tres.",
+      "brief": "Marcos, portero del Club Terciopelo, no tenía tatuajes a las once de la noche. A la una y media tenía uno en la pantorrilla: él y dos desconocidos sosteniendo una pancarta.",
+      "place": "Tatuajes Aguja e Hilo, abierto hasta tarde",
+      "time": "Sábado, 1:10",
+      "known": [
+        "Esa misma noche, Marcos le había pedido dos veces un documento de identidad a uno de ustedes.",
+        "El texto de la pancarta tiene una falta de ortografía.",
+        "Marcos ahora los llama «los primos»."
+      ],
+      "questions": [
+        "¿Qué dice la pancarta?",
+        "¿En qué parte del cuerpo tienes tu tatuaje?",
+        "¿Qué hacen las tres figuras?",
+        "¿Quién se lo hizo primero?",
+        "¿Qué dijiste para convencer por fin a Marcos?",
+        "¿Quién pagó al artista?"
+      ],
+      "followUps": [
+        "¿Cómo está mal escrita la pancarta?",
+        "¿Qué animal extra hay en la esquina?",
+        "¿Quién sujetó la mano de Marcos?",
+        "¿Qué nombre le pusieron al trío?"
+      ],
+      "evidence": [
+        {
+          "tag": "Boceto del diseño",
+          "text": "El primer boceto está en la tapa de una caja de pizza. El tatuador dejó una nota: «¿Los tres están seguros?».",
+          "ask": "¿Qué cambiaron del primer borrador?"
+        },
+        {
+          "tag": "Hoja de cuidados",
+          "text": "Tres hojas de cuidados, una firmada con el nombre completo de Marcos y «contacto de urgencia: ustedes dos».",
+          "ask": "¿A cuál de ustedes puso primero y por qué?"
+        },
+        {
+          "tag": "Horario del local",
+          "text": "Marcos los ha apuntado en el turno del domingo: «los primos cubren la puerta, de 21 al cierre».",
+          "ask": "¿Cuál será su política de entrada?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La madre de Marcos lo ha visto y quiere saber cuál de ustedes es la mala influencia.",
+          "ask": "¿Qué le dices?"
+        },
+        {
+          "text": "Marcos quiere otro tatuaje para celebrar que ya pasó una semana desde el primero.",
+          "ask": "¿Cuál es el diseño esta vez?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "night-018",
+      "title": "Boleto 0042",
+      "charge": "Cambiaron todos los boletos del guardarropa y mandaron a doscientas personas a casa con abrigos ajenos.",
+      "brief": "La gala de invierno del Salón Sterling acabó a medianoche. Un juez salió con la chaqueta de un equipo escolar. Una universitaria salió con un abrigo de visón. La encargada renunció por mensaje.",
+      "place": "Guardarropa del Salón Sterling",
+      "time": "12 de diciembre, 23:15",
+      "known": [
+        "La encargada se ausentó seis minutos.",
+        "Cuarenta y un juegos de llaves de auto acabaron en manos de las personas equivocadas.",
+        "Un abrigo contenía una tortuga viva."
+      ],
+      "questions": [
+        "¿Cómo llegaron al otro lado del mostrador?",
+        "¿Qué le dijiste a la encargada para alejarla?",
+        "¿Quién cambió las etiquetas y quién vigilaba?",
+        "¿Qué abrigo se quedaron?",
+        "¿Qué encontraron en el mejor bolsillo?",
+        "¿Cuándo salieron del salón?"
+      ],
+      "followUps": [
+        "¿Qué hicieron con la tortuga?",
+        "¿De quién era el abrigo que llevabas al salir?",
+        "¿Qué le dijiste a la mujer que buscaba su abrigo de visón?",
+        "¿Dónde pusieron las etiquetas de repuesto?"
+      ],
+      "evidence": [
+        {
+          "tag": "Recibo de tintorería",
+          "text": "Un abrigo de hombre entregado a tu nombre, con «contiene sopa» anotado por la tintorera.",
+          "ask": "¿Cómo llegó ahí la sopa?"
+        },
+        {
+          "tag": "Boletos del guardarropa",
+          "text": "Un puñado de boletos, separados en grupos con bandas elásticas y dos etiquetas: «Abrigos elegantes» y «Abrigos menos elegantes».",
+          "ask": "¿Qué hacía fino a un abrigo?"
+        },
+        {
+          "tag": "Galleta de la fortuna",
+          "text": "Un papelito que dice «Cambiarás de lugar con un desconocido», pegado dentro de la puerta del guardarropa.",
+          "ask": "¿Quién lo pegó y después de qué comida?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Dos invitados se conocieron al intentar recuperar sus abrigos. Ahora salen juntos y quieren conocerlos.",
+          "ask": "¿Qué historia les cuentan en su mesa?"
+        },
+        {
+          "text": "El juez tiene una audiencia a las nueve. Sus lentes de lectura quedaron en el abrigo que se llevaron ustedes.",
+          "ask": "¿Cómo se las haces llegar?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-019",
+      "title": "Serenata de vigilancia",
+      "charge": "Contrataron a cinco mariachis para que siguieran al ex de uno de ustedes durante una noche.",
+      "brief": "Jordi P. dice que cinco mariachis lo siguieron a la farmacia, a una clase de yoga y a una primera cita, entre las 18 y las 23. Los músicos dicen que les pagaron para ir tres metros detrás de él.",
+      "place": "Por todo el barrio de la Puerta Este",
+      "time": "Martes, de 18 a 23",
+      "known": [
+        "El grupo aceptó el pago en tres plazos.",
+        "Al trompetista le dijeron que era el cumpleaños de Jordi.",
+        "La persona con la que salió Jordi les pidió una canción a los mariachis y se quedó a conversar con ellos."
+      ],
+      "questions": [
+        "¿De quién es ex Jordi?",
+        "¿Qué canción les dijeron que tocaran más veces?",
+        "¿Qué lugar conocido pusieron como referencia en el formulario de reserva?",
+        "¿Qué sombrero le pediste que usara al músico de la tuba?",
+        "¿Quién se escondió durante la clase de yoga y dónde?",
+        "¿A qué nombre hicieron la reserva?"
+      ],
+      "followUps": [
+        "¿Qué cosa tuya todavía tiene Jordi?",
+        "¿Qué tocó el grupo en la farmacia?",
+        "¿Quién es la cita de Jordi?",
+        "¿Qué le dijeron al grupo que respondiera si Jordi preguntaba quién los contrató?"
+      ],
+      "evidence": [
+        {
+          "tag": "Concepto del pago",
+          "text": "Una transferencia de 140 dólares titulada «por lo de la batidora».",
+          "ask": "¿Qué es lo de la batidora?"
+        },
+        {
+          "tag": "Estuche de instrumento",
+          "text": "El estudio de yoga tenía una funda de trompeta en objetos perdidos con un pase de clase bajo el asa.",
+          "ask": "¿Qué nombre pusiste en el pase de clase?"
+        },
+        {
+          "tag": "Lista de canciones",
+          "text": "En la lista de los mariachis hay una quinta canción añadida con tu letra: «Tocar otra si Jordi llora».",
+          "ask": "¿Lloró Jordi y qué hiciste?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A Jordi le encantó. Quiere contratar a los mismos mariachis para el cumpleaños de uno de ustedes.",
+          "ask": "¿Qué canción crees que te van a tocar?"
+        },
+        {
+          "text": "Los mariachis dicen que todavía les deben una hora de trabajo. Están ahí afuera, esperando.",
+          "ask": "¿Cómo pagan?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "night-020",
+      "title": "La sopa del día",
+      "charge": "Convirtieron el jacuzzi de un hotel en sopa.",
+      "brief": "Encontraron la bañera de hidromasaje de la azotea del Hotel Palma de Cresta a 40 grados, con zanahorias, fideos y casi un jamón entero. Los huéspedes dicen que la sopa estaba buena.",
+      "place": "Hotel Palma de Cresta, azotea",
+      "time": "Sábado, de 1 a 5",
+      "known": [
+        "Encontraron un remo de canoa apoyado en la barandilla.",
+        "Siete huéspedes se sirvieron un plato de sopa y dos repitieron.",
+        "A la cocina del hotel le falta un saco de cebollas."
+      ],
+      "questions": [
+        "¿Qué le pusieron por encima a cada porción de sopa?",
+        "¿Qué ingrediente echaron primero?",
+        "¿En qué lo sirvieron?",
+        "¿Quién lo sazonó y con qué?",
+        "¿Qué llevabas puesto de cocinero?",
+        "¿Qué le dijiste al hombre que quería meterse?"
+      ],
+      "followUps": [
+        "¿De dónde salió el jamón?",
+        "¿Qué le faltaba a la sopa?",
+        "¿Quién seguía en la bañera cuando empezaron?",
+        "¿Cómo llamaron a la receta?"
+      ],
+      "evidence": [
+        {
+          "tag": "Receta en una bata",
+          "text": "En la manga de una bata del hotel hay una receta con las cantidades anotadas a bolígrafo. Termina con «¿Un zapato? NO».",
+          "ask": "¿De quién era el zapato en cuestión?"
+        },
+        {
+          "tag": "Envío de fideos",
+          "text": "Dieciocho kilos de fideos al huevo, entregados en el vestíbulo a las 0:40 y firmados por «Jefe de cocina».",
+          "ask": "¿Quién firmó y cómo pagaron?"
+        },
+        {
+          "tag": "Comentario de la 512",
+          "text": "Los huéspedes de la habitación 512 le dieron a su estancia un diez sobre diez y preguntaron si volverán a servir sopa el martes.",
+          "ask": "¿Qué les dijiste esa noche a los huéspedes de la 512?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El propio chef del hotel la probó y exige la receta bajo amenaza de denuncia.",
+          "ask": "¿Cuál es el ingrediente secreto?"
+        },
+        {
+          "text": "El encargado de la piscina echó cloro a las 6 y ha llegado un huésped pidiendo sobras.",
+          "ask": "¿Qué le sirves en su lugar?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "night-021",
+      "title": "Sí, en la mesa nueve",
+      "charge": "Le pidieron matrimonio por error a uno de ustedes en un restaurante, y aceptó.",
+      "brief": "En el restaurante de Luiggi, un hombre nervioso llamado Beto se arrodilló ante la mesa equivocada. Uno de ustedes aceptó. El otro se echó a llorar y pidió champán para cargarlo a la tarjeta de Beto.",
+      "place": "Trattoria de Luiggi, mesa nueve",
+      "time": "Viernes, 13 de febrero, 20:15",
+      "known": [
+        "Beto se había quitado las gafas para parecer sincero.",
+        "El anillo es de la talla 6 y sigue en un dedo.",
+        "La novia de verdad de Beto lo miraba desde la mesa cuatro."
+      ],
+      "questions": [
+        "¿Cuál de ustedes dijo que sí?",
+        "¿Qué dijo Beto en la propuesta?",
+        "¿Qué le dijo el otro al camarero?",
+        "¿Qué postre llegó?",
+        "¿A quién llamaron para contarle la noticia?",
+        "¿Qué fecha fijaron?"
+      ],
+      "followUps": [
+        "¿Qué historia inventaron sobre cómo se conocieron?",
+        "¿Qué pidió la novia de la mesa cuatro?",
+        "¿Cuándo exactamente se volvió a poner Beto las gafas?",
+        "¿En qué dedo está atascado el anillo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Plato de postre",
+          "text": "En un plato se lee «Felicidades, Beto y...». Después del «y» hay una mancha: escribieron el otro nombre dos veces.",
+          "ask": "¿Qué nombre le diste a la cocina?"
+        },
+        {
+          "tag": "Video de bienvenida",
+          "text": "Los padres de Beto enviaron un video en el que dan la bienvenida a la familia entre lágrimas y elogian tu «preciosa carrera en cetrería».",
+          "ask": "¿Qué le contaste a Beto de la cetrería?"
+        },
+        {
+          "tag": "Porciones de mantequilla",
+          "text": "Tres envoltorios abiertos de porciones de mantequilla aparecieron en el suelo junto a un estuche de anillo manchado de grasa.",
+          "ask": "¿Qué intentaban hacer con la mantequilla?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La novia de Beto quiere formar parte del cortejo de la boda. Parece aliviada.",
+          "ask": "¿Qué papel le das?"
+        },
+        {
+          "text": "La abuela de Beto ha enviado su vestido de novia por mensajero.",
+          "ask": "¿Quién lo lleva y cuándo?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    }
+  ]
+}

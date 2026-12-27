@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="/alibi/play/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>ALIBI: Don't Get Caught (demo)</title>
+  <meta name="description" content="Two suspects. One story. Zero room for mistakes. Play the free demo in your browser: one phone, 3 to 20 friends.">
+  <meta name="theme-color" content="#17130F">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="ALIBI">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #17130F; }
+    /* The room is dark until the game is ready: two pairs of eyes keep watch. */
+    #dark { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 28px; background: #17130F; color: #F3E9D2; font: 700 15px/1.3 system-ui, sans-serif; transition: opacity .3s; }
+    #dark .eyes { display: flex; gap: 62px; }
+    #dark .who { display: flex; gap: 5px; }
+    #dark i { width: 34px; height: 37px; border-radius: 50%; background: #FFFBF0; position: relative; animation: blink 3.6s infinite; }
+    #dark i::after { content: ""; position: absolute; width: 16px; height: 16px; border-radius: 50%; background: #17130F; left: 9px; top: 11px; animation: look 3.6s infinite ease-in-out; }
+    #dark .who + .who i::after { animation-direction: reverse; }
+    @keyframes look { 0%, 35% { transform: translateX(-7px) } 45%, 85% { transform: translateX(7px) } 100% { transform: translateX(-7px) } }
+    @keyframes blink { 0%, 92%, 100% { transform: scaleY(1) } 96% { transform: scaleY(.06) } }
+    @media (prefers-reduced-motion: reduce) { #dark i, #dark i::after { animation: none } }
+  </style>
+</head>
+<body>
+  <div id="dark" role="status" aria-label="Loading ALIBI">
+    <div class="eyes" aria-hidden="true"><span class="who"><i></i><i></i></span><span class="who"><i></i><i></i></span></div>
+  </div>
+  <noscript><p style="color:#F3E9D2;font:16px system-ui;padding:24px">ALIBI needs JavaScript to run in the browser.</p></noscript>
+  <script>
+    addEventListener('flutter-first-frame', function () {
+      var d = document.getElementById('dark');
+      if (!d) return;
+      d.style.opacity = 0;
+      setTimeout(function () { d.remove(); }, 320);
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

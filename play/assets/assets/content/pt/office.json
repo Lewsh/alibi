@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "pt",
+  "category": "office",
+  "pack": "office",
+  "cases": [
+    {
+      "id": "office-001",
+      "title": "Jaqueline do Financeiro",
+      "charge": "Vocês inventaram uma colega chamada Jaqueline, e mês passado ela foi promovida.",
+      "brief": "Jaqueline trabalha na Andrade Logística há três anos. Tem mesa, vaga de garagem e ótimas avaliações de desempenho. Ninguém consegue descrever o rosto dela.",
+      "place": "Andrade Logística, 4º andar",
+      "time": "De 2 de março até hoje",
+      "known": [
+        "Jaqueline já tirou dezenove dias de folga, todos numa sexta.",
+        "Na cadeira dela há um casaquinho que muda de posição.",
+        "Ela assinou o cartão de aniversário de todo mundo do prédio."
+      ],
+      "questions": [
+        "Qual é o sobrenome da Jaqueline?",
+        "O que a Jaqueline faz o dia inteiro, oficialmente?",
+        "Quem faz a voz da Jaqueline ao telefone?",
+        "Que foto está no porta-retrato da mesa dela?",
+        "Que desculpa vocês deram quando ela faltou à festa de fim de ano?",
+        "Para onde vai o salário da Jaqueline?"
+      ],
+      "followUps": [
+        "A que a Jaqueline tem alergia?",
+        "Que colega é a fim da Jaqueline?",
+        "O que a Jaqueline levou no último lanche coletivo?",
+        "Qual de vocês inventou o nome, e é homenagem a quem?"
+      ],
+      "evidence": [
+        {
+          "tag": "Caneca",
+          "text": "Uma caneca “Chefe Mais ou Menos do Mundo” foi achada na gaveta da Jaqueline, ainda morna.",
+          "ask": "Quem deu a caneca à Jaqueline, e por quê?"
+        },
+        {
+          "tag": "Ficha do RH",
+          "text": "Em junho, Jaqueline registrou uma queixa contra um de vocês. São quatro páginas.",
+          "ask": "Contra qual de vocês, e por quê?"
+        },
+        {
+          "tag": "Catraca",
+          "text": "Jaqueline passou o crachá num domingo às 6h10 e ficou nove horas.",
+          "ask": "O que a Jaqueline fazia aqui num domingo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Uma mulher chamada Jaqueline acaba de chegar à recepção. Ela diz que trabalha aqui.",
+          "ask": "Como é essa mulher que chegou?"
+        },
+        {
+          "text": "Jaqueline foi eleita Funcionária do Ano. Esperam um discurso dela hoje à noite.",
+          "ask": "Qual é o plano para o discurso?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-002",
+      "title": "Palestra de Abertura",
+      "charge": "Vocês trocaram a palestra do presidente pelas fotos das suas férias, e ele apresentou todas.",
+      "brief": "O doutor Amorim falou a 600 funcionários sobre o ano que começa. O slide 4 era um pé queimado de sol. Ele explicou que era o nosso compromisso com a resiliência e seguiu.",
+      "place": "Centro de Convenções, Auditório B",
+      "time": "Terça-feira, 9h",
+      "known": [
+        "Eram 52 slides ao todo.",
+        "Um deles mostra um bufê e uma mão segurando uma torre de camarão.",
+        "O doutor Amorim pediu para dobrar a verba de imagens."
+      ],
+      "questions": [
+        "Onde foram as férias?",
+        "O que havia no primeiro slide?",
+        "Como vocês puseram o arquivo no notebook dele?",
+        "Como ele chamou a sua foto dormindo?",
+        "Que slide foi aplaudido?",
+        "O que vocês fizeram enquanto ele estava no palco?"
+      ],
+      "followUps": [
+        "De quem é o traje de banho do slide 29?",
+        "Quem mais aparece nas fotos?",
+        "O que ele disse que o golfinho representava?",
+        "O que vocês disseram ao seu gerente depois?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bilhete no púlpito",
+          "text": "Um recado no púlpito, na letra de vocês: “Não olhe para o telão. Continue falando.”",
+          "ask": "Por que ele não estava olhando para o telão?"
+        },
+        {
+          "tag": "Pôster",
+          "text": "O time de estratégia fez um pôster do slide 17, um homem dormindo num cisne inflável.",
+          "ask": "Quem é o homem, e qual é o novo título do pôster?"
+        },
+        {
+          "tag": "Reembolso",
+          "text": "Um pedido de reembolso de “pesquisa de campo” por uma estadia em resort, assinado e não enviado.",
+          "ask": "Qual de vocês pretendia enviar?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A diretoria adorou e marcou relatórios trimestrais direto da mesma praia.",
+          "ask": "Quem vai, e o que vocês propõem em seguida?"
+        },
+        {
+          "text": "O doutor Amorim quer saber por que a esposa dele está no slide 38.",
+          "ask": "O que vocês dizem a ele?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-003",
+      "title": "Simulado de Incêndio",
+      "charge": "Vocês acionaram o alarme de incêndio para serem os primeiros na fila do torresmo.",
+      "brief": "Às 11h58 o alarme levou quatro andares para o estacionamento. Às 11h59 dois funcionários estavam no balcão do caminhão de torresmo das terças, de carteira na mão.",
+      "place": "Estacionamento do Edifício Meridiano",
+      "time": "Terça-feira, 11h58",
+      "known": [
+        "Um de vocês já estava com o guardanapo na gola.",
+        "O brigadista tem fotos.",
+        "Vocês pediram para onze pessoas."
+      ],
+      "questions": [
+        "Quem acionou o alarme?",
+        "O que o outro fez para chegar lá?",
+        "Qual foi o pedido de vocês?",
+        "O que vocês disseram aos bombeiros que estava queimando?",
+        "Que colega vocês largaram para trás na escada?",
+        "Na frente de quem vocês furaram a fila?"
+      ],
+      "followUps": [
+        "O que vocês levaram da mesa?",
+        "O que o brigadista estava vestindo?",
+        "Quem guardou o lugar de vocês?",
+        "O pedido de que colega vocês erraram?"
+      ],
+      "evidence": [
+        {
+          "tag": "Agenda",
+          "text": "Uma reunião de toda terça chamada “Operação Torresmo”, com vocês dois como participantes obrigatórios.",
+          "ask": "Qual é a pauta?"
+        },
+        {
+          "tag": "Pó no alarme",
+          "text": "Pó laranja de salgadinho na alavanca do alarme e na capa da pasta da brigada.",
+          "ask": "O que vocês comiam às 11h57?"
+        },
+        {
+          "tag": "Cartão fidelidade",
+          "text": "Um cartão do caminhão com um recado do dono: “Vocês me devem pelo homem que desmaiou.”",
+          "ask": "Quem desmaiou, e o que vocês fizeram?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O alarme também ligou os chuveiros automáticos na sala dos servidores.",
+          "ask": "O que vocês dizem ao pessoal da informática?"
+        },
+        {
+          "text": "O dono do caminhão testemunha a favor de vocês se trabalharem um almoço lá.",
+          "ask": "Que função cada um assume?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-004",
+      "title": "Sala de Reunião B",
+      "charge": "Vocês alugaram a Sala de Reunião B para o público, e ela tem nota 4,8.",
+      "brief": "Desconhecidos já fizeram um chá revelação, dois lançamentos de livro e um curso de amolar faca no segundo andar. A manutenção achava que era o marketing novo.",
+      "place": "Segundo andar, Sala de Reunião B",
+      "time": "Desde fevereiro, mais nos fins de semana",
+      "known": [
+        "Os convidados aprendem que a senha do wi-fi é o lema da empresa.",
+        "Uma avaliação elogia “as plantas falsas e as coxinhas verdadeiras”.",
+        "A chefia de vocês já foi a uma festa lá sem saber."
+      ],
+      "questions": [
+        "Qual era o título do anúncio?",
+        "Quanto vocês cobravam por hora?",
+        "Como os convidados entravam no fim de semana?",
+        "Que comodidades vocês prometiam?",
+        "O que vocês fizeram com o dinheiro?",
+        "O que vocês disseram ao pessoal da manutenção?"
+      ],
+      "followUps": [
+        "Que evento deixou mancha, e de quê?",
+        "Quem é o cliente preferido de vocês?",
+        "O que dizia a única avaliação ruim?",
+        "Quem passa o aspirador?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cama dobrável",
+          "text": "Uma cama dobrável atrás do quadro branco, com etiqueta: “Hóspede, não incomodar.”",
+          "ask": "Quem dormiu lá, e quanto pagou?"
+        },
+        {
+          "tag": "Nota do bufê",
+          "text": "Uma conta de trinta cupcakes lançada no centro de custo da contabilidade.",
+          "ask": "De quem era essa festa?"
+        },
+        {
+          "tag": "Cofre de chave",
+          "text": "Um cofrinho de chaves preso na escada, com a senha no aniversário do seu cúmplice.",
+          "ask": "Quem escolheu a senha, e quem sabe dela agora?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O presidente tem reunião lá na segunda, e há um ensaio de casamento reservado no mesmo horário.",
+          "ask": "Como vocês tocam os dois?"
+        },
+        {
+          "text": "O site elegeu a sala o Melhor Espaço de Eventos da cidade e um repórter está vindo.",
+          "ask": "Qual é a declaração de vocês ao repórter?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-005",
+      "title": "Regras da Casa",
+      "charge": "Vocês montaram um cassino no almoxarifado, e alguém perdeu um carro.",
+      "brief": "Clipes faziam as vezes de fichas, a um real cada. A maior aposta da noite foi um sedã 2014, colocado na mesa por um homem da folha de pagamento chamado Gilson.",
+      "place": "Almoxarifado, terceiro andar",
+      "time": "Quintas, 17h30",
+      "known": [
+        "A roleta é o prato giratório da copa.",
+        "A placa de aposta máxima foi feita numa etiqueta de envio.",
+        "Gilson agora vem de ônibus."
+      ],
+      "questions": [
+        "Que jogo o Gilson estava jogando?",
+        "Quem era o crupiê?",
+        "Qual era a batida secreta na porta?",
+        "O que vocês usaram de mesa?",
+        "Onde estão as chaves do Gilson?",
+        "O que vocês serviam aos grandes apostadores?"
+      ],
+      "followUps": [
+        "Qual foi a última coisa que Gilson disse antes de perder o carro?",
+        "Quem vigiava a porta?",
+        "Como o cassino se chamava?",
+        "O que mais alguém já apostou?"
+      ],
+      "evidence": [
+        {
+          "tag": "Vales",
+          "text": "Recados adesivos: “um almoço”, “duas sextas”, “meu grampeador bom”. Um é assinado pela chefia.",
+          "ask": "O que a chefia apostou, e ganhou?"
+        },
+        {
+          "tag": "Clipes tortos",
+          "text": "Um saco com 900 clipes entortados num formato que o auditor identifica como pilha de fichas.",
+          "ask": "Quem entortou, e por que nesse formato?"
+        },
+        {
+          "tag": "Foto do sedã",
+          "text": "Um porta-retrato do sedã do Gilson está pendurado no almoxarifado, com um selinho dourado.",
+          "ask": "O que está escrito embaixo da foto?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A esposa do Gilson está na recepção e tem a própria coleção de clipes.",
+          "ask": "Que acordo vocês propõem a ela?"
+        },
+        {
+          "text": "A auditoria interna quer participar na quinta para “conferir as probabilidades”.",
+          "ask": "O que a auditoria vai ver?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-006",
+      "title": "Um Minuto e Meio",
+      "charge": "Vocês esquentaram no micro-ondas uma coisa que evacuou três andares.",
+      "brief": "Os bombeiros chegaram às 12h14 e não acharam fogo. Um capitão com 22 anos de serviço descreveu o cheiro com uma palavra e pediu para se sentar.",
+      "place": "Copa do terceiro andar",
+      "time": "Segunda-feira, 12h11",
+      "known": [
+        "O pote tinha a etiqueta “NÃO COMER, EXPERIÊNCIA”.",
+        "Vocês dois foram vistos tampando o nariz e sorrindo.",
+        "O micro-ondas foi retirado num saco lacrado."
+      ],
+      "questions": [
+        "O que havia no pote?",
+        "Quem apertou o botão?",
+        "O que sobrou no prato do micro-ondas?",
+        "De quem era a receita?",
+        "O que o capitão disse quando saiu?",
+        "O que vocês almoçaram no lugar?"
+      ],
+      "followUps": [
+        "De que cor estava quando vocês abriram a porta?",
+        "Em quem vocês puseram a culpa primeiro?",
+        "O que vocês borrifaram para disfarçar?",
+        "O que havia na tampa?"
+      ],
+      "evidence": [
+        {
+          "tag": "Relato de cheiro",
+          "text": "O jurídico, no quinto andar, descreve “peixe, moeda quente e mochila de academia”.",
+          "ask": "Que parte era a moeda?"
+        },
+        {
+          "tag": "Etiqueta",
+          "text": "Uma etiqueta datada de 3 de agosto, na letra de vocês, achada atrás do leite de aveia na geladeira.",
+          "ask": "Por que aquilo estava lá desde agosto?"
+        },
+        {
+          "tag": "Cheirinho de carro",
+          "text": "Onze pinheirinhos aromatizantes foram pendurados no forro às 12h12.",
+          "ask": "Onde vocês arrumaram onze tão depressa?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Um canal de culinária viu o relatório e quer que vocês refaçam o prato.",
+          "ask": "Quais são os três ingredientes principais?"
+        },
+        {
+          "text": "A colega Lurdes diz que a receita era da mãe dela e exige um almoço de desculpas.",
+          "ask": "O que vocês vão cozinhar para a Lurdes?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-007",
+      "title": "Boa Aposentadoria, Ronaldo",
+      "charge": "Vocês deram uma festa de aposentadoria para quem não ia se aposentar, e ele entrou na onda.",
+      "brief": "Seu Ronaldo, 44, da expedição, ganhou relógio dourado, bolo de tabuleiro e discurso sobre seus quarenta anos de casa. Chorou e não aparece desde sexta.",
+      "place": "Doca de carga e copa",
+      "time": "Sexta-feira, 15h",
+      "known": [
+        "A faixa diz BOA PESCARIA.",
+        "Ronaldo nunca pescou.",
+        "O vídeo com fotos de bebê é de outra pessoa."
+      ],
+      "questions": [
+        "O que vocês disseram que Ronaldo fez no primeiro dia de trabalho?",
+        "Quem fez o discurso?",
+        "De onde veio o relógio dourado?",
+        "O que Ronaldo disse na fala dele?",
+        "O que estava escrito no bolo?",
+        "Por que vocês achavam que ele ia embora?"
+      ],
+      "followUps": [
+        "Qual foi a melhor história do Ronaldo que vocês contaram?",
+        "Quem assinou o cartão com uma carinha triste?",
+        "Quem fez a vaquinha do presente, e quanto juntou?",
+        "O que Ronaldo levou para casa além do relógio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Livro de assinaturas",
+          "text": "Um diretor escreveu: “Ronaldo, você me ensinou tudo.” O diretor entrou mês passado.",
+          "ask": "O que vocês disseram ao diretor sobre o Ronaldo?"
+        },
+        {
+          "tag": "Vara de pescar",
+          "text": "Uma vara nova com laço, encostada na mesa do Ronaldo, e a nota fiscal de R$ 389.",
+          "ask": "Quem deu mais na vaquinha?"
+        },
+        {
+          "tag": "Áudio",
+          "text": "A esposa diz que ele está há três dias “aposentado” no sofá e muito feliz.",
+          "ask": "O que vocês disseram à esposa do Ronaldo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O RH processou a aposentadoria. Ronaldo tem o formulário para assinar e nenhuma intenção de voltar.",
+          "ask": "Como vocês explicam ao RH a aposentadoria dele?"
+        },
+        {
+          "text": "Ronaldo voltou na segunda dizendo que foi o melhor dia da vida e pede uma segunda festa.",
+          "ask": "A segunda festa é para quê?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-008",
+      "title": "Resposta Automática",
+      "charge": "Vocês ligaram a resposta automática, foram morar em Portugal e ambos superaram a meta.",
+      "brief": "Toda mensagem recebeu a mesma resposta animada. A avaliação anual de vocês cita “agilidade excepcional”. As cadeiras foram espanadas por um estranho.",
+      "place": "Lisboa e baias 14 e 15",
+      "time": "De 8 de janeiro a 1º de outubro",
+      "known": [
+        "A resposta automática promete retorno “até o fim do dia”.",
+        "Há um casaco na cadeira de vocês o tempo todo.",
+        "A chefia acha que vocês estão na filial de Curitiba."
+      ],
+      "questions": [
+        "O que dizia exatamente a resposta automática?",
+        "Como se chamava a rua onde vocês moraram em Lisboa?",
+        "Quem cobria as chamadas de vídeo, e como?",
+        "Como vocês ganhavam dinheiro lá?",
+        "O que vocês contaram à chefia sobre Curitiba?",
+        "Que fundo de tela vocês usavam nas chamadas?"
+      ],
+      "followUps": [
+        "O que há em cima da sua mesa neste momento?",
+        "Que colega sabia de tudo?",
+        "O que vocês mandaram pelo correio para a festa de fim de ano?",
+        "O que exatamente a avaliação elogiou?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lata de sardinha",
+          "text": "Uma lata de presente de Lisboa apareceu na mesa da gerência com o cartão: “Da filial de Curitiba.”",
+          "ask": "Quem mandou, e como a gerência reagiu?"
+        },
+        {
+          "tag": "E-mail das 3h",
+          "text": "Uma resposta saiu às 3h da manhã com a foto de um prato de pastéis de nata anexada.",
+          "ask": "Por que vocês anexaram os doces?"
+        },
+        {
+          "tag": "Samambaia",
+          "text": "A samambaia da mesa de vocês vai muito bem, regada todo dia por alguém com a chave.",
+          "ask": "Para quem vocês deram a chave?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Vocês foram promovidos a gerentes da filial de Lisboa, que não existe.",
+          "ask": "O que vocês contam à chefia sobre a equipe de Lisboa?"
+        },
+        {
+          "text": "A chefia vai a um congresso em Lisboa semana que vem e quer almoçar.",
+          "ask": "Onde vocês levam a chefia, e qual é a história?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "office-009",
+      "title": "Direitos de Alinhamento",
+      "charge": "Vocês cobraram licença dos colegas cada vez que alguém dizia “vamos alinhar”.",
+      "brief": "Desde junho, sessenta funcionários receberam faturas de R$ 2,50 por uso. O financeiro pagou 412 sem perguntar. A expressão está quase extinta.",
+      "place": "Seguradora Porto Alto, 2º andar",
+      "time": "Desde 3 de junho",
+      "known": [
+        "As faturas têm um selo dourado de papelaria.",
+        "Foi criada uma segunda taxa para “dar um toque”.",
+        "Um gerente passou a dizer “realinhar” e foi cobrado assim mesmo."
+      ],
+      "questions": [
+        "Em nome de que empresa sai a cobrança?",
+        "Quem contava os usos, e como?",
+        "Quanto vocês cobravam por “dar um toque”?",
+        "Quem mais deve a vocês?",
+        "O que vocês compraram com os direitos?",
+        "O que vocês dizem quando alguém se recusa a pagar?"
+      ],
+      "followUps": [
+        "Qual é a multa para quem usa a expressão por e-mail?",
+        "Que expressão vocês pretendem licenciar em seguida?",
+        "Quem ganhou desconto, e por quê?",
+        "Onde vocês guardam o dinheiro?"
+      ],
+      "evidence": [
+        {
+          "tag": "Quadro de controle",
+          "text": "Um quadro branco com iniciais e risquinhos. Uma linha diz “DENISE (reincidente)”.",
+          "ask": "O que houve com a Denise?"
+        },
+        {
+          "tag": "Notificação",
+          "text": "Uma carta no timbre de vocês, endereçada ao diretor financeiro, lacrada com um adesivo de leão.",
+          "ask": "O que a carta ameaçava?"
+        },
+        {
+          "tag": "Maçã antiestresse",
+          "text": "Um gravadorzinho escondido dentro de uma maçã de espuma na mesa de reunião.",
+          "ask": "Quem pôs a maçã ali?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O diretor financeiro quer uma licença para a empresa toda, com preço fixo anual.",
+          "ask": "Que preço vocês dão?"
+        },
+        {
+          "text": "Um homem de vendas diz que inventou o “vamos alinhar” em 2008 e quer os atrasados.",
+          "ask": "Como vocês provam que não foi ele?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-010",
+      "title": "Grande Prêmio do 9º Andar",
+      "charge": "Vocês apostaram corrida de cadeira do nono andar até o chafariz do saguão.",
+      "brief": "Duas cadeiras de escritório, uma com a rodinha quebrada, desceram nove andares em menos de seis minutos, pelo elevador de carga. Uma ainda está no chafariz.",
+      "place": "Edifício Carvalho, do 9º ao térreo",
+      "time": "Sexta-feira, 18h45",
+      "known": [
+        "Os pilotos usavam pastas de arquivo amarradas nos joelhos.",
+        "Um faxineiro foi convocado para dar a bandeirada com um rodo.",
+        "Quem perdeu saiu do prédio enrolado numa faixa do saguão."
+      ],
+      "questions": [
+        "Quem venceu, e por quanto?",
+        "O que vocês usaram na cabeça?",
+        "O que vocês apostaram?",
+        "Onde foi a primeira batida?",
+        "O que o faxineiro disse na chegada?",
+        "Qual de vocês foi parar no chafariz?"
+      ],
+      "followUps": [
+        "Por onde vocês cortaram caminho?",
+        "Quem entrou no elevador com vocês, e em que andar?",
+        "O que vocês usaram para ir mais rápido?",
+        "O que o vencedor fez para comemorar?"
+      ],
+      "evidence": [
+        {
+          "tag": "Marca de roda",
+          "text": "Um arco preto atravessa o marketing e termina num retrato emoldurado do fundador.",
+          "ask": "O que aconteceu com o retrato?"
+        },
+        {
+          "tag": "Cronômetro",
+          "text": "Um cronômetro de celular em 5:52,3, na mão de um estagiário que diz ter ganhado um cargo.",
+          "ask": "Que cargo vocês prometeram a ele?"
+        },
+        {
+          "tag": "Tênis encharcado",
+          "text": "Um tênis boiando no chafariz do saguão, com uma moeda presa na língua.",
+          "ask": "Para que era a moeda?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O presidente viu a última volta e quer correr na segunda, com a cadeira de couro dele.",
+          "ask": "Como vocês vão ganhar dele, ou não?"
+        },
+        {
+          "text": "A segurança pede o trajeto para incluir no plano de evacuação.",
+          "ask": "Descreva o caminho: que curvas vocês fizeram?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-011",
+      "title": "Troca de Lugares",
+      "charge": "Vocês fizeram entrevista para o emprego um do outro e os dois passaram.",
+      "brief": "O RH da Alimentos Duarte contratou duas pessoas novas para duas vagas que já existiam. Vocês assinaram, ganharam kit de boas-vindas e conheceram a própria mesa.",
+      "place": "Alimentos Duarte, sala do RH",
+      "time": "Quarta e quinta-feira",
+      "known": [
+        "Um de vocês se candidatou usando o nome do meio.",
+        "Os dois tiveram aumento.",
+        "A entrevistadora disse que cada um “entendeu mesmo a função”."
+      ],
+      "questions": [
+        "Com que nome você se candidatou?",
+        "Qual vocês disseram ser o seu maior defeito?",
+        "Quem fez a entrevista?",
+        "O que vocês disseram sobre o antigo colega, o seu cúmplice?",
+        "Como vocês se disfarçaram?",
+        "Que salário inicial vocês pediram?"
+      ],
+      "followUps": [
+        "Que pergunta sobre o trabalho do seu cúmplice travou você?",
+        "Quem vocês deram como referência?",
+        "O que havia no kit de boas-vindas?",
+        "O que vocês escreveram no e-mail de agradecimento?"
+      ],
+      "evidence": [
+        {
+          "tag": "Currículo",
+          "text": "Um currículo lista entre as conquistas “salvou o setor de um incêndio de fichário”.",
+          "ask": "Que incêndio de fichário?"
+        },
+        {
+          "tag": "Anotações",
+          "text": "A gerente anotou: “Ótimo perfil. Estranhamente familiar. Tem o cheiro do anterior.”",
+          "ask": "O que vocês usaram para ter outro cheiro?"
+        },
+        {
+          "tag": "Plaquinhas",
+          "text": "As plaquinhas com os nomes foram trocadas. Um bilhete diz “está tudo certo”.",
+          "ask": "Quem trocou e quem escreveu o bilhete?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A primeira avaliação de vocês como novatos é amanhã, e cada um treina o substituto.",
+          "ask": "O que você ensina ao seu cúmplice no primeiro dia?"
+        },
+        {
+          "text": "O RH percebeu e oferece aos dois um terceiro cargo para ficarem quietos.",
+          "ask": "Que cargo é, e quem fica com ele?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-012",
+      "title": "Estagiário no Comando",
+      "charge": "Vocês puseram o estagiário no comando por um dia, e a ação subiu nove por cento.",
+      "brief": "Caíque, dezenove anos, ocupou a sala da presidência das 9h às 17h com a bênção de vocês. Cancelou três reuniões, fechou o drive-thru de Osasco e liberou a soneca.",
+      "place": "Sala da presidência, 12º andar",
+      "time": "Segunda-feira, das 9h às 17h",
+      "known": [
+        "Caíque usava um blazer dois números maior.",
+        "Os investidores perguntaram quem era a voz nova na teleconferência.",
+        "Vocês disseram ao conselho que estavam “ouvindo o Caíque”."
+      ],
+      "questions": [
+        "Qual foi a primeira decisão do Caíque?",
+        "Onde vocês arrumaram o blazer?",
+        "O que o Caíque almoçou na mesa grande?",
+        "Quem o Caíque promoveu?",
+        "O que vocês disseram na chamada com os investidores?",
+        "Quanto vocês pagaram ao Caíque?"
+      ],
+      "followUps": [
+        "Que reunião o Caíque encerrou antes da hora?",
+        "O que o Caíque rebatizou?",
+        "O que a mãe do Caíque disse quando ligou?",
+        "Quem vocês mantiveram longe da sala naquele dia?"
+      ],
+      "evidence": [
+        {
+          "tag": "Comunicado",
+          "text": "Um comunicado geral diz: “Todo e-mail agora deve ter menos de uma frase. Bjs, Caíque.”",
+          "ask": "Quem ajudou a enviar?"
+        },
+        {
+          "tag": "Latas de energético",
+          "text": "Catorze latas vazias na lixeira da presidência e uma rodinha de skate debaixo da mesa.",
+          "ask": "O que aconteceu com o resto do skate?"
+        },
+        {
+          "tag": "Organograma",
+          "text": "Um organograma em giz de cera põe Caíque no topo e vocês dois em “diversos”.",
+          "ask": "Por que vocês estão em diversos?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O estágio do Caíque termina na sexta e o conselho quer fazer dele presidente.",
+          "ask": "Que conselho vocês dão ao Caíque?"
+        },
+        {
+          "text": "Caíque diz que andou anotando coisas sobre vocês e vai mostrar.",
+          "ask": "O que há nas anotações que preocupa vocês?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-013",
+      "title": "A Copa Boa",
+      "charge": "Vocês construíram uma segunda copa, melhor, atrás da primeira, e não contaram a ninguém.",
+      "brief": "Um rapaz da manutenção arrastou a máquina de salgadinhos e achou uma porta, duas poltronas, uma sanduicheira e uma escala emoldurada só com os nomes de vocês.",
+      "place": "Atrás da máquina de salgadinhos, 5º andar",
+      "time": "Em uso há onze meses",
+      "known": [
+        "A sala tem iluminação melhor que a da presidência.",
+        "Uma luminária de lava foi lançada na conta da informática.",
+        "Desde o outono sai cheiro de queijo quente da parede."
+      ],
+      "questions": [
+        "Como se entra?",
+        "Qual é a senha?",
+        "Que móvel vocês levaram primeiro?",
+        "O que há na parede?",
+        "Quem quase descobriu, e como vocês disfarçaram?",
+        "Qual é o cardápio de sexta?"
+      ],
+      "followUps": [
+        "Qual de vocês tem a melhor poltrona?",
+        "O que vocês diziam que faziam no almoço?",
+        "Para onde foi a parede quando vocês abriram a porta?",
+        "Que nome vocês deram à sala?"
+      ],
+      "evidence": [
+        {
+          "tag": "Caderno de mistos",
+          "text": "Um caderno registra 212 mistos-quentes, 34 deles “para visita”, sem dizer quem.",
+          "ask": "Quem é a visita?"
+        },
+        {
+          "tag": "Amostra de tinta",
+          "text": "Uma cartela “Mar Sereno” com dois sinais de aprovado e um X muito zangado.",
+          "ask": "Quem queria que cor?"
+        },
+        {
+          "tag": "Ronco na parede",
+          "text": "Um colega gravou um ronco constante vindo de dentro da parede numa terça às 14h30.",
+          "ask": "Quem roncava, e o que o outro fazia?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A empresa quer transformar a sala de vocês no novo lounge da diretoria.",
+          "ask": "O que vocês tirariam antes de entregar?"
+        },
+        {
+          "text": "Há uma terceira porta na sala, que nenhum de vocês construiu.",
+          "ask": "Quem vocês acharam atrás dela?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-014",
+      "title": "Item Nove",
+      "charge": "Vocês pediram reembolso de um cavalo.",
+      "brief": "O relatório de outubro lista táxi, almoço, estacionamento e um cavalo quarto de milha de R$ 18.000, lançado em “viagem a cliente”. Foi aprovado.",
+      "place": "Contas a pagar, e uma baia",
+      "time": "Enviado em 4 de outubro",
+      "known": [
+        "O nome do cavalo consta no recibo: Rapadura.",
+        "A sela foi lançada à parte como “assento ergonômico”.",
+        "Rapadura tem cordão de crachá da firma."
+      ],
+      "questions": [
+        "Qual era a justificativa comercial do cavalo?",
+        "Quem assinou a aprovação?",
+        "Onde o Rapadura está alojado?",
+        "Quem foi montado até o cliente?",
+        "O que o cliente disse?",
+        "Em que rubrica vocês lançaram o capim?"
+      ],
+      "followUps": [
+        "De que cor é o Rapadura?",
+        "Quem mordeu a sela, e por quê?",
+        "O que vocês disseram ao auditor sobre depreciação?",
+        "Qual de vocês caiu do cavalo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Casa de ração",
+          "text": "Dois fardos, um bloco de sal e um bolo de cenoura de aniversário, lançados como “almoço de equipe”.",
+          "ask": "De quem era o aniversário no bolo?"
+        },
+        {
+          "tag": "Imagem de segurança",
+          "text": "A câmera mostra a traseira de um cavalo no elevador 2 às 7h42.",
+          "ask": "Para que andar vocês levavam o Rapadura?"
+        },
+        {
+          "tag": "Multa",
+          "text": "Uma multa sem para-brisa nenhum, amarrada a um poste com barbante de fardo.",
+          "ask": "Em quem vocês puseram a culpa pela multa?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Rapadura entrou na lista de funcionários e está com a avaliação de desempenho atrasada.",
+          "ask": "Que nota vocês dão ao Rapadura?"
+        },
+        {
+          "text": "A auditoria aprovou a despesa. O financeiro agora quer o Rapadura na reunião de clientes, em pessoa.",
+          "ask": "O que vocês puseram na plaquinha dele?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-015",
+      "title": "Microfone Aberto",
+      "charge": "Vocês transmitiram uma briga particular sobre sopa para quatro mil acionistas.",
+      "brief": "Na teleconferência trimestral, dois microfones ficaram ligados por oito minutos. Os ouvintes escutaram opiniões firmes sobre lentilha. A ação caiu e depois se recuperou.",
+      "place": "Sala de relações com investidores",
+      "time": "Quinta, das 14h às 14h08",
+      "known": [
+        "Alguém disse “você sabe o que fez com a concha”.",
+        "Um analista mandou uma pergunta sobre creme de mandioquinha.",
+        "O departamento jurídico está dividido."
+      ],
+      "questions": [
+        "Que sopa começou a briga?",
+        "Qual foi a primeira frase depois que vocês acharam que o microfone estava desligado?",
+        "Quem disse “você sempre faz isso”?",
+        "O que vocês atiraram, se é que atiraram?",
+        "Quem cutucou o seu ombro?",
+        "Como vocês encerraram a chamada?"
+      ],
+      "followUps": [
+        "O que há de errado com a sopa do seu cúmplice?",
+        "A avó de quem foi citada?",
+        "Que acionista ficou do seu lado?",
+        "O que vocês almoçaram depois?"
+      ],
+      "evidence": [
+        {
+          "tag": "Transcrição",
+          "text": "A linha 44 diz: “Se puser orégano nisso mais uma vez, eu vendo minhas ações.”",
+          "ask": "Qual de vocês disse isso?"
+        },
+        {
+          "tag": "Tampa de térmica",
+          "text": "Uma tampa de garrafa térmica enfiada no telefone de conferência, travando o botão do mudo ao contrário.",
+          "ask": "De quem era a térmica, e o que havia nela?"
+        },
+        {
+          "tag": "E-mail de acionista",
+          "text": "Um aposentado escreve: “A frase da torrada me fez chorar. Liguem para falarmos do casamento de vocês.”",
+          "ask": "O que vocês disseram sobre torrada?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Os acionistas votaram para incluir a questão da sopa na assembleia anual.",
+          "ask": "Como você redige o seu lado?"
+        },
+        {
+          "text": "Uma marca de sopa quer patrocinar vocês como casal, embora sejam colegas.",
+          "ask": "Que slogan vocês propõem?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-016",
+      "title": "Folha por Folha",
+      "charge": "Vocês sequestraram o fícus da firma e mandaram pedidos de resgate com uma folha em cada um.",
+      "brief": "O fícus, chamado Estênio, sumiu da recepção na segunda. Chegaram quatro bilhetes, cada um com uma folha. O diretor financeiro cuida dele há onze anos e não está bem.",
+      "place": "Recepção da Pennafort & Associados",
+      "time": "Segunda, 18h20, em diante",
+      "known": [
+        "Os bilhetes foram digitados na fonte oficial da empresa.",
+        "Estênio foi visto de óculos escuros num carro de aplicativo.",
+        "Entre as exigências há uma sexta de folga."
+      ],
+      "questions": [
+        "Onde o Estênio está em cativeiro?",
+        "Quais são as exigências, em ordem?",
+        "Como vocês tiraram o vaso da recepção?",
+        "O que dizia o primeiro bilhete?",
+        "Quem rega o Estênio?",
+        "Que foto vocês mandaram como prova?"
+      ],
+      "followUps": [
+        "Quantas folhas ele ainda tem?",
+        "Como vocês assinaram o bilhete?",
+        "Quem o diretor acusou primeiro?",
+        "O que o diretor ofereceu ao telefone?"
+      ],
+      "evidence": [
+        {
+          "tag": "Terra de vaso",
+          "text": "Um rastro de terra vai da recepção até um sedã e dali até a banheira de um apartamento.",
+          "ask": "Banheira de quem?"
+        },
+        {
+          "tag": "Prova de vida",
+          "text": "Estênio ao lado do jornal do dia, de uma xícara de café e de uma touquinha de tricô.",
+          "ask": "Quem tricotou a touca?"
+        },
+        {
+          "tag": "Fila de impressão",
+          "text": "A impressora registra “RESGATE FINAL v3” enviado da mesa de vocês às 17h58.",
+          "ask": "O que havia de errado nas versões um e dois?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O diretor pagou: a sexta de vocês e mais duas. Quer o Estênio em uma hora.",
+          "ask": "Estênio tem um machucado novo. O que houve?"
+        },
+        {
+          "text": "Outro setor roubou o Estênio de vocês e exige uma rodada de pizza.",
+          "ask": "Como vocês negociam o próprio refém?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-017",
+      "title": "Quarta do Chapéu",
+      "charge": "Vocês convenceram os novatos de que a Quarta do Chapéu é obrigatória, e ela entrou no manual.",
+      "brief": "Desde janeiro, 23 contratados usam chapéu toda quarta. O item 7.4 agora lista as abas permitidas. Um homem do jurídico levou advertência por usar gorro.",
+      "place": "Faturamento Médico Carvalhal",
+      "time": "Toda quarta desde janeiro",
+      "known": [
+        "Vocês contaram que a empresa quase perdeu o fundador para uma insolação.",
+        "Os veteranos também acreditaram e obedeceram.",
+        "O fundador está vivo e joga beach tennis."
+      ],
+      "questions": [
+        "Qual história da tradição vocês contaram aos novatos?",
+        "Qual é a punição para quem vem sem chapéu?",
+        "Que chapéu você usa?",
+        "Quem faz parte do comitê do chapéu?",
+        "O que vocês disseram quando o fundador apareceu sem nada na cabeça?",
+        "Que chapéus são proibidos?"
+      ],
+      "followUps": [
+        "O que vocês escreveram no manual sobre as abas?",
+        "Quem levou a primeira advertência?",
+        "Qual é o prêmio de melhor chapéu?",
+        "O que vocês disseram ao RH para aprovar?"
+      ],
+      "evidence": [
+        {
+          "tag": "Rascunho do manual",
+          "text": "Ao lado do item 7.4, na letra de vocês: “Pôr alguma coisa sobre franjinhas. Pelo Cleber.”",
+          "ask": "O que o Cleber fez para merecer uma regra?"
+        },
+        {
+          "tag": "Retrato",
+          "text": "O retrato do fundador no corredor ganhou um chapéu de cangaceiro a caneta.",
+          "ask": "Quem desenhou, e em que dia?"
+        },
+        {
+          "tag": "Chapéus de papel",
+          "text": "Sessenta chapéus de soldado de jornal, lançados na verba de treinamento, entregues na sua casa.",
+          "ask": "Onde estão os chapéus agora?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A matriz quer a Quarta do Chapéu nas 40 filiais, com vídeo de lançamento.",
+          "ask": "Qual é a primeira frase do vídeo?"
+        },
+        {
+          "text": "Um novato descobriu a farsa e exige a Quinta da Meia em troca de silêncio.",
+          "ask": "O que vocês aceitam?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "office-018",
+      "title": "Queda de Confiança",
+      "charge": "Vocês transformaram o retiro de integração numa situação real de sobrevivência.",
+      "brief": "O plano era um arvorismo e um almoço. No domingo, catorze funcionários tinham erguido um abrigo, escolhido líder e racionado um único saco de biscoito de polvilho.",
+      "place": "Acampamento Pinheiro Manso, chalé 4",
+      "time": "De sábado, 10h, a domingo",
+      "known": [
+        "O ônibus foi dispensado antes da hora.",
+        "Chuveiro quente e máquina de lanche ficaram o tempo todo a sete minutos.",
+        "Um rapaz do marketing está com uma barba considerável."
+      ],
+      "questions": [
+        "Quem mandou o ônibus embora?",
+        "O que dizia o envelope marcado “Fase Dois”?",
+        "Quem o grupo escolheu como líder?",
+        "O que acabou primeiro?",
+        "Quem trocou a aliança por uma barra de cereal?",
+        "O que vocês tinham escondido na mochila?"
+      ],
+      "followUps": [
+        "Com o que vocês fizeram o abrigo?",
+        "Que história vocês contaram ao instrutor para ele ir para casa?",
+        "Que colega todos concordaram que não servia para nada?",
+        "Qual era o sinal de socorro que vocês nunca deram?"
+      ],
+      "evidence": [
+        {
+          "tag": "Apito",
+          "text": "O apito do instrutor estava enterrado debaixo de uma pedra, com o aviso: “Ninguém sopra isso.”",
+          "ask": "Por que vocês enterraram o apito?"
+        },
+        {
+          "tag": "Embalagens",
+          "text": "Seis embalagens de chocolate tamanho família socadas num saco de dormir, achadas no domingo.",
+          "ask": "Saco de dormir de quem, e quem sabia?"
+        },
+        {
+          "tag": "Árvore riscada",
+          "text": "Um tronco riscado com “DIA 2” e a lista de quem deve barra de cereal a quem.",
+          "ask": "A quem você deve, e pelo quê?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A empresa diz que o ânimo melhorou e quer a versão de inverno em julho.",
+          "ask": "O que muda em julho?"
+        },
+        {
+          "text": "Um funcionário não saiu do mato e mandou mensagem dizendo que gosta de lá.",
+          "ask": "O que vocês disseram ao gerente dele?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-019",
+      "title": "O Mês do Descafeinado",
+      "charge": "Vocês passaram o prédio inteiro para descafeinado por um mês, para ver o que acontecia.",
+      "brief": "De 1º de fevereiro a 1º de março, a produtividade caiu, dois setores se fundiram por confusão e a contabilidade passou a dormir às 20h30.",
+      "place": "Seis andares do Edifício Delmar",
+      "time": "De 1º de fevereiro a 1º de março",
+      "known": [
+        "Os potes de café eram reabastecidos depois das 22h.",
+        "Um homem da expedição diz que vocês venderam “um cafezinho de verdade” por onze reais.",
+        "Uma planilha acompanha as “sonecas observadas”."
+      ],
+      "questions": [
+        "Onde vocês esconderam o café de verdade?",
+        "No porta-malas de que colega foi parar o café bom?",
+        "Quem bocejou primeiro na reunião de segunda, e pôs a culpa em quê?",
+        "O que vocês diziam que havia na sua garrafa térmica?",
+        "Que desculpa vocês deram para o gosto?",
+        "Quem dormiu em reunião, e em qual?"
+      ],
+      "followUps": [
+        "O que vocês escreviam na coluna de observações?",
+        "Que andar ficou mais bravo?",
+        "O que vocês disseram ao fornecedor de café?",
+        "Qual de vocês trapaceou mais?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pedido de compra",
+          "text": "Vinte quilos de descafeinado lançados em “programa de bem-estar”, com um recado na letra de vocês.",
+          "ask": "O que diz o recado?"
+        },
+        {
+          "tag": "Máscara de dormir",
+          "text": "Na gaveta da diretoria há uma máscara de cetim bordada com “foi você”.",
+          "ask": "Quem bordou, e quando vocês descobriram?"
+        },
+        {
+          "tag": "Convocação",
+          "text": "A direção anuncia um retiro para “recuperar a energia perdida”. Os nomes de vocês estão na lista.",
+          "ask": "O que vocês sugeriram para o retiro?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O custo do plano de saúde caiu, e o conselho quer descafeinado para sempre.",
+          "ask": "Como vocês vão conseguir café de verdade agora?"
+        },
+        {
+          "text": "Uma multidão se forma na máquina de café e alguém disse o nome de vocês.",
+          "ask": "O que vocês dizem à multidão?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "office-020",
+      "title": "É Ela Mesma",
+      "charge": "Vocês atenderam o telefone da presidente por uma semana como se fossem ela e fecharam uma fusão.",
+      "brief": "A doutora Vitória estava num cruzeiro de silêncio. A linha dela, não. A Transportes Cordeiro aceitou a fusão em cinco ligações e agora quer apertar as mãos.",
+      "place": "Vitória Holding, sala da presidência",
+      "time": "De 10 a 17 de julho",
+      "known": [
+        "Um atendia e o outro soprava os números.",
+        "O jantar do aperto de mão está marcado para sábado.",
+        "O acordo tem uma cláusula sobre a lancha da empresa."
+      ],
+      "questions": [
+        "Como vocês diziam alô no lugar dela?",
+        "Quem era o homem da Cordeiro?",
+        "Que valor vocês aceitaram?",
+        "O que vocês pediram que não tinha a ver com negócios?",
+        "O que vocês disseram sobre a lancha?",
+        "O que vocês fizeram quando a mãe dela ligou?"
+      ],
+      "followUps": [
+        "Do que vocês chamaram o presidente da Cordeiro quando esqueceram o nome?",
+        "O que vocês usaram para mudar a voz?",
+        "Que comida vocês prometeram servir?",
+        "Qual de vocês anotou os números errados?"
+      ],
+      "evidence": [
+        {
+          "tag": "Gravação",
+          "text": "Vocês encerram cada ligação com “te amo, tchau”. A Cordeiro começou a responder igual.",
+          "ask": "Quem disse primeiro, e por quê?"
+        },
+        {
+          "tag": "Bloco de mesa",
+          "text": "Rabiscos de uma lancha, o número 4,2 e a frase “PROVAVELMENTE NÃO É DINHEIRO DE VERDADE”.",
+          "ask": "O que quer dizer 4,2?"
+        },
+        {
+          "tag": "Lavanderia",
+          "text": "Dois blazers da doutora Vitória, retirados na sexta em nome de vocês.",
+          "ask": "Quem vai usar qual no jantar?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "O cruzeiro da doutora Vitória acabou antes. Ela está no jantar, ao seu lado.",
+          "ask": "Como você apresenta a doutora?"
+        },
+        {
+          "text": "O presidente da Cordeiro admite que também não é o presidente. É o motorista.",
+          "ask": "O que acontece com o acordo?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "office-021",
+      "title": "Reunião Semanal",
+      "charge": "Vocês fizeram uma reunião de duas horas sem assunto para ver quem notava.",
+      "brief": "Dezenove pessoas foram ao “Debate de Sinergia”. A ata mostra onze minutos sobre a palavra “sinergia”. Foi prorrogada, virou semanal e agora tem orçamento.",
+      "place": "Sala 3 do Grupo Kessler",
+      "time": "Terças, das 14h às 16h",
+      "known": [
+        "A pauta era um único tópico: “Reflexões”.",
+        "Dois diretores já pediram para presidir.",
+        "Alguém levou um flip chart e desenhou um triângulo."
+      ],
+      "questions": [
+        "O que vocês puseram no campo “local” do primeiro convite?",
+        "Quem conduziu a primeira reunião?",
+        "O que o triângulo representava?",
+        "Que tarefas vocês distribuíram?",
+        "Que lanche vocês levaram para segurar o povo?",
+        "Quem finalmente perguntou para que era aquilo?"
+      ],
+      "followUps": [
+        "O que vocês responderam quando perguntaram?",
+        "Qual de vocês segurou pior o riso?",
+        "O que foi parar na lista de pendências?",
+        "Quem levou mais a sério?"
+      ],
+      "evidence": [
+        {
+          "tag": "Ata",
+          "text": "Item 6: “Os organizadores concordam que é prioridade.” Item 7: “Os organizadores saíram por 20 minutos.”",
+          "ask": "Aonde vocês foram por vinte minutos?"
+        },
+        {
+          "tag": "Cartela de bingo",
+          "text": "Uma cartela feita à mão com “agregar”, “demanda” e “como eu disse”, com uma linha riscada.",
+          "ask": "Quem ganhou, e qual era o prêmio?"
+        },
+        {
+          "tag": "Verba",
+          "text": "Um pedido de R$ 1.800 em “material de reunião”, aprovado por alguém que participa.",
+          "ask": "Que material é esse?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "A reunião começou a dar resultado. Saiu dela um produto novo.",
+          "ask": "Qual é o produto?"
+        },
+        {
+          "text": "Contrataram uma consultora de eficiência para avaliar a reunião. Ela está na sala agora.",
+          "ask": "Como vocês justificam a reunião para ela?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    }
+  ]
+}

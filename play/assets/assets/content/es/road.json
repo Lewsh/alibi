@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "es",
+  "category": "road",
+  "pack": "road",
+  "cases": [
+    {
+      "id": "road-001",
+      "title": "Sigue girando",
+      "charge": "Se marcharon con el asador de salchichas de una gasolinera mientras las salchichas seguían girando.",
+      "brief": "El empleado de una estación abierta toda la noche junto a Elko levantó la vista y encontró un hueco limpio en el mostrador. Un utilitario se fue con un cable naranja arrastrando por detrás.",
+      "place": "Alacena del Mojón, salida 298",
+      "time": "Domingo, 2:17",
+      "known": [
+        "El asador llevaba siete salchichas y un rollo de huevo.",
+        "Al empleado le ofrecieron un billete de veinte y un casete con una selección de canciones.",
+        "Compraron un inversor de corriente en la misma estación diez minutos antes."
+      ],
+      "questions": [
+        "¿Dónde iba el asador en el coche?",
+        "¿Qué más desenchufaron para que siguiera girando?",
+        "¿Cuál de ustedes lo sacó?",
+        "¿Qué le dijeron al empleado al salir?",
+        "¿Quién se comió el rollo de huevo?",
+        "¿Dónde está el asador ahora?"
+      ],
+      "followUps": [
+        "¿Qué salsas se llevaron?",
+        "¿Qué quemó el asador?",
+        "¿Cuánto avanzaron con el cable arrastrando antes de darse cuenta?",
+        "¿Cómo lo llamaban por el camino?"
+      ],
+      "evidence": [
+        {
+          "tag": "Alfombrilla chamuscada",
+          "text": "La alfombrilla del conductor, con siete marcas de grasa a intervalos regulares, estaba tendida a secar en la barandilla de un motel.",
+          "ask": "¿Qué pasó en la curva?"
+        },
+        {
+          "tag": "Diario de camionero",
+          "text": "Un camionero informa de una «cocina ambulante» que vendía salchichas por la ventanilla en un mirador.",
+          "ask": "¿Cuánto le cobraron al camionero?"
+        },
+        {
+          "tag": "Casete de canciones",
+          "text": "La primera pista se titula «Para Darío, perdón por tu máquina».",
+          "ask": "¿Quién es Darío para ustedes y cuál es la segunda pista?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La gasolinera ya tiene un asador nuevo. Darío dice que pueden quedarse con el viejo si le enseñan un truco.",
+          "ask": "¿Qué le enseñas?"
+        },
+        {
+          "text": "Un inspector de sanidad encontró su auto y quiere ver el permiso para vender comida.",
+          "ask": "¿Qué le enseñas al inspector?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-002",
+      "title": "Cabos sueltos",
+      "charge": "Desenrollaron la Bola de Lana Más Grande del Mundo buscando el extremo.",
+      "brief": "La atracción de Cawley, Nebraska, pesaba cuatro toneladas el lunes por la mañana. Al atardecer, la lana cubría dos camionetas y la ventanilla del puesto de helados.",
+      "place": "Pabellón de Cawley, Nebraska",
+      "time": "Lunes, de 7 al atardecer",
+      "known": [
+        "Encontraron a uno de ustedes dormido en medio de un círculo de lana.",
+        "El extremo nunca se localizó.",
+        "Los miembros del único club de tejido del pueblo no les dirigen la palabra."
+      ],
+      "questions": [
+        "¿Quién tiró de la primera hebra?",
+        "¿De qué color era la lana del centro?",
+        "¿Qué encontraron dentro de la bola?",
+        "¿Qué usaron para volver a enrollarla?",
+        "¿Cuánto tiempo trabajaron antes de que tu cómplice se rindiera?",
+        "¿Qué le dijeron a la mujer de las agujas?"
+      ],
+      "followUps": [
+        "¿Qué edificio se envolvió primero?",
+        "¿Cuál de ustedes se enredó y dónde?",
+        "¿Cuánto dejaron en la caja de donaciones?",
+        "¿Qué hicieron cuando se levantó el viento?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cápsula del tiempo",
+          "text": "Una lata de café de 1968 del centro de la bola guarda una nota: «Sea quien sea, qué vergüenza».",
+          "ask": "¿Qué más había en la lata?"
+        },
+        {
+          "tag": "Tijeras sin filo",
+          "text": "Unas tijeras de preescolar con marcas de dientes en el mango, halladas cerca del límite del condado.",
+          "ask": "¿De quién son los dientes y qué estaban cortando?"
+        },
+        {
+          "tag": "Rastreador de gato",
+          "text": "El GPS del collar de un gato vecino muestra que recorrió cuatro kilómetros esa tarde, en espiral.",
+          "ask": "¿Qué hicieron con el gato?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El pueblo ha votado rehacerla como la Bufanda Más Larga del Mundo y los han elegido a ustedes.",
+          "ask": "¿Quién se la va a poner?"
+        },
+        {
+          "text": "Un pueblo rival en Kansas ha ofrecido dinero por la lana, entregada antes del viernes.",
+          "ask": "¿Cómo la llevan a Kansas?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-003",
+      "title": "Pasajero tres",
+      "charge": "Dejaron a su amiga en un área de descanso y atravesaron tres estados antes de darse cuenta.",
+      "brief": "Su amiga Tacha bajó a comprar algo en la máquina expendedora. Se subió un hombre barbudo que llevaba la sudadera de Tacha. Viajaron de Misuri a Colorado contándole intimidades.",
+      "place": "Área de descanso del Condado Boone, I-70",
+      "time": "Viernes, de 1:30 a 10",
+      "known": [
+        "El hombre dice que se llama Gustavo y que solo esperaba que alguien lo llevara.",
+        "Le compraron a «Tacha» un desayuno que ella dice odiar.",
+        "La verdadera Tacha tiene el 31 por ciento de batería y muy buena memoria."
+      ],
+      "questions": [
+        "¿Quién conducía cuando bajó Tacha?",
+        "¿Qué creyeron que dijo al subirse?",
+        "¿De qué hablaron durante el tramo más largo?",
+        "¿Qué le pidieron de desayuno?",
+        "¿En qué pueblo se dieron cuenta por fin?",
+        "¿Qué hicieron con Gustavo?"
+      ],
+      "followUps": [
+        "¿Qué secreto de Tacha le contaste a Gustavo?",
+        "¿Qué consejo dio Gustavo?",
+        "¿Cuál fue el último mensaje de Tacha?",
+        "¿Qué le compraron como disculpa y en qué tienda?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pulsera de amistad",
+          "text": "Gustavo lleva una pulsera trenzada que hace juego con otras dos, una de ellas en tu retrovisor.",
+          "ask": "¿Cuál de ustedes le dio a Gustavo el sitio de Tacha?"
+        },
+        {
+          "tag": "Poema del área de descanso",
+          "text": "Un camionero vio a una mujer escribir en la caja de mapas: «SABEN MI NOMBRE. LO ELIGIERON A ÉL».",
+          "ask": "¿Qué le dijiste a Tacha que creías que había pasado?"
+        },
+        {
+          "tag": "Video del amanecer",
+          "text": "La cámara del auto grabó a los tres cantando una balada a varias voces al amanecer.",
+          "ask": "¿Quién llevaba la parte aguda?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Tacha llegó a Denver antes que ustedes en el auto del hermano de Gustavo. Ella y el hermano se van a casar.",
+          "ask": "¿Qué dirás en tu brindis?"
+        },
+        {
+          "text": "Gustavo dice que no se baja. Ya se considera parte del grupo y repartió el gasto de gasolina entre los tres.",
+          "ask": "¿A qué accedes?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-004",
+      "title": "La mejor carroza",
+      "charge": "Se metieron por accidente en un desfile de pueblo y ganaron el premio a la Mejor Carroza.",
+      "brief": "Un auto compacto de 2011 con un colchón atado al techo se metió en el desfile de la Cosecha de Pawnee, entre el camión de bomberos y la sección de tubas. El jurado le dio el primer premio.",
+      "place": "Calle Mayor de Pawnee, Iowa",
+      "time": "Sábado, 10:12",
+      "known": [
+        "Uno de ustedes se asomó por el techo solar y saludó.",
+        "Un niño les entregó un ramo de soja.",
+        "El alcalde cree que su tema era «Descanso»."
+      ],
+      "questions": [
+        "¿Cuál era el tema de su carroza cuando lo explicaron?",
+        "¿Qué lanzaron a la gente?",
+        "¿Quién saludaba y quién conducía?",
+        "¿Qué premio recibieron?",
+        "¿Adónde llevaban el colchón?",
+        "¿Qué dijeron en el discurso de agradecimiento?"
+      ],
+      "followUps": [
+        "¿Qué te dijo el tubista?",
+        "¿Qué había en el tablero del auto cuando pasaron frente al jurado?",
+        "¿Por qué calle intentaron escapar?",
+        "¿Quién besó a un bebé?"
+      ],
+      "evidence": [
+        {
+          "tag": "Placa del trofeo",
+          "text": "Una placa de nogal lleva grabados «MEJOR CARROZA: LOS SOÑADORES» y el número de placa de su auto.",
+          "ask": "¿A quién se le ocurrió «Los Soñadores»?"
+        },
+        {
+          "tag": "Bolsa de ropa",
+          "text": "La bolsa contenía sesenta pares de calcetines enrollados. Casi todos han desaparecido. Lo último que se vio fue que los lanzaban al público.",
+          "ask": "¿De quién eran los calcetines?"
+        },
+        {
+          "tag": "Radio local",
+          "text": "El locutor leyó una frase de su entrevista: «Llevamos trabajando en esto desde febrero».",
+          "ask": "¿Qué dijiste que empezaste en febrero?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Pawnee exige a sus ganadores que construyan la carroza del año que viene y les ha dado un presupuesto de 300 dólares.",
+          "ask": "¿Qué van a construir?"
+        },
+        {
+          "text": "La asociación de colchas del condado quedó segunda. Sus miembros han presentado una protesta por las etiquetas de su colchón.",
+          "ask": "¿Cómo demuestran que es hecho a mano?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-005",
+      "title": "Pasajera en el papel",
+      "charge": "Condujeron 1.450 kilómetros por el carril para autos compartidos con un maniquí de una tienda por departamentos.",
+      "brief": "Las cámaras de la autopista, de Tulsa a Phoenix, muestran a la misma pasajera en el asiento delantero, sin moverse. Desde entonces se la ha visto con lentes de sol, almohada de viaje y tarjeta de puntos.",
+      "place": "I-40, carril compartido hacia el oeste",
+      "time": "Del miércoles al viernes",
+      "known": [
+        "El maniquí tiene una tarjeta de fidelidad con nueve sellos.",
+        "Pidieron tres comidas en una ventanilla de atención para autos.",
+        "Un guardia le deseó un buen día."
+      ],
+      "questions": [
+        "¿Cómo la llamaron?",
+        "¿De dónde la sacaron?",
+        "¿Qué llevaba puesto al cruzar hacia Arizona?",
+        "¿Qué hicieron cuando el guardia se acercó?",
+        "¿Quién le ponía la voz?",
+        "¿Dónde duerme en el motel?"
+      ],
+      "followUps": [
+        "¿Qué pidió ella en la ventanilla de comida?",
+        "¿Cuál de ustedes tuvo celos y por qué?",
+        "¿Qué perdió por el camino?",
+        "¿Qué trabajo dijeron que tenía?"
+      ],
+      "evidence": [
+        {
+          "tag": "Nota de despedida",
+          "text": "Una carta a la tienda de donde salió el maniquí, firmada con lápiz labial: «No vuelvo».",
+          "ask": "¿Quién escribió la carta y de quién era el lápiz labial?"
+        },
+        {
+          "tag": "Protector solar",
+          "text": "Un frasco vacío de protector solar de factor 50 y una huella de mano borrosa en un hombro de plástico.",
+          "ask": "¿Por qué necesitaba protector solar?"
+        },
+        {
+          "tag": "Caja de joyas",
+          "text": "Un collar de amistad, dos mitades, una encontrada en la pasajera y la otra perdida.",
+          "ask": "¿Cuál de ustedes tiene la otra mitad?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Al maniquí le aprobaron una tarjeta de crédito con el nombre que ustedes le pusieron.",
+          "ask": "¿Cuál es su primera compra?"
+        },
+        {
+          "text": "Un agente en prácticas de la patrulla quiere invitar a su pasajera a una cita.",
+          "ask": "¿Qué le cuentan al agente sobre ella?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-006",
+      "title": "Mejora",
+      "charge": "Al devolver el auto de alquiler, entregaron otro distinto y de mejor categoría.",
+      "brief": "Alquilaron un compacto gris con el portavasos roto. Devolvieron un sedán de lujo color crema con asientos con calefacción y un paraguas con iniciales. El empleado les hizo un descuento.",
+      "place": "Alquiler de autos Skyway, estacionamiento 2",
+      "time": "Lunes, 6:30",
+      "known": [
+        "La placa personalizada del auto nuevo dice PADREGOLF.",
+        "El auto que devolvieron marcaba menos kilómetros que el que habían retirado.",
+        "Los dos sonreían de una forma que el empleado anotó."
+      ],
+      "questions": [
+        "¿Dónde dejaron el auto original?",
+        "¿Quién tomó las llaves del nuevo?",
+        "¿Qué había en el compartimento de equipaje?",
+        "¿Qué emisora de radio estaba guardada en el botón número uno?",
+        "¿Qué le dijeron al empleado sobre el color?",
+        "¿A qué olía el auto?"
+      ],
+      "followUps": [
+        "¿Qué había en la guantera?",
+        "¿Qué botón nunca descifraste?",
+        "¿Quién es PADREGOLF, que ustedes sepan?",
+        "¿Cuál de ustedes notó el cambio primero?"
+      ],
+      "evidence": [
+        {
+          "tag": "Boleto de estacionamiento",
+          "text": "Un boleto del servicio de estacionamiento de un club de campo, del sábado por la noche. Dice «dos invitados, uno en sandalias».",
+          "ask": "¿Qué hacían en el club de campo?"
+        },
+        {
+          "tag": "Guante de golf",
+          "text": "Un guante para zurdos apareció en su bolso de viaje, con un número de teléfono escrito en la palma.",
+          "ask": "¿De quién es el número y qué pasó cuando llamaron?"
+        },
+        {
+          "tag": "Papeles del alquiler",
+          "text": "En «daños» el empleado escribió «ninguno. De hecho, menos».",
+          "ask": "¿Qué arreglaron mientras lo tuvieron?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "PADREGOLF tiene el auto compacto y dice que le encanta. Su esposa no está de acuerdo.",
+          "ask": "¿Qué le dices a su mujer?"
+        },
+        {
+          "text": "La empresa de alquiler quiere darles otro auto la próxima semana para ver cuál devuelven.",
+          "ask": "¿Qué pretenden devolver?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-007",
+      "title": "Cambio exacto",
+      "charge": "Montaron su propia cabina de peaje en una carretera del condado y siempre daban el cambio correcto.",
+      "brief": "En la Ruta 12 apareció un cobertizo que ocupaba un carril, con una escoba de barrera. Recaudaron 1.190 dólares. Según los conductores, el personal era amable.",
+      "place": "Ruta 12 del condado, señal de la milla 6",
+      "time": "Fin de semana del Día del Trabajo",
+      "known": [
+        "El peaje era de tres dólares para los autos y un pastel para los camiones.",
+        "Llevaban chalecos reflectantes a juego.",
+        "A un autobús escolar lo dejaron pasar gratis."
+      ],
+      "questions": [
+        "¿Qué decía el cartel de su cabina?",
+        "¿Cómo subían la barrera?",
+        "¿Qué había en la caja del cambio?",
+        "¿Qué hicieron con los pasteles?",
+        "¿Quién hacía el turno de noche?",
+        "¿Para qué dijeron que era el dinero?"
+      ],
+      "followUps": [
+        "¿Quién se negó a pagar y qué hicieron?",
+        "¿Qué imprimieron en los recibos?",
+        "¿Cuál de ustedes era el jefe?",
+        "¿Qué hicieron cuando paró el sheriff?"
+      ],
+      "evidence": [
+        {
+          "tag": "Sello de tinta",
+          "text": "Un sello casero tallado en una papa lleva la palabra OFICIAL escrita al revés.",
+          "ask": "¿Qué sellaron antes de darse cuenta?"
+        },
+        {
+          "tag": "Nota de un viajero",
+          "text": "Un habitual escribe: «Gracias por preguntar por mi madre. Está mejor».",
+          "ask": "¿Qué le pasa a la madre del viajero?"
+        },
+        {
+          "tag": "Termo",
+          "text": "Un termo a cuadros abollado con sopa de pescado fría y tres rollos de monedas.",
+          "ask": "¿Quién preparó la comida y qué más había dentro?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El comisionado del condado les ha ofrecido un contrato, con un sueldo más bajo del que ganaban.",
+          "ask": "¿Qué sueldo piden?"
+        },
+        {
+          "text": "Abrieron otra cabina de peaje tres kilómetros más adelante. Tiene calefacción.",
+          "ask": "¿Cómo afrontan la competencia?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-008",
+      "title": "Frente frío",
+      "charge": "Vaciaron todas las máquinas de hielo de los moteles entre Reno y Salt Lake City.",
+      "brief": "Diecinueve moteles a lo largo de 840 kilómetros se quedaron sin hielo la misma noche. Un encargado nocturno de Winnemucca vio a dos personas con una piscina infantil.",
+      "place": "Autopista 80, diecinueve moteles",
+      "time": "Noche del 9 de agosto",
+      "known": [
+        "La parte de atrás de su auto iba quince centímetros más baja de lo normal.",
+        "No reservaron ninguna habitación.",
+        "Un hombre en un bar dice que algo en el asiento de atrás golpeó la ventanilla."
+      ],
+      "questions": [
+        "¿Qué había en la piscina infantil?",
+        "¿Quién llevaba las cubetas y quién vigilaba la puerta de la oficina?",
+        "¿Qué motel les dio más problemas?",
+        "¿Qué le dijeron al encargado de Winnemucca?",
+        "¿A qué nombre respondía lo de la piscina?",
+        "¿Qué hicieron con el agua?"
+      ],
+      "followUps": [
+        "¿Qué había impreso en la toalla de playa?",
+        "¿Qué dijeron cuando se movió lo de la piscina?",
+        "¿Qué compraron a las 4 de la madrugada?",
+        "¿A quién se le congeló un dedo y cuál fue?"
+      ],
+      "evidence": [
+        {
+          "tag": "Licencia de pesca",
+          "text": "Una licencia de pesca por un día, comprada en Lovelock. En «especie que piensa pescar» alguien escribió «una bien grande».",
+          "ask": "¿Qué modelo de auto mide más o menos lo mismo que su captura?"
+        },
+        {
+          "tag": "Mapa empapado",
+          "text": "Un mapa de carreteras con moteles en círculo y una nota: «SE DERRITE MÁS RÁPIDO. VAMOS».",
+          "ask": "¿Qué pasó al llegar al último?"
+        },
+        {
+          "tag": "Bolsas de guisantes",
+          "text": "Nueve bolsas de guisantes congelados y un termómetro de una parada para camioneros en Wendover.",
+          "ask": "¿A quién le estaban tomando la temperatura?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un vendedor de hielo granizado, en la frontera de Utah, dice que le deben dinero. Los vio llevarse su hielo.",
+          "ask": "¿Qué le ofrecen?"
+        },
+        {
+          "text": "La cadena de moteles les envió una factura por 1.800 kilos de hielo y quiere saber para qué lo necesitaban.",
+          "ask": "¿Qué motivo dan por escrito?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "road-009",
+      "title": "Unos abuelos ajenos",
+      "charge": "Se fueron en la camioneta de camping equivocada, con dos abuelos ajenos dormidos en la parte de atrás.",
+      "brief": "Había dos camionetas de camping casi idénticas estacionadas en el lago Miller. Se llevaron la que tenía a Roque y Berta adentro. Roque despertó en Montana y preguntó si eran los sobrinos nuevos.",
+      "place": "Campamento del lago Miller, sector C",
+      "time": "Sábado, 5:45",
+      "known": [
+        "Dejaron su propia camioneta sin cerrar con llave y con una bolsa de dormir adentro.",
+        "Desde entonces, Berta le enseñó a uno de ustedes a tejer con una aguja de gancho.",
+        "Una nieta ha presentado la única queja."
+      ],
+      "questions": [
+        "¿Cuándo se dieron cuenta de que iban a bordo?",
+        "¿Qué le dijeron a Roque que eran?",
+        "¿A dónde los llevaron?",
+        "¿Qué cocinó Berta?",
+        "¿Qué les dejó hacer Roque que no debía?",
+        "¿A quién llamaron primero?"
+      ],
+      "followUps": [
+        "¿Cómo se llama el perro?",
+        "¿A cuál de ustedes quería más Berta?",
+        "¿Qué puso Roque en la radio?",
+        "¿Qué le prometieron a la nieta?"
+      ],
+      "evidence": [
+        {
+          "tag": "Manta a medio tejer",
+          "text": "Una manta naranja a medio tejer. En una esquina se ven sus iniciales, una mucho más grande que la otra.",
+          "ask": "¿Para quién era?"
+        },
+        {
+          "tag": "Pastillero",
+          "text": "Un pastillero para siete días con una nota escrita a mano: «Chicos, denle la azul a mediodía».",
+          "ask": "¿Qué pasó el día que se olvidaron?"
+        },
+        {
+          "tag": "Tazas de la tienda",
+          "text": "Tres tazas de un parque de dinosaurios de carretera que dicen ROQUE, BERTA y NIETO HONORARIO.",
+          "ask": "¿Cuál de ustedes no recibió taza?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Roque y Berta se niegan a volver a casa. Quieren ver Canadá.",
+          "ask": "¿Cómo se lo cuentan a la nieta?"
+        },
+        {
+          "text": "Roque los ha añadido a los dos a su testamento, en lugar de un sobrino llamado Tadeo.",
+          "ask": "¿Qué hicieron que Tadeo no hiciera?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-010",
+      "title": "Ahora en el programa",
+      "charge": "Se hicieron pasar por los fantasmas de un pueblo abandonado y ahora son parte oficial del recorrido.",
+      "brief": "Once turistas se toparon con dos figuras vestidas de época ante la antigua oficina donde se analizaban minerales. Las figuras les contaron una muerte con todo detalle. Ahora hay recorridos a las dos y a las cuatro.",
+      "place": "Pueblo Histórico del Cañón del Cobre",
+      "time": "A diario desde el 22 de mayo",
+      "known": [
+        "Sus disfraces consisten en una cortina de encaje y una bata de baño prestada.",
+        "La tienda de regalos vende una taza con sus nombres de fantasma.",
+        "Una turista, maestra jubilada, vuelve cada semana con más preguntas."
+      ],
+      "questions": [
+        "¿Cuáles son sus nombres de fantasma?",
+        "¿En qué año murieron?",
+        "¿Cómo murió cada uno de ustedes?",
+        "¿Quién le debía dinero a quién entonces?",
+        "¿Dónde comen entre funciones?",
+        "¿Qué hacen cuando suena el teléfono durante el acto?"
+      ],
+      "followUps": [
+        "¿En qué lugar se aparecían cuando eran fantasmas?",
+        "¿Qué detalle cree la maestra jubilada que contaron mal?",
+        "¿Quién recibe más propinas?",
+        "¿Qué dejó sin terminar su fantasma?"
+      ],
+      "evidence": [
+        {
+          "tag": "Sombrero de propinas",
+          "text": "Un sombrero de fieltro con 83 dólares, una ficha de póker y una nota: «Para su descanso eterno».",
+          "ask": "¿En qué se lo gastaron?"
+        },
+        {
+          "tag": "Archivo del condado",
+          "text": "El historiador del condado dice que nadie con sus nombres de fantasma vivió jamás allí, ni en ninguna parte.",
+          "ask": "¿Cómo explican los registros perdidos?"
+        },
+        {
+          "tag": "Tarjeta de asistencia",
+          "text": "Una tarjeta sellada a diario bajo «Difunto» con una nota sobre horas extra.",
+          "ask": "¿Quién negoció las horas extra?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Mañana llega el equipo de un programa sobre fenómenos paranormales. Traen sensores de calor.",
+          "ask": "¿Cómo harán para que los sensores indiquen que están fríos?"
+        },
+        {
+          "text": "Un tercer fantasma ha empezado a aparecer en la función de las 4 y nadie lo ha contratado.",
+          "ask": "¿Qué le dicen entre bambalinas?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-011",
+      "title": "Doce metros",
+      "charge": "Movieron doce metros el cartel de la frontera estatal y Ohio quiere que se lo devuelvan.",
+      "brief": "El cartel BIENVENIDOS A OHIO ahora está en Indiana, al otro lado de una gasolinera. El dueño de la estación ha empezado a recibir otros boletos de lotería.",
+      "place": "Frontera de Ohio e Indiana, ruta 36",
+      "time": "Jueves, tres de la madrugada",
+      "known": [
+        "Cavaron los agujeros de los postes con un cucharón de sopa y una llave para cambiar ruedas.",
+        "El buzón de un jubilado cambió de estado. El jubilado ya se registró allí para votar.",
+        "El cartel se pulió antes de reinstalarlo."
+      ],
+      "questions": [
+        "¿Hacia qué lado lo movieron?",
+        "¿Quién sujetaba el cartel y quién cavaba?",
+        "¿Qué usaron para transportarlo?",
+        "¿Quién apostó que podían moverlo y qué se jugaban?",
+        "¿Qué números de lotería jugó el dueño esa mañana?",
+        "¿Qué dijeron cuando vieron acercarse las luces de un auto?"
+      ],
+      "followUps": [
+        "¿Cómo rellenaron los agujeros viejos?",
+        "¿Qué les dio el dueño de la gasolinera?",
+        "¿Con qué se rompió el cucharón?",
+        "¿De qué estado son ahora hinchas?"
+      ],
+      "evidence": [
+        {
+          "tag": "Estaca de agrimensor",
+          "text": "Unas estacas con banderitas rosas recolocadas en forma de corazón junto a los surtidores.",
+          "ask": "¿Para quién era el corazón?"
+        },
+        {
+          "tag": "Reclamación de Ohio",
+          "text": "El Departamento de Transporte pide que devuelvan el cartel «y los doce metros enteros».",
+          "ask": "¿Cómo piensan devolver los metros?"
+        },
+        {
+          "tag": "Botas embarradas",
+          "text": "Dos pares de botas en el balcón del motel, cubiertas de barro de los dos estados.",
+          "ask": "¿De quién son las botas más grandes y por qué importa?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Indiana se niega a recuperar el terreno y quiere nombrarlos gobernadores honorarios de esa franja.",
+          "ask": "¿Cuál es tu primera ley?"
+        },
+        {
+          "text": "Una pareja se casó ayer justo en la frontera. Ahora no sabe en cuál de los dos estados se celebró la boda.",
+          "ask": "¿Qué le dicen a la pareja?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-012",
+      "title": "Un trato justo",
+      "charge": "Cambiaron el auto por una canoa en mitad del desierto.",
+      "brief": "Un hombre llamado Sandro en un puesto de carretera ahora conduce su sedán. Los encontraron caminando por la Ruta 95 cargando una canoa verde sobre la cabeza, a 250 kilómetros del agua.",
+      "place": "Ruta 95, junto al puesto de Sandro",
+      "time": "Martes, 13:00, 42 grados",
+      "known": [
+        "Solo les faltaban dos cuotas para terminar de pagar el auto.",
+        "También recibieron un remo y un tarro de pepinillos.",
+        "Sandro dice que parecían encantados."
+      ],
+      "questions": [
+        "¿Quién le estrechó la mano a Sandro?",
+        "¿Qué les dijo Sandro para convencerlos de quedarse con la canoa?",
+        "¿Dónde pusieron el remo mientras cargaban la canoa?",
+        "¿Quién llevaba la parte delantera?",
+        "¿Adónde iban con ella?",
+        "¿Qué dejaron en la guantera?"
+      ],
+      "followUps": [
+        "¿Quién lloró primero y dónde?",
+        "¿Cómo llamaron a la canoa?",
+        "¿A qué sabían los pepinillos?",
+        "¿Qué intentaron antes de caminar?"
+      ],
+      "evidence": [
+        {
+          "tag": "Recibo del intercambio",
+          "text": "En una bolsa de carne seca dice: «Un sedán por una canoa. Sin devoluciones». Debajo hay dos firmas.",
+          "ask": "¿Quién añadió «sin devoluciones»?"
+        },
+        {
+          "tag": "Quemadura de sol",
+          "text": "Una clínica anota idénticas franjas rectas sin quemar en la cabeza de los dos.",
+          "ask": "¿Qué le dijeron a la enfermera que estaban haciendo?"
+        },
+        {
+          "tag": "Postal",
+          "text": "En una postal enviada a su mamá desde la canoa se lee: «La navegación va bien. Manda protector solar».",
+          "ask": "¿Quién la envió y desde dónde?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Han emitido un aviso de inundación repentina para la Ruta 95 esta tarde.",
+          "ask": "¿Cuál es tu plan para la canoa?"
+        },
+        {
+          "text": "Sandro quiere deshacer el trato. Para devolverles el auto, pide la canoa y cincuenta dólares.",
+          "ask": "¿Cuál es tu contraoferta?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-013",
+      "title": "Pequeño estallido",
+      "charge": "Cruzaron la frontera estatal con una caja de fuegos artificiales disfrazada de bebé.",
+      "brief": "En el puesto de control a las afueras de Sioux City, un agente se asomó a la silla infantil del auto y dijo que el niño tenía la cabeza muy cuadrada. Ustedes le dieron la razón. Los dejó pasar.",
+      "place": "Puesto de control agrícola de Sioux City",
+      "time": "1 de julio, 18",
+      "known": [
+        "El bebé llevaba un sombrero para el sol y un solo zapatito.",
+        "Una mecha estaba escondida en un chupete.",
+        "Le pidieron al agente que bajara la voz."
+      ],
+      "questions": [
+        "¿Cómo se llama el bebé?",
+        "¿Cuántas semanas dijeron que tenía el bebé?",
+        "¿Quién se sentó detrás con él?",
+        "¿Qué tarareaban para mantenerlo tranquilo?",
+        "¿Dónde compraron la caja?",
+        "¿Qué dijeron sobre la cabeza cuadrada?"
+      ],
+      "followUps": [
+        "¿Qué marca de pañal llevaba?",
+        "¿Qué le ofreció el agente al bebé?",
+        "¿Dónde le cambiaron el pañal?",
+        "¿A quién se parece el bebé?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bolsa de pañales",
+          "text": "En la bolsa hay cuatro bengalas, un encendedor dentro de un guante y una botella de refresco de uva.",
+          "ask": "¿Quién preparó el bolso?"
+        },
+        {
+          "tag": "Anuncio del bebé",
+          "text": "Unas tarjetas impresas anuncian «Nuestro Pequeño Estallido, 6 kilos y medio».",
+          "ask": "¿A quién se las enviaron?"
+        },
+        {
+          "tag": "Cámara de carretera",
+          "text": "La cámara los muestra meciendo la caja en un área de descanso mientras un desconocido le habla como a un bebé.",
+          "ask": "¿Qué le contaron al desconocido sobre el parto?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Su madre ha visto el anuncio y conduce hasta aquí para conocer a su nieto.",
+          "ask": "¿Qué le vas a enseñar?"
+        },
+        {
+          "text": "El agente está en el mismo camping y quiere tener al bebé en brazos durante los fuegos artificiales.",
+          "ask": "¿Cómo se libran de eso?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "road-014",
+      "title": "Testigos expertos",
+      "charge": "Falsificaron una foto de Pie Grande y los contrataron como expertos para un especial de televisión.",
+      "brief": "Un canal de televisión recibió una foto borrosa de una figura enorme en una parada para camioneros del estado de Washington. Ahora figuran como «Investigadores de campo» y ya les pagaron dos episodios.",
+      "place": "Motel Pinos de la Cascada y estudio de televisión",
+      "time": "Grabación los miércoles hasta marzo",
+      "known": [
+        "La figura de la foto lleva un reloj de pulsera.",
+        "En sus tarjetas de presentación, el nombre de Pie Grande aparece escrito de dos maneras.",
+        "Un productor no deja de pedir ver el molde de su huella."
+      ],
+      "questions": [
+        "¿Quién iba disfrazado?",
+        "¿De qué estaba hecho el disfraz?",
+        "¿Cómo se llama su organización de investigación?",
+        "¿Qué dijeron que come el Pie Grande?",
+        "¿Qué sonido hacen ante las cámaras para llamar a Pie Grande?",
+        "¿Desde dónde se tomó la foto?"
+      ],
+      "followUps": [
+        "¿Cómo hicieron el molde de la huella?",
+        "¿Qué hora marcaba el reloj y por qué estaba puesto?",
+        "¿Qué encuentro dijeron en televisión que les dio más miedo?",
+        "¿Qué dijeron que habían estudiado?"
+      ],
+      "evidence": [
+        {
+          "tag": "Registro de disfraces",
+          "text": "Un traje de gorila y un par de pies de goma talla 18 de Estados Unidos. Los alquilaron por un día y nunca los devolvieron.",
+          "ask": "¿Dónde están los pies ahora?"
+        },
+        {
+          "tag": "Cinta de descartes",
+          "text": "Un vídeo de uno de ustedes susurrando «solo di excrementos» antes de una respuesta seria.",
+          "ask": "¿Qué dijeron sobre los excrementos?"
+        },
+        {
+          "tag": "Carta de un espectador",
+          "text": "Un hombre de Oregón dice que el sonido que hacen para llamar a Pie Grande es el mismo que usaba su esposa desaparecida como tono de celular.",
+          "ask": "¿Cómo le contestas?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El productor quiere una búsqueda nocturna en directo el viernes y tiene un dron térmico.",
+          "ask": "¿Qué van a hacer que encuentre el dron?"
+        },
+        {
+          "text": "Una segunda figura, más grande, aparece en su propia foto, detrás de su Pie Grande.",
+          "ask": "¿Qué dicen en cámara sobre eso?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-015",
+      "title": "Ayudando a un agente",
+      "charge": "Al intentar ayudar a un agente de carretera, lo dejaron encerrado en su propio auto.",
+      "brief": "El agente Álvarez se detuvo para ayudarlos con una llanta pinchada. Diez minutos después estaba en el asiento trasero de su patrulla, con las llaves puestas y ustedes ofreciéndole galletas saladas.",
+      "place": "Al borde de la autopista 14, Wyoming",
+      "time": "Domingo, 16:05",
+      "known": [
+        "La radio quedó en una emisora de música country.",
+        "La ventanilla está abierta dos centímetros.",
+        "Uno de ustedes lleva el sombrero del agente."
+      ],
+      "questions": [
+        "¿En qué ayudaban cuando se cerró la puerta?",
+        "¿Quién empujó la puerta para cerrarla?",
+        "¿Qué dijo el agente por la ventanilla?",
+        "¿Qué le pasaron por la rendija?",
+        "¿Cómo lo sacaron al final?",
+        "¿Cuánto tiempo estuvo dentro?"
+      ],
+      "followUps": [
+        "¿Qué dijeron por la radio de la patrulla?",
+        "¿Por qué llevas el sombrero?",
+        "¿Qué les pidió el agente que no contaran nunca?",
+        "¿Qué herramienta probaron primero en la cerradura?"
+      ],
+      "evidence": [
+        {
+          "tag": "Percha",
+          "text": "Una percha de alambre doblada con forma de cisne, recuperada de la gravilla.",
+          "ask": "¿Por qué parece un cisne?"
+        },
+        {
+          "tag": "Registro de la central",
+          "text": "Una voz que se identifica como «Agente Ayudante» informó de que «todo va bien, casi» a las 16:19.",
+          "ask": "¿Qué más informó el Agente Ayudante?"
+        },
+        {
+          "tag": "Paquete de galletas",
+          "text": "Un paquete de galletas con mantequilla de maní quedó a medio pasar por la ventanilla. Hay migas en el sombrero.",
+          "ask": "¿Quién le dio de comer y quién vigilaba?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El sargento llega en cinco minutos. Álvarez quiere que le cuenten una versión distinta de la suya.",
+          "ask": "¿Qué historia acuerdan los tres?"
+        },
+        {
+          "text": "Además levantaron el capó y sacaron una pieza del motor.",
+          "ask": "¿Qué creían que estaban arreglando?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-016",
+      "title": "Safari en carrito",
+      "charge": "Recorrieron un safari para autos en un carrito motorizado de supermercado.",
+      "brief": "Un carrito rojo de supermercado, con motor, canasta y dos ocupantes, entró por la puerta 1. Cruzó la zona de los babuinos a ocho kilómetros por hora.",
+      "place": "Parque Safari Sendas Salvajes, Texas",
+      "time": "Domingo, 11:30",
+      "known": [
+        "Una jirafa se quedó con la bocina de bicicleta que llevaba el carrito.",
+        "Un babuino viajó en la cesta durante casi toda la zona de las cebras.",
+        "El dueño del supermercado cree que el carrito está en el taller para que le cambien la batería."
+      ],
+      "questions": [
+        "¿De quién era el carro?",
+        "¿Quién iba sentado y quién de pie?",
+        "¿Qué animal los frenó más?",
+        "¿Cómo llamaron al babuino?",
+        "¿Dónde se agotó la batería?",
+        "¿Qué dijo el guarda por el megáfono?"
+      ],
+      "followUps": [
+        "¿Qué les quitó el avestruz?",
+        "¿Qué le dieron de comer al bisonte?",
+        "¿Cómo se quedó la jirafa con la bocina?",
+        "¿Qué le dijeron después al dueño?"
+      ],
+      "evidence": [
+        {
+          "tag": "Boleto de entrada",
+          "text": "Un boleto dice «Vehículo: carrito grande de golf». Tiene dos huellas de pulgar y una mancha de mantequilla de maní.",
+          "ask": "¿Qué le dijeron al de la puerta?"
+        },
+        {
+          "tag": "Video de visitante",
+          "text": "Una familia que iba en una camioneta grabó a uno de ustedes y a un emú en un duelo de fuerza por un sombrero.",
+          "ask": "¿Quién ganó el sombrero?"
+        },
+        {
+          "tag": "Babuino de peluche",
+          "text": "Compraron un babuino de peluche con la propia tarjeta de crédito del dueño del carro.",
+          "ask": "¿A quién se lo dieron?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Según el parque, el babuino ya no está en el recinto. En su auto falta una barra de cereal.",
+          "ask": "¿Dónde está el babuino ahora?"
+        },
+        {
+          "text": "El dueño del carrito vio el video y quiere volver al safari con ustedes.",
+          "ask": "¿Qué papel le asignan al dueño?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-017",
+      "title": "Recalculando",
+      "charge": "Grabaron sus voces para el GPS de toda una flota de autos de alquiler.",
+      "brief": "Trescientos autos de alquiler del aeropuerto dan indicaciones con dos voces desconocidas. Los conductores dicen que el GPS les pide que giren a la izquierda, se disculpen y llamen a sus mamás.",
+      "place": "Alquiler de Autos Pista, estacionamiento",
+      "time": "Descubierto el lunes, en curso",
+      "known": [
+        "Las voces discuten sobre la ruta durante cuarenta segundos.",
+        "A los que llegan se les recibe con una cancioncilla.",
+        "Un conductor ha escrito para dar las gracias."
+      ],
+      "questions": [
+        "¿Cómo entraron en los autos?",
+        "¿Qué grabaron en lugar de «recalculando»?",
+        "¿Qué dicen cuando el conductor se salta un giro?",
+        "¿Cuál de las dos voces se oye en los autos canadienses?",
+        "¿Qué canción suena al llegar?",
+        "¿Dónde grabaron las voces?"
+      ],
+      "followUps": [
+        "¿Qué dijeron sobre el área de descanso más cercana?",
+        "¿Qué discusión llegó a la grabación final?",
+        "¿Qué nombre le dieron a la voz?",
+        "¿Qué dijeron en la autopista de peaje?"
+      ],
+      "evidence": [
+        {
+          "tag": "Memoria de audio",
+          "text": "Una memoria USB titulada «FINAL FINAL (sin gritos)» que contiene cuarenta minutos de gritos.",
+          "ask": "¿Qué provocó los gritos?"
+        },
+        {
+          "tag": "Queja de cliente",
+          "text": "Un conductor dice que el GPS le ordenó: «Estaciónate a un lado y piensa en lo que le dijiste a Lidia».",
+          "ask": "¿Qué sabías de Lidia?"
+        },
+        {
+          "tag": "Manta del armario",
+          "text": "Un edredón colgado sobre la puerta de un armario, con olor a comida rápida y pastillas para la garganta.",
+          "ask": "¿De quién es el armario y quién comió dentro?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El equipo de ventas de la empresa de alquiler quiere vender sus voces a un fabricante de barcos.",
+          "ask": "¿Cómo dirían «iceberg a la vista»?"
+        },
+        {
+          "text": "Un conductor dice que el GPS le indicó que le pidiera matrimonio a su pareja. Lo hizo y ella dijo que sí.",
+          "ask": "¿Qué dijo exactamente la voz?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-018",
+      "title": "Llame ahora",
+      "charge": "Pusieron sus propias caras en un anuncio de carretera de un abogado especializado en accidentes.",
+      "brief": "El cartel del abogado Ricardo Saboya en la Ruta 80 ahora muestra a los dos señalando al tráfico. Las llamadas a su despacho han subido un cuarenta por ciento. Ricardo no sabe qué hacer con ellas.",
+      "place": "Anuncio de la Ruta 80, milla 44",
+      "time": "Entre el 1 y el 2 de abril",
+      "known": [
+        "La foto nueva se tomó en un baño.",
+        "Uno de ustedes lleva los tirantes característicos de Ricardo.",
+        "El número de teléfono se dejó igual, pero el eslogan no."
+      ],
+      "questions": [
+        "¿Cuál es el eslogan nuevo?",
+        "¿De dónde sacaron los tirantes?",
+        "¿Cómo subieron hasta el cartel?",
+        "¿Quién señala con qué mano?",
+        "¿Qué usaron de brocha o de pegamento?",
+        "¿Qué le dijeron a la secretaria de Ricardo?"
+      ],
+      "followUps": [
+        "¿Quién tenía miedo a las alturas?",
+        "¿Dónde se tomó la foto del baño?",
+        "¿Quién llamó pidiendo hablar con una de las personas de la foto?",
+        "¿Cuánto cobraron por un autógrafo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cubeta de pegamento",
+          "text": "Una cubeta de pegamento para papel tapiz, con dos huellas de manos y la corteza de un sándwich pegada al borde.",
+          "ask": "¿Quién comió en la escalera?"
+        },
+        {
+          "tag": "Carta de clienta",
+          "text": "Una mujer escribe: «Por la cara que tenían, pensé que sabían lo que es caerse en un estacionamiento».",
+          "ask": "¿Qué le dijeron por teléfono?"
+        },
+        {
+          "tag": "Prueba de imprenta",
+          "text": "En la prueba de imprenta hay una nota: «Háganme la frente más chica. Mejor más grande. En serio».",
+          "ask": "¿Quién pidió el cambio y de qué tamaño quería la frente?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ricardo quiere que sigan siendo la cara del despacho, si pueden describir una lesión en cámara.",
+          "ask": "¿Qué te pasó a ti?"
+        },
+        {
+          "text": "Un abogado rival contrató a alguien para pintarles un bigote en el cartel.",
+          "ask": "¿Qué hacen en respuesta?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "road-019",
+      "title": "Recortar las patas",
+      "charge": "Construyeron la silla más grande del mundo recortando a escondidas las patas de la que tenía el récord.",
+      "brief": "La silla gigante de la mueblería perdió 35 centímetros de altura. La de ustedes, detrás de una gasolinera al otro lado del pueblo, tiene las cuatro patas más largas. El viernes llega una jueza del libro de récords.",
+      "place": "Muebles de Dutton, ruta 30",
+      "time": "Cinco noches de septiembre",
+      "known": [
+        "Encontraron aserrín en el compartimento de equipaje de su auto.",
+        "Su silla cruje cuando el viento viene del oeste.",
+        "Dutton, el dueño de la mueblería, cree que el suelo se está hundiendo."
+      ],
+      "questions": [
+        "¿Qué tipo de sierra usaron?",
+        "¿Cuánto le quitaban cada noche?",
+        "¿Con qué unieron las piezas?",
+        "¿Dónde guardaban las piezas de día?",
+        "¿Qué palabra científica usaron para explicar el hundimiento a Dutton?",
+        "¿Quién se sentó primero en su silla y qué estaba comiendo ahí arriba?"
+      ],
+      "followUps": [
+        "¿De qué color pintaron el asiento?",
+        "¿Qué encontraron tallado en una pata?",
+        "¿Cuál es la pata torcida?",
+        "¿Cómo llamaron a su silla?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cinta métrica",
+          "text": "Una cinta de 30 metros, con una marca a lápiz a los 35 centímetros y una nota: «No le digas a mamá».",
+          "ask": "¿Por qué no debe saberlo mamá?"
+        },
+        {
+          "tag": "Nota de urgencias",
+          "text": "Un informe de urgencias registra una astilla en un pulgar, «del tamaño de un palillo de los que se usan para comer».",
+          "ask": "¿De quién era el pulgar y cómo pasó?"
+        },
+        {
+          "tag": "Autorretrato en la azotea",
+          "text": "Los dos encima de su silla al atardecer, sujetando una pancarta que dice LO HICIMOS NOSOTROS MISMOS.",
+          "ask": "¿Qué más había arriba con ustedes?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Dutton se está vengando: empezó a serrar las patas de la silla de ustedes y ya le quitó cinco centímetros.",
+          "ask": "¿Cuál es su defensa?"
+        },
+        {
+          "text": "La jueza dice que la silla solo será válida para el récord si alguien se sienta en ella a comer un menú completo.",
+          "ask": "¿Cuál es el menú y cómo lo sirven?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-020",
+      "title": "Diésel y devoción",
+      "charge": "Oficiaron once bodas sin licencia en una parada para camioneros.",
+      "brief": "En el parador Big Rig, las parejas hacían fila junto a las duchas. A cada pareja le dieron un texto para los votos, un certificado impreso en un recibo y un café gratis.",
+      "place": "Parador Big Rig, surtidor 3",
+      "time": "Sábado, de 12 a 21",
+      "known": [
+        "La túnica del oficiante era una cortina de ducha.",
+        "Los anillos eran tuercas hexagonales del pasillo de ferretería.",
+        "Dos de las parejas se habían conocido esa misma mañana."
+      ],
+      "questions": [
+        "¿Qué título se dieron?",
+        "¿Cuánto cobraban por boda?",
+        "¿Qué usaron de altar?",
+        "¿Qué dijeron en lugar de «puede besar a la novia»?",
+        "¿A qué pareja casi se niegan a casar?",
+        "¿Quién ponía la música y con qué?"
+      ],
+      "followUps": [
+        "¿Qué decían los votos que les dieron a las parejas?",
+        "¿Quién se opuso en la quinta boda?",
+        "¿Qué quería el encargado de ustedes?",
+        "¿Qué pareja volvió a quejarse?"
+      ],
+      "evidence": [
+        {
+          "tag": "Certificado de surtidor",
+          "text": "Un certificado que dice «Casados de verdad», con el número del surtidor y un código para lavar el auto.",
+          "ask": "¿De quién era el auto que terminaron lavando?"
+        },
+        {
+          "tag": "Tuerca hexagonal",
+          "text": "Un anillo demasiado grande para cualquiera, encontrado en la palanca de cambios de un camión rumbo a Maine.",
+          "ask": "¿De quién era el anillo y dónde está ese camionero?"
+        },
+        {
+          "tag": "Libro de firmas",
+          "text": "Un camionero escribe: «La mejor ceremonia. La señora lloró. Y el oficiante también, pero a gritos».",
+          "ask": "¿Por qué lloró el oficiante?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un novio ha llamado para decir que ya estaba casado, en Tennessee, y quiere que le devuelvan el dinero.",
+          "ask": "¿Cuál es su política de devoluciones?"
+        },
+        {
+          "text": "El estado dice que, después de todo, sus bodas son legales. Ahora les toca encargarse de los divorcios.",
+          "ask": "¿Cómo es la ceremonia de divorcio?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "road-021",
+      "title": "De la panadería al podio",
+      "charge": "Ganaron un concurso de pasteles en un pueblo donde estaban de paso, con un pastel comprado allí mismo.",
+      "brief": "El pastel número 17 ganó la cinta azul en la Feria de los Fundadores de Millfield. La jueza tiene la panadería de la esquina. Ella misma lo horneó y ya se dio cuenta.",
+      "place": "Feria de Millfield, carpa de pasteles",
+      "time": "Sábado, 14:30",
+      "known": [
+        "La calcomanía con el precio seguía pegada debajo del molde.",
+        "Dieron una entrevista larga sobre el método de su abuela.",
+        "El premio era un año de pasteles gratis de esa misma panadería."
+      ],
+      "questions": [
+        "¿De qué era el pastel?",
+        "¿Qué dijeron que era el ingrediente secreto?",
+        "¿A qué nombre la inscribieron?",
+        "¿Qué le hicieron al borde de la masa para que no reconocieran el pastel?",
+        "¿Cuánto pagaron por ella?",
+        "¿Adónde iban antes del concurso?"
+      ],
+      "followUps": [
+        "¿Cómo llamaron a su abuela en la historia?",
+        "¿Qué había en la mesa de las cintas además de cintas?",
+        "¿Quién dio el discurso?",
+        "¿Qué les dijo la panadera junto a la caja registradora?"
+      ],
+      "evidence": [
+        {
+          "tag": "Recibo de la panadería",
+          "text": "El recibo marca las 9:04. En la segunda línea dice «azúcar en polvo, un frasco para espolvorear».",
+          "ask": "¿Para qué necesitaban el azúcar?"
+        },
+        {
+          "tag": "Receta",
+          "text": "En una tarjeta escrita con tu letra figuran dos ingredientes: «amor» y «una lata de algo».",
+          "ask": "¿Qué había en la lata?"
+        },
+        {
+          "tag": "Periódico de la feria",
+          "text": "Una cita: «Pasamos todos los años solo por esto». El pueblo nunca los había visto.",
+          "ask": "¿Por qué dijeron que todos los años?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La panadería guardará el secreto si trabajan una semana en el mostrador.",
+          "ask": "¿Cómo van a seguir con el viaje si se quedan a trabajar una semana?"
+        },
+        {
+          "text": "La feria estatal los invitó a preparar el mismo pastel este sábado, ante el público, en un horno eléctrico.",
+          "ask": "¿Cuál es tu plan para el horno?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    }
+  ]
+}

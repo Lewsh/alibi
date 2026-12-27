@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "es",
+  "category": "awkward",
+  "pack": "awkward",
+  "cases": [
+    {
+      "id": "awkward-001",
+      "title": "Tercera fila",
+      "charge": "Organizaron un funeral para un hombre que estaba vivo, y él se sentó en la tercera fila.",
+      "brief": "El sábado hubo un funeral para Walt Brubaker, con flores, una proyección de fotos y un jamón. Walt asistió: había pasado esos días en casa de su hermana, en Ohio, sin señal de celular.",
+      "place": "Capilla Fernwood, sala pequeña",
+      "time": "Sábado, 11 h",
+      "known": [
+        "Uno de ustedes pronunció el elogio fúnebre mientras Walt tomaba apuntes.",
+        "El programa llevaba una foto de Walt en un lavadero de autos.",
+        "Las donaciones fueron a una organización benéfica que Walt no soporta."
+      ],
+      "questions": [
+        "¿Cómo te enteraste de que Walt había muerto?",
+        "¿Qué himno eligieron?",
+        "¿Qué se dijo en el discurso sobre la forma de cocinar de Walt?",
+        "¿En qué momento te diste cuenta de que estaba ahí?",
+        "¿Qué te dijo Walt junto a la cafetera?",
+        "¿Quién pagó el jamón?"
+      ],
+      "followUps": [
+        "¿Qué organización eligieron y por qué Walt la odia?",
+        "¿Quién lloró más?",
+        "¿Con qué terminaba la proyección de fotos?",
+        "¿Qué hicieron con la cortadora de césped de Walt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Libro de visitas",
+          "text": "Walt firmó en el libro y, donde decía «Relación con el difunto», puso «Amistad». Debajo añadió: «Un gran tipo».",
+          "ask": "¿Qué dijiste al verlo?"
+        },
+        {
+          "tag": "Cárdigan",
+          "text": "El cárdigan favorito de Walt, que uno de ustedes donó el viernes a una tienda de segunda mano.",
+          "ask": "¿Quién se llevó el cárdigan y dónde está ahora?"
+        },
+        {
+          "tag": "Llamada de Ohio",
+          "text": "La hermana de Walt cuenta que, según una amiga, ustedes «parecían muy seguros». Devuélvanle la llamada.",
+          "ask": "¿Por qué estaban tan seguros?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Walt dice que nadie había hecho algo tan bonito por él y quiere un funeral cada año.",
+          "ask": "¿Cómo será el del año que viene?"
+        },
+        {
+          "text": "Walt ha visto las facturas y quiere saber por qué se lo cargaron todo a él.",
+          "ask": "¿Qué le dices a Walt?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-002",
+      "title": "El saludo equivocado",
+      "charge": "Devolvieron un saludo que no era para ustedes, y ahora son parte de esa familia.",
+      "brief": "En la feria del condado, una mujer saludó a su prima, que estaba detrás de ustedes. Saludaron con las dos manos. Ocho meses después salen en el boletín navideño de los Delgado.",
+      "place": "Feria del condado, puesto de limonada",
+      "time": "14 de agosto, 15:20 h",
+      "known": [
+        "La abuela Delgado llama a uno de ustedes «mi vida».",
+        "Les toca llevar el postre en Pascua.",
+        "A la prima de verdad ya no la invitan."
+      ],
+      "questions": [
+        "¿Cómo creen que te llamas?",
+        "¿Qué parentesco dijiste que tienen?",
+        "¿Qué pariente pregunta más por ustedes?",
+        "¿Qué postre van a llevar?",
+        "¿Qué broma interna de la familia te sabes ya?",
+        "¿Qué te dijo la prima de verdad?"
+      ],
+      "followUps": [
+        "¿Dónde dijiste que creciste?",
+        "¿Qué le pidieron prestado a la familia?",
+        "¿A quién finges recordar de la infancia?",
+        "¿Qué le regalaron a la abuela por su cumpleaños?"
+      ],
+      "evidence": [
+        {
+          "tag": "Boletín familiar",
+          "text": "La página 2 anuncia, con foto, el «nuevo trabajo en el faro» de tu cómplice.",
+          "ask": "¿De dónde salió ese trabajo?"
+        },
+        {
+          "tag": "Camisetas iguales",
+          "text": "Dos camisetas verdes de la reunión familiar, con los nombres estampados. Una huele a chili y tiene el nombre torcido.",
+          "ask": "¿Qué pasó en el concurso de chili?"
+        },
+        {
+          "tag": "Dibujo infantil",
+          "text": "Una criatura de nueve años dibujó el árbol familiar. Ustedes salen al lado de un perro, bajo la etiqueta «DE CONFIANZA».",
+          "ask": "¿Qué hicieron para ganarse ese «de confianza»?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La abuela Delgado está cambiando su testamento y quiere almorzar a solas con ustedes.",
+          "ask": "¿Qué vas a pedir de comer y qué vas a confesar?"
+        },
+        {
+          "text": "La verdadera prima contrató a un especialista para reconstruir el árbol genealógico.",
+          "ask": "¿Cómo se llamaba tu antepasado y de qué trabajaba?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-003",
+      "title": "Comité de la reunión",
+      "charge": "Fueron cuatro años seguidos a la reunión de una familia ajena, y ahora la organizan ustedes.",
+      "brief": "Los Whitlock de Branson los conocieron en el parque en 2022 y supusieron que eran de la rama de la tía Lil, una rama que no existe. Este verano les toca organizar la reunión.",
+      "place": "Parque Pine Ridge, zona de picnic 3",
+      "time": "Cada tercer sábado de junio",
+      "known": [
+        "Salen en las fotos de grupo de los últimos cuatro años.",
+        "Son las únicas personas que saben dónde están las mesas plegables.",
+        "El tío Ray les prestó 60 dólares."
+      ],
+      "questions": [
+        "¿De quién dijiste que desciendes?",
+        "¿Qué llevaron el primer año?",
+        "¿A quién de los Whitlock le tienes más cariño?",
+        "¿Cuál es el tema de este verano?",
+        "¿Qué les contaste sobre dónde vives?",
+        "¿En qué gastaron el dinero de Ray?"
+      ],
+      "followUps": [
+        "¿Qué juego ganas siempre?",
+        "¿Qué Whitlock desconfía de ustedes?",
+        "¿Qué historia de tu infancia les contaste y ahora te repiten?",
+        "¿Dónde guardan las mesas plegables?"
+      ],
+      "evidence": [
+        {
+          "tag": "Trofeo",
+          "text": "Sobre tu televisor está el trofeo del torneo de herraduras de 2023, con el nombre de tu cómplice grabado.",
+          "ask": "¿A quién le ganaron la final?"
+        },
+        {
+          "tag": "Lista de comida",
+          "text": "Una hoja con «ensalada de papa» junto a sus nombres, cuatro años seguidos, subrayada por una tía.",
+          "ask": "¿Qué dijo la tía sobre la ensalada de papa?"
+        },
+        {
+          "tag": "Trozo de colcha",
+          "text": "Un cuadro nuevo en la colcha familiar de los Whitlock muestra a dos personas y una canoa.",
+          "ask": "¿Qué pasó en la canoa?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Viene de Perth un pariente lejano con la Biblia donde la familia anota los nacimientos. Los nombres de ustedes no aparecen.",
+          "ask": "¿Cómo explicas que no salgan en la Biblia?"
+        },
+        {
+          "text": "Ha aparecido la tía Lil. Existe, vive en Tulsa y piensa asistir.",
+          "ask": "¿Qué es lo primero que le vas a decir?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-004",
+      "title": "Rosa o azul",
+      "charge": "Fueron a la fiesta equivocada y anunciaron antes de tiempo que el bebé era niño.",
+      "brief": "Entraron a una casa dos puertas antes de la que buscaban y reventaron un globo antes de que los Patterson cortaran el pastel. Dijeron «Es niño»; los Patterson pensaban anunciarlo el domingo.",
+      "place": "Calle Larkspur 14, patio trasero",
+      "time": "Sábado, 14:05 h",
+      "known": [
+        "Llevaron un regalo que era para otra pareja.",
+        "La futura mamá todavía no se lo había dicho a su propia madre.",
+        "El globo estaba reservado para un momento íntimo."
+      ],
+      "questions": [
+        "¿Quién reventó el globo?",
+        "¿Qué dijiste mientras estallaba?",
+        "¿Qué había en su regalo?",
+        "¿En qué casa tenían que estar?",
+        "¿Qué te dijo la futura mamá?",
+        "¿Qué comiste antes de que alguien se diera cuenta?"
+      ],
+      "followUps": [
+        "¿Cuánto tiempo se quedaron después?",
+        "¿Qué ofrecieron para arreglarlo?",
+        "¿Cómo llamaste al bebé?",
+        "¿Quién te siguió hasta el auto?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cuchillo con crema",
+          "text": "Un cuchillo de pastel clavado en la cobertura azul y una mancha de esa misma cobertura en la manija de la puerta corrediza.",
+          "ask": "¿Cuál de ustedes tocó el pastel?"
+        },
+        {
+          "tag": "Sobre equivocado",
+          "text": "A nombre de «Mike y Jess», con 25 dólares y una nota sobre sus gemelos.",
+          "ask": "¿Quiénes son Mike y Jess? ¿De verdad esperan gemelos?"
+        },
+        {
+          "tag": "Video vecinal",
+          "text": "Una abuela grabó el momento y publicó el video con el texto «¿Quién es esta gente?».",
+          "ask": "¿Qué le dijiste a la cámara?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La ecografía estaba mal. Es niña. Los Patterson quieren que ustedes se lo digan a la abuela.",
+          "ask": "¿Cómo se lo dices?"
+        },
+        {
+          "text": "Los Patterson están tan encantados que les piden que elijan el nombre del bebé.",
+          "ask": "¿Qué nombre propones y en honor a quién?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-005",
+      "title": "Con total fluidez",
+      "charge": "Fingieron hablar portugués y ahora los han contratado como intérpretes.",
+      "brief": "En una cena dijeron «obrigado» con enorme seguridad. Una empresa regional de aceite de oliva les tomó la palabra. El jueves aterriza una delegación de Oporto.",
+      "place": "Alimentos Bellamy, sala de juntas",
+      "time": "Jueves, 10 h",
+      "known": [
+        "Sus tarjetas de presentación dicen «Enlaces lusófonos sénior».",
+        "Uno de ustedes ha estado practicando con dibujos animados para niños.",
+        "Los honorarios son 3000 dólares, la mitad ya cobrada."
+      ],
+      "questions": [
+        "¿Dónde dijiste que aprendiste portugués?",
+        "¿Cómo dijiste que se dice «aceite de oliva»?",
+        "¿Qué palabra te inventaste para «contrato»?",
+        "¿Quién habla primero en la reunión?",
+        "¿Qué le explicaste al cliente sobre tu acento?",
+        "¿En qué gastaron el anticipo?"
+      ],
+      "followUps": [
+        "¿Cuál es la señal cuando te quedas en blanco?",
+        "¿Con qué dibujos animados estudiaste?",
+        "¿Qué le prometieron a la delegación?",
+        "¿A quién dijiste que conocías en Oporto?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fichas de frases",
+          "text": "Fichas que dicen «Di: mmm, sim» y «Si te trabas, ríete y luego canta diez segundos de fado».",
+          "ask": "¿Qué cantas cuando te toca improvisar un fado?"
+        },
+        {
+          "tag": "Video de prueba",
+          "text": "Sales con un pañuelo al cuello, diciendo «bom dia» durante dos minutos y luego señalando un mapa de Perú.",
+          "ask": "¿Por qué señalas Perú?"
+        },
+        {
+          "tag": "Pedido de comida",
+          "text": "En el pedido de comida figuran sardinas fritas y dos banderas de Brasil.",
+          "ask": "¿Quién encargó las banderas?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Quien encabeza la delegación solo habla de cuotas de pesca y quiere saber qué opinan.",
+          "ask": "¿Qué les respondes sobre las cuotas de pesca?"
+        },
+        {
+          "text": "Acaba de llegar tu abuela. Habla portugués y tú no lo sabías.",
+          "ask": "¿Qué dice ella que le contaste?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-006",
+      "title": "Entre dos pisos",
+      "charge": "Detuvieron un ascensor entre dos pisos durante dos horas para evitar una charla de cortesía.",
+      "brief": "El personal encontró el ascensor entre el tercer y el cuarto piso, con el botón de emergencia hundido y sujeto con cinta. El señor Osei, del 4B, esperó todo ese tiempo en el vestíbulo para preguntarles por el fin de semana.",
+      "place": "Edificio Aldwych, ascensor 2",
+      "time": "Miércoles, de 18:10 a 20:15 h",
+      "known": [
+        "Llevaban comida para llevar.",
+        "Dijeron por el intercomunicador que no podían salir.",
+        "Si les preguntan qué hicieron el fin de semana, no saben mencionar ni una sola cosa."
+      ],
+      "questions": [
+        "¿Quién apretó el botón de parada?",
+        "¿Qué dijiste por el intercomunicador?",
+        "¿Quién se quedó con el último rollito y a cambio de qué?",
+        "¿Qué secreto salió a la luz durante la segunda hora?",
+        "¿De dónde salió la cinta?",
+        "¿Qué le dijiste al señor Osei al final?"
+      ],
+      "followUps": [
+        "¿Cómo llamaron al juego que inventaron y quién hizo trampa?",
+        "¿Quién necesitó ir primero al baño?",
+        "¿Qué habría preguntado el señor Osei?",
+        "¿Qué escribieron en la pared?"
+      ],
+      "evidence": [
+        {
+          "tag": "Registro de llamadas",
+          "text": "A las 19:02, una voz preguntó por el intercomunicador si el del 4B «seguía ahí fuera, con su correo en la mano».",
+          "ask": "¿Qué contestó la operadora?"
+        },
+        {
+          "tag": "Panel del techo",
+          "text": "Hay un panel del techo fuera de sitio y la huella de un zapato de hombre en el pasamanos.",
+          "ask": "¿Quién intentó trepar y por qué?"
+        },
+        {
+          "tag": "Cesto de ropa",
+          "text": "Un cesto de ropa limpia olvidado en el ascensor, con uno de tus calcetines doblado en forma de cisne.",
+          "ask": "¿Quién dobló el cisne?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El señor Osei se preocupó y llamó a los bomberos, al noticiero local y a tu madre.",
+          "ask": "¿Qué le dices a tu madre?"
+        },
+        {
+          "text": "El señor Osei quería regalarles unos boletos que le sobraban. Eran válidos hasta las ocho.",
+          "ask": "¿Qué dices que tenías planeado en vez de eso?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-007",
+      "title": "Llamada entrante",
+      "charge": "Fingieron una llamada para escapar de una conversación, y entonces sonó el teléfono.",
+      "brief": "En la comida de la parroquia le dijeron a la señora Fay que tenían una llamada urgente de su corredor de bolsa. Ya tenían el celular pegado a la oreja cuando sonó una polca a todo volumen.",
+      "place": "Estacionamiento de la parroquia Santa Ana",
+      "time": "Domingo, 12:45 h",
+      "known": [
+        "No tienen ningún corredor de bolsa.",
+        "Ya habían dicho «ajá» tres veces.",
+        "La señora Fay los viene siguiendo desde entonces."
+      ],
+      "questions": [
+        "¿Cómo se llamaba tu corredor inventado?",
+        "¿Qué nombre apareció en la pantalla?",
+        "¿Quién había puesto ese tono en el teléfono?",
+        "¿Qué le dijiste a la señora Fay cuando sonó?",
+        "¿Qué hizo tu cómplice para ayudar?",
+        "¿Dónde fueron a esconderse?"
+      ],
+      "followUps": [
+        "¿Qué dijiste que quería el corredor?",
+        "¿Qué se supone que compraron?",
+        "¿De qué estaba hablando la señora Fay?",
+        "¿Qué guiso te llevaste en la huida?"
+      ],
+      "evidence": [
+        {
+          "tag": "Registro telefónico",
+          "text": "Una llamada de 14 minutos desde el consultorio de tu dentista, atendida en plena actuación.",
+          "ask": "¿Qué quería el dentista?"
+        },
+        {
+          "tag": "Carpeta de acciones",
+          "text": "En su auto apareció una carpeta rotulada ACCIONES, con tres cupones de descuento y una receta.",
+          "ask": "¿Qué receta es y quién te la dio?"
+        },
+        {
+          "tag": "Hoja parroquial",
+          "text": "La lista de oraciones de la semana que viene incluye «las inversiones en apuros de esos jóvenes».",
+          "ask": "¿Qué te oyó decir la señora Fay?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La señora Fay tiene un sobrino que sí es corredor de bolsa y ya organizó un almuerzo.",
+          "ask": "¿En qué vas a decir que inviertes?"
+        },
+        {
+          "text": "La señora Fay grabó la llamada y ahora se la está haciendo escuchar al coro.",
+          "ask": "¿Qué está oyendo el coro?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-008",
+      "title": "En su memoria",
+      "charge": "Se atribuyeron el elogio fúnebre que escribió un extraño y les han encargado tres más.",
+      "brief": "En un velorio, un hombre no pudo hablar de la emoción y les pasó un papel doblado; ustedes lo leyeron como si lo hubieran escrito. Gustó tanto que ya les reservaron fechas.",
+      "place": "Funeraria Lakeside",
+      "time": "Martes, 14 h",
+      "known": [
+        "El próximo elogio es para un dentista a quien nunca conocieron.",
+        "El papel tenía una mancha de café y un chiste sobre barcos.",
+        "La viuda tiene el número de tu cómplice."
+      ],
+      "questions": [
+        "¿Qué relación dijiste que tenías con el difunto?",
+        "¿Cuál fue la mejor frase que leíste?",
+        "¿Qué hiciste cuando aplaudieron?",
+        "¿Cuánto van a cobrar por el próximo?",
+        "¿Qué anécdota vas a contar sobre el dentista?",
+        "¿Quién tiene el papel original?"
+      ],
+      "followUps": [
+        "¿Qué decía el chiste sobre barcos?",
+        "¿Cómo hiciste para que se te saltaran las lágrimas?",
+        "¿Quién se encarga de la segunda mitad del discurso?",
+        "¿Qué dijo el verdadero autor en el vestíbulo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Programa del funeral",
+          "text": "En el programa, sus nombres figuran bajo el título «Amistades de toda la vida» del difunto.",
+          "ask": "¿Quién rellenó el programa?"
+        },
+        {
+          "tag": "Volante",
+          "text": "Un volante en la funeraria: «PALABRAS PARA QUIENES PARTIERON, dos oradores, precio justo».",
+          "ask": "¿Quién diseñó el volante?"
+        },
+        {
+          "tag": "Tarjeta de agradecimiento",
+          "text": "La familia escribe: «Nunca tuvo un barco, pero ustedes nos hicieron creer que sí».",
+          "ask": "¿Qué barco describiste?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El autor original está en la primera fila del funeral del dentista, con el mismo papel.",
+          "ask": "¿Con qué frase empiezas?"
+        },
+        {
+          "text": "La viuda dice que su marido hablaba de ustedes en una carta, con nombre y apellido.",
+          "ask": "Según la carta, ¿qué hicieron ustedes con él?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-009",
+      "title": "Con ustedes, la autora",
+      "charge": "Entraron a un club de lectura, nunca leyeron un libro y ahora reciben en casa a la autora.",
+      "brief": "Llevan dos años hablando largo y tendido de novelas que ni siquiera han abierto. La señora Pruett, autora de las seiscientas páginas que tocaban este mes, va a visitarlos en casa.",
+      "place": "Su sala, calle del Arce",
+      "time": "Viernes, 19 h",
+      "known": [
+        "El lomo del libro no tiene ni una arruga.",
+        "Le dijeron al club que el final era «valiente».",
+        "Su ejemplar está calzando la pata de una mesa."
+      ],
+      "questions": [
+        "¿De qué trata el libro, según lo que le contaste al club?",
+        "¿Cuál es tu personaje favorito?",
+        "¿Qué preparaste para picar que tuviera que ver con el libro?",
+        "¿Qué capítulo dijiste que te conmovió?",
+        "¿Qué es lo primero que le vas a preguntar a la autora?",
+        "¿Qué hiciste anoche para prepararte?"
+      ],
+      "followUps": [
+        "¿Qué le pasa al perro al final?",
+        "¿Qué dijiste que simbolizaba el río?",
+        "¿Qué anotaste en los márgenes?",
+        "¿Quién del club los ha estado observando de cerca?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fichas con apuntes",
+          "text": "Fichas copiadas de la contraportada, más una que dice «NO mencionar el faro, no hay faro».",
+          "ask": "¿Qué dijiste del faro la otra vez?"
+        },
+        {
+          "tag": "Historial de búsqueda",
+          "text": "En la tableta que comparten buscaron seis veces «¿muere alguien en el libro?».",
+          "ask": "¿A quién decidieron dar por muerto en el libro?"
+        },
+        {
+          "tag": "Juego de fondue",
+          "text": "Un juego de fondue pedido prestado para un libro que transcurre entero en un desierto.",
+          "ask": "¿Por qué sirvieron fondue?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La autora les pide que lean en voz alta su pasaje favorito.",
+          "ask": "¿Qué leen y quién empieza?"
+        },
+        {
+          "text": "La autora confiesa que tampoco lo escribió ella. Fue su primo, que está en el porche.",
+          "ask": "¿Qué le dices al primo sobre su libro?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-010",
+      "title": "Ocupado",
+      "charge": "Se escondieron en el baño de una fiesta tanto tiempo que los dueños vendieron la casa.",
+      "brief": "Entraron al baño en marzo, durante la fiesta por la casa nueva de los Feldman, que luego la pusieron en venta, la mostraron y la vendieron. En agosto una familia abrió la puerta y ustedes dijeron «Ocupado».",
+      "place": "Cherry Hill 27, baño del pasillo",
+      "time": "Del 9 de marzo al 2 de agosto",
+      "known": [
+        "Alguien del vecindario les pasaba comida por debajo de la puerta.",
+        "Sus iniciales están talladas en el jabón.",
+        "Los Feldman mostraron la casa al público tres veces mientras ustedes seguían en el baño."
+      ],
+      "questions": [
+        "¿Para qué entraste al baño esa noche?",
+        "¿Qué comieron la primera noche?",
+        "¿Cómo durmieron y quién se quedó con la bañera?",
+        "¿Qué le dijiste a alguien de la inmobiliaria?",
+        "¿Qué leíste ahí dentro?",
+        "¿Quién le avisó a la familia nueva de que estaban ahí?"
+      ],
+      "followUps": [
+        "¿Cómo cargaban los celulares?",
+        "¿Qué oyeron comentar sobre el precio?",
+        "¿Qué dejaron olvidado los Feldman?",
+        "¿A quién le contaste todo entre lágrimas?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foto del anuncio",
+          "text": "El anuncio de la casa muestra un baño «con extras» y un par de pies asomando bajo la cortina.",
+          "ask": "¿De quién eran los pies y por qué te moviste?"
+        },
+        {
+          "tag": "Muralla de toallas",
+          "text": "Todas las toallas de invitados están dobladas formando un muro a lo ancho de la bañera.",
+          "ask": "¿Qué había detrás del muro de toallas?"
+        },
+        {
+          "tag": "Recibos de reparto",
+          "text": "Cuarenta y una entregas de sopa enviadas a «la ventana de la izquierda».",
+          "ask": "¿Quién pagó la sopa?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La familia nueva tiene una hija adolescente que quiere usar el baño para arreglarse para el baile de graduación.",
+          "ask": "¿Qué trato propones para salir del baño?"
+        },
+        {
+          "text": "Los Feldman se mudan otra vez y preguntan si les gustaría irse con ellos.",
+          "ask": "¿Cuáles son tus condiciones?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-011",
+      "title": "Sí, mamá",
+      "charge": "Le dijeron «mamá» a la maestra en una reunión, y ella ya presentó los papeles.",
+      "brief": "En una reunión escolar sobre su sobrina, uno de ustedes le preguntó a la señora Albright: «¿Me das algo de comer, mamá?». La señora Albright no se rio: contrató a un abogado.",
+      "place": "Aula 14, escuela primaria Lincoln",
+      "time": "Lunes, 16:30 h",
+      "known": [
+        "La solicitud de adopción lleva sus dos nombres. En ambos consta «mayor de edad».",
+        "La sobrina dice que «ya era hora».",
+        "Ahora hay una lista de tareas pegada en el refrigerador."
+      ],
+      "questions": [
+        "¿Cuál de ustedes lo dijo primero?",
+        "¿Qué pediste exactamente?",
+        "¿Qué contestó la señora Albright?",
+        "¿A qué hora tienes que estar en casa?",
+        "¿Qué tarea de la casa te tocó?",
+        "¿Qué le dijiste a tu madre de verdad?"
+      ],
+      "followUps": [
+        "¿Qué merienda te dio?",
+        "¿A quién de ustedes prefiere la señora Albright?",
+        "¿Qué hiciste para quedarte sin postre?",
+        "¿Qué le dibujaste para el refrigerador?"
+      ],
+      "evidence": [
+        {
+          "tag": "Boletín de notas",
+          "text": "Un boletín de notas a nombre de tu cómplice, con la observación «habla en la hora de silencio».",
+          "ask": "¿De qué estaba hablando?"
+        },
+        {
+          "tag": "Loncheras",
+          "text": "Dos loncheras con sus nombres en una letra cursiva muy cuidada, una de ellas con una nota dentro.",
+          "ask": "¿Qué dice la nota?"
+        },
+        {
+          "tag": "Retrato de estudio",
+          "text": "Un retrato de un estudio del centro comercial los muestra a los tres con suéteres de cuello alto iguales.",
+          "ask": "¿Quién eligió los suéteres?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Tu madre de verdad ha llegado a la escuela y exige una reunión con todos.",
+          "ask": "¿Al lado de quién te sientas?"
+        },
+        {
+          "text": "La señora Albright les prohibió salir de casa como castigo. La audiencia en el juzgado es el viernes.",
+          "ask": "¿Qué hicieron para que los castigara?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-012",
+      "title": "Fulano de Tal",
+      "charge": "Pasaron once años sin recordar el nombre de un amigo y fingieron un asalto para ver su licencia de conducir.",
+      "brief": "El sábado, dos personas con pasamontañas asaltaron a su amigo en su propia cocina y solo se llevaron la billetera. La devolvieron a los cuatro minutos, visiblemente afectadas.",
+      "place": "Una cocina de la calle del Huerto",
+      "time": "Sábado, 21:15 h",
+      "known": [
+        "Lo llaman «campeón» desde 2015.",
+        "Uno de ustedes fue su testigo de boda.",
+        "Los pasamontañas los tejió la tía de alguien."
+      ],
+      "questions": [
+        "¿Cómo crees que se llama tu amigo?",
+        "¿Cómo lo llamabas antes?",
+        "¿Qué arma fingiste empuñar?",
+        "¿Qué le dijiste con voz de asaltante?",
+        "¿Cuál de ustedes leyó la licencia?",
+        "¿Qué se dejaron olvidado?"
+      ],
+      "followUps": [
+        "¿Qué apodo usaste en su boda?",
+        "¿Por qué no se lo preguntaron y ya?",
+        "¿Qué dijo tu amigo que te hizo pensar que había descubierto el engaño?",
+        "¿Qué había en la billetera además de la licencia?"
+      ],
+      "evidence": [
+        {
+          "tag": "Banana",
+          "text": "Una banana amarilla con cinta aislante alrededor del tallo, hallada bajo la mesa de la cocina.",
+          "ask": "¿Quién la sostuvo? ¿Tu amigo se dio cuenta?"
+        },
+        {
+          "tag": "Contactos",
+          "text": "En tu celular aparece guardado como «El de la canoa».",
+          "ask": "¿De quién es la canoa?"
+        },
+        {
+          "tag": "Mano garabateada",
+          "text": "En la palma de una mano se lee «¿Haroldo? ¿Gerardo? ¿Gonzalo?», con los tres nombres marcados con un círculo.",
+          "ask": "¿Cómo se decidieron por uno?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Su amigo dice que la licencia es falsa y que la usa para entrar a los bares.",
+          "ask": "¿Y ahora qué haces?"
+        },
+        {
+          "text": "Él dice que tampoco supo nunca cómo se llaman ustedes, y pide ver sus licencias.",
+          "ask": "¿Cómo cree tu amigo que te llamas?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-013",
+      "title": "Antes del aria",
+      "charge": "Aplaudieron a destiempo y dieron por terminada la ópera.",
+      "brief": "En una pausa larga del segundo acto hubo un aplauso y alguien se puso de pie: todo empezó en sus dos asientos y el público les siguió. El director hizo una reverencia, cayó el telón y nadie ha terminado la función desde entonces.",
+      "place": "Teatro de la Ópera, fila C",
+      "time": "Sábado, 21:05 h",
+      "known": [
+        "La soprano todavía no había muerto.",
+        "Gritaron «¡Bravo!» dos veces.",
+        "Un señor del palco de arriba ha pedido sus números de butaca."
+      ],
+      "questions": [
+        "¿Quién aplaudió primero?",
+        "¿Qué gritaste?",
+        "¿Qué creías que estaba pasando en el escenario?",
+        "¿Qué ropa llevaste a la ópera?",
+        "¿Qué te dijo la soprano entre bastidores?",
+        "¿Adónde fueron cuando cayó el telón?"
+      ],
+      "followUps": [
+        "¿Qué instrumento seguía sonando?",
+        "¿Qué llevaron para comer?",
+        "¿Quién te despertó?",
+        "¿Qué le dijiste al acomodador?"
+      ],
+      "evidence": [
+        {
+          "tag": "Programa de mano",
+          "text": "En el programa, junto al segundo acto, hay un «¿Ya terminó?» encerrado en un círculo y un pato dibujado.",
+          "ask": "¿Quién dibujó el pato?"
+        },
+        {
+          "tag": "Ramo",
+          "text": "Claveles comprados en una gasolinera, lanzados desde la fila C, que alcanzaron al segundo violín.",
+          "ask": "¿Quién los lanzó y quién los pagó?"
+        },
+        {
+          "tag": "Recorte de crítica",
+          "text": "Una reseña lo llama «el mejor final que ha tenido esta producción».",
+          "ask": "¿Qué le dices a quien firma la crítica?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La compañía quiere conservar su final y les pide que vayan todas las noches a aplaudir.",
+          "ask": "¿Cuánto cobras por noche?"
+        },
+        {
+          "text": "La soprano, muy viva, está en tu puerta con una partitura.",
+          "ask": "¿Qué quiere que hagas?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-014",
+      "title": "Un corazón de 2014",
+      "charge": "Le dieron «me gusta» a una foto de 2014 de una expareja y fingieron que todo el país se quedó sin internet.",
+      "brief": "El corazón apareció bajo una foto de cumpleaños a la 1:52 de la madrugada. A las 2:30 sus contactos ya habían recibido el aviso: «Se cayó internet en todo el país. No intenten comprobarlo».",
+      "place": "Su sofá",
+      "time": "Viernes, 1:52 h",
+      "known": [
+        "En la foto, la expareja lleva un corte de pelo en forma de tazón.",
+        "Imprimieron una noticia falsa en su propia impresora.",
+        "Alguien del vecindario ya compró latas de conserva para varios días."
+      ],
+      "questions": [
+        "¿Cuál de ustedes tocó el corazón?",
+        "¿De qué era la foto?",
+        "¿Qué pusiste en el asunto del aviso sobre la caída de internet?",
+        "¿A quién llamaron para que lo confirmara?",
+        "¿Cómo imitaste la voz de un presentador de noticias?",
+        "¿Qué desenchufaron?"
+      ],
+      "followUps": [
+        "¿Cómo se llama la expareja?",
+        "¿Cómo acabaste viendo una foto de hace tantos años?",
+        "¿Qué le dijiste a tu madre que comprara para tener de reserva?",
+        "¿Qué pasó cuando ella actualizó la página?"
+      ],
+      "evidence": [
+        {
+          "tag": "Titular casero",
+          "text": "Un titular en papel: «TODAS LAS PANTALLAS SON PELIGROSAS HASTA EL MARTES», con un dibujito de un planeta en llamas.",
+          "ask": "¿Quién redactó el titular?"
+        },
+        {
+          "tag": "Router congelado",
+          "text": "Su router está en el congelador, al lado de una bolsa de zanahorias congeladas, con el cable bien enrollado.",
+          "ask": "¿Por qué en el congelador?"
+        },
+        {
+          "tag": "Mensaje de la expareja",
+          "text": "Enviado a las 2:10 de la madrugada: «Lo vi».",
+          "ask": "¿Qué le contestaste?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La expareja te devolvió el «me gusta» en una foto tuya de 2013.",
+          "ask": "¿Qué foto es y qué sale en ella?"
+        },
+        {
+          "text": "Una emisora local se enteró de la supuesta caída de internet y quiere entrevistar a quien dio el aviso.",
+          "ask": "¿Qué dices en directo?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-015",
+      "title": "En la boda de al lado",
+      "charge": "Se sentaron en la fila equivocada en una boda y terminaron en el cortejo nupcial.",
+      "brief": "Se sentaron en primera fila y enseguida les repartieron una flor para el ojal y un ramo. Ya entregaron las fotos: ustedes salen en cuarenta y siete.",
+      "place": "Granero Hollyhock, jardín de la ceremonia",
+      "time": "Sábado, 16 h",
+      "known": [
+        "La invitación que traían era para la boda de al lado.",
+        "Uno de ustedes pronunció un brindis.",
+        "La novia creía que venían de Ohio y eran familia del novio."
+      ],
+      "questions": [
+        "¿Qué te dijo el acomodador?",
+        "¿Qué sostenías durante los votos?",
+        "¿Dónde te pusiste en las fotos?",
+        "¿Qué decía tu brindis sobre el novio?",
+        "¿Con quién bailaste?",
+        "¿Qué regalo dejaron en la mesa?"
+      ],
+      "followUps": [
+        "¿Cómo llamaste a la novia?",
+        "¿Qué fue lo primero que comiste?",
+        "¿Quién se dio cuenta de que era la boda equivocada?",
+        "¿Qué pasó con los anillos?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cojín de anillos",
+          "text": "Un cojín de anillos, todavía en su guantera, con un hilo suelto y sin anillo.",
+          "ask": "¿Quién tenía el anillo y cuándo?"
+        },
+        {
+          "tag": "Tarjeta de mesa",
+          "text": "Una tarjeta que dice «Pariente de Ohio y acompañante». En el lugar reservado hay dos tenedores.",
+          "ask": "¿Quién se sentó como acompañante?"
+        },
+        {
+          "tag": "Video del brindis",
+          "text": "En el video del brindis dices: «Conozco a este hombre de muchos veranos y muchos inviernos». Está lloviendo.",
+          "ask": "¿Qué anécdota contaste y en qué época del año pasó?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El novio les ha pedido que apadrinen a su primer hijo.",
+          "ask": "¿Qué le prometes a la criatura?"
+        },
+        {
+          "text": "La pareja que sí les mandó una invitación a su boda ya vio las fotos de la otra.",
+          "ask": "¿Qué excusa les das?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-016",
+      "title": "Agua bendita",
+      "charge": "Rompieron un inodoro ajeno y culparon a un fantasma; la familia llamó a un sacerdote.",
+      "brief": "La cena en casa de los Vásquez terminó con el pasillo inundado: ustedes dijeron que sintieron aire helado, oyeron un gemido y vieron moverse sola la palanca del inodoro. El sacerdote llega el jueves.",
+      "place": "Casa de los Vásquez, baño de arriba",
+      "time": "Sábado, 21:40 h",
+      "known": [
+        "El brazo del flotador estaba partido en dos.",
+        "Dijeron que el fantasma era de un menor de 1890.",
+        "El señor Vásquez se ha mudado al garaje."
+      ],
+      "questions": [
+        "¿Quién lo rompió?",
+        "¿Cómo se llama el fantasma?",
+        "¿Cómo sonaba el gemido?",
+        "¿Qué dijo el fantasma, según contaste?",
+        "¿Con qué pararon el agua?",
+        "¿Qué le dijiste al sacerdote por teléfono?"
+      ],
+      "followUps": [
+        "¿De qué murió el fantasma?",
+        "¿Dónde está la pieza que falta?",
+        "¿Qué hicieron con las toallas de invitados?",
+        "¿Qué detalle añadió tu cómplice a la historia que no te gustó?"
+      ],
+      "evidence": [
+        {
+          "tag": "Flotador de cisterna",
+          "text": "Una boya de plástico en el bolsillo de tu chaqueta, todavía húmeda.",
+          "ask": "¿Por qué te la llevaste a casa?"
+        },
+        {
+          "tag": "Atado de salvia",
+          "text": "La señora Vásquez compró salvia y velas y les dejó el recibo de 94 dólares en el buzón.",
+          "ask": "¿Quién paga los 94 dólares, según tú?"
+        },
+        {
+          "tag": "Página de diario",
+          "text": "Por debajo de la puerta del baño de los Vásquez apareció una hoja manchada de té, escrita con letra de otra época.",
+          "ask": "¿Qué dice y quién la escribió?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "El sacerdote llegó antes de tiempo con un amigo plomero. El plomero quiere revisar el inodoro.",
+          "ask": "¿Cómo frenas al plomero?"
+        },
+        {
+          "text": "El sacerdote dice que de verdad hay algo en las tuberías y necesita que ustedes dos den su testimonio.",
+          "ask": "¿Qué le dices al sacerdote que viste?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-017",
+      "title": "Una vuelta con Norm",
+      "charge": "Se subieron al auto equivocado y se pasaron el día haciendo recados con el conductor.",
+      "brief": "Norm Haverford estaba estacionado frente a una farmacia: ustedes se subieron al asiento de atrás y le dijeron que arrancara. Arrancó. Seis horas después lo habían ayudado a devolver una lámpara y a recoger un gato.",
+      "place": "El sedán de Norm, por toda la ciudad",
+      "time": "Sábado, de 10 a 16 h",
+      "known": [
+        "Norm creyó que ustedes venían de una aplicación de viajes que ni siquiera tiene instalada.",
+        "Gracias a ustedes, la tienda aceptó la lámpara y le dio a Norm un vale por su valor.",
+        "La esposa de Norm ahora los espera el domingo."
+      ],
+      "questions": [
+        "¿Quién se pasó adelante en la primera parada?",
+        "¿Qué preguntó Norm primero?",
+        "¿Qué dijiste para que aceptaran la lámpara?",
+        "¿Cómo se llama el gato?",
+        "¿Dónde almorzaron y quién pagó?",
+        "¿Cuándo te diste cuenta de que se habían subido al auto equivocado?"
+      ],
+      "followUps": [
+        "¿Qué les confió Norm en el lavadero de autos?",
+        "¿Con quién de ustedes se lleva mejor Norm y por qué?",
+        "¿Qué te llevaste de recuerdo?",
+        "¿Qué le dijiste a tu chofer de verdad?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tira de recibos",
+          "text": "Un metro de recibos: arena para gatos, pilas, una bolsa de regaliz y una tarjeta de cumpleaños «para mamá».",
+          "ask": "¿La mamá de quién, y qué escribiste dentro?"
+        },
+        {
+          "tag": "Copia de llave",
+          "text": "Una llave de casa recién hecha, con un llavero en forma de pez, hallada en el bolsillo de tu cómplice.",
+          "ask": "¿De quién es la casa que abre esa llave?"
+        },
+        {
+          "tag": "Queja del chofer",
+          "text": "Su chofer de verdad esperó 40 minutos y dice que lo saludaron desde un auto que pasaba.",
+          "ask": "¿Qué querías decir con ese saludo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Norm ya tiene una lista de pendientes para el próximo sábado. Hay que mover un piano.",
+          "ask": "¿Qué excusa le das a Norm para no ir?"
+        },
+        {
+          "text": "La hija de Norm ha llamado para preguntar por qué salen ustedes en el calendario familiar.",
+          "ask": "¿Qué le dices?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-018",
+      "title": "Noventa y subiendo",
+      "charge": "Se empezaron a reír en un retiro de silencio y les contagiaron la risa a las noventa personas.",
+      "brief": "El tercer día del retiro en el Centro Aguas Quietas era de silencio absoluto. A las 7:14 se oyó un ruido en su rincón, la risa se extendió por toda la sala y de nada sirvió tocar el gong.",
+      "place": "Centro Aguas Quietas, sala principal",
+      "time": "Día tres, 7:14 h",
+      "known": [
+        "El voto de silencio le costó 900 dólares a cada participante.",
+        "La maestra a cargo salió de la sala llorando de risa.",
+        "Firmaron un compromiso de no mirarse a los ojos."
+      ],
+      "questions": [
+        "¿Qué objeto o ruido te provocó la risa?",
+        "¿Quién se rio primero?",
+        "¿Cómo intentaste parar?",
+        "¿Cuáles fueron las primeras palabras de la maestra en tres días?",
+        "¿Qué llevabas en los pies?",
+        "¿Qué había en el tazón del desayuno que te hacía reír con solo mirarlo?"
+      ],
+      "followUps": [
+        "¿Quién se molestó y qué anotó?",
+        "¿Cuánto duró?",
+        "¿Qué ruido hizo tu cómplice?",
+        "¿Qué hicieron con el gong?"
+      ],
+      "evidence": [
+        {
+          "tag": "Nota doblada",
+          "text": "Una nota pasada en silencio a tu cómplice dice: «Mira sus calcetines».",
+          "ask": "¿De quién eran los calcetines y qué tenían de raro?"
+        },
+        {
+          "tag": "Cojín de meditación",
+          "text": "Dentro de un cojín de meditación apareció una bolsita de broma que suena como un pedo al sentarse. No se sabe de dónde salió.",
+          "ask": "¿Quién lo llevó?"
+        },
+        {
+          "tag": "Reembolsos",
+          "text": "Cuarenta participantes quieren su dinero de vuelta. Cincuenta quieren contratarlos para el mes que viene.",
+          "ask": "¿Qué ofrecen el mes que viene?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La maestra ha decidido que la risa ya forma parte de la práctica y quiere que la dirijan ustedes.",
+          "ask": "¿Cómo la provocas a propósito?"
+        },
+        {
+          "text": "Un monje invitado de otro centro no ha parado de reír desde el domingo.",
+          "ask": "¿Qué le dices para que pare?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-019",
+      "title": "Quedó perfecto",
+      "charge": "Le dijeron al peluquero que el corte quedó perfecto y después intentaron que le clausuraran el local.",
+      "brief": "En la peluquería de Sal sonrieron, dejaron un treinta por ciento de propina y dijeron «Perfecto». A las cuatro ya habían presentado una denuncia ante el departamento de salud y una petición con once firmas.",
+      "place": "Peluquería de Sal, calle Mayor",
+      "time": "Sábado, de 13 a 16 h",
+      "known": [
+        "Uno de ustedes sigue usando gorro dentro de casa.",
+        "Una de las once firmas es de un perro.",
+        "Sal ha enmarcado la propina."
+      ],
+      "questions": [
+        "¿Cuál de ustedes se cortó el pelo?",
+        "¿Qué corte pidieron?",
+        "¿Qué corte les hizo Sal en realidad?",
+        "¿Qué dijiste en la denuncia al departamento de salud?",
+        "¿Cómo consiguieron las firmas?",
+        "¿Qué le dijiste a Sal cuando volvieron?"
+      ],
+      "followUps": [
+        "¿Qué dijo tu cómplice al verlo?",
+        "¿Con qué intentaron arreglarlo?",
+        "¿Qué estaban dando en la televisión de la peluquería?",
+        "¿De quién era la undécima firma?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bolsa con pelo",
+          "text": "Una bolsita con pelo marcada «PRUEBA». Lleva un mechón disparejo pegado con cinta a una regla.",
+          "ask": "¿Cuánto mide el mechón?"
+        },
+        {
+          "tag": "Pancarta",
+          "text": "Una pancarta hecha con una caja de cereal: «EL LADO IZQUIERDO ES UNA MENTIRA».",
+          "ask": "¿Qué le pasa al lado izquierdo?"
+        },
+        {
+          "tag": "Agenda de citas",
+          "text": "Tienes otra cita con Sal dentro de tres semanas, anotada de tu puño y letra.",
+          "ask": "¿Por qué pediste otra cita?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Sal se jubila y quiere que el local lo lleven ustedes, ya que les importa tanto.",
+          "ask": "¿Qué cambias primero?"
+        },
+        {
+          "text": "El departamento de salud va a inspeccionar la peluquería. Sal les pidió que respondan por él ante los inspectores.",
+          "ask": "¿Qué dices sobre Sal?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-020",
+      "title": "Hasta que el quiosco nos separe",
+      "charge": "Fingieron ser un matrimonio para quitarse de encima a un vendedor y ahora el quiosco es suyo.",
+      "brief": "Al vendedor de fundas para celular de Northgate le dijeron «De la plata se encarga mi pareja». El vendedor se encargó de conseguir las dos firmas. Abren el lunes.",
+      "place": "Centro comercial Northgate, pasillo central",
+      "time": "Domingo, 14:30 h",
+      "known": [
+        "El contrato tiene una cláusula sobre un masajeador de cabeza con calor.",
+        "Le dieron la fecha de su aniversario.",
+        "La gerencia del centro comercial les envió una cesta de fruta de bienvenida."
+      ],
+      "questions": [
+        "¿Qué fecha de aniversario dijiste?",
+        "¿Quién de ustedes dijiste que manejaba el dinero y por qué?",
+        "¿Qué demostración te hizo el vendedor?",
+        "¿Cuántas fundas venían con el quiosco y qué dibujo tenía la más fea?",
+        "¿Qué hay pintado ahora en un costado del quiosco?",
+        "¿Quién trabaja el lunes por la mañana?"
+      ],
+      "followUps": [
+        "¿Qué apodo cariñoso usaste con tu media naranja?",
+        "¿Cómo dijiste que se conocieron?",
+        "¿Qué dijo el vendedor sobre su matrimonio?",
+        "¿Qué es lo que más se ha vendido hasta ahora?"
+      ],
+      "evidence": [
+        {
+          "tag": "Dedo verde",
+          "text": "Dos anillos de una máquina de 25 centavos. Uno dejó una marca verde en el dedo.",
+          "ask": "¿Quién compró los anillos y cuándo?"
+        },
+        {
+          "tag": "Recibo de loción",
+          "text": "Un recibo por 300 dólares de loción de sal marina, cargado a una nueva cuenta conjunta.",
+          "ask": "¿Por qué abrieron una cuenta conjunta?"
+        },
+        {
+          "tag": "Letrero del puesto",
+          "text": "Un letrero pintado a mano que encargaron para el puesto: «EMPRESA FAMILIAR DESDE EL DOMINGO».",
+          "ask": "¿A quién se le ocurrió el lema?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Sus parejas de verdad han pasado por delante del quiosco y han visto el letrero.",
+          "ask": "¿Qué les dices?"
+        },
+        {
+          "text": "El vendedor dice que el contrato incluye un segundo quiosco si el matrimonio dura un mes.",
+          "ask": "¿Qué prueba presentan de que siguen siendo un matrimonio?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-021",
+      "title": "Igualmente",
+      "charge": "El camarero les dijo «Buen provecho», ustedes respondieron «Igualmente» y se pusieron a trabajar ahí para arreglarlo.",
+      "brief": "Marco se quedó callado un segundo; a la mañana siguiente ustedes ya estaban pidiendo trabajo en Bella Notte. El plan solo funciona si Marco viene a almorzar en su día libre.",
+      "place": "Bella Notte, sección 4",
+      "time": "Viernes, 20:02 h, y desde entonces",
+      "known": [
+        "Llevan tres semanas haciendo turnos dobles.",
+        "En todo ese tiempo, durante el turno no han podido sentarse a comer ahí ni una sola vez.",
+        "Marco no recuerda el incidente."
+      ],
+      "questions": [
+        "¿Cuál de ustedes lo dijo?",
+        "¿Qué pediste aquella noche?",
+        "¿Qué pusiste en la solicitud de empleo?",
+        "¿Cómo piensas conseguir que te toque atender la mesa de Marco?",
+        "¿Qué ropa llevas al trabajo?",
+        "¿Qué dijo Marco en tu primer día?"
+      ],
+      "followUps": [
+        "¿Cuál ha sido la mesa más difícil que te tocó atender?",
+        "¿Qué has roto?",
+        "¿Qué le dijiste al gerente que querías lograr en este trabajo?",
+        "¿Cuánto has sacado en propinas?"
+      ],
+      "evidence": [
+        {
+          "tag": "Libreta de pedidos",
+          "text": "Una hoja de la libreta dice: «FASE 3: que Marco se siente. Que pida. Decirle “buen provecho” A ÉL».",
+          "ask": "¿Cuáles son las fases uno y dos?"
+        },
+        {
+          "tag": "Placa de empleado",
+          "text": "Una placa que dice «Aprendiz del mes», con una calcomanía de una albóndiga sonriente.",
+          "ask": "¿Qué hiciste para ganártela?"
+        },
+        {
+          "tag": "Mancha de vino",
+          "text": "Una salpicadura roja que cruza una camisa blanca, un panel del techo y el peluquín de un cliente habitual.",
+          "ask": "¿Qué le pasó al peluquín?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Marco ha renunciado y se ha ido a un restaurante en la otra punta de la ciudad.",
+          "ask": "Si vas al otro restaurante, ¿qué dices para que te den trabajo?"
+        },
+        {
+          "text": "Marco por fin se ha sentado como cliente. Ya pidió y te está esperando.",
+          "ask": "¿Qué dices al dejar el plato en la mesa?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    }
+  ]
+}

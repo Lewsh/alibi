@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "fr",
+  "category": "afterdark",
+  "pack": "afterdark",
+  "cases": [
+    {
+      "id": "afterdark-001",
+      "title": "Tenue trop correcte",
+      "charge": "Vous vous êtes fait expulser d'un camping naturiste pour excès de vêtements.",
+      "brief": "La direction des Cigales signale deux personnes en doudoune, pantalon de ski et, pour l'une, cagoule. Les autres résidents se sont sentis observés par tant de tissu.",
+      "place": "Les Cigales, le terrain de pétanque",
+      "time": "Samedi, 12 h 40, 33 degrés",
+      "known": [
+        "Vous avez signé la fiche d'adhésion sans la lire.",
+        "L'un de vous a gardé son écharpe au bord du jacuzzi.",
+        "À l'accueil, on vous a tendu une serviette et vous en avez demandé une deuxième."
+      ],
+      "questions": [
+        "Qu'est-ce qui vous a poussés à vous inscrire ?",
+        "Combien de couches portiez-vous chacun ?",
+        "Quel vêtement avez-vous refusé d'enlever ?",
+        "Que vous a dit le directeur ?",
+        "De quoi avez-vous parlé avec le couple de la pétanque ?",
+        "Où avez-vous déjeuné ?"
+      ],
+      "followUps": [
+        "Que pensiez-vous que la brochure vantait ?",
+        "Qui de vous a failli céder ?",
+        "Qui a fait un malaise à cause de la chaleur, et sur qui ?",
+        "Qu'aviez-vous mis dans votre sac de plage ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carte d'adhérent",
+          "text": "La photo de la carte montre l'un de vous en col roulé, avec « EN ATTENTE » tamponné très fort.",
+          "ask": "Que s'est-il passé au moment de la photo ?"
+        },
+        {
+          "tag": "Ticket d'équipement",
+          "text": "Des sous-vêtements thermiques et des chaufferettes ont été achetés en route, en juillet.",
+          "ask": "Qui a tenu à prendre des chaufferettes ?"
+        },
+        {
+          "tag": "Lettre d'un résident",
+          "text": "Un retraité, Raymond, écrit : « On n'avait pas fixé une fermeture éclair avec autant d'intensité depuis des années. »",
+          "ask": "Qu'est-ce que Raymond vous a demandé sur votre fermeture ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le camping vous reprendra si vous venez à l'apéro collectif dans l'esprit de la maison.",
+          "ask": "Qu'apportez-vous, et où allez-vous le poser ?"
+        },
+        {
+          "text": "Votre patron est adhérent et a reconnu votre voix à travers la cagoule.",
+          "ask": "Quelle est votre version pour lundi ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-002",
+      "title": "Le Discours",
+      "charge": "Vous vous êtes invités au mariage d'un ex et avez porté un toast ovationné debout.",
+      "brief": "Les invités parlent d'un discours émouvant, précis et beaucoup trop renseigné. Le marié en a demandé une copie. La mariée n'a pas quitté son mari des yeux depuis.",
+      "place": "Grange des Berges, table d'honneur",
+      "time": "Samedi, 19 h 30",
+      "known": [
+        "Votre invitation était adressée à quelqu'un d'autre.",
+        "Le discours a évoqué une tache de naissance, puis est passé très vite à autre chose.",
+        "L'un de vous a pleuré dans la corbeille à pain."
+      ],
+      "questions": [
+        "C'est l'ex de qui ?",
+        "Comment commençait le discours ?",
+        "Quel détail intime avez-vous failli dire à voix haute ?",
+        "Qui tenait le micro ?",
+        "Qu'est-ce que l'ex vous a articulé en silence ?",
+        "À quelle table étiez-vous assis ?"
+      ],
+      "followUps": [
+        "Quel surnom vous a échappé ?",
+        "Qui de vous a été invité à danser, et par qui ?",
+        "Qu'a chuchoté la mère du marié ?",
+        "Qu'avez-vous rapporté chez vous de la table des cadeaux ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fiches bristol",
+          "text": "Vos fiches portent « NE PAS parler d'Ibiza », souligné, suivi d'un long récit d'Ibiza.",
+          "ask": "Que s'est-il passé à Ibiza ?"
+        },
+        {
+          "tag": "Note du bar",
+          "text": "Six verres de courage sur la même note, au nom de « Ami du témoin, paraît-il ».",
+          "ask": "Qui a dit que vous étiez l'ami du témoin ?"
+        },
+        {
+          "tag": "Film du mariage",
+          "text": "La caméra s'attarde neuf secondes sur le visage de l'ex pendant votre phrase « et ces mains ».",
+          "ask": "Que disiez-vous à propos des mains ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Les mariés veulent que vous redonniez le même discours à leur premier anniversaire.",
+          "ask": "Qu'allez-vous couper cette fois ?"
+        },
+        {
+          "text": "Le marié dit avoir déjà entendu cette histoire, et dans sa version, c'est vous qui pleurez.",
+          "ask": "Que s'est-il vraiment passé dans la version du marié ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-003",
+      "title": "Mauvaise conversation",
+      "charge": "Vous avez envoyé au groupe d'amis une capture d'écran où vous parlez tous les deux du groupe.",
+      "brief": "À 23 h 52, « LES ROIS DE L'APÉRO » a reçu une capture classant ses sept membres. Trois sont partis. Un a remplacé la photo du groupe par un numéro de classement.",
+      "place": "Votre canapé, un seul téléphone",
+      "time": "Mardi, 23 h 52",
+      "known": [
+        "La capture montre une batterie à 4 pour cent.",
+        "Un des membres est classé « gentil mais beaucoup ».",
+        "Le message a été effacé après neuf lectures, dans un groupe de sept."
+      ],
+      "questions": [
+        "Qui était dans le bas du classement ?",
+        "Qui l'a envoyé, et depuis le téléphone de qui ?",
+        "Quelle a été la première réponse ?",
+        "Pour quoi avez-vous fait passer ce classement ?",
+        "Comment appeliez-vous Julie sur la capture ?",
+        "Qu'avez-vous grignoté en attendant les réactions ?"
+      ],
+      "followUps": [
+        "Qui de vous a écrit la ligne la plus méchante ?",
+        "Qui sont les deux lecteurs en trop ?",
+        "Qu'avez-vous envoyé ensuite pour rattraper le coup ?",
+        "Sur quels critères se faisait le classement ?"
+      ],
+      "evidence": [
+        {
+          "tag": "En train d'écrire",
+          "text": "Un des membres a « écrit » pendant quarante et une minutes pour n'envoyer que « ok super ».",
+          "ask": "C'était qui, et que lui avez-vous écrit en privé ?"
+        },
+        {
+          "tag": "Bon massage",
+          "text": "Vous avez offert un massage d'excuses à l'ami le moins bien classé. C'est pour une personne, trente minutes.",
+          "ask": "À qui l'avez-vous donné, et qu'a répondu cette personne ?"
+        },
+        {
+          "tag": "Bloc-notes",
+          "text": "Un brouillon dans vos notes s'intitule « Explication v6 (celle du piratage) ».",
+          "ask": "Que raconte la version six ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le groupe a créé une conversation sans vous, et quelqu'un vous y a ajoutés par erreur.",
+          "ask": "Qu'avez-vous eu le temps de lire ?"
+        },
+        {
+          "text": "Brunch dimanche, placement imposé : vous êtes tous les deux à la table de la personne classée dernière.",
+          "ask": "Que dites-vous en premier ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-004",
+      "title": "Occupé",
+      "charge": "Vous avez profité du jacuzzi des voisins pendant quatre mois, et la maison n'était pas vide.",
+      "brief": "Les Lemoine étaient censés passer l'hiver à Arcachon. Ils étaient à l'étage, lumières éteintes, trop polis pour dire quoi que ce soit, avec une bonne vue.",
+      "place": "La terrasse arrière des Lemoine",
+      "time": "Mercredi et samedi, 22 h",
+      "known": [
+        "Vos peignoirs sont accrochés près de leur baie vitrée.",
+        "Une bougie et une enceinte ont été trouvées sous la bâche.",
+        "Mme Lemoine connaît les petits noms que vous vous donnez."
+      ],
+      "questions": [
+        "Qu'est-ce qui vous faisait croire à leur absence ?",
+        "Qu'écoutiez-vous sur l'enceinte ?",
+        "Comment vous appelez-vous, là-dedans ?",
+        "Qu'avez-vous dit sur les Lemoine en trempant ?",
+        "Qu'apportiez-vous à grignoter ?",
+        "Comment passiez-vous la clôture ?"
+      ],
+      "followUps": [
+        "Qui de vous a fait du karaoké, et sur quelle chanson ?",
+        "Qu'avez-vous emprunté dans leur frigo ?",
+        "Quelle dispute ont-ils entendue deux fois ?",
+        "Qu'avez-vous fait quand une lumière s'est allumée à l'étage ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carte sous la porte",
+          "text": "« Nous pensons que vous devriez le dire à votre mère. Vous savez quoi. » Signé : les Lemoine.",
+          "ask": "Qu'est-ce que vous devriez dire à votre mère ?"
+        },
+        {
+          "tag": "Note de chlore",
+          "text": "Les Lemoine détaillent quatre mois de produits d'entretien, plus une ligne « bouchons d'oreilles ».",
+          "ask": "Qu'essayaient-ils de ne pas entendre ?"
+        },
+        {
+          "tag": "Maillot de bain",
+          "text": "Un maillot à motif de petits piments a été retrouvé dans leur filtre.",
+          "ask": "À qui est ce maillot, et comment êtes-vous rentrés ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Vous manquez aux Lemoine. Ils vous attendent le samedi, avec eux dedans.",
+          "ask": "Quelle excuse avez-vous trouvée pour ce samedi ?"
+        },
+        {
+          "text": "M. Lemoine tient un journal de vos conversations et voudrait connaître la fin de l'une d'elles.",
+          "ask": "Comment finissait cette histoire ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-005",
+      "title": "Rappel aux Glycines",
+      "charge": "Vous avez envoyé un strip-teaseur d'enterrement de vie de jeune fille en maison de retraite, et on l'a redemandé.",
+      "brief": "Le « Brigadier Tonnerre » s'est présenté aux Glycines à 14 h avec son radiocassette. Il a trouvé vingt-six résidents et une liste d'attente. La future mariée attend toujours.",
+      "place": "Résidence Les Glycines, salle d'activités",
+      "time": "Samedi, 14 h",
+      "known": [
+        "Le bon de réservation donne pour adresse le numéro de chambre d'une grand-mère.",
+        "Une résidente, Yvette, lui a demandé ses papiers et une deuxième chanson.",
+        "Le programme d'animation affiche désormais « Tonnerre, le jeudi »."
+      ],
+      "questions": [
+        "Qui a saisi l'adresse ?",
+        "Combien avez-vous payé, et avec la carte de qui ?",
+        "Qu'avez-vous dit à la future mariée ?",
+        "Quelle était la première chanson ?",
+        "Où étiez-vous assis pendant le numéro ?",
+        "Qu'est-ce que Mamie lui a glissé en pourboire ?"
+      ],
+      "followUps": [
+        "Quelle personne de la résidence s'est jointe au numéro ?",
+        "Qu'a dit l'infirmière à propos de la tension ?",
+        "Qu'avez-vous proposé à la future mariée à la place ?",
+        "Qu'est-ce que Tonnerre vous a demandé ensuite ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Facture",
+          "text": "« Brigadier Tonnerre, 90 min avec rappel » : la dépense a été validée deux fois depuis votre téléphone.",
+          "ask": "Pourquoi l'avoir validée deux fois ?"
+        },
+        {
+          "tag": "Carton de loto",
+          "text": "Dans votre sac ou portefeuille : un carton de loto avec un billet agrafé sur la case du milieu.",
+          "ask": "Comment en êtes-vous venus à jouer ?"
+        },
+        {
+          "tag": "Avis d'un résident",
+          "text": "« Mieux que l'accordéoniste. Les deux qui l'ont réservé avaient l'air tendus, puis très détendus. »",
+          "ask": "Qu'est-ce qui vous a détendus ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La future mariée a débarqué aux Glycines et Yvette refuse de partager.",
+          "ask": "Quel arrangement avez-vous trouvé entre elles ?"
+        },
+        {
+          "text": "Le Brigadier Tonnerre dit avoir été embauché à temps plein et vous veut comme agents.",
+          "ask": "Quel est son nouveau nom de scène pour le troisième âge ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-006",
+      "title": "Par sa propre fenêtre",
+      "charge": "Vous avez fui à l'aube par la fenêtre pour éviter un au revoir gênant, depuis votre propre appartement.",
+      "brief": "Une voisine a vu l'un de vous atterrir dans les hortensias à 6 h 10, chaussures à la main. L'autre était encore à l'intérieur, en train de préparer deux cafés.",
+      "place": "Appartement 2C, fenêtre côté cour",
+      "time": "Dimanche, 6 h 10",
+      "known": [
+        "Le bail est au nom de la personne qui a sauté.",
+        "Un mot sur l'oreiller disait : « C'était sympa. Claque la porte. »",
+        "La personne qui a sauté a patienté deux heures dans une station-service."
+      ],
+      "questions": [
+        "Qui de vous est passé par la fenêtre ?",
+        "Avec quoi avez-vous écrit le mot ?",
+        "Qu'avez-vous fait la veille au soir ?",
+        "Qu'avez-vous raconté à l'employé de la station-service ?",
+        "Qu'avez-vous oublié qui vous a trahis ?",
+        "Comment s'est faite la rentrée dans l'appartement ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous dit en vous revoyant ?",
+        "Qu'avez-vous acheté à la station-service ?",
+        "Quelle chaussure n'a pas survécu ?",
+        "Pour qui était vraiment le deuxième café ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Hortensias",
+          "text": "Le propriétaire a trouvé une forme humaine dans les massifs et une chaussette à motif de petits saucissons.",
+          "ask": "À qui est la chaussette ?"
+        },
+        {
+          "tag": "Historique VTC",
+          "text": "Une course a été commandée de chez vous à chez vous, avec un arrêt de deux heures.",
+          "ask": "Qu'avez-vous fait pendant l'arrêt ?"
+        },
+        {
+          "tag": "Assistant vocal",
+          "text": "Historique de l'enceinte : « Ajoute à la liste : la bonne crème pour le café, on reste peut-être. »",
+          "ask": "Qui l'a dit, et que voulait dire « rester » ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'autre aussi est passé par une fenêtre, et vous vous êtes retrouvés à la station-service.",
+          "ask": "Que vous êtes-vous dit à la pompe ?"
+        },
+        {
+          "text": "Votre propriétaire ajoute au bail une clause interdisant les sorties par la fenêtre et veut comprendre.",
+          "ask": "Quel est le motif officiel ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-007",
+      "title": "Quarante Julien",
+      "charge": "Vous avez monté un faux speed dating pour retrouver un certain Julien.",
+      "brief": "L'affiche disait : « Julien uniquement. Vous savez pourquoi. » Quarante Julien se sont présentés au Héron Pompette. Plusieurs disent ignorer pourquoi et être venus quand même.",
+      "place": "Le Héron Pompette, arrière-salle",
+      "time": "Jeudi, de 19 h à 23 h",
+      "known": [
+        "Vous saviez de lui : « beaux avant-bras, possède une échelle ».",
+        "Chaque Julien a reçu un autocollant numéroté.",
+        "L'un de vous donnait un coup de sifflet toutes les quatre minutes."
+      ],
+      "questions": [
+        "Que s'est-il passé le soir de la première rencontre avec Julien ?",
+        "Qui de vous le recherche ?",
+        "Quelle question posiez-vous à chaque Julien ?",
+        "Quel numéro était le meilleur ?",
+        "Quel motif avez-vous donné aux Julien ?",
+        "Qu'avez-vous bu pour tenir ?"
+      ],
+      "followUps": [
+        "Qu'est-ce que le Julien numéro 17 avait apporté en cadeau ?",
+        "Pour qui a craqué l'autre ?",
+        "Quel détail sur Julien aviez-vous mal retenu ?",
+        "Combien demandiez-vous à l'entrée ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Grille de notes",
+          "text": "Les avant-bras sont notés sur dix. Le Julien 23 a un dix, un cercle et un numéro écrit au rouge à lèvres.",
+          "ask": "À qui est le rouge à lèvres ?"
+        },
+        {
+          "tag": "Photo d'échelle",
+          "text": "Un Julien a envoyé une photo de lui sur une échelle, légendée « c'est ça que tu voulais dire ».",
+          "ask": "Qu'avez-vous répondu ?"
+        },
+        {
+          "tag": "Veste en jean",
+          "text": "Vous trimballez une veste d'homme taille L, avec un ticket pour des grilles de gouttière.",
+          "ask": "D'où vient la veste ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le vrai Julien s'appelle en fait Jules et n'a pas quitté le comptoir de la soirée.",
+          "ask": "Qu'est-ce qu'il vous a entendus dire ?"
+        },
+        {
+          "text": "Les Julien ont créé un groupe et préparent des retrouvailles, avec vous comme hôtes.",
+          "ask": "Quel est le thème ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-008",
+      "title": "La clé est partie",
+      "charge": "Vous vous êtes retrouvés menottés l'un à l'autre à une fête, et la clé est partie avec un magicien.",
+      "brief": "Le Grand Vincenzo vous a attachés à 22 h pour un tour, a pris un autre contrat et filé à Mulhouse. Cela fait trente-neuf heures.",
+      "place": "Un anniversaire, puis partout",
+      "time": "Depuis samedi, 22 h",
+      "known": [
+        "Vous êtes allés travailler ensemble lundi.",
+        "Un pull a été recoupé en vêtement pour deux.",
+        "L'organisation des toilettes prévoit du chant."
+      ],
+      "questions": [
+        "Quels poignets sont menottés ?",
+        "Que chantez-vous aux toilettes ?",
+        "Qui a dormi côté bord du lit ?",
+        "Qu'avez-vous dit à votre chef ?",
+        "Avec quoi avez-vous essayé de couper la chaîne ?",
+        "Qu'avez-vous mangé, chacun d'une main ?"
+      ],
+      "followUps": [
+        "Qui de vous avait un rendez-vous galant ce soir-là, et comment ça s'est passé ?",
+        "Qu'avez-vous appris sur l'autre que vous regrettez ?",
+        "Comment avez-vous géré les pantalons ?",
+        "Qu'a dit le serrurier en les voyant ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Ticket de bricolage",
+          "text": "Vous avez acheté en une fois un coupe-boulon, un rideau de douche et un deuxième oreiller.",
+          "ask": "À quoi devait servir le rideau ?"
+        },
+        {
+          "tag": "Texto du rencard",
+          "text": "Message reçu : « J'avais dit viens avec qui tu veux. Je ne pensais pas que ce serait attaché à toi. »",
+          "ask": "Comment s'est passé ce dîner à trois ?"
+        },
+        {
+          "tag": "Message du magicien",
+          "text": "Vincenzo, depuis un routier : « Dites le mot que je vous ai appris. Vous vous rappelez le mot, hein ? »",
+          "ask": "C'est quoi, le mot ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Les menottes sont un jouet avec un bouton d'ouverture, et il y en avait un depuis le début.",
+          "ask": "Qui de vous connaissait l'existence du bouton ?"
+        },
+        {
+          "text": "Le retour de Vincenzo est repoussé après les retrouvailles de lycée de l'un de vous, vendredi.",
+          "ask": "Comment allez-vous vous présenter l'un l'autre ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-009",
+      "title": "Selfie officiel",
+      "charge": "Vous avez publié un selfie très avantageux devant la glace sur la page officielle de votre entreprise.",
+      "brief": "À 0 h 14, la page des Gouttières Sommet a publié une photo de salle de bains très ténébreuse, légendée « tu dors ? ». 6 000 partages, dont un de la mère du patron.",
+      "place": "Une salle de bains bien éclairée",
+      "time": "Vendredi, 0 h 14",
+      "known": [
+        "Vous avez tous les deux les droits d'administration de la page.",
+        "La photo inclut un stylo de l'entreprise utilisé comme accessoire.",
+        "Elle est restée en ligne cinquante minutes."
+      ],
+      "questions": [
+        "Qui est sur la photo ?",
+        "À qui était-elle destinée ?",
+        "Qui a pris le cliché ?",
+        "Quelle légende avez-vous essayée avant de publier ?",
+        "Qui s'en est aperçu en premier ?",
+        "Qu'avez-vous publié pour la recouvrir ?"
+      ],
+      "followUps": [
+        "Combien de prises a-t-il fallu ?",
+        "Qu'y avait-il sur la tringle de douche ?",
+        "Quel client a aimé la photo, et qu'a-t-il commenté ?",
+        "Qu'avez-vous dit à votre patron à 8 h ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pellicule",
+          "text": "Quarante-sept essais sont synchronisés sur le serveur de l'entreprise. Le nº 31 met en scène un tuyau de descente.",
+          "ask": "À quoi servait le tuyau ?"
+        },
+        {
+          "tag": "Chiffres des ventes",
+          "text": "Les demandes de devis ont bondi de 300 %. Neuf personnes ont demandé à avoir « celui du miroir ».",
+          "ask": "Qu'avez-vous répondu au téléphone ?"
+        },
+        {
+          "tag": "Fiche d'incident",
+          "text": "Une fiche RH remplie par l'un de vous décrit les faits comme « un essai de lumière ».",
+          "ask": "Pour quoi testiez-vous la lumière ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le patron veut la même photo sur la camionnette de l'entreprise, en très grand.",
+          "ask": "De quel côté de la camionnette, et avec quel texte ?"
+        },
+        {
+          "text": "La personne visée vient de la voir au journal télévisé et vous a envoyé un seul mot.",
+          "ask": "Quel était le mot ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-010",
+      "title": "Partie trop tôt",
+      "charge": "Vous avez organisé les obsèques d'une relation jamais officialisée, avec traiteur.",
+      "brief": "Trente personnes en noir se sont réunies à la mémoire de « Ce qu'on était avec Dylan ». Ça a duré quatre mois. Il y avait un diaporama, un plateau de crevettes et Dylan.",
+      "place": "Salle commune, résidence Les Palmiers",
+      "time": "Dimanche, 17 h",
+      "known": [
+        "Le programme dit : « partie avant d'avoir un nom ».",
+        "Dylan est venu parce qu'il a vu qu'il y avait à manger.",
+        "Une urne contenait un chargeur de téléphone."
+      ],
+      "questions": [
+        "Qui de vous fréquentait Dylan ?",
+        "Qu'y avait-il sur la dernière diapositive ?",
+        "Qui a prononcé l'éloge funèbre ?",
+        "Que disait le dernier message de Dylan ?",
+        "Qu'avez-vous brûlé ou enterré ?",
+        "Quelle chanson passait à la sortie ?"
+      ],
+      "followUps": [
+        "Qu'a dit Dylan au micro ouvert ?",
+        "Qui de vous a commandé les crevettes, et combien ?",
+        "Qui est reparti avec Dylan ?",
+        "Laquelle de ses manies a eu droit à un hommage ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carte du fleuriste",
+          "text": "Une couronne « Il n'était pas prêt pour du sérieux » vous a été facturée en deux moitiés.",
+          "ask": "Qui a écrit cette phrase ?"
+        },
+        {
+          "tag": "Sweat à capuche",
+          "text": "Un sweat d'homme exposé sur un chevalet a été retrouvé ensuite sur votre canapé, après y avoir dormi.",
+          "ask": "Qui a dormi dans le sweat ?"
+        },
+        {
+          "tag": "Registre",
+          "text": "Dylan a signé : « Belle affluence. On se voit toujours vendredi ? »",
+          "ask": "Que se passe-t-il vendredi ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Dylan a été si ému qu'il demande une vraie relation, devant tout le monde.",
+          "ask": "Qu'avez-vous répondu ?"
+        },
+        {
+          "text": "Les invités réclament des obsèques pour votre propre histoire floue. Vous savez laquelle.",
+          "ask": "De laquelle s'agit-il ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-011",
+      "title": "Don aux bonnes œuvres",
+      "charge": "Vous êtes allés prendre un bain de minuit, et vos vêtements ont été donnés à une œuvre.",
+      "brief": "Une bénévole de la collecte de vêtements a ramassé deux tas sans surveillance au bord du lac. Vous êtes rentrés à pied, chacun dans sa bâche de canoë.",
+      "place": "Lac des Plongeons, le ponton",
+      "time": "Samedi, 0 h 35",
+      "known": [
+        "Vos clés de voiture sont parties avec le pantalon.",
+        "Une patrouille vous a proposé de vous ramener, puis s'est ravisée.",
+        "À midi, vos jeans étaient en rayon à 3 euros."
+      ],
+      "questions": [
+        "Qui a eu l'idée du bain, et quel était le défi ?",
+        "Qui s'est aperçu que les vêtements avaient disparu ?",
+        "Avec quoi teniez-vous chacun votre bâche pour qu'elle ne glisse pas ?",
+        "Par quelles rues êtes-vous rentrés ?",
+        "Qui avez-vous croisé en route ?",
+        "Combien vous a coûté le rachat de vos vêtements ?"
+      ],
+      "followUps": [
+        "Qu'a dit l'agent par la vitre ?",
+        "Qui de vous a hurlé à cause d'un poisson ?",
+        "Qu'avez-vous crié au voisin ?",
+        "Quelle pièce manque encore, et qui l'a ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Étiquette friperie",
+          "text": "Une étiquette dit : « Deux tenues, humidité du lac, forte odeur de perche. Vendues en lot. »",
+          "ask": "Qu'y avait-il d'autre dans les poches ?"
+        },
+        {
+          "tag": "Caméra de porte",
+          "text": "La caméra d'un voisin montre passer deux bâches à petits pas, dont une s'arrête pour se recoiffer.",
+          "ask": "Qui s'est arrêté pour se recoiffer ?"
+        },
+        {
+          "tag": "Mot du sacristain",
+          "text": "Le sacristain écrit : « Nous avons votre portefeuille. Nous avons aussi lu la petite carte dedans. »",
+          "ask": "Que dit la petite carte ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Votre patron a acheté votre chemise et la porte à la réunion de lundi.",
+          "ask": "Comment allez-vous la récupérer ?"
+        },
+        {
+          "text": "La paroisse vous demande de défiler pour présenter la prochaine collecte de vêtements.",
+          "ask": "Quelle tenue avez-vous acceptée ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-012",
+      "title": "Pertes détaillées",
+      "charge": "Vous avez perdu au strip-poker contre une table de comptables, qui ont tout inventorié.",
+      "brief": "L'équipe fiscale du cabinet Fabre et Lenoir a encaissé vos chaussettes, ceinture, montre et une gouttière dentaire, amortissement compris. Vous êtes partis en nappe, avec un reçu.",
+      "place": "Hôtel, salle de séminaire 410",
+      "time": "Un 31 mai, 1 h",
+      "known": [
+        "Votre reçu comporte douze lignes et un sous-total.",
+        "Un des comptables n'a même pas retiré ses lunettes.",
+        "Vous aviez affirmé être « très bons aux cartes »."
+      ],
+      "questions": [
+        "Qui a proposé la partie ?",
+        "Qu'avez-vous perdu en premier ?",
+        "Quelle a été votre pire main ?",
+        "Quel comptable était le requin ?",
+        "Qu'avez-vous essayé de passer en frais ?",
+        "Que portiez-vous encore sous la nappe ?"
+      ],
+      "followUps": [
+        "À combien ont-ils estimé vos sous-vêtements ?",
+        "Qui de vous a tenté un bluff avec ses chaussures ?",
+        "À quoi correspondait le service en chambre ?",
+        "Qu'ont-ils proposé de contrôler à la place ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Page de registre",
+          "text": "On lit dans le registre : « caleçon fantaisie, motif homards, valeur vénale 40 centimes ».",
+          "ask": "À qui est le caleçon à homards ?"
+        },
+        {
+          "tag": "Ascenseur filmé",
+          "text": "La caméra de l'ascenseur vous montre avec une plante en pot stratégiquement placée entre vous.",
+          "ask": "À quel étage êtes-vous sortis, et pour aller où ?"
+        },
+        {
+          "tag": "Déclaration fiscale",
+          "text": "Une déclaration de revenus mentionne vos chaussettes comme gain d'un certain Gérald.",
+          "ask": "Qu'est-ce que Gérald compte en faire ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ils rendront tout si vous tenez leur stand au salon départemental de l'impôt.",
+          "ask": "Quel est votre costume de stand ?"
+        },
+        {
+          "text": "L'hôtel signale la disparition de la nappe et une gouttière dentaire dans le saladier de punch.",
+          "ask": "À qui était la gouttière, et comment est-elle arrivée là ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-013",
+      "title": "Même match",
+      "charge": "Vous avez matché avec la même personne et vous êtes présentés tous les deux au rendez-vous.",
+      "brief": "Camille, 31 ans, « adore la randonnée et la franchise », avait deux dîners confirmés à L'Olivier à 20 h. La salle a fourni une table, une bougie et une troisième chaise.",
+      "place": "L'Olivier, banquette d'angle",
+      "time": "Vendredi, 20 h",
+      "known": [
+        "Vos deux profils indiquent « parle couramment le second degré ».",
+        "L'un de vous avait mis une photo dont l'autre avait été découpé.",
+        "Le dessert est arrivé avec deux cuillères pour trois personnes."
+      ],
+      "questions": [
+        "Qui de vous a matché en premier ?",
+        "Quelle était votre phrase d'approche à chacun ?",
+        "Quel mensonge avez-vous servi sur votre métier ?",
+        "Lequel de vous Camille semblait préférer ?",
+        "Qu'avez-vous dit sous la table ?",
+        "Qui a payé le dîner ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous prétendu sur l'autre pour saboter sa soirée ?",
+        "Qui a obtenu un deuxième rendez-vous ?",
+        "Qu'a dit Camille en partant aux toilettes ?",
+        "Qui a envoyé en douce un « bonne nuit » depuis le parking ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Brouillon à deux",
+          "text": "Une note partagée montre un message écrit à quatre mains : « Coucou toi, pas de souci sinon, haha. »",
+          "ask": "Qui a ajouté « haha » ?"
+        },
+        {
+          "tag": "Récit du serveur",
+          "text": "Un serveur raconte que l'un de vous a donné à l'autre un coup de pied si fort que la bougie s'est éteinte.",
+          "ask": "Qu'est-ce qui venait d'être dit ?"
+        },
+        {
+          "tag": "Parfum",
+          "text": "Un échantillon entier de parfum a été vidé aux toilettes. Le sèche-mains sent encore.",
+          "ask": "Qui vaporisait, et à quel endroit ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Camille écrit : « Vous êtes en couple, ça se voit. Moi, ça me tente, et vous ? »",
+          "ask": "Qu'avez-vous répondu ?"
+        },
+        {
+          "text": "Camille tient une chronique amoureuse, et celle de ce soir évoque quelqu'un aux « mains moites ».",
+          "ask": "Qui de vous est visé, et pourquoi ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-014",
+      "title": "Le Punch spécial",
+      "charge": "Vous avez servi aux parents d'élèves un punch avec une prédiction cachée sous chaque gobelet.",
+      "brief": "La réunion sur la vente de gâteaux a duré six heures après que le trésorier a lu sa prédiction et fait sa déclaration au prof de sport. Deux slows figurent au compte rendu.",
+      "place": "Bibliothèque de l'école Jules-Ferry",
+      "time": "Mardi, de 18 h à minuit",
+      "known": [
+        "Sur le saladier, une étiquette : « Lisez le papier avant de vous resservir. »",
+        "La présidente a prononcé un discours avec une seule chaussure.",
+        "Chaque membre du comité de la kermesse a livré un secret."
+      ],
+      "questions": [
+        "Qu'avez-vous dit qu'il y avait dans le punch ?",
+        "Dans le gobelet de qui était la prédiction sur une déclaration ?",
+        "Quel est le premier secret qui a été avoué ?",
+        "Qu'a fait la présidente avec la chaussure ?",
+        "Quelle motion avez-vous votée ?",
+        "Qui avez-vous raccompagné en voiture ?"
+      ],
+      "followUps": [
+        "Quel parent a embrassé quel parent, sur la joue ?",
+        "Qu'avez-vous avoué, vous ?",
+        "Qu'a répondu le prof de sport ?",
+        "Qu'avez-vous fait inscrire au compte rendu ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Compte rendu",
+          "text": "« Sylvie propose de lever la séance à 22 h 40. Sa prédiction lui conseille d'attendre encore une heure. »",
+          "ask": "À quelle heure Sylvie est-elle enfin partie ?"
+        },
+        {
+          "tag": "Sac de courses",
+          "text": "Dans votre coffre : du jus de canneberge et une page de prédictions d'essai, toutes pour la même personne.",
+          "ask": "À qui les essais étaient-ils adressés ?"
+        },
+        {
+          "tag": "Visioconférence",
+          "text": "Le directeur, à distance, a filmé l'un de vous menant un slow sur la sonnerie d'essai de l'alarme incendie.",
+          "ask": "Qui dansait avec vous ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'association juge que ce fut sa meilleure réunion et vous nomme traiteurs à vie.",
+          "ask": "Qu'y a-t-il au menu le mois prochain ?"
+        },
+        {
+          "text": "Le trésorier veut retirer sa déclaration et vous demande d'affirmer qu'elle n'a jamais eu lieu.",
+          "ask": "Quelle histoire lui servez-vous ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-015",
+      "title": "Sans autorisation de chauffe",
+      "charge": "Vous avez photographié un calendrier de pompiers sans prévenir les pompiers.",
+      "brief": "« Caserne 9, après le service » s'est arraché en deux jours. La caserne 9 n'en a jamais entendu parler. L'homme de mars est gérant d'un magasin de pneus, sous un casque emprunté.",
+      "place": "Un garage loué, avec une échelle",
+      "time": "Un long dimanche d'octobre",
+      "known": [
+        "Les autorisations sont signées sur un carton à pizza, novembre au crayon.",
+        "Un tuyau a été emprunté dans votre propre jardin.",
+        "Novembre semble être l'un de vous deux."
+      ],
+      "questions": [
+        "Qui fait le mois de novembre ?",
+        "Avec quoi avez-vous fait la fumée ?",
+        "Que tient février ?",
+        "D'où venaient les uniformes ?",
+        "Comment avez-vous protégé les uniformes de l'huile ?",
+        "En quoi avez-vous payé les modèles ?"
+      ],
+      "followUps": [
+        "Quel mois est occupé par votre oncle ?",
+        "Qui a refusé d'enlever sa chemise ?",
+        "À quoi devait servir le calendrier, avez-vous dit aux modèles ?",
+        "Quelle photo avez-vous gardée pour vous ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Huile pour bébé",
+          "text": "Une caisse d'huile pour bébé et une machine à fumée ont été livrées chez votre mère.",
+          "ask": "Qu'avez-vous dit à votre mère ?"
+        },
+        {
+          "tag": "Le dalmatien",
+          "text": "Juillet montre un chien dont les taches ont déteint sur le torse du modèle.",
+          "ask": "Avec quoi aviez-vous peint les taches ?"
+        },
+        {
+          "tag": "Courriel du chef",
+          "text": "Le chef de caserne écrit : « Ma femme en a acheté deux. Il faut qu'on parle de mars. Elle parle beaucoup de mars. »",
+          "ask": "Que direz-vous au chef au sujet de mars ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Les vrais pompiers veulent faire l'édition suivante et demandent qui assure la direction artistique.",
+          "ask": "Qu'avez-vous promis au chef pour décembre ?"
+        },
+        {
+          "text": "L'imprimeur exige les autorisations au propre pour réimprimer. La signature de novembre a été effacée.",
+          "ask": "Que réclame novembre en échange ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-016",
+      "title": "Le Photographe",
+      "charge": "Vous avez pris la suite nuptiale en jeunes mariés, avec une troisième personne comme photographe.",
+      "brief": "Le Grand Hôtel du Lac avait prévu champagne et pétales de rose pour les heureux époux. Denis est arrivé sans appareil photo et a commandé trois petits-déjeuners.",
+      "place": "Grand Hôtel du Lac, suite 800",
+      "time": "Du vendredi soir au dimanche midi",
+      "known": [
+        "La photo de mariage montrée à l'accueil datait d'un bal de lycée.",
+        "Denis a dormi dans la baignoire.",
+        "L'hôtel a facturé en supplément une deuxième paire de peignoirs."
+      ],
+      "questions": [
+        "Qui est Denis ?",
+        "Quelle est votre chanson de mariage, avez-vous dit ?",
+        "Qui a dormi de quel côté ?",
+        "Qu'est-ce qui servait d'appareil photo à Denis ?",
+        "Que vous a demandé la réception pour le prouver ?",
+        "Qu'avez-vous mis sur la note de la chambre ?"
+      ],
+      "followUps": [
+        "Que sont devenus les pétales de rose ?",
+        "Qui de vous a embrassé l'autre devant le directeur, et combien de temps ?",
+        "Qu'est-ce que Denis a trouvé écrit sur le miroir de la salle de bains ?",
+        "Quel petit nom avez-vous inventé à l'arrivée ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fiche petit-déjeuner",
+          "text": "De la main de Denis : « Œufs pour moi. Gaufres pour les jeunes mariés, qui ne se parlent plus. »",
+          "ask": "Pourquoi ne vous parliez-vous plus ?"
+        },
+        {
+          "tag": "Femme de chambre",
+          "text": "L'étage signale un mur d'oreillers au milieu du lit, surmonté d'un petit drapeau.",
+          "ask": "Qui a franchi le mur ?"
+        },
+        {
+          "tag": "Offre anniversaire",
+          "text": "L'hôtel envoie un bon pour vos un an de mariage, adressé à vous deux et à Denis.",
+          "ask": "Que ferez-vous chacun pour cet anniversaire ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Vos vraies familles ont vu les félicitations publiées par l'hôtel et préparent une réception.",
+          "ask": "Qu'avez-vous dit à votre mère ?"
+        },
+        {
+          "text": "Denis a envoyé une facture pour ses photos, avec un seul cliché joint.",
+          "ask": "Qu'y a-t-il sur la photo ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-017",
+      "title": "Un sweat",
+      "charge": "Vous êtes entrés chez un ex pour reprendre un sweat et vous êtes repartis avec le canapé.",
+      "brief": "Brandon a retrouvé un tapis marqué et deux étiquettes de coussin. Le sweat pendait toujours au crochet près de la porte, où il n'a jamais cessé d'être.",
+      "place": "L'appartement de Brandon, 3e étage",
+      "time": "Mercredi, 21 h",
+      "known": [
+        "Un voisin a tenu la porte et s'est vu offrir une barre de céréales.",
+        "On a vu un canapé rouler sur une petite citadine, avec l'un de vous assis dessus.",
+        "À 21 h 04, vous écriviez à Brandon : « t'es chez toi ? pour rien »."
+      ],
+      "questions": [
+        "Brandon est l'ex de qui ?",
+        "Comment avez-vous descendu le canapé ?",
+        "Pourquoi ne pas avoir pris le sweat ?",
+        "Quel coussin avait encore l'étiquette du magasin ?",
+        "Où est le canapé à présent ?",
+        "Qu'est-ce que le voisin vous a demandé ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous dit sur le canapé avant de le soulever ?",
+        "Qui de vous s'est assis pour pleurer, et combien de temps ?",
+        "Qu'est-ce qui est parti d'autre de l'appartement ?",
+        "Qu'avez-vous laissé à la place ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Double de clé",
+          "text": "Un serrurier vous a fait un double, étiqueté « Chez B., urgences et aussi au cas où ».",
+          "ask": "Qu'est-ce qui compte comme « au cas où » ?"
+        },
+        {
+          "tag": "Entre les coussins",
+          "text": "Une boucle d'oreille a été trouvée entre les coussins. Elle n'est ni à Brandon ni à vous, espérez-vous.",
+          "ask": "À qui est la boucle d'oreille ?"
+        },
+        {
+          "tag": "Petite annonce",
+          "text": "En ligne à 22 h : « Canapé à donner. Beaucoup de vécu. Brandon s'abstenir. »",
+          "ask": "Qui a rédigé l'annonce ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Brandon dit qu'il détestait ce canapé et vous paie pour emporter aussi le fauteuil.",
+          "ask": "Quel est votre tarif ?"
+        },
+        {
+          "text": "La nouvelle moitié de Brandon affirme que le canapé est à elle, et elle arrive.",
+          "ask": "Que lui dites-vous au sujet du canapé ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-018",
+      "title": "Au club de lecture",
+      "charge": "Vous avez publié un roman torride sur vos voisins, et ils l'ont choisi pour leur club de lecture.",
+      "brief": "« Canicule allée des Bouleaux » met en scène Patrick et Sandrine, rebaptisés Patrice et Sandra. Les vrais vous invitent à animer la discussion sur le chapitre onze.",
+      "place": "La véranda des Perrin",
+      "time": "Premier jeudi du mois, 19 h",
+      "known": [
+        "Le héros a le même souffleur à feuilles que Patrick.",
+        "Votre nom de plume réunit votre premier animal et votre rue.",
+        "Sandrine a souligné énormément de passages."
+      ],
+      "questions": [
+        "Quel est votre nom de plume ?",
+        "Par quelle tâche ménagère commence le chapitre onze ?",
+        "Qui de vous a écrit les scènes du garage ?",
+        "Quelle est la réplique fétiche de Patrice ?",
+        "Qu'avez-vous dit penser du livre ?",
+        "Qu'avez-vous apporté au club ?"
+      ],
+      "followUps": [
+        "Qu'aviez-vous inventé qui s'est révélé vrai ?",
+        "Quel voisin fait office de méchant ?",
+        "De quel mot avez-vous beaucoup trop abusé ?",
+        "Qu'avez-vous acheté avec les droits d'auteur ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Jumelles",
+          "text": "Sur votre rebord de fenêtre, des jumelles avec un papillon adhésif : « Documentation. Pas de jugement. »",
+          "ask": "Qu'avez-vous vu qui s'est retrouvé dans le livre ?"
+        },
+        {
+          "tag": "Correction",
+          "text": "L'éditrice note : « Personne n'est aussi ému par du paillage. » L'un de vous répond : « Lui, si. »",
+          "ask": "Qui a défendu la scène du paillage ?"
+        },
+        {
+          "tag": "Lettre de Patrick",
+          "text": "Patrick écrit : « La tonte torse nu, passe encore. Ce que je digère mal, c'est la queue-de-cheval. »",
+          "ask": "Pourquoi la queue-de-cheval ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un producteur veut les droits, et Patrick et Sandrine tiennent à jouer leur propre rôle.",
+          "ask": "Sur quelle scène allez-vous les auditionner ?"
+        },
+        {
+          "text": "Un autre voisin a publié une suite. Elle parle de vous deux.",
+          "ask": "Qu'y a-t-il dans le chapitre un, à votre avis ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-019",
+      "title": "De vos propres mains",
+      "charge": "Vous avez donné des cours de massage en couple sans aucune formation, et quatre couples se sont fiancés.",
+      "brief": "« Le Doigté du destin » se réunissait dans un studio de yoga après la fermeture. Les élèves payaient 60 euros pour apprendre la Lasagne lente. Quatre bagues, une réclamation.",
+      "place": "Studio Lotus, la salle du fond",
+      "time": "Trois dimanches, 19 h",
+      "known": [
+        "Vous utilisiez de l'huile de cuisine achetée chez un grossiste.",
+        "Votre diplôme porte une gommette dorée venant d'un dentiste.",
+        "L'un de vous a fait la démonstration sur un sac de riz."
+      ],
+      "questions": [
+        "Quelles sont les étapes de la Lasagne lente ?",
+        "À quoi êtes-vous formés, avez-vous dit, et où ?",
+        "Quelle musique passiez-vous ?",
+        "Qui de vous servait de modèle pour la démonstration ?",
+        "Qu'avez-vous dit pour ouvrir le cours ?",
+        "Que disait la réclamation ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous fait quand on a parlé du nerf sciatique ?",
+        "Quel couple s'est disputé, et à propos des coudes de qui ?",
+        "Qu'avez-vous renversé, et sur qui ?",
+        "À quoi ressemblait la quatrième demande en mariage ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Plan de cours",
+          "text": "Semaine deux : « Demander d'abord où ça fait mal. Si la réponse est partout, apporter un coussin de plus. »",
+          "ask": "Combien de coussins a-t-il fallu à l'élève du tapis trois ?"
+        },
+        {
+          "tag": "Serviettes",
+          "text": "La gérante du studio signale quarante serviettes qui sentent fortement le romarin et l'ail.",
+          "ask": "Pourquoi l'huile sent-elle l'ail ?"
+        },
+        {
+          "tag": "Invitation de noces",
+          "text": "Des fiancés vous demandent de venir les « bénir avec les mains » devant le maire.",
+          "ask": "Qu'allez-vous faire pendant la cérémonie ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un spa veut franchiser votre méthode et envoie un kinésithérapeute diplômé en observation.",
+          "ask": "Qu'allez-vous montrer, et sur qui ?"
+        },
+        {
+          "text": "Un des quatre couples a rompu, et chaque moitié accuse l'un de vous, pas le même.",
+          "ask": "Que leur avez-vous dit en privé ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-020",
+      "title": "La Voix à travers le mur",
+      "charge": "Vous avez écouté le rencard de votre voisin au babyphone, puis donné des conseils avec.",
+      "brief": "À 21 h 15, un babyphone posé sur le frigo de Kylian a chuchoté « demande des nouvelles de sa sœur ». Il l'a fait. Le rendez-vous a duré cinq heures, avec deux voix pour le coacher.",
+      "place": "La cuisine de Kylian, à travers le mur",
+      "time": "Samedi, de 20 h à 1 h",
+      "known": [
+        "Vous n'avez pas d'enfants.",
+        "Kylian croit que c'était sa conscience.",
+        "Le conseil « fais le truc avec la bougie » a été suivi."
+      ],
+      "questions": [
+        "Comment le babyphone est-il arrivé dans la cuisine de Kylian ?",
+        "Quel a été votre premier conseil ?",
+        "Qui chuchotait ?",
+        "Qu'avez-vous mangé en écoutant ?",
+        "Qui de vous était contre la bougie ?",
+        "Qu'a dit l'invitée qui vous a coupé le souffle ?"
+      ],
+      "followUps": [
+        "Que lui avez-vous dit de raconter sur son travail ?",
+        "Quelle voix preniez-vous ?",
+        "Quand avez-vous coupé, et pourquoi pas plus tôt ?",
+        "Qu'est-ce que l'invitée a dit au babyphone ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Saladier à pop-corn",
+          "text": "Un grand saladier, deux coussins et un verre ont été retrouvés tout contre votre mur mitoyen.",
+          "ask": "Qui était de service au verre ?"
+        },
+        {
+          "tag": "Panier garni",
+          "text": "Kylian a adressé à « l'Univers, chez l'appartement 4B » un panier avec une bougie parfumée.",
+          "ask": "Pourquoi Kylian pense-t-il que l'Univers habite ici ?"
+        },
+        {
+          "tag": "Grille de notation",
+          "text": "Une grille note le rendez-vous : « regard », « choix des biscuits » et « franchise aux toilettes ».",
+          "ask": "Quelle note avait Kylian à minuit ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'invitée avait compris dès la première minute et jouait le jeu pour entendre vos conseils.",
+          "ask": "Que vous a-t-elle demandé directement ?"
+        },
+        {
+          "text": "Kylian veut l'aide de l'Univers au deuxième rendez-vous, sur place, caché sous la table.",
+          "ask": "Qui de vous va sous la table ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-021",
+      "title": "Tous les deux",
+      "charge": "Vous vous êtes réveillés mariés à Las Vegas, avec la même personne, tous les deux.",
+      "brief": "Il existe deux certificats, à une heure d'écart, au nom d'une même personne, Sacha Ruiz. Sacha a un coup de soleil, deux alliances et aucune intention de partir.",
+      "place": "Petite Chapelle du Désert",
+      "time": "Samedi, à 2 h puis à 3 h",
+      "known": [
+        "Le même témoin a signé les deux actes, inscrit comme « Dédé, barman ».",
+        "Un officiant portait une cape à strass, l'autre un badge « STAGIAIRE ».",
+        "Le bouquet de Sacha était le persil du buffet du petit-déjeuner."
+      ],
+      "questions": [
+        "Qui de vous a épousé Sacha en premier ?",
+        "Qui a servi de témoin au second mariage ?",
+        "En quoi est faite votre alliance ?",
+        "Où avez-vous passé la nuit de noces ?",
+        "Qu'a dit Sacha dans ses vœux ?",
+        "Avec quoi avez-vous payé la chapelle ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous fait tatouer, et sur le bras de qui ?",
+        "Qui de vous a fait objection au mariage de l'autre ?",
+        "Qu'est-ce que Sacha a dit sur l'autre ?",
+        "Qu'est devenue votre chaussure gauche ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Photo de chapelle",
+          "text": "Sur la photo du second mariage, la première personne mariée lance du riz, en larmes et encore voilée.",
+          "ask": "Pourquoi ces larmes ?"
+        },
+        {
+          "tag": "Addition du buffet",
+          "text": "L'addition de 4 h mentionne « trois jeunes mariés » et un supplément pour « la dispute du homard ».",
+          "ask": "C'était quoi, la dispute du homard ?"
+        },
+        {
+          "tag": "Répondeur",
+          "text": "La mère de Sacha se dit ravie et demande qui de vous est le bon, car elle n'a qu'un service à vaisselle.",
+          "ask": "Qu'avez-vous répondu à la mère de Sacha ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le second certificat est valable et le premier porte sur une multipropriété.",
+          "ask": "Qui a acheté la multipropriété ?"
+        },
+        {
+          "text": "Sacha a saisi la justice pour ne garder que la personne qui saura citer son plat préféré.",
+          "ask": "Quel est le plat préféré de Sacha ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "mature"
+    }
+  ]
+}

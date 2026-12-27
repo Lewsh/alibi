@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "fr",
+  "category": "awkward",
+  "pack": "awkward",
+  "cases": [
+    {
+      "id": "awkward-001",
+      "title": "Troisième rang",
+      "charge": "Vous avez organisé les obsèques d'un homme vivant, et il était assis au troisième rang.",
+      "brief": "La cérémonie pour Gilbert Brun s'est tenue samedi, avec fleurs, diaporama et jambon. Gilbert y a assisté. Il était chez sa sœur dans le Cantal, sans réseau.",
+      "place": "Chapelle des Fougères, petite salle",
+      "time": "Samedi, 11 h",
+      "known": [
+        "L'un de vous a prononcé l'éloge pendant que Gilbert prenait des notes.",
+        "Le livret montrait Gilbert dans une station de lavage.",
+        "Les dons sont allés à une association que Gilbert n'aime pas."
+      ],
+      "questions": [
+        "Comment avez-vous appris que Gilbert était mort ?",
+        "Quel chant avez-vous choisi ?",
+        "Qu'avez-vous dit de sa cuisine dans l'éloge ?",
+        "À quel moment l'avez-vous aperçu ?",
+        "Que vous a dit Gilbert près de la cafetière ?",
+        "Qui a payé le jambon ?"
+      ],
+      "followUps": [
+        "Quelle association avez-vous choisie, et pourquoi Gilbert la déteste-t-il ?",
+        "Qui a pleuré le plus fort ?",
+        "Sur quoi se terminait le diaporama ?",
+        "Qu'avez-vous fait de la tondeuse de Gilbert ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Registre des présents",
+          "text": "Gilbert a signé à la rubrique « Ami du défunt », en ajoutant : « un type solide ».",
+          "ask": "Qu'avez-vous dit en voyant ça ?"
+        },
+        {
+          "tag": "Gilet",
+          "text": "Le gilet préféré de Gilbert, donné vendredi à une friperie par l'un de vous.",
+          "ask": "Qui a pris le gilet, et où est-il à présent ?"
+        },
+        {
+          "tag": "Appel du Cantal",
+          "text": "La sœur de Gilbert a entendu dire que vous aviez « l'air très sûrs de vous ». Elle attend votre appel.",
+          "ask": "Qu'est-ce qui vous rendait si sûrs ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Gilbert dit que c'est la plus belle chose qu'on ait faite pour lui et en veut une chaque année.",
+          "ask": "À quoi ressemblera celle de l'an prochain ?"
+        },
+        {
+          "text": "Gilbert a vu les factures et voudrait savoir pourquoi elles sont à son nom.",
+          "ask": "Que répondez-vous à Gilbert ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-002",
+      "title": "Pas à vous",
+      "charge": "Vous avez répondu à un salut qui n'était pas pour vous, et vous voilà de la famille.",
+      "brief": "À la kermesse, une dame a fait signe à son cousin, derrière vous. Vous avez salué à deux mains. Huit mois après, vous figurez dans les vœux annuels de la famille Garcia.",
+      "place": "Kermesse, buvette",
+      "time": "14 août, 15 h 20",
+      "known": [
+        "Mamie Garcia appelle l'un de vous « mon petit ».",
+        "On vous a chargés du dessert de Pâques.",
+        "Le vrai cousin n'est plus invité."
+      ],
+      "questions": [
+        "Sous quel prénom vous connaissent-ils ?",
+        "Quel lien de parenté avez-vous annoncé ?",
+        "Quel membre de la famille pose le plus de questions sur vous ?",
+        "Quel dessert apportez-vous ?",
+        "Quelle blague de famille connaissez-vous désormais ?",
+        "Que vous a dit le vrai cousin ?"
+      ],
+      "followUps": [
+        "Où avez-vous dit avoir grandi ?",
+        "Que leur avez-vous emprunté ?",
+        "De qui faites-vous semblant de vous souvenir depuis l'enfance ?",
+        "Qu'avez-vous offert à Mamie pour son anniversaire ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lettre de famille",
+          "text": "La page 2 annonce, photo à l'appui, le « nouveau poste au phare » de votre complice.",
+          "ask": "D'où sortait ce poste ?"
+        },
+        {
+          "tag": "T-shirts assortis",
+          "text": "Deux t-shirts verts de cousinade à vos prénoms, dont un de travers qui sent le cassoulet.",
+          "ask": "Que s'est-il passé au concours de cassoulet ?"
+        },
+        {
+          "tag": "Dessin d'enfant",
+          "text": "Un enfant de neuf ans vous a mis sur l'arbre généalogique, près d'un chien, avec la mention « FIABLES ».",
+          "ask": "Qu'avez-vous fait pour mériter « fiables » ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Mamie Garcia refait son testament et voudrait déjeuner en privé avec vous deux.",
+          "ask": "Que commandez-vous, et qu'avouez-vous ?"
+        },
+        {
+          "text": "Le vrai cousin a engagé un généalogiste.",
+          "ask": "Comment s'appelle votre ancêtre, et quel était son métier ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-003",
+      "title": "Comité des cousins",
+      "charge": "Vous êtes allés quatre ans de suite à la cousinade d'inconnus, et maintenant vous la dirigez.",
+      "brief": "Les Vidal vous ont rencontrés sous un abri de pique-nique en 2022 et vous ont crus du côté de tante Lili. Il n'y a pas de côté tante Lili. Cet été, c'est votre tour.",
+      "place": "Parc des Pins, abri n° 3",
+      "time": "Chaque troisième samedi de juin",
+      "known": [
+        "Vous êtes sur la photo de groupe quatre années de suite.",
+        "Vous seuls savez où sont les tables pliantes.",
+        "Tonton Raymond vous a prêté 60 euros."
+      ],
+      "questions": [
+        "De qui avez-vous prétendu descendre ?",
+        "Qu'avez-vous apporté la première année ?",
+        "Quel Vidal préférez-vous ?",
+        "Quel est le thème de cet été ?",
+        "Qu'avez-vous dit sur l'endroit où vous habitez ?",
+        "À quoi avez-vous dépensé l'argent de Raymond ?"
+      ],
+      "followUps": [
+        "À quel jeu gagnez-vous toujours ?",
+        "Quel Vidal se méfie de vous ?",
+        "Quelle histoire de votre enfance vous ressortent-ils ?",
+        "Où sont rangées les tables pliantes ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Coupe de pétanque",
+          "text": "La coupe de pétanque 2023, gravée au nom de votre complice, trône sur votre télé.",
+          "ask": "Qui avez-vous battu en finale ?"
+        },
+        {
+          "tag": "Liste des plats",
+          "text": "« Salade de pommes de terre » face à vos noms, quatre ans de suite, soulignée par une tante.",
+          "ask": "Qu'a dit la tante de la salade de pommes de terre ?"
+        },
+        {
+          "tag": "Carré de patchwork",
+          "text": "Un nouveau carré sur le patchwork des Vidal montre deux personnes et un canoë.",
+          "ask": "Que s'est-il passé dans le canoë ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un parent éloigné arrive de Nouméa avec la bible familiale. Vous n'y figurez pas.",
+          "ask": "Comment expliquez-vous votre absence de la bible ?"
+        },
+        {
+          "text": "On a retrouvé tante Lili. Elle existe, habite Aurillac et sera présente.",
+          "ask": "Quelle est la première chose que vous lui direz ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-004",
+      "title": "Rose ou bleu",
+      "charge": "Vous vous êtes trompés de fête, et c'est vous qui avez révélé le sexe du bébé.",
+      "brief": "Les Paturel n'avaient pas coupé leur gâteau. Arrivés deux maisons trop tôt, vous avez vu un ballon, l'avez crevé et annoncé « c'est un garçon ». La révélation était prévue dimanche.",
+      "place": "14, allée des Lilas, jardin",
+      "time": "Samedi, 14 h 05",
+      "known": [
+        "Vous avez apporté un cadeau destiné à un autre couple.",
+        "La future maman n'avait rien dit à sa propre mère.",
+        "Le ballon était réservé à un moment intime."
+      ],
+      "questions": [
+        "Qui a crevé le ballon ?",
+        "Qu'avez-vous dit au moment où il éclatait ?",
+        "Qu'y avait-il dans votre cadeau ?",
+        "Dans quelle maison deviez-vous aller ?",
+        "Que vous a dit la future maman ?",
+        "Qu'avez-vous mangé avant qu'on vous remarque ?"
+      ],
+      "followUps": [
+        "Combien de temps êtes-vous restés ensuite ?",
+        "Qu'avez-vous proposé pour réparer ?",
+        "Comment avez-vous appelé le bébé ?",
+        "Qui vous a suivis jusqu'à la voiture ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Couteau à gâteau",
+          "text": "Un couteau planté dans un glaçage bleu et une trace de crème sur la poignée de la baie vitrée.",
+          "ask": "Lequel de vous a touché au gâteau ?"
+        },
+        {
+          "tag": "Mauvaise enveloppe",
+          "text": "Adressée à « Mika et Jess », elle contient 25 euros et un mot sur leurs jumeaux.",
+          "ask": "Qui sont Mika et Jess, et y a-t-il des jumeaux ?"
+        },
+        {
+          "tag": "Vidéo d'une voisine",
+          "text": "Une grand-mère a filmé la scène et l'a publiée avec la légende « c'est qui, ces gens ».",
+          "ask": "Qu'avez-vous dit à la caméra ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'échographie se trompait. C'est une fille. Les Paturel veulent que vous l'annonciez à la grand-mère.",
+          "ask": "Comment le lui annoncez-vous ?"
+        },
+        {
+          "text": "Les Paturel sont si ravis qu'ils vous demandent de choisir le prénom.",
+          "ask": "Quel prénom, et en l'honneur de qui ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-005",
+      "title": "Couramment",
+      "charge": "Vous avez fait semblant de parler portugais et vous voilà engagés comme interprètes.",
+      "brief": "À un dîner, vous avez lancé « obrigado » avec beaucoup d'assurance. Un négociant en huile d'olive vous a pris au mot. Une délégation de Porto arrive jeudi.",
+      "place": "Huileries Bellamy, salle de réunion",
+      "time": "Jeudi, 10 h",
+      "known": [
+        "Vos cartes de visite disent « Référents lusophones seniors ».",
+        "L'un de vous s'entraîne avec un dessin animé pour enfants.",
+        "Vos honoraires : 3 000 euros, dont la moitié déjà versée."
+      ],
+      "questions": [
+        "Où avez-vous dit l'avoir appris ?",
+        "Comment avez-vous dit que se dit « huile d'olive » ?",
+        "Quel mot inventé vous sert à dire « contrat » ?",
+        "Qui parle en premier à la réunion ?",
+        "Qu'avez-vous dit au client sur votre accent ?",
+        "À quoi avez-vous dépensé l'acompte ?"
+      ],
+      "followUps": [
+        "Quel est votre signal quand vous êtes coincés ?",
+        "Quel dessin animé avez-vous étudié ?",
+        "Qu'avez-vous promis à la délégation ?",
+        "Qui prétendez-vous connaître à Porto ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Antisèches",
+          "text": "Des fiches : « Dire : mmm, sim » et « Si bloqué, rire, puis dix secondes de fado ».",
+          "ask": "Que faites-vous quand vous chantez du fado ?"
+        },
+        {
+          "tag": "Vidéo d'essai",
+          "text": "Vous y apparaissez en foulard, disant « bom dia » deux minutes avant de montrer une carte du Pérou.",
+          "ask": "Pourquoi montrez-vous le Pérou ?"
+        },
+        {
+          "tag": "Commande traiteur",
+          "text": "Des sardines frites et, pour des raisons obscures, deux drapeaux du Brésil.",
+          "ask": "Qui a commandé les drapeaux ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le chef de la délégation ne parle que de quotas de pêche et veut votre avis.",
+          "ask": "Quel avis traduisez-vous ?"
+        },
+        {
+          "text": "Votre propre grand-mère, dont vous ignoriez qu'elle parlait portugais, vient d'arriver.",
+          "ask": "Que dit-elle que vous lui avez raconté ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-006",
+      "title": "Entre deux étages",
+      "charge": "Vous avez bloqué un ascenseur entre deux étages pendant deux heures pour éviter de faire la causette.",
+      "brief": "Le gardien a trouvé l'ascenseur arrêté entre le 3e et le 4e, bouton d'arrêt scotché. M. Osei, du 4B, attendait dans le hall depuis le début pour prendre des nouvelles de votre week-end.",
+      "place": "Résidence Aldwin, ascenseur 2",
+      "time": "Mercredi, de 18 h 10 à 20 h 15",
+      "known": [
+        "Vous aviez des plats à emporter.",
+        "Vous avez dit à l'interphone que vous étiez coincés.",
+        "Aucun de vous ne peut citer une chose faite le week-end dernier."
+      ],
+      "questions": [
+        "Qui a appuyé sur le bouton d'arrêt ?",
+        "Qu'avez-vous dit à l'interphone ?",
+        "Qui a eu le dernier nem, et contre quoi ?",
+        "Quel secret est sorti pendant la deuxième heure ?",
+        "D'où venait le ruban adhésif ?",
+        "Qu'avez-vous dit à M. Osei à la fin ?"
+      ],
+      "followUps": [
+        "Comment s'appelle le jeu que vous avez inventé, et qui a triché ?",
+        "Qui a eu envie de faire pipi en premier ?",
+        "Qu'est-ce que M. Osei vous aurait demandé ?",
+        "Qu'avez-vous écrit sur la paroi ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Journal d'interphone",
+          "text": "À 19 h 02, une voix a demandé à l'opérateur si le 4B était « toujours là, avec son courrier ».",
+          "ask": "Qu'a répondu l'opérateur ?"
+        },
+        {
+          "tag": "Dalle de plafond",
+          "text": "Une dalle du plafond est déplacée et une semelle d'homme est imprimée sur la main courante.",
+          "ask": "Qui a tenté de grimper, et pourquoi ?"
+        },
+        {
+          "tag": "Panier à linge",
+          "text": "Un panier de linge propre resté dans la cabine, avec une de vos chaussettes pliée en cygne.",
+          "ask": "Qui a plié le cygne ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "M. Osei, inquiet, a appelé les pompiers, une télé locale et votre mère.",
+          "ask": "Que dites-vous à votre mère ?"
+        },
+        {
+          "text": "M. Osei voulait vous offrir ses places en trop, valables jusqu'à 20 h.",
+          "ask": "Qu'aviez-vous prévu à la place, selon vous ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-007",
+      "title": "Appel entrant",
+      "charge": "Vous avez simulé un appel pour fuir une conversation, et le téléphone a sonné.",
+      "brief": "Au repas de la paroisse, vous avez dit à Mme Fayard devoir prendre un appel urgent de votre courtier, portable à l'oreille. Il a sonné, très fort. La sonnerie était une polka.",
+      "place": "Repas paroissial, parking Sainte-Anne",
+      "time": "Dimanche, 12 h 45",
+      "known": [
+        "Vous n'avez pas de courtier.",
+        "Vous aviez déjà dit « hum hum » trois fois.",
+        "Mme Fayard vous suit depuis."
+      ],
+      "questions": [
+        "Comment s'appelait votre faux courtier ?",
+        "Quel nom s'est affiché à l'écran ?",
+        "Qui avait mis cette sonnerie au téléphone ?",
+        "Qu'avez-vous dit à Mme Fayard quand ça a sonné ?",
+        "Qu'a fait votre complice pour vous aider ?",
+        "Où êtes-vous allés vous cacher ?"
+      ],
+      "followUps": [
+        "Que voulait le courtier, selon vous ?",
+        "Qu'avez-vous acheté, soi-disant ?",
+        "De quoi parlait Mme Fayard ?",
+        "Quel plat à gratin avez-vous emporté avec vous ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Relevé d'appels",
+          "text": "Un appel de quatorze minutes du cabinet de votre dentiste, pris en pleine comédie.",
+          "ask": "Que voulait le dentiste ?"
+        },
+        {
+          "tag": "Pochette « Bourse »",
+          "text": "Une pochette marquée BOURSE retrouvée dans votre voiture, avec trois bons de réduction et une recette.",
+          "ask": "Quelle recette, et qui vous l'a donnée ?"
+        },
+        {
+          "tag": "Feuille paroissiale",
+          "text": "La liste des intentions de prière ajoute « les placements en difficulté de nos jeunes ».",
+          "ask": "Qu'est-ce que Mme Fayard vous a entendu dire ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Mme Fayard a un neveu, vrai courtier, et a organisé un déjeuner.",
+          "ask": "Dans quoi direz-vous que vous investissez ?"
+        },
+        {
+          "text": "Mme Fayard a enregistré l'appel et le fait écouter à la chorale.",
+          "ask": "Qu'entend la chorale ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-008",
+      "title": "À sa mémoire",
+      "charge": "Vous vous êtes attribué l'éloge funèbre d'un inconnu et on vous en commande trois autres.",
+      "brief": "Un homme trop ému pour parler vous a tendu une feuille pliée pendant des obsèques. Vous l'avez lue comme si elle était de vous. Gros succès. Les commandes affluent.",
+      "place": "Funérarium du Lac",
+      "time": "Mardi, 14 h",
+      "known": [
+        "Le prochain éloge est pour un dentiste que vous n'avez jamais vu.",
+        "La feuille portait une tache de café et une blague sur les bateaux.",
+        "La veuve a le numéro de votre complice."
+      ],
+      "questions": [
+        "Quel lien avez-vous prétendu avoir avec le défunt ?",
+        "Quelle était la meilleure phrase lue ?",
+        "Qu'avez-vous fait quand on a applaudi ?",
+        "Quel est votre tarif pour le prochain ?",
+        "Quelle histoire raconterez-vous sur le dentiste ?",
+        "Qui détient la feuille d'origine ?"
+      ],
+      "followUps": [
+        "Que disait la blague sur les bateaux ?",
+        "Comment vous êtes-vous fait monter les larmes ?",
+        "Qui de vous prend la seconde moitié ?",
+        "Qu'a dit le véritable auteur dans le hall ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Livret des obsèques",
+          "text": "Vos noms y sont imprimés avec la mention « compagnons de toute une vie » du disparu.",
+          "ask": "Qui a rempli le livret ?"
+        },
+        {
+          "tag": "Prospectus",
+          "text": "Au funérarium, un prospectus : « DES MOTS POUR VOS MORTS, deux orateurs, prix honnête ».",
+          "ask": "Qui a dessiné le prospectus ?"
+        },
+        {
+          "tag": "Carte de remerciement",
+          "text": "La famille écrit : « Il n'a jamais eu de bateau, mais vous nous y avez fait croire. »",
+          "ask": "Quel bateau avez-vous décrit ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le véritable auteur est au premier rang aux obsèques du dentiste, avec la même feuille.",
+          "ask": "Quelle est votre première phrase ?"
+        },
+        {
+          "text": "La veuve dit que son mari parlait de vous dans une lettre, avec vos noms.",
+          "ask": "D'après la lettre, qu'avez-vous fait ensemble ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-009",
+      "title": "Rencontre avec l'auteure",
+      "charge": "Vous avez rejoint un club de lecture sans jamais lire, et vous recevez l'auteure.",
+      "brief": "Depuis deux ans, vous dissertez sur des romans que vous n'avez pas ouverts. Mme Prévot, qui a écrit la saga de 600 pages du mois, vient dans votre salon.",
+      "place": "Votre salon, résidence des Érables",
+      "time": "Vendredi, 19 h",
+      "known": [
+        "Le dos du livre n'a pas un pli.",
+        "Vous avez dit au club que la fin était « courageuse ».",
+        "Votre exemplaire cale un pied de table."
+      ],
+      "questions": [
+        "De quoi parle le livre, selon ce que vous avez dit au club ?",
+        "Quel est votre personnage préféré ?",
+        "Quel amuse-bouche avez-vous assorti au thème ?",
+        "Quel chapitre vous a bouleversés, selon vos dires ?",
+        "Quelle question poserez-vous d'abord à l'auteure ?",
+        "Qu'avez-vous fait hier soir pour vous préparer ?"
+      ],
+      "followUps": [
+        "Qu'arrive-t-il au chien à la fin ?",
+        "Que symbolisait la rivière, selon vous ?",
+        "Qu'avez-vous noté dans les marges ?",
+        "Quel membre du club vous observe de près ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fiches recopiées",
+          "text": "Des fiches copiées sur la quatrième de couverture, plus « NE PAS parler du phare, il n'y en a pas ».",
+          "ask": "Qu'aviez-vous dit sur le phare ?"
+        },
+        {
+          "tag": "Historique",
+          "text": "« est-ce que quelqu'un meurt dans le livre », cherché six fois sur votre tablette commune.",
+          "ask": "Qui avez-vous décidé de faire mourir ?"
+        },
+        {
+          "tag": "Service à fondue",
+          "text": "Un service à fondue emprunté pour un roman qui se déroule entièrement dans le désert.",
+          "ask": "Pourquoi avez-vous servi une fondue ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'auteure vous demande à tous deux de lire votre passage favori à voix haute.",
+          "ask": "Que lisez-vous, et qui commence ?"
+        },
+        {
+          "text": "L'auteure avoue ne pas l'avoir écrit non plus. C'est son cousin, et il est sur le perron.",
+          "ask": "Que dites-vous au cousin sur son livre ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-010",
+      "title": "C'est occupé",
+      "charge": "Vous vous êtes cachés si longtemps aux toilettes pendant une fête que la maison a été vendue.",
+      "brief": "Vous êtes entrés pendant la crémaillère des Ferrand en mars. Ils ont mis en vente, fait visiter et signé. En août, la nouvelle famille a ouvert la porte. Vous avez dit « occupé ».",
+      "place": "27, rue des Cerisiers, salle de bains",
+      "time": "Du 9 mars au 2 août",
+      "known": [
+        "Un voisin passait la nourriture sous la porte.",
+        "Vos initiales sont gravées dans le savon.",
+        "Trois journées portes ouvertes ont eu lieu autour de vous."
+      ],
+      "questions": [
+        "Pourquoi y êtes-vous entrés au départ ?",
+        "Qu'avez-vous mangé le premier soir ?",
+        "Comment dormiez-vous, et qui avait la baignoire ?",
+        "Qu'avez-vous dit à l'agent immobilier ?",
+        "Qu'avez-vous lu là-dedans ?",
+        "Qui a prévenu la nouvelle famille de votre présence ?"
+      ],
+      "followUps": [
+        "Comment rechargiez-vous vos téléphones ?",
+        "Qu'avez-vous entendu sur le prix ?",
+        "Qu'ont laissé les Ferrand ?",
+        "Auprès de qui avez-vous pleuré ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Photo d'annonce",
+          "text": "L'annonce montre une salle de bains « avec plus-values » et une paire de pieds sous le rideau.",
+          "ask": "Les pieds de qui, et pourquoi avez-vous bougé ?"
+        },
+        {
+          "tag": "Muraille éponge",
+          "text": "Toutes les serviettes d'invités ont été pliées en muraille en travers de la baignoire.",
+          "ask": "Qu'y avait-il derrière la muraille ?"
+        },
+        {
+          "tag": "Reçus de livraison",
+          "text": "Quarante et une livraisons de soupe adressées à « la fenêtre de gauche ».",
+          "ask": "Qui a payé la soupe ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La nouvelle famille a une adolescente qui veut la salle de bains pour se préparer au bal.",
+          "ask": "À quelles conditions sortez-vous ?"
+        },
+        {
+          "text": "Les Ferrand déménagent de nouveau et demandent si vous voulez les suivre.",
+          "ask": "Quelles sont vos conditions ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-011",
+      "title": "Oui, maman",
+      "charge": "Vous avez appelé la maîtresse « maman » à une réunion, et elle a déposé un dossier.",
+      "brief": "En réunion de parents pour votre nièce, l'un de vous a demandé à Mme Albert : « Je peux avoir un goûter, maman ? » Mme Albert n'a pas ri. Elle a une avocate.",
+      "place": "Salle 14, école Jean-Moulin",
+      "time": "Lundi, 16 h 30",
+      "known": [
+        "La requête vous inscrit tous deux comme adoptés majeurs.",
+        "La nièce juge qu'il « était temps ».",
+        "Un tableau des corvées est désormais sur le frigo."
+      ],
+      "questions": [
+        "Lequel de vous l'a dit en premier ?",
+        "Qu'avez-vous demandé, au mot près ?",
+        "Qu'a répondu Mme Albert ?",
+        "À quelle heure devez-vous rentrer ?",
+        "Quelle corvée avez-vous reçue ?",
+        "Qu'avez-vous dit à votre vraie mère ?"
+      ],
+      "followUps": [
+        "Quel goûter vous a-t-elle donné ?",
+        "Qui de vous est le chouchou ?",
+        "Qu'avez-vous fait pour être privés de dessert ?",
+        "Qu'avez-vous dessiné pour son frigo ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bulletin",
+          "text": "Un bulletin au nom de votre complice porte la mention « bavarde pendant le temps calme ».",
+          "ask": "De quoi bavardait votre complice ?"
+        },
+        {
+          "tag": "Boîtes à goûter",
+          "text": "Deux boîtes étiquetées à vos prénoms en belle écriture cursive, dont une contient un mot.",
+          "ask": "Que dit le mot ?"
+        },
+        {
+          "tag": "Portrait en studio",
+          "text": "Un portrait de galerie marchande vous montre tous les trois en cols roulés assortis.",
+          "ask": "Qui a choisi les cols roulés ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Votre vraie mère vient d'arriver à l'école et exige une explication.",
+          "ask": "À côté de qui vous asseyez-vous ?"
+        },
+        {
+          "text": "Mme Albert vous a punis tous les deux et l'audience est vendredi.",
+          "ask": "Qu'avez-vous fait pour être punis ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-012",
+      "title": "Machin",
+      "charge": "Vous avez oublié le prénom d'un ami pendant onze ans et monté un braquage pour voir son permis.",
+      "brief": "Votre ami a été braqué samedi dans sa cuisine par deux individus en cagoule, qui n'ont pris que son portefeuille. Ils l'ont rendu quatre minutes plus tard, très secoués.",
+      "place": "Une cuisine, rue du Verger",
+      "time": "Samedi, 21 h 15",
+      "known": [
+        "Vous l'appelez « mon grand » depuis 2015.",
+        "L'un de vous était son témoin de mariage.",
+        "Les cagoules ont été tricotées par la tante de quelqu'un."
+      ],
+      "questions": [
+        "Quel prénom lui attribuez-vous désormais ?",
+        "Comment l'appeliez-vous avant ?",
+        "Quelle arme avez-vous fait semblant de tenir ?",
+        "Que lui avez-vous dit avec votre voix de braqueur ?",
+        "Qui de vous a lu le permis ?",
+        "Qu'avez-vous laissé derrière vous ?"
+      ],
+      "followUps": [
+        "Quel surnom avez-vous utilisé à son mariage ?",
+        "Pourquoi ne pas avoir simplement demandé ?",
+        "Qu'a-t-il dit qui vous a fait comprendre qu'il savait ?",
+        "Qu'y avait-il dans le portefeuille à part le permis ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Banane",
+          "text": "Une banane, la queue entourée de chatterton noir, retrouvée sous la table de la cuisine.",
+          "ask": "Qui la tenait, et l'a-t-il remarquée ?"
+        },
+        {
+          "tag": "Répertoire",
+          "text": "Dans votre téléphone, il est enregistré sous « Le Type au Canoë ».",
+          "ask": "À qui est le canoë ?"
+        },
+        {
+          "tag": "Paume écrite",
+          "text": "Au creux d'une main, on lit « Gérald ? Gérard ? Gégé ? », les trois entourés.",
+          "ask": "Comment vous êtes-vous décidés ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Votre ami explique que c'est un faux permis, celui qu'il montre dans les bars.",
+          "ask": "Que faites-vous maintenant ?"
+        },
+        {
+          "text": "Il dit n'avoir jamais su vos prénoms non plus, et demande à voir vos permis.",
+          "ask": "Quel prénom croit-il que vous portez ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-013",
+      "title": "Avant le grand air",
+      "charge": "Vous avez applaudi au mauvais moment et mis fin à l'opéra.",
+      "brief": "Pendant un long silence du deuxième acte, l'un de vous a applaudi, l'autre s'est levé. La salle a suivi. Le chef a salué, le rideau est tombé. Personne n'a fini l'œuvre depuis.",
+      "place": "Opéra municipal, rang C",
+      "time": "Samedi, 21 h 05",
+      "known": [
+        "La soprano n'était pas encore morte.",
+        "Vous avez crié « Bravo » deux fois.",
+        "Un monsieur de la loge du haut réclame vos numéros de siège."
+      ],
+      "questions": [
+        "Qui a applaudi en premier ?",
+        "Qu'avez-vous crié ?",
+        "Que croyiez-vous qu'il se passait sur scène ?",
+        "Qu'avez-vous mis pour aller à l'opéra ?",
+        "Que vous a dit la soprano en coulisses ?",
+        "Où êtes-vous allés après le rideau ?"
+      ],
+      "followUps": [
+        "Quel instrument jouait encore ?",
+        "Qu'aviez-vous apporté à manger ?",
+        "Qui vous a réveillés ?",
+        "Qu'avez-vous dit à l'ouvreuse ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Programme",
+          "text": "Sur le programme, « FINI ? » est entouré près de l'acte II, à côté d'un canard gribouillé.",
+          "ask": "Qui a dessiné le canard ?"
+        },
+        {
+          "tag": "Bouquet",
+          "text": "Des œillets de station-service, lancés du rang C, qui ont atteint le second violon.",
+          "ask": "Qui les a lancés, et qui a payé ?"
+        },
+        {
+          "tag": "Critique de presse",
+          "text": "Un critique salue « la plus belle fin que cette mise en scène ait connue ».",
+          "ask": "Que répondez-vous au critique ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La troupe veut garder votre fin et vous demande de venir applaudir chaque soir.",
+          "ask": "Combien réclamez-vous ?"
+        },
+        {
+          "text": "La soprano, bien vivante, est à votre porte avec une partition.",
+          "ask": "Que veut-elle que vous fassiez ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-014",
+      "title": "Un cœur sur 2014",
+      "charge": "Vous avez aimé une photo de 2014 d'un ex et inventé une panne nationale pour le cacher.",
+      "brief": "Le cœur est apparu sous une photo d'anniversaire à 1 h 52. À 2 h 30, vos contacts étaient informés qu'« internet est en panne partout, surtout ne regardez pas ».",
+      "place": "Votre canapé",
+      "time": "Vendredi, 1 h 52",
+      "known": [
+        "Sur la photo, l'ex arbore une coupe au bol.",
+        "Vous avez imprimé une fausse page d'actualité sur votre imprimante.",
+        "Un voisin a fait des réserves de conserves."
+      ],
+      "questions": [
+        "Lequel de vous a appuyé sur le cœur ?",
+        "Que montrait la photo ?",
+        "Quel objet avez-vous donné à l'alerte de panne ?",
+        "Qui avez-vous appelé pour la confirmer ?",
+        "Comment avez-vous pris la voix d'un présentateur ?",
+        "Qu'avez-vous débranché ?"
+      ],
+      "followUps": [
+        "Comment s'appelle votre ex ?",
+        "Que faisiez-vous à remonter aussi loin ?",
+        "Qu'avez-vous conseillé à votre mère de stocker ?",
+        "Que s'est-il passé quand elle a actualisé la page ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Titre maison",
+          "text": "Un gros titre sur papier : « TOUS LES ÉCRANS DANGEREUX JUSQU'À MARDI », avec un globe en flammes.",
+          "ask": "Qui a rédigé le titre ?"
+        },
+        {
+          "tag": "Box au congélateur",
+          "text": "Votre box internet est au congélateur, à côté des petits pois, le fil bien rangé.",
+          "ask": "Pourquoi le congélateur ?"
+        },
+        {
+          "tag": "Texto de l'ex",
+          "text": "Reçu à 2 h 10, sans autre forme de politesse : « J'ai vu. »",
+          "ask": "Qu'avez-vous répondu ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "En réponse, votre ex a aimé une photo de vous datant de 2013.",
+          "ask": "Quelle photo, et qu'y voit-on ?"
+        },
+        {
+          "text": "Une radio locale a repris votre panne et veut une réaction de la source.",
+          "ask": "Que dites-vous à l'antenne ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-015",
+      "title": "Cinquième garçon d'honneur",
+      "charge": "Vous vous êtes assis au mauvais rang à un mariage et avez fini dans le cortège.",
+      "brief": "Vous vous êtes mis au premier rang. On a tendu à l'un de vous une boutonnière, à l'autre un bouquet. Les photos sont arrivées : vous êtes sur quarante-sept d'entre elles.",
+      "place": "Grange aux Roses, pelouse",
+      "time": "Samedi, 16 h",
+      "known": [
+        "Vous étiez invités au mariage d'à côté.",
+        "L'un de vous a porté un toast.",
+        "La mariée vous prenait pour des cousins belges du marié."
+      ],
+      "questions": [
+        "Qu'est-ce que le placeur vous a dit ?",
+        "Que teniez-vous pendant l'échange des vœux ?",
+        "Où étiez-vous placés sur les photos ?",
+        "Que disait votre toast sur le marié ?",
+        "Avec qui avez-vous dansé ?",
+        "Quel cadeau avez-vous déposé sur la table ?"
+      ],
+      "followUps": [
+        "Comment avez-vous appelé la mariée ?",
+        "Qu'avez-vous mangé en premier ?",
+        "Qui a tout compris ?",
+        "Qu'est-il arrivé aux alliances ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Coussin d'alliances",
+          "text": "Un coussin d'alliances, encore dans votre boîte à gants, avec un fil qui pend et pas d'alliance.",
+          "ask": "Qui avait l'alliance, et quand ?"
+        },
+        {
+          "tag": "Marque-place",
+          "text": "Un carton « Cousin de Belgique et invité » près d'une assiette à deux fourchettes.",
+          "ask": "Qui était l'invité ?"
+        },
+        {
+          "tag": "Vidéo du toast",
+          "text": "On vous entend dire : « J'ai connu cet homme en toutes saisons. » Il pleut sur la vidéo.",
+          "ask": "Quelle histoire de saison avez-vous racontée ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le marié vous demande d'être parrain ou marraine de son enfant.",
+          "ask": "Que promettez-vous à l'enfant ?"
+        },
+        {
+          "text": "Le couple d'à côté, vos véritables hôtes, vous a reconnus sur les photos.",
+          "ask": "Quelle excuse leur servez-vous ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-016",
+      "title": "Eau bénite",
+      "charge": "Vous avez cassé les toilettes de vos hôtes, accusé un fantôme, et ils ont fait venir un curé.",
+      "brief": "Le dîner chez les Vasquez s'est achevé par une inondation dans le couloir. Vous avez signalé un air froid, un gémissement et la chasse « qui tournait toute seule ». Le curé vient jeudi.",
+      "place": "Chez les Vasquez, toilettes de l'étage",
+      "time": "Samedi, 21 h 40",
+      "known": [
+        "La tige du flotteur a été cassée en deux.",
+        "Vous avez évoqué un enfant de 1890.",
+        "M. Vasquez s'est installé dans le garage."
+      ],
+      "questions": [
+        "Qui l'a cassée ?",
+        "Comment s'appelle le fantôme ?",
+        "À quoi ressemblait le gémissement ?",
+        "Qu'a dit le fantôme, d'après vous ?",
+        "Avec quoi avez-vous arrêté l'eau ?",
+        "Qu'avez-vous dit au curé au téléphone ?"
+      ],
+      "followUps": [
+        "De quoi le fantôme est-il mort ?",
+        "Où est la pièce manquante ?",
+        "Qu'avez-vous fait des serviettes d'invités ?",
+        "Quel détail ajouté par votre complice vous a déplu ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Flotteur",
+          "text": "Un flotteur de chasse d'eau en plastique, encore humide, dans la poche de votre veste.",
+          "ask": "Pourquoi l'avoir emporté chez vous ?"
+        },
+        {
+          "tag": "Fagot de sauge",
+          "text": "Mme Vasquez a acheté de la sauge et des cierges et glissé le ticket de 94 euros dans votre boîte aux lettres.",
+          "ask": "Payez-vous, et sous quel prétexte ?"
+        },
+        {
+          "tag": "Page de journal",
+          "text": "Une page à l'écriture ancienne, tachée au thé, glissée sous la porte de leurs toilettes.",
+          "ask": "Que dit-elle, et qui l'a écrite ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le curé est arrivé en avance avec un ami plombier. Le plombier veut jeter un œil.",
+          "ask": "Comment arrêtez-vous le plombier ?"
+        },
+        {
+          "text": "Le curé affirme qu'il y a vraiment quelque chose dans les tuyaux et veut vos témoignages.",
+          "ask": "Qu'avez-vous vu, à ce que vous lui dites ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-017",
+      "title": "Compagnons de courses",
+      "charge": "Vous êtes montés dans la mauvaise voiture et avez fait les courses du conducteur toute la journée.",
+      "brief": "Norbert Haquin attendait devant une pharmacie. Vous êtes montés à l'arrière en disant « Allez-y ». Il y est allé. Six heures plus tard, il avait rendu une lampe et récupéré un chat.",
+      "place": "La berline de Norbert, partout en ville",
+      "time": "Samedi, de 10 h à 16 h",
+      "known": [
+        "Norbert vous croyait envoyés par une application de VTC qu'il n'a pas.",
+        "La lampe a été reprise en avoir grâce à vous.",
+        "La femme de Norbert vous attend dimanche."
+      ],
+      "questions": [
+        "Qui est passé devant au premier arrêt ?",
+        "Qu'a demandé Norbert en premier ?",
+        "Qu'avez-vous dit pour faire reprendre la lampe ?",
+        "Comment s'appelle le chat ?",
+        "Où avez-vous déjeuné, et qui a payé ?",
+        "Quand avez-vous compris que c'était la mauvaise voiture ?"
+      ],
+      "followUps": [
+        "Qu'est-ce que Norbert vous a confié au lavage auto ?",
+        "Lequel de vous Norbert préfère-t-il, et pourquoi ?",
+        "Qu'avez-vous gardé de cette journée ?",
+        "Qu'avez-vous dit à votre vrai chauffeur ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Ticket à rallonge",
+          "text": "Un mètre de tickets : litière, piles, un sachet de réglisse et une carte d'anniversaire « pour maman ».",
+          "ask": "La maman de qui, et qu'avez-vous écrit dedans ?"
+        },
+        {
+          "tag": "Double de clé",
+          "text": "Une clé de maison toute neuve sur un porte-clés poisson, dans la poche de votre complice.",
+          "ask": "Quelle porte ouvre-t-elle ?"
+        },
+        {
+          "tag": "Plainte du chauffeur",
+          "text": "Votre vrai chauffeur a attendu 40 minutes et dit que vous l'avez salué d'une voiture qui passait.",
+          "ask": "Que vouliez-vous dire par ce salut ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Norbert a une liste pour samedi prochain, avec un piano à déménager.",
+          "ask": "Quelle est votre excuse, si vous en avez une ?"
+        },
+        {
+          "text": "La fille de Norbert appelle pour savoir ce que vous faites sur le calendrier familial.",
+          "ask": "Que lui répondez-vous ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-018",
+      "title": "Quatre-vingt-dix et plus",
+      "charge": "Vous avez pris un fou rire dans une retraite silencieuse, et les quatre-vingt-dix y sont passés.",
+      "brief": "Le troisième jour, au centre de l'Eau Calme, se déroulait sous vœu de silence. À 7 h 14, un bruit venu de votre coin a gagné toute la salle. Le gong a été frappé en vain.",
+      "place": "Centre de l'Eau Calme, grande salle",
+      "time": "Troisième jour, 7 h 14",
+      "known": [
+        "Le vœu de silence coûtait 900 euros par personne.",
+        "Le maître a quitté la salle en pleurant de rire.",
+        "Vous aviez signé l'engagement d'éviter tout regard."
+      ],
+      "questions": [
+        "Quel objet ou quel bruit vous a déclenchés ?",
+        "Qui a ri le premier ?",
+        "Comment avez-vous tenté de vous arrêter ?",
+        "Quels ont été les premiers mots du maître en trois jours ?",
+        "Qu'aviez-vous aux pieds ?",
+        "Qu'y avait-il dans le bol que vous ne pouviez plus regarder au petit-déjeuner ?"
+      ],
+      "followUps": [
+        "Quel participant s'est fâché, et qu'a-t-il écrit ?",
+        "Combien de temps cela a-t-il duré ?",
+        "Quel bruit faisait votre complice ?",
+        "Qu'avez-vous fait à propos du gong ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Billet passé",
+          "text": "Un billet passé en silence à votre complice : « Regarde ses chaussettes. »",
+          "ask": "Les chaussettes de qui, et qu'avaient-elles ?"
+        },
+        {
+          "tag": "Coussin",
+          "text": "Un coussin de méditation dans lequel on a glissé un coussin péteur, origine non confirmée.",
+          "ask": "Qui l'a apporté ?"
+        },
+        {
+          "tag": "Demandes reçues",
+          "text": "Quarante participants réclament un remboursement. Cinquante veulent vous réserver pour le mois prochain.",
+          "ask": "Qu'offrez-vous le mois prochain ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le maître décide que le rire fait désormais partie de la pratique et veut que vous la meniez.",
+          "ask": "Comment le déclenchez-vous exprès ?"
+        },
+        {
+          "text": "Un participant, moine prêté par un monastère, n'a pas cessé depuis dimanche.",
+          "ask": "Que lui dites-vous pour qu'il s'arrête ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-019",
+      "title": "C'est parfait",
+      "charge": "Vous avez dit au coiffeur que c'était parfait, puis tenté de faire fermer son salon.",
+      "brief": "Au salon de Sylvain, vous avez souri, laissé un gros pourboire et dit « parfait ». À 16 h, vous aviez saisi les services d'hygiène et lancé une pétition de onze noms.",
+      "place": "Sylvain Coiffure, Grand-Rue",
+      "time": "Samedi, de 13 h à 16 h",
+      "known": [
+        "L'un de vous garde un bonnet à l'intérieur.",
+        "La pétition compte un chien parmi les signataires.",
+        "Sylvain a encadré votre pourboire."
+      ],
+      "questions": [
+        "Lequel de vous s'est fait couper les cheveux ?",
+        "Qu'aviez-vous demandé ?",
+        "Qu'avez-vous obtenu à la place ?",
+        "Qu'avez-vous dit aux services d'hygiène ?",
+        "Comment avez-vous récolté les signatures ?",
+        "Qu'avez-vous dit à Sylvain en revenant ?"
+      ],
+      "followUps": [
+        "Qu'a dit votre complice en voyant ça ?",
+        "Avec quoi avez-vous tenté d'arranger les dégâts ?",
+        "Qu'y avait-il à la télé du salon ?",
+        "Qui est la onzième signature ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Mèches en sachet",
+          "text": "Un sachet de cheveux étiqueté PIÈCE À CONVICTION, avec une touffe inégale scotchée sur une règle.",
+          "ask": "Quelle est la mesure ?"
+        },
+        {
+          "tag": "Pancarte",
+          "text": "Une pancarte en carton de céréales : « LE CÔTÉ GAUCHE EST UN MENSONGE ».",
+          "ask": "Qu'a-t-il, le côté gauche ?"
+        },
+        {
+          "tag": "Carnet de rendez-vous",
+          "text": "Vous avez repris rendez-vous chez Sylvain dans trois semaines, écrit de votre main.",
+          "ask": "Pourquoi avoir repris rendez-vous ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Sylvain part à la retraite et veut vous confier le salon, puisque vous y tenez tant.",
+          "ask": "Que changez-vous en premier ?"
+        },
+        {
+          "text": "L'hygiène vient contrôler et Sylvain vous demande de témoigner de sa moralité.",
+          "ask": "Que dites-vous de Sylvain ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-020",
+      "title": "Pour le meilleur et pour la coque",
+      "charge": "Vous avez joué les mariés pour échapper à un vendeur, et le stand est maintenant à vous.",
+      "brief": "Vous avez dit à un vendeur de coques de téléphone que votre moitié gérait l'argent. Il a géré la moitié. Vous avez signé tous les deux. Ouverture lundi.",
+      "place": "Galerie Nord, allée centrale",
+      "time": "Dimanche, 14 h 30",
+      "known": [
+        "Le contrat comporte une clause sur un masseur de crâne chauffant.",
+        "Vous lui avez donné la date de votre anniversaire de mariage.",
+        "La direction de la galerie a envoyé une corbeille de bienvenue."
+      ],
+      "questions": [
+        "Quelle date de mariage avez-vous annoncée ?",
+        "Lequel de vous gère l'argent, selon vous, et pourquoi ?",
+        "Qu'est-ce que le vendeur a fait en démonstration sur vous ?",
+        "Combien de coques allaient avec, et qu'avait la plus laide ?",
+        "Qu'est-il peint maintenant sur le côté du stand ?",
+        "Qui travaille lundi matin ?"
+      ],
+      "followUps": [
+        "Quel petit nom avez-vous donné à votre moitié ?",
+        "Comment avez-vous dit vous être rencontrés ?",
+        "Qu'a dit le vendeur de votre couple ?",
+        "Quelle est la meilleure vente pour l'instant ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Doigt vert",
+          "text": "Deux bagues d'un distributeur à un euro, dont l'une a rendu un doigt tout vert.",
+          "ask": "Qui a acheté les bagues, et quand ?"
+        },
+        {
+          "tag": "Crème au sel",
+          "text": "Une facture de 300 euros de crème au sel marin, débitée d'un compte joint tout neuf.",
+          "ask": "Pourquoi avoir ouvert un compte joint ?"
+        },
+        {
+          "tag": "Enseigne",
+          "text": "Une enseigne peinte à la main a été commandée : « ENTREPRISE FAMILIALE DEPUIS DIMANCHE ».",
+          "ask": "Qui a trouvé le slogan ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Vos vraies moitiés sont passées devant le stand et ont vu l'enseigne.",
+          "ask": "Que leur dites-vous ?"
+        },
+        {
+          "text": "Le vendeur dit que le contrat offre un second stand si vous restez mariés un mois.",
+          "ask": "Comment prouvez-vous le mariage ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "awkward-021",
+      "title": "Vous aussi",
+      "charge": "Vous avez répondu « vous aussi » au « bon appétit » du serveur et vous êtes fait embaucher pour réparer ça.",
+      "brief": "Marco a marqué un temps quand vous l'avez dit. Le lendemain, vous postuliez tous deux à la Bella Notte. Le plan exige que Marco vienne déjeuner un jour de repos.",
+      "place": "Bella Notte, rang 4",
+      "time": "Vendredi 20 h 02, et depuis",
+      "known": [
+        "Vous enchaînez les doubles services depuis trois semaines.",
+        "Aucun de vous n'a encore mangé sur place pendant le service.",
+        "Marco ne se souvient pas de l'incident."
+      ],
+      "questions": [
+        "Lequel de vous l'a dit ?",
+        "Qu'aviez-vous commandé ce soir-là ?",
+        "Qu'avez-vous mis sur votre candidature ?",
+        "Quel est votre plan pour servir une assiette à Marco ?",
+        "Comment vous habillez-vous pour travailler ?",
+        "Qu'a dit Marco le premier jour ?"
+      ],
+      "followUps": [
+        "Quelle est votre pire table ?",
+        "Qu'avez-vous cassé ?",
+        "Quel objectif avez-vous annoncé au gérant ?",
+        "Combien avez-vous gagné en pourboires ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carnet de commandes",
+          "text": "Une page : « PHASE 3 : faire asseoir Marco. Faire commander Marco. Le LUI dire. »",
+          "ask": "Quelles sont les phases 1 et 2 ?"
+        },
+        {
+          "tag": "Badge du personnel",
+          "text": "Un badge « Recrue du mois » orné d'une boulette de viande souriante.",
+          "ask": "Qu'avez-vous fait pour le mériter ?"
+        },
+        {
+          "tag": "Tache de vin",
+          "text": "Une gerbe de rouge sur une chemise blanche, une dalle du plafond et le postiche d'un habitué.",
+          "ask": "Qu'est-il arrivé au postiche ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Marco a démissionné pour un restaurant à l'autre bout de la ville.",
+          "ask": "Le suivez-vous, et quel est votre argumentaire ?"
+        },
+        {
+          "text": "Marco s'est enfin assis comme client. Il a commandé et il vous attend.",
+          "ask": "Que dites-vous en posant l'assiette ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    }
+  ]
+}

@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "de",
+  "category": "holiday",
+  "pack": "holiday",
+  "cases": [
+    {
+      "id": "holiday-001",
+      "title": "Richtung Holland",
+      "charge": "Ihr habt beim Rosenmontagszug den größten Ballon losgelassen.",
+      "brief": "Wachtmeister Waffel, ein achtzehn Meter langer Comic-Dackel, verließ die Domstraße, während sechzehn Haltekräfte euch ansahen. Zuletzt wurde er über Venlo gesehen, Kurs West.",
+      "place": "Domstraße, vor der Sparkasse",
+      "time": "Rosenmontag, 11:12 Uhr",
+      "known": [
+        "Ihr habt euch elf Minuten vor Zugbeginn als Haltekräfte gemeldet.",
+        "Jemand von euch hielt ein Mettbrötchen mit beiden Händen.",
+        "Das zweite Seil fand sich an nichts gebunden, mit einer sehr ordentlichen Schleife."
+      ],
+      "questions": [
+        "Welche Seile hattet ihr jeweils in der Hand?",
+        "Was habt ihr gerufen, als er aufstieg?",
+        "Was war auf dem Mettbrötchen?",
+        "Wer hat die Schleife gebunden?",
+        "Wohin seid ihr direkt danach gegangen?",
+        "Was habt ihr dem Kapellmeister erzählt?"
+      ],
+      "followUps": [
+        "Welches Körperteil zog zuletzt über eure Köpfe?",
+        "Wie haben euch die anderen Haltekräfte genannt?",
+        "Was hattet ihr an dem Morgen an den Händen?",
+        "Wer wollte das Seil mit einem Klappstuhl angeln?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pilotenmeldung",
+          "text": "Ein Sportflieger meldet in 1200 Metern Höhe einen Dackel, an einer Pfote hängt etwas. Er hält es für eine Jacke.",
+          "ask": "Wessen Jacke ist das, und was ist in den Taschen?"
+        },
+        {
+          "tag": "Zugheft",
+          "text": "Auf Seite sechs eures Programmhefts sind der Wind, mehrere Pfeile und das Wort „Vielleicht“ gezeichnet.",
+          "ask": "Was habt ihr auf Seite sechs ausgerechnet?"
+        },
+        {
+          "tag": "Erpresserkarte",
+          "text": "Der Oberbürgermeister bekam eine Karte: „Er ist jetzt glücklich.“ Die Marke hat jemand von euch angeleckt.",
+          "ask": "Was ist vorne auf der Karte?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Niederlande haben den Ballon und geben ihn nur gegen ein förmliches Schreiben heraus.",
+          "ask": "Was bietet euer Schreiben im Gegenzug?"
+        },
+        {
+          "text": "Das Festkomitee braucht bis Samstag Ersatz und hat euch 75 Euro gegeben.",
+          "ask": "Was baut ihr?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-002",
+      "title": "Zwei Nikoläuse",
+      "charge": "Ihr habt den Nikolaus im Einkaufszentrum ersetzt und den Sessel im Schichtdienst besetzt.",
+      "brief": "Am Montag war der Nikolaus groß, am Dienstag klein. Der eine versprach Ponys. Der andere fragte die Kinder, ob sie schon an Socken gedacht hätten. Eltern haben Fotos verglichen.",
+      "place": "Nordcenter, der Schneepavillon",
+      "time": "6. bis 11. Dezember",
+      "known": [
+        "Der echte Nikolaus saß im Kino, in der Tasche ein Zettel: „Nimm dir die Woche.“",
+        "Es gibt nur ein Kostüm, und es wurde an zwei Stellen abgesteckt.",
+        "Laut Engel Priya wechselt ihr euch am Brezelstand ab."
+      ],
+      "questions": [
+        "Wer hatte die Frühschicht?",
+        "Was habt ihr dem echten Nikolaus gezahlt, damit er geht?",
+        "Was war der seltsamste Kinderwunsch?",
+        "Womit habt ihr den Bauch gebaut?",
+        "Was habt ihr Engel Priya erzählt?",
+        "Wo hat sich der Nikolaus mit Feierabend umgezogen?"
+      ],
+      "followUps": [
+        "Welcher Nikolaus hatte den Dialekt, und welchen?",
+        "Was habt ihr einem Kind versprochen, das ihr jetzt liefern müsst?",
+        "Was ist am Mittwoch mit dem Bart passiert?",
+        "Wie habt ihr die Rentiere genannt, wenn euch die Namen fehlten?"
+      ],
+      "evidence": [
+        {
+          "tag": "Kinderbrief",
+          "text": "Ole, 6, schreibt: „Lieber kurzer Nikolaus, du hast Dienstag gesagt. Jetzt ist Freitag. Wo ist die Schildkröte.“",
+          "ask": "Was ist euer Plan wegen der Schildkröte?"
+        },
+        {
+          "tag": "Reinigungszettel",
+          "text": "Ein roter Mantel, Eilauftrag. Flecken: Zuckerstange, Orangenlimo und „Säugling, diverses“.",
+          "ask": "Wer hatte den Vorfall mit der Orangenlimo?"
+        },
+        {
+          "tag": "Fotopaket",
+          "text": "Auf einem Familienfoto für 39 Euro gähnt der Nikolaus, an seinem Fäustling klebt ein Parkschein aus eurem Auto.",
+          "ask": "Welcher Nikolaus trug den Fäustling mit dem Parkschein?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Das Center hat den echten Nikolaus zurückgeholt und will eine Person von euch als Zweitbesetzung.",
+          "ask": "Wer von euch bekommt die Stelle, und warum?"
+        },
+        {
+          "text": "42 Kindern wurde dasselbe versprochen, und die Eltern führen eine Liste.",
+          "ask": "Was habt ihr allen versprochen?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-003",
+      "title": "Garage, frittiert",
+      "charge": "Ihr habt eine Pute frittiert und, kurzzeitig, auch die Garage des Nachbarn.",
+      "brief": "Die Feuerwehr fand einen zehn Kilo schweren Vogel in tadellosem Zustand vor. Die Garage der Familie Holtkamp hatte weniger Glück. Ihr Kanu auch.",
+      "place": "Einfahrt Holtkamp, nicht eure",
+      "time": "Erster Feiertag, 13:47 Uhr",
+      "known": [
+        "Die Pute kam in einem Bräter mit dem Namensschild einer fremden Familie.",
+        "Die Anleitung zur Fritteuse lag ungeöffnet im Briefkasten.",
+        "Jemand von euch trug eine Schwimmbrille."
+      ],
+      "questions": [
+        "Warum wart ihr in Holtkamps Einfahrt und nicht in eurer?",
+        "Wer hat die Pute ins Fett gelassen?",
+        "Womit habt ihr die Pute die Einfahrt runtergetragen?",
+        "Wer hat die Feuerwehr gerufen, und mit welchen Worten?",
+        "Was habt ihr Herrn Holtkamp gesagt?",
+        "Habt ihr die Pute noch gegessen, und wer bekam die Keule?"
+      ],
+      "followUps": [
+        "Was in der Garage wird er am meisten vermissen?",
+        "Wer hat währenddessen telefoniert?",
+        "Wer von euch hat fotografiert statt zu helfen?",
+        "Worum hat der Einsatzleiter beim Gehen gebeten?"
+      ],
+      "evidence": [
+        {
+          "tag": "Baumarktbon",
+          "text": "Auf dem Bon: ein Klapptisch und blaues Klebeband. Die Kassiererin notierte: „Denen nie wieder den Vorführtisch leihen.“",
+          "ask": "Was ist mit dem Vorführtisch passiert?"
+        },
+        {
+          "tag": "Rezeptausdruck",
+          "text": "Vetter Reinhard hat den Serviervorschlag eingekringelt: „Nehmt meine Platte. Sagt, die Platte ist von mir.“",
+          "ask": "Was hat Vetter Reinhard noch gesagt?"
+        },
+        {
+          "tag": "Geschmolzener Schwan",
+          "text": "Frau Holtkamps handbemalter Gartenschwan ist eine weiße Pfütze mit orangem Schnabel, Blickrichtung euer Haus.",
+          "ask": "Was habt ihr als Ersatz angeboten?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Frau Holtkamp sagt, sie wollte die Garage seit Jahren loswerden. Ihr sollt die Neubaupläne bewerten.",
+          "ask": "Was will Frau Holtkamp statt einer Garage?"
+        },
+        {
+          "text": "Die Pute hat eine Verkostung der Nachbarschaft gewonnen, direkt vom Rasen.",
+          "ask": "Was ist das geheime Gewürz?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-004",
+      "title": "Ei Nummer 500",
+      "charge": "Ihr habt fünfhundert Ostereier versteckt und den Lageplan verloren.",
+      "brief": "Beim Ostersuchen von St. Brigitta wurden im April 212 Eier gefunden. Jetzt ist Juli. Es tauchen Eier in Gesangbüchern auf, in einem Getriebe und im Stiefel des Küsters.",
+      "place": "St. Brigitta, Gelände und weit darüber",
+      "time": "Täglich Funde seit dem 9. April",
+      "known": [
+        "Ein Teil der Eier war aus Plastik, ein Teil ganz und gar nicht.",
+        "Auf dem Plan war zuletzt Kaffee.",
+        "Jemand von euch hat den Kindern ein goldenes Ei für 50 Euro versprochen."
+      ],
+      "questions": [
+        "Wo habt ihr das goldene Ei versteckt?",
+        "Wie sah der Plan aus, und worauf war er gezeichnet?",
+        "Wie viele der Eier waren echt?",
+        "Was war euer bestes Versteck?",
+        "Wer hat den Plan verloren, und wo wart ihr da?",
+        "Was habt ihr in die Plastikeier getan?"
+      ],
+      "followUps": [
+        "Welchen Orientierungspunkt habt ihr falsch beschriftet?",
+        "Wer von euch war irgendwo, wo man nicht hindarf, und wo?",
+        "Was habt ihr dem Pfarrer im April erzählt?",
+        "Was habt ihr beim Verstecken gegessen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Geruchsmeldung",
+          "text": "Die Küsterei meldet an warmen Tagen starken Geruch aus der Orgel. Der Organist nimmt es persönlich.",
+          "ask": "Was steckt in der Orgel, und wer hat es reingetan?"
+        },
+        {
+          "tag": "Planfetzen",
+          "text": "Eine abgerissene Ecke zeigt ein X, die Worte „hinter Günni“ und eine gemalte Leiter.",
+          "ask": "Wer ist Günni?"
+        },
+        {
+          "tag": "Werkstattrechnung",
+          "text": "Ein Gemeindemitglied zahlte 340 Euro, um neun Eier aus einem Van zu holen, der das ganze Frühjahr abgeschlossen war.",
+          "ask": "Wie kommen neun Eier in einen abgeschlossenen Wagen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ein neunjähriges Mädchen sagt, sie habe das goldene Ei und öffne es erst gegen 200 Euro.",
+          "ask": "Was ist wirklich in dem goldenen Ei?"
+        },
+        {
+          "text": "Ein Rotkehlchen brütet seit sechs Wochen auf einem eurer Plastikeier.",
+          "ask": "Welche Farbe hat das Ei, und was wird schlüpfen?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-005",
+      "title": "Süßigkeitenfinanzamt",
+      "charge": "Ihr habt an Halloween dreißig Prozent Süßigkeitensteuer erhoben, mit Quittung.",
+      "brief": "Die Kinder im Eschenweg kamen an einem Klapptisch mit zwei Beamten in Krawatte vorbei. Veranlagt wurde nach Gewicht. Mehrere haben Einspruch eingelegt.",
+      "place": "Ecke Eschenweg und Mühlgasse",
+      "time": "31. Oktober, 17:45 bis 20:30 Uhr",
+      "known": [
+        "Auf dem Tisch standen eine Küchenwaage und ein Stempelkissen.",
+        "Ein als Würstchen verkleidetes Kind wurde zweimal geprüft.",
+        "Ganze Schokoriegel unterlagen einem Sondersatz."
+      ],
+      "questions": [
+        "Wie hieß eure Behörde?",
+        "Was stand auf dem Stempel?",
+        "Welche Süßigkeit war steuerfrei?",
+        "Wo sind die eingezogenen Süßigkeiten abends hin?",
+        "Was habt ihr dem ersten empörten Elternteil gesagt?",
+        "Wer hat gewogen?"
+      ],
+      "followUps": [
+        "Was kostete die verspätete Abgabe?",
+        "Welches Kostüm bekam Ermäßigung?",
+        "Wer hat am besten gezahlt?",
+        "Was lag in der abgeschlossenen Blechdose?"
+      ],
+      "evidence": [
+        {
+          "tag": "Durchschlag",
+          "text": "Quittung an „Kleine Hexe, ca. 7 Jahre“: „ein Lutscher, beschlagnahmt, Prüfung läuft.“",
+          "ask": "Was stimmte mit dem Lutscher nicht?"
+        },
+        {
+          "tag": "Einspruch",
+          "text": "Ein Kind namens Theo erklärt mit Wachsmaler, die Weingummis dürften nicht als Einkommen zählen.",
+          "ask": "Wie habt ihr bei Weingummi entschieden?"
+        },
+        {
+          "tag": "Zahnarztkarte",
+          "text": "Ein Zahnarzt aus dem Eschenweg hinterließ seine Karte, hinten drauf: „Reden wir über eine Partnerschaft.“",
+          "ask": "Welchen Handel habt ihr mit dem Zahnarzt gemacht?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Kinder haben unter Führung des Würstchens eine Gewerkschaft gegründet und zahlen erst nach Gesprächen.",
+          "ask": "Was ist euer erstes Angebot?"
+        },
+        {
+          "text": "Der Kämmerer will wissen, warum Kinder fürs Steuerzahlen anstehen, wo Erwachsene nicht mal Briefe öffnen.",
+          "ask": "Was ist eure Eintreibungsmethode?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-006",
+      "title": "Bei drei angehalten",
+      "charge": "Ihr habt den Silvester-Countdown bei drei gestoppt, weil ihr noch nicht so weit wart.",
+      "brief": "Vierhundert Leute im Ballhaus Seeblick zählten bis drei herunter und verharrten dort 26 Minuten, während eine Person von euch etwas erledigen musste.",
+      "place": "Ballhaus Seeblick, an der großen Uhr",
+      "time": "31. Dezember, 23:59, anhaltend",
+      "known": [
+        "Der Stecker der großen Uhr war in einer eurer Jackentaschen.",
+        "Ein Mann mit Ring kniete bereits.",
+        "Der DJ sagt, ihr hattet ihm zwei Minuten versprochen."
+      ],
+      "questions": [
+        "Wofür wart ihr noch nicht so weit?",
+        "Wer hat den Stecker gezogen?",
+        "Was habt ihr ins Mikrofon gesagt?",
+        "Wen wolltet ihr angeblich um Mitternacht küssen?",
+        "Was hielt die Menge in der Hand, als ihr sie gestoppt habt?",
+        "Bei welcher Zahl habt ihr weitergemacht?"
+      ],
+      "followUps": [
+        "Was fehlte einem von euch und wurde gesucht?",
+        "Was hat der kniende Mann zu euch gesagt?",
+        "Was habt ihr dem DJ für seine Geduld gegeben?",
+        "Wer von euch hat endlich „los“ gesagt, und warum da?"
+      ],
+      "evidence": [
+        {
+          "tag": "Garderobenkamera",
+          "text": "Um 23:58 Uhr rennt jemand von euch in die Garderobe, einen einzelnen Schuh in der Hand.",
+          "ask": "Wo war der andere Schuh?"
+        },
+        {
+          "tag": "Sektrechnung",
+          "text": "Die Bar berechnet eurem Tisch neunzehn Gläser, die beim Warten schal wurden.",
+          "ask": "Was habt ihr dem Barmann zur Rechnung gesagt?"
+        },
+        {
+          "tag": "Kalendereintrag",
+          "text": "In deinem Handy steht um 23:59 Uhr: „DIE SACHE. Wir beide. Nicht zählen lassen.“",
+          "ask": "Was war die Sache?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Mann mit dem Ring kann nur um echte Mitternacht fragen und hat euch fürs nächste Jahr gebucht.",
+          "ask": "Was habt ihr ihm für nächstes Jahr versprochen?"
+        },
+        {
+          "text": "Der halbe Saal besteht darauf, dass noch das alte Jahr läuft, und zahlt keine Miete mehr.",
+          "ask": "Was sagt ihr, um das Jahr zu reparieren?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-007",
+      "title": "Finale in vier Sekunden",
+      "charge": "Ihr habt das gesamte Feuerwerk beim Seenachtsfest in vier Sekunden gezündet.",
+      "brief": "Das Feuerwerk am Harmsee war auf 22 Minuten angelegt. Es dauerte vier Sekunden. Zeugen beschreiben einen riesigen Blitz und einen Mann, der etwas von seinem Budget brüllt.",
+      "place": "Harmsee, der Abschussponton",
+      "time": "Samstag, 20:14 Uhr",
+      "known": [
+        "Ihr seid in einem aufblasbaren Saurier zum Ponton gepaddelt.",
+        "Es war noch taghell.",
+        "Jemand von euch hatte eine Stoppuhr im Gefrierbeutel dabei."
+      ],
+      "questions": [
+        "Was habt ihr auf dem Ponton gemacht?",
+        "Was solltet ihr sagen, wenn die große Uhr auf null springt?",
+        "Wer hat gepaddelt?",
+        "In welche Richtung seid ihr gesprungen?",
+        "Was hat der Feuerwerker euch zugebrüllt?",
+        "Welche Farbe hatte die größte Rakete?"
+      ],
+      "followUps": [
+        "Was hattet ihr da draußen zu essen dabei?",
+        "Wie sah der Saurier hinterher aus?",
+        "Welche Zeit hattet ihr auf der Stoppuhr eingestellt?",
+        "Was sollte das Publikum statt des restlichen Programms tun?"
+      ],
+      "evidence": [
+        {
+          "tag": "Nasse Socke",
+          "text": "Aus dem See geborgen: eine Sportsocke mit eingenähtem Namensschild, riecht nach Wunderkerzen.",
+          "ask": "Wessen Name steht in der Socke?"
+        },
+        {
+          "tag": "Protestliste",
+          "text": "Vierzig Leute auf Klappstühlen beschweren sich, sie hätten gerade erst den Kartoffelsalat geöffnet.",
+          "ask": "Wie habt ihr euch bei den Klappstuhlleuten entschuldigt?"
+        },
+        {
+          "tag": "Stockbrot",
+          "text": "Neben dem leeren Stuhl des Ansagers lag ein Stock mit einem Marshmallow an jedem Ende.",
+          "ask": "Wer sollte auf dem Ansagerstuhl sitzen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Landkreis will ein Satellitenfoto vom Blitz in den Heimatkalender nehmen. Bildunterschrift bis Mittag.",
+          "ask": "Welche Bildunterschrift habt ihr geschickt?"
+        },
+        {
+          "text": "Die Bürgermeisterin wollte beim Wort „Finale“ einen Antrag machen, und es wurde noch nicht gesagt.",
+          "ask": "Was habt ihr ihr geraten?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-008",
+      "title": "Starker Knochenbau",
+      "charge": "Ihr habt das 3,60 Meter hohe Skelett eures Nachbarn mitgenommen und kleidet es seitdem zu jedem Fest neu ein.",
+      "brief": "Herrn Abendroths Skelett verließ am 2. November den Vorgarten. Seither erschien es als Amor, Osterhase und Steuerberater, stets mit Blick in sein Küchenfenster.",
+      "place": "Diverse Vorgärten, Lindenstraße",
+      "time": "2. November bis heute",
+      "known": [
+        "Herr Abendroth bekommt jeden Freitag ein Foto vom Skelett.",
+        "Jemand hat im Outlet einen Bademantel in Größe 14XL gekauft.",
+        "Euer Garagentor schließt nicht mehr ganz."
+      ],
+      "questions": [
+        "Welchen Namen habt ihr ihm gegeben?",
+        "Wie habt ihr ihn vom Rasen bekommen?",
+        "Was hat er gerade an?",
+        "Wo schläft er?",
+        "Welches Festkostüm war am schwierigsten?",
+        "Was habt ihr mit dem Kopf gemacht, als er nicht reinpasste?"
+      ],
+      "followUps": [
+        "Woraus habt ihr die Hasenohren gemacht?",
+        "Wer von euch redet mit ihm, und worüber?",
+        "Wofür hat ihn eine Polizistin gehalten?",
+        "Was ist für den Vatertag geplant?"
+      ],
+      "evidence": [
+        {
+          "tag": "Blitzerfoto",
+          "text": "Um 3 Uhr ist euer Pritschenwagen zu sehen, mit sehr großem Beifahrer, vorschriftsmäßig angeschnallt.",
+          "ask": "Wohin wart ihr zu dritt unterwegs?"
+        },
+        {
+          "tag": "Bastelkarte",
+          "text": "Nach acht Metern rosa Filz gibt es auf deine Kundenkarte jetzt einen Gratisartikel.",
+          "ask": "Was habt ihr als Gratisartikel ausgesucht?"
+        },
+        {
+          "tag": "Valentinsgruß",
+          "text": "Herr Abendroth fand an der Tür eine Karte, unterschrieben mit der Zeichnung einer sehr großen Hand.",
+          "ask": "Was stand in der Karte?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Herr Abendroth hat ein zweites Skelett gekauft, und es starrt jetzt in euer Fenster.",
+          "ask": "Was hat sein Skelett als Erstes gemacht?"
+        },
+        {
+          "text": "Die Gemeinde möchte, dass euer Skelett den Schützenumzug anführt.",
+          "ask": "Wie kommt er die Hauptstraße entlang?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-009",
+      "title": "Amor mit Postleitzahl",
+      "charge": "Ihr habt am Valentinstag sämtliche Blumenlieferungen eines Postleitzahlgebiets vertauscht.",
+      "brief": "230 Sträuße kamen mit falschen Karten an. Seit dem 14. Februar zählt der Kreis neun Trennungen, drei Hochzeiten und einen sehr verwirrten Kieferorthopäden.",
+      "place": "Blumen Nelkenhof, Hinterzimmer",
+      "time": "14. Februar, 6 bis 7 Uhr",
+      "known": [
+        "Ihr habt freiwillig beim Beladen geholfen.",
+        "Jeder Umschlag wurde mit dem Bügeleisen aufgedämpft.",
+        "Der größte Strauß ging an eine eurer eigenen Verflossenen."
+      ],
+      "questions": [
+        "Wer hat euch ins Hinterzimmer gelassen?",
+        "Wer hat die Kartenkiste fallen lassen?",
+        "Was stand auf der Karte vom größten Strauß?",
+        "Welche Blumen habt ihr mit heimgenommen?",
+        "Was habt ihr dem Fahrer erzählt?",
+        "Wie habt ihr entschieden, welche Karte wohin kommt?"
+      ],
+      "followUps": [
+        "Wer sollte die Orchidee bekommen und bekam Nelken?",
+        "Was habt ihr auf eine Karte geschrieben, als eine fehlte?",
+        "Bei wessen Hochzeit seid ihr jetzt dabei?",
+        "Welche Nachricht kam an dem Abend von der alten Flamme?"
+      ],
+      "evidence": [
+        {
+          "tag": "Praxisnotiz",
+          "text": "Dr. Pell bekam die Karte: „Ich denke immer noch an deine Hände.“ Er hat alle Termine abgesagt.",
+          "ask": "Für wen war diese Karte wirklich gedacht?"
+        },
+        {
+          "tag": "Lieferliste",
+          "text": "Auf dem Klemmbrett des Fahrers sind zwei Adressen eingekringelt, daneben deine Initialen mit Herzchen.",
+          "ask": "Welche zwei Adressen habt ihr absichtlich getauscht?"
+        },
+        {
+          "tag": "Hochzeitseinladung",
+          "text": "Ein Paar, das sich durch euren Fehler fand, lädt euch ein, davon bei der Feier zu erzählen.",
+          "ask": "Wie erzählt ihr es den Gästen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Blumenladen hat 600 neue Bestellungen von Singles, die vertauscht werden wollen.",
+          "ask": "Wie heißt euer Vermittlungsverfahren?"
+        },
+        {
+          "text": "Ein getrenntes Paar will bis Freitag alles rückgängig machen. Die echte Karte kennt nur ihr.",
+          "ask": "Was stand auf der ursprünglichen Karte?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-010",
+      "title": "Wochenende mit Klaus",
+      "charge": "Ihr habt euch übers Wochenende das Kamel aus der lebenden Krippe gemietet.",
+      "brief": "Klaus, das Kamel der Gemeinde, sollte um 19 Uhr zur Krippe zurück sein. Stattdessen wurde er an der Waschstraße, am Bankschalter und beim Friseur gesehen.",
+      "place": "Gemeindehaus, Seitenhof",
+      "time": "Freitag 16 Uhr bis Montagfrüh",
+      "known": [
+        "Ein Heiliger König sagt, er habe 60 Euro bekommen und solle nicht fragen.",
+        "Klaus kam mit kürzerer, viel ordentlicherer Frisur zurück.",
+        "In eurem Haus gilt Tierverbot, und im Hof ist ein neuer Hufabdruck."
+      ],
+      "questions": [
+        "Wofür habt ihr ein Kamel gebraucht?",
+        "Wer von euch ist geritten, und wie weit?",
+        "Wo hat Klaus die Nacht zum Sonntag verbracht?",
+        "Was habt ihr ihm zu fressen gegeben?",
+        "Worauf hat er gespuckt?",
+        "Was habt ihr der Frau am Bankschalter gesagt?"
+      ],
+      "followUps": [
+        "Was habt ihr an seinen Sattel gehängt?",
+        "Wer hat an der Waschstraße den Strick gehalten?",
+        "Was hat euer Vermieter gesehen?",
+        "Wie habt ihr seine neue Frisur genannt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Einzahlungsbeleg",
+          "text": "Die Schalterkraft legte Lutscher und Möhre in die Schublade. Der Beleg ist mit einem Nasenabdruck unterschrieben.",
+          "ask": "Was habt ihr eingezahlt?"
+        },
+        {
+          "tag": "Krippenvorfall",
+          "text": "Am Freitag musste die Dogge eines Nachbarn unter brauner Decke einspringen. Die Kritik war hart.",
+          "ask": "Wessen Idee war die Dogge?"
+        },
+        {
+          "tag": "Kamelrechnung",
+          "text": "Der Halter berechnet einen gefressenen Scheibenwischer, eine Hecke und „seelischen Verschleiß“.",
+          "ask": "Welche Hecke war es, und wem gehört sie?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Klaus will nicht zurück und läuft nur, wenn er euer Auto sieht.",
+          "ask": "Was macht ihr diese Woche?"
+        },
+        {
+          "text": "Eine Hochzeitsgesellschaft hat euch gesehen und will euch samt Klaus am Samstag für 900 Euro.",
+          "ask": "Was habt ihr der Braut versprochen, was er kann?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-011",
+      "title": "Der Stromausfall-Pulli",
+      "charge": "Ihr habt den Wettbewerb um den hässlichsten Weihnachtspulli mit einem Pulli gewonnen, der das Stromnetz lahmgelegt hat.",
+      "brief": "Um 20:09 Uhr steckte jemand von euch bei der Weihnachtsfeier einen Pulli ein. Sechs Stadtteile wurden dunkel. Die Jury verkündete den Sieg bei Kerzenschein.",
+      "place": "Bürgerhaus, an der einzigen Steckdose",
+      "time": "17. Dezember, 20:09 Uhr",
+      "known": [
+        "Am Pulli hingen 2000 Lämpchen, ein Minibackofen und eine fahrende Eisenbahn.",
+        "Das Kabel reichte nur, wenn man dafür auf dem Stuhl der Jury stand.",
+        "Der erste Preis war eine Taschenlampe."
+      ],
+      "questions": [
+        "Wer hatte ihn an?",
+        "Warum war ein Minibackofen dran?",
+        "Wie lange habt ihr daran gebaut?",
+        "Was hat der Pulli beim Einstecken gespielt?",
+        "Wer hat den Stecker reingesteckt?",
+        "Was war das Letzte, was man vor der Dunkelheit sah?"
+      ],
+      "followUps": [
+        "Was habt ihr im Pulli gebacken?",
+        "Wessen Weihnachtsschmuck habt ihr ausgeliehen?",
+        "Wie hat der Monteur der Stadtwerke den Pulli genannt?",
+        "Welcher Pulli wurde Zweiter, und wie war die Reaktion?"
+      ],
+      "evidence": [
+        {
+          "tag": "Schaltplan",
+          "text": "Auf einer Skizze in eurer Küche heißt ein Ärmel „HAUPTLEITUNG“, der andere „nicht beide anfassen“.",
+          "ask": "Welchen Ärmel habt ihr angefasst?"
+        },
+        {
+          "tag": "Stadtwerke-Rechnung",
+          "text": "1400 Euro, dazu ein Foto von einem Trafo, auf dem ein kleines Rentier sitzt.",
+          "ask": "Wie ist das Rentier da hochgekommen?"
+        },
+        {
+          "tag": "Strickzettel",
+          "text": "In Omas Handschrift: „Den Pulli habe ich gemacht. Die Kabel waren deren Idee.“",
+          "ask": "Was hat Oma da mit reingestrickt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Bürgermeister will, dass der Pulli am Samstag den Weihnachtsbaum erleuchtet, mit Inhalt.",
+          "ask": "Wer von euch trägt ihn, und warum?"
+        },
+        {
+          "text": "Die kleine Eisenbahn fährt noch. Eine Nachbarin sagt, sie sei vom Pulli runter und jetzt in ihrem Keller.",
+          "ask": "Was hatte der Zug geladen, als er losfuhr?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-012",
+      "title": "Zu gut zum Prüfen",
+      "charge": "Ihr habt ein so gutes Geisterhaus gebaut, dass der Brandschutzprüfer noch nicht wieder rausgekommen ist.",
+      "brief": "Prüfer Detlef Kittel betrat am 28. Oktober um 19 Uhr euer Garagengrusel mit Klemmbrett. Sein Wagen steht noch vor der Tür. Das Klemmbrett kam durch einen Schlitz zurück.",
+      "place": "Eure Garage, jetzt mit Obergeschoss",
+      "time": "Seit dem 28. Oktober, 19:00 Uhr",
+      "known": [
+        "Gebaut habt ihr hauptsächlich aus Umzugskartons und einem Laufband.",
+        "Jeden Abend um die Essenszeit dringt gedämpftes Lachen heraus.",
+        "Seiner Frau wurde ausgerichtet, er mache sich „prima“."
+      ],
+      "questions": [
+        "Was ist im ersten Raum?",
+        "Was macht ihm am meisten Angst?",
+        "Was bekommt er zu essen, und wie kommt es rein?",
+        "Wer spielt das Gespenst?",
+        "Wo genau ist der Ausgang?",
+        "Was habt ihr ihm als Eintritt berechnet?"
+      ],
+      "followUps": [
+        "Wozu dient das Laufband?",
+        "Wer von euch hat zuletzt sein Gesicht gesehen, und wo?",
+        "Was hat er auf das Klemmbrett geschrieben?",
+        "Was habt ihr seiner Frau gesagt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Babyfon",
+          "text": "In eurer Küche knistert ein Babyfon, ein Mann sagt: „Okay, okay, einmal noch, macht den Clown.“",
+          "ask": "Was macht der Clown?"
+        },
+        {
+          "tag": "Einkaufszettel",
+          "text": "Für diese Woche: Nebelflüssigkeit, vierzig Gummifledermäuse, zweimal Abendessen für Detlef, seine Lesebrille.",
+          "ask": "Was isst Detlef gern zu Abend?"
+        },
+        {
+          "tag": "Prüfplakette",
+          "text": "Unter der Tür eures Nachbarn lag eine Plakette „bestanden“, datiert auf den 4. November, in zittriger Schrift.",
+          "ask": "Was habt ihr ihm dafür gegeben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ein zweiter Prüfer ist rein, um den ersten zu suchen. Er wurde zum Vampir befördert.",
+          "ask": "Welches Kostüm habt ihr ihm gegeben?"
+        },
+        {
+          "text": "Kittel hat sich bei euch um eine Stelle beworben und das Geisterhaus als Anschrift angegeben.",
+          "ask": "Wie lautet seine Stellenbezeichnung?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-013",
+      "title": "Ganz vorne",
+      "charge": "Ihr habt den ersten Platz in der Black-Friday-Schlange besetzt und an 41 Leute verkauft.",
+      "brief": "41 Kunden glaubten, sie hätten den einzigen ersten Platz bei Elektro Bildschön gekauft. Als um 5 Uhr die Türen aufgingen, wollten ihn alle nutzen.",
+      "place": "Elektro Bildschön, Haupteingang",
+      "time": "Freitag, 4:58 Uhr",
+      "known": [
+        "Ihr hattet einen Liegestuhl, eine Kühlbox und eine Rolle Losnummern.",
+        "Die Preise reichten von 20 Euro bis zu einem gut erhaltenen Paddel.",
+        "Ein Fernsehteam hat jemanden von euch unter falschem Namen interviewt."
+      ],
+      "questions": [
+        "Um wie viel Uhr habt ihr den Stuhl aufgestellt?",
+        "Was war der höchste Preis, den ihr bekommen habt?",
+        "Was machte den Platz laut euch besonders?",
+        "Wohin seid ihr, als die Türen aufgingen?",
+        "Welchen Namen habt ihr dem Fernsehteam genannt?",
+        "Was hattet ihr gegen die Kälte an?"
+      ],
+      "followUps": [
+        "Welcher Käufer war euch der liebste?",
+        "Wer hat mit dem Paddel bezahlt?",
+        "Wer von euch hat die Nummern doppelt geschrieben?",
+        "Was habt ihr drinnen von dem Geld gekauft?"
+      ],
+      "evidence": [
+        {
+          "tag": "Losabschnitte",
+          "text": "Im Futter einer eurer Jacken: 41 Abschnitte, alle mit der Nummer 1, in verschiedenen Farben.",
+          "ask": "Welcher Aufpreis galt für welche Farbe?"
+        },
+        {
+          "tag": "Kühlbox",
+          "text": "In der Box: eine Thermoskanne, Schuldscheine für drei Portemonnaies und ein gerahmtes Foto vom Hund eines Kunden.",
+          "ask": "Warum habt ihr das Hundefoto?"
+        },
+        {
+          "tag": "Opas Scheck",
+          "text": "Ein 84-Jähriger hat mit Scheck bezahlt, Vermerk: „für den blauen Fernseher, wie vereinbart“.",
+          "ask": "Was genau habt ihr vereinbart?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die 41 Käufer stehen jetzt vor eurem Haus Schlange.",
+          "ask": "Wen lasst ihr zuerst rein, und warum?"
+        },
+        {
+          "text": "Der Markt will euch fürs Schlangenmanagement anstellen, mit Trillerpfeife und Konzept.",
+          "ask": "Was ist eure Schlangenregel Nummer eins?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-014",
+      "title": "Zwei Winter",
+      "charge": "Ihr habt am Murmeltiertag das Murmeltier ausgetauscht, und seitdem gab es zwei Winter.",
+      "brief": "Am 2. Februar kam das amtliche Murmeltier Xaver heraus, wirkte dünner und sah zweimal seinen Schatten. Jetzt ist Mai. Heute Morgen hat es geschneit.",
+      "place": "Kurpark Frostried, der Baumstumpf",
+      "time": "2. Februar, 7:25 Uhr",
+      "known": [
+        "Am 1. Februar stand eine Transportbox auf eurer Rückbank.",
+        "Das neue Murmeltier hört auf einen anderen Namen.",
+        "Der Kurdirektor im Zylinder sagt, jemand von euch wollte den Hut halten."
+      ],
+      "questions": [
+        "Woher habt ihr den Ersatz?",
+        "Wo ist der echte Xaver jetzt?",
+        "Wie habt ihr den Mann im Zylinder abgelenkt?",
+        "Um wie viel Uhr habt ihr getauscht?",
+        "Was habt ihr dem Neuen zu fressen gegeben?",
+        "Wie nennt ihr den Ersatz?"
+      ],
+      "followUps": [
+        "Was hat Xaver als Erstes angeknabbert?",
+        "Wer von euch war verkleidet, und als was?",
+        "Woher wusstet ihr, dass der Neue nicht abhaut?",
+        "Was hat Xaver bei euch im Fernsehen geschaut?"
+      ],
+      "evidence": [
+        {
+          "tag": "Schneeschaufel",
+          "text": "Vor eurer Tür lag eine neue Schaufel mit Zettel vom Nachbarn: „Ihr wisst, was ihr getan habt.“",
+          "ask": "Woher weiß der Nachbar davon?"
+        },
+        {
+          "tag": "Tierarztakte",
+          "text": "Eine Praxis vermerkt den Besuch von „Xaver Müller“, leichter Fall von zu viel Honigmelone.",
+          "ask": "Wer heißt Müller, und wer hat ihn mit Melone gefüttert?"
+        },
+        {
+          "tag": "Teleobjektiv",
+          "text": "Ein Foto zeigt zwei Leute im Bademantel, die ein dickes Murmeltier auf dem Saugroboter fahren lassen.",
+          "ask": "Wessen Idee war der Saugroboter?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Xaver verlässt euer Sofa nicht mehr und sagt jetzt das Wetter in der Wohnung voraus.",
+          "ask": "Wie zeigt er euch, dass es regnen wird?"
+        },
+        {
+          "text": "Der Ort will für den Skilift einen dritten Winter und bietet euch 500 Euro.",
+          "ask": "Was macht ihr mit dem Murmeltier?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-015",
+      "title": "Der falsche Fluss",
+      "charge": "Ihr habt zum St. Patrick's Day den falschen Fluss grün gefärbt, und er war in Österreich.",
+      "brief": "Ein Städtchen in Tirol erwachte mit leuchtend grünem Bach und zwei Deutschen mit leeren Fässern. Die Enten sahen nur auf Fotos vom Steg aus grün aus.",
+      "place": "Pfirsichau in Tirol, am Holzsteg",
+      "time": "17. März, 6:30 Uhr",
+      "known": [
+        "Euer Navi stand auf „Am Bach“.",
+        "Der Zoll hat eure Ladung als „Partybedarf, flüssig“ erfasst.",
+        "Eine Frau im Kanu sagt, jemand von euch habe gefragt, ob das noch Bayern sei."
+      ],
+      "questions": [
+        "Wie viele Fässer habt ihr ausgekippt?",
+        "Was habt ihr der Zöllnerin gesagt?",
+        "Wer saß am Steuer, als ihr über die Grenze seid?",
+        "Was habt ihr als Erstes grün werden sehen?",
+        "Was habt ihr zu der Frau im Kanu gesagt?",
+        "Wie hieß das Färbemittel, so wie du es gelesen hast?"
+      ],
+      "followUps": [
+        "Was habt ihr unterwegs noch gekauft?",
+        "Wer von euch hat die Grenze verschlafen?",
+        "Was hat euch der Ort zum Frühstück angeboten?",
+        "Was wurde außer dem Bach noch gefärbt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tankstellenkarte",
+          "text": "Auf einer Faltkarte ist ein Fluss dreimal eingekringelt, daneben in einer Handschrift: „vertrau mir“.",
+          "ask": "Wer hat „vertrau mir“ geschrieben?"
+        },
+        {
+          "tag": "Grüner Stiefel",
+          "text": "Auf dem Steg stand ein grüner Stiefel in einer eurer Größen, noch klebrig.",
+          "ask": "Wie ist der Stiefel abhandengekommen?"
+        },
+        {
+          "tag": "Gemeindeblatt",
+          "text": "Pfirsichau kündigt ein Grünbachfest an, gegründet von „zwei Visionären aus dem Norden“.",
+          "ask": "Worin seid ihr laut eurer Auskunft Visionäre?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Über Nacht ist der Bach blau geworden, und der Ort will bis zum Wochenende sein Grün zurück.",
+          "ask": "Welche Farbe sollen die Festplakate laut euch bekommen?"
+        },
+        {
+          "text": "Österreich bietet euch einen Ehrentitel an, den ihr selbst wählen dürft.",
+          "ask": "Welchen Titel habt ihr gewählt?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-016",
+      "title": "Die schönste Karte",
+      "charge": "Ihr habt das Weihnachtskartenfoto beim Fotografen mit einer fremden Familie gemacht.",
+      "brief": "Familie Brenneke hatte um 14 Uhr gebucht und war spät dran. Ihr wart passend kariert. Die Karte ging an 140 ihrer Verwandten und ist die beste bisher.",
+      "place": "Fotostudio Blitzlicht, Strohballenkulisse",
+      "time": "2. Dezember, 14:00 Uhr",
+      "known": [
+        "Dem Fotografen wurde gesagt, jemand von euch sei „das mittlere Kind, erwachsen“.",
+        "Oma Brenneke hat das Bild rahmen lassen.",
+        "In euren Pullis steckten noch die Etiketten."
+      ],
+      "questions": [
+        "Weshalb wart ihr in dem Studio?",
+        "Wo hat jede Person von euch gestanden oder gesessen?",
+        "Was habt ihr gesagt, damit alle lächeln?",
+        "Welchen Namen habt ihr dem Fotografen genannt?",
+        "Was hattet ihr auf dem Foto in der Hand?",
+        "Welche Farbe hatte das Karo?"
+      ],
+      "followUps": [
+        "Wen von den Brennekes hattet ihr auf dem Schoß?",
+        "Was haben die echten Brennekes beim Reinkommen getan?",
+        "Wer hat das Shooting bezahlt?",
+        "Wer von euch hat seitdem Post von ihnen bekommen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Kontaktabzug",
+          "text": "Bild 14: Jemand von euch küsst den Familienhund auf die Schnauze. Es wäre fast die Karte geworden.",
+          "ask": "Wessen Idee war Bild 14?"
+        },
+        {
+          "tag": "Rückumschlag",
+          "text": "Tante Lore hat euch 20 Euro geschickt: „So schön, dass es besser läuft. Du weißt schon.“",
+          "ask": "Was lief bei dir angeblich schlecht?"
+        },
+        {
+          "tag": "Familienchat",
+          "text": "Ein Brenneke-Vetter hat euch zur Gruppe „Aufgaben Heiligabend“ hinzugefügt. Ihr habt die Brötchen.",
+          "ask": "Wie regelt ihr das mit den Brötchen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Brennekes wollen euch auf dem Osterfoto und haben schon pastellfarbene Hemden gekauft.",
+          "ask": "Welche Rolle spielt ihr bis Ostern?"
+        },
+        {
+          "text": "Das echte mittlere Kind ist aus Norwegen zurück und fragt, warum ihr den guten Platz habt.",
+          "ask": "Was habt ihr dem mittleren Kind gesagt?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-017",
+      "title": "Omas Geheimnis",
+      "charge": "Ihr habt einen Tankstellenkuchen als Omas Rezept beim Landwirtschaftsfest eingereicht, und er hat gewonnen.",
+      "brief": "Die Jury lobte den „ehrlichen Boden“. Es folgten eine Schleife und ein Kochbuchvertrag. Oma backt nicht und soll jetzt einen Kurs geben.",
+      "place": "Landwirtschaftsfest, Halle der Landfrauen",
+      "time": "Samstag, Bewertung um 11:20 Uhr",
+      "known": [
+        "An deinem Ärmel klebte ein Preisschild: 4,99 Euro.",
+        "Auf der Meldekarte steht: „Rezept aus der alten Heimat.“",
+        "Der Kuchen stand in der Originalform, mit einem Daumenabdruck verziert."
+      ],
+      "questions": [
+        "Welche Tankstelle war es, und an welcher Säule habt ihr gehalten?",
+        "Welche Sorte war es?",
+        "Welche alte Heimat habt ihr genannt?",
+        "Wer hat den Daumenabdruck gemacht?",
+        "Was ist laut eurer Auskunft an die Jury die geheime Zutat?",
+        "Was habt ihr mit dem Bon gemacht?"
+      ],
+      "followUps": [
+        "Was hat Oma gesagt, als sie die Schleife sah?",
+        "Wer von euch trug die Schürze?",
+        "Was habt ihr außer dem Kuchen noch gekauft?",
+        "Wie habt ihr das Rezept genannt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Buchentwurf",
+          "text": "Seite eins beginnt: „Zuerst fährt man zur Ecke Ulmenweg.“ Die Lektorin hat ein Fragezeichen drumgemalt.",
+          "ask": "Wie schreibt ihr Seite eins um?"
+        },
+        {
+          "tag": "Kassiererin",
+          "text": "Kassiererin Doro erkennt das Siegerfoto und „hätte gern ihren Anteil oder eine Erwähnung“.",
+          "ask": "Was habt ihr Doro gegeben?"
+        },
+        {
+          "tag": "Omas Mailbox",
+          "text": "Oma, sehr laut: „Ich weiß von keiner alten Heimat. Ruft an, bevor das Fernsehen da ist.“",
+          "ask": "Was habt ihr Oma eingetrichtert?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Das Regionalfernsehen will, dass Oma ihn am Freitag live backt, von Grund auf.",
+          "ask": "Wie kommt der fertige Kuchen in den Ofen?"
+        },
+        {
+          "text": "Die Tankstelle führt den Kuchen nicht mehr, und der Verlag will eine Probe.",
+          "ask": "Wer backt die Probe, und wie?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-018",
+      "title": "Höchstens zehn Euro",
+      "charge": "Ihr habt das Wichteln im Büro zu einer Geldwäsche ausgebaut.",
+      "brief": "Die Grenze lag bei zehn Euro. Seit dem 1. Dezember sind 48.000 Euro durch 43 Geschenktüten gelaufen. Holger aus dem Versand kommt jetzt mit dem Boot zur Arbeit.",
+      "place": "Schadenabteilung Harke, Materialecke",
+      "time": "1. bis 23. Dezember",
+      "known": [
+        "Jede Tüte hatte dasselbe grüne Seidenpapier.",
+        "Eure Chefin hat elf identische Kerzen bekommen.",
+        "Die Namen wurden aus deiner Jackentasche gezogen."
+      ],
+      "questions": [
+        "Wen hattest du selbst beim Wichteln gezogen?",
+        "Was war in den Tüten versteckt?",
+        "Welchen Code habt ihr auf die Anhänger geschrieben?",
+        "Wo lag die echte Liste?",
+        "Warum hat Holger so viel bekommen?",
+        "Was habt ihr der Personalabteilung auf der Feier gesagt?"
+      ],
+      "followUps": [
+        "Welcher Kerzenduft bedeutete „Stopp“?",
+        "Wer ist nicht eingeweiht und fragt ständig nach?",
+        "Was habt ihr euch selbst gekauft?",
+        "Wer zählt das Geld, und wo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Geschenkbon",
+          "text": "Auf dem Bon einer Scherztasse für 9,99 Euro steht mit Bleistift: „dazu das Übliche, unterm Schaum“.",
+          "ask": "Was ist das Übliche?"
+        },
+        {
+          "tag": "Tabellenausdruck",
+          "text": "Eine Tabelle namens „Frohes Fest“ hat die Spalten Brav, Böse und Liechtenstein.",
+          "ask": "Wer steht in der Spalte Liechtenstein?"
+        },
+        {
+          "tag": "Christstollen",
+          "text": "Im Kühlschrank der Teeküche liegt ein Stollen, vier Kilo schwer, der klappert.",
+          "ask": "Was ist in dem Stollen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Steuerprüfer hat einen von euch gezogen und braucht bis Freitag ein Geschenk unter zehn Euro.",
+          "ask": "Was schenkt ihr dem Prüfer?"
+        },
+        {
+          "text": "Eure Chefin hat die elfte Kerze geöffnet und etwas gefunden, das sie behalten will.",
+          "ask": "Was hat sie gefunden?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-019",
+      "title": "Tisch für zwei",
+      "charge": "Ihr habt zum Muttertag einen Zweiertisch reserviert und seid mit neunzehn Müttern erschienen.",
+      "brief": "Der Kupferkessel hatte einen Zweiertisch neben den Toiletten. Ihr kamt mit neunzehn Frauen samt Ansteckblume, manche hatten euch vor dem Frühstück noch nie gesehen.",
+      "place": "Gasthaus Kupferkessel, Brunchbuffet",
+      "time": "Muttertag, 11:30 Uhr",
+      "known": [
+        "Auf einen eurer Namen wurde ein Kleinbus gemietet.",
+        "Jede Mutter hat eine andere Version gehört, wer von euch ihr Kind ist.",
+        "Die Eierstation schloss um 11:52 Uhr."
+      ],
+      "questions": [
+        "Wie viele der Mütter gehören zu euch?",
+        "Wo habt ihr die anderen eingesammelt?",
+        "Was ist laut eurem Versprechen alles inbegriffen?",
+        "Wer bekam den einen Stuhl am Fenster?",
+        "Was habt ihr der Wirtin gesagt?",
+        "Was habt ihr jeder Mutter geschenkt?"
+      ],
+      "followUps": [
+        "Welche Mutter hat den Ärger am Waffeleisen angefangen?",
+        "Was hat deine echte Mutter auf dem Parkplatz gesagt?",
+        "Wer von euch nennt welche Mutter Mama?",
+        "Wer hat bezahlt, und wie wurde geteilt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bingozettel",
+          "text": "Im Kleinbus liegt ein Zettel: Eine Mutter hat beim Bingo gewonnen, Preis: „der Sohn“.",
+          "ask": "Wen hat sie gewonnen, und was bedeutet das?"
+        },
+        {
+          "tag": "Blumenbestellung",
+          "text": "Geliefert wurden neunzehn gleiche Ansteckblumen mit Schleife: „Beste Mama (befristet)“.",
+          "ask": "Wer hat „befristet“ geschrieben?"
+        },
+        {
+          "tag": "Telefonliste",
+          "text": "Eine Mutter hat eure Nummer am Kühlschrank unter „wöchentlich anrufen“. Sie hat angefangen.",
+          "ask": "Worüber redet ihr, wenn sie anruft?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Sechs der Mütter wollen das zum Vatertag wiederholen, als Väter verkleidet.",
+          "ask": "Wer führt die Väter zum Essen aus?"
+        },
+        {
+          "text": "Deine echte Mutter führt jetzt die anderen achtzehn an und hat Regeln aufgestellt.",
+          "ask": "Was ist ihre erste Regel?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-020",
+      "title": "Das falsche Haus",
+      "charge": "Ihr habt das falsche Haus weihnachtlich geschmückt, während die Besitzer auf Mallorca waren.",
+      "brief": "Familie Petersen kam zurück zu 30.000 Lichtern, einem Leuchtschlitten auf dem Dach und einer aufblasbaren Krippe. Die Nachbarn, eure Auftraggeber, bekamen nichts.",
+      "place": "Espenhof 48, gemeint war Nummer 84",
+      "time": "6. Dezember, neun Stunden am Stück",
+      "known": [
+        "Ihr habt eine Visitenkarte hinterlassen, mit Tippfehler im eigenen Firmennamen.",
+        "Die Petersens feiern Weihnachten nicht groß, eigentlich gar nicht.",
+        "Ihren Ersatzschlüssel habt ihr unter einem Keramikfrosch gefunden."
+      ],
+      "questions": [
+        "Wie hieß eure Firma auf der Karte?",
+        "Wer hat die Hausnummer abgelesen?",
+        "Womit habt ihr den Schlitten am Dach gesichert?",
+        "Wo habt ihr Mittagspause gemacht?",
+        "Was habt ihr in ihrem Haus gemacht?",
+        "Was habt ihr dem richtigen Kunden berechnet?"
+      ],
+      "followUps": [
+        "Was hat die Zeitschaltuhr um Mitternacht ausgelöst?",
+        "Was ist euch von der Leiter gefallen, und wohin?",
+        "Welche Musik spielt die Anlage?",
+        "Was habt ihr aus ihrem Kühlschrank geliehen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Urlaubskarte",
+          "text": "Auf der Ansichtskarte am Kühlschrank steht jetzt in deiner Schrift: „Viel Spaß. Flamingo ist gegossen.“",
+          "ask": "Warum habt ihr auf deren Karte geschrieben?"
+        },
+        {
+          "tag": "Stromzähler",
+          "text": "Der Zähler drehte so schnell, dass die Stadtwerke jemanden schickten, um ein Gewächshaus zu suchen.",
+          "ask": "Was habt ihr dem Mann von den Stadtwerken erzählt?"
+        },
+        {
+          "tag": "Kundennachricht",
+          "text": "Der richtige Kunde schrieb um 17 Uhr: „Seid ihr da? Nebenan leuchtet alles, ich bin so neidisch.“",
+          "ask": "Was habt ihr zurückgeschrieben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Petersens sind begeistert und wollen alles ganzjährig, mit Sommerfassung.",
+          "ask": "Was kommt im Juli aufs Dach?"
+        },
+        {
+          "text": "Die Petersens wollen bis Sonnenuntergang alles weg haben. Die Abbauanleitung ging an ihr Hotel auf Mallorca.",
+          "ask": "Was kommt zuerst runter, und wohin damit?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-021",
+      "title": "Gans knusprig gebräunt",
+      "charge": "Ihr habt das Weihnachtsessen für dreißig Leute ins Sonnenstudio verlegt und die Gans aus der Sonnenbank serviert.",
+      "brief": "Ein Eisregen kappte den Strom, als die Gans aus dem Ofen kam. Um 18 Uhr aßen dreißig Verwandte im Studio an der Ladenzeile, der Vogel unter dem Deckel der Sonnenbank.",
+      "place": "Sonnenstudio Goldbraun, Bank 3",
+      "time": "Erster Feiertag, 12:05 bis 18:00 Uhr",
+      "known": [
+        "Um 12:40 Uhr wurde die Schlüsselkarte einer eurer Arbeitskolleginnen benutzt.",
+        "Die Füllung riecht leicht nach Kokos.",
+        "Euer Onkel trägt auf jedem Foto eine winzige Schutzbrille."
+      ],
+      "questions": [
+        "Worauf habt ihr die Gänseplatte in der Sonnenbank gestellt?",
+        "Was habt ihr im einzigen Ofen gegart?",
+        "Wer hatte die Schlüsselkarte, und wie kam sie zu euch?",
+        "Was diente als Anrichte?",
+        "Was hat Oma zum Geschmack gesagt?",
+        "Welches Gericht ist nichts geworden?"
+      ],
+      "followUps": [
+        "Worin habt ihr die Gans eingewickelt?",
+        "Wer ist auf Bank 1 eingeschlafen?",
+        "Was habt ihr der Studiobesitzerin dagelassen?",
+        "Wer von euch hat im Studio die Gans zerlegt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bratenthermometer",
+          "text": "Im Korb mit den Cremeproben lag ein Thermometer, das noch 75 Grad anzeigt.",
+          "ask": "Wer hat gemessen, und wo hast du es abgelegt?"
+        },
+        {
+          "tag": "Familienrezept",
+          "text": "In der Verwandtschaft kursiert schon ein neues Rezept: „Tante Dorles gebräunter Vogel“.",
+          "ask": "Warum gehört er Tante Dorle?"
+        },
+        {
+          "tag": "Studiorechnung",
+          "text": "Die Besitzerin berechnet 342 Minuten Bankzeit zum Flatrate-Tarif, plus eine Soße.",
+          "ask": "Wie ist Soße an die Decke gekommen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Besitzerin will nächstes Jahr Festessen anbieten. Im Prospekt ist Platz für ein Foto und einen Preis.",
+          "ask": "Welches Gericht habt ihr fürs Prospektfoto gewählt?"
+        },
+        {
+          "text": "Der Strom war nur bei euch weg. Eure Nachbarin hatte mittags ihre Küche angeboten.",
+          "ask": "Warum habt ihr bei der Nachbarin abgelehnt?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    }
+  ]
+}

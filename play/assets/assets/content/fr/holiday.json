@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "fr",
+  "category": "holiday",
+  "pack": "holiday",
+  "cases": [
+    {
+      "id": "holiday-001",
+      "title": "Direction la Suisse",
+      "charge": "Vous avez lâché le plus gros ballon du défilé de carnaval.",
+      "brief": "Sergent Gaufrette, un beagle de dessin animé de vingt mètres, a quitté la Grand-Rue sous le regard de seize porteurs tournés vers vous. Vu en dernier cap sur la Suisse.",
+      "place": "Grand-Rue, devant la banque",
+      "time": "Mardi gras, 10 h 12",
+      "known": [
+        "Vous vous êtes inscrits comme porteurs onze minutes avant le défilé.",
+        "L'un de vous tenait un kebab à deux mains.",
+        "La seconde corde a été retrouvée attachée à rien, avec un nœud très soigné."
+      ],
+      "questions": [
+        "Quelle corde teniez-vous chacun ?",
+        "Qu'avez-vous dit en le voyant monter ?",
+        "Qu'y avait-il dans le kebab ?",
+        "Qui a fait le nœud ?",
+        "Où êtes-vous allés juste après ?",
+        "Qu'avez-vous dit au chef de la fanfare ?"
+      ],
+      "followUps": [
+        "Quelle partie du corps est passée en dernier au-dessus de vos têtes ?",
+        "Comment les autres porteurs vous ont-ils appelés ?",
+        "Qu'aviez-vous sur les mains ce matin-là ?",
+        "Qui a tenté d'attraper la corde avec une chaise de jardin ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Rapport d'un pilote",
+          "text": "Un avion d'épandage signale un grand beagle à 1 200 mètres avec un objet noué à une patte, sans doute un blouson.",
+          "ask": "À qui est le blouson, et qu'y a-t-il dans les poches ?"
+        },
+        {
+          "tag": "Programme",
+          "text": "Page six de votre programme : un dessin du vent, plusieurs flèches et le mot « peut-être ».",
+          "ask": "Que calculiez-vous à la page six ?"
+        },
+        {
+          "tag": "Carte de rançon",
+          "text": "Le maire a reçu une carte disant « Il est heureux maintenant ». L'un de vous a léché le timbre.",
+          "ask": "Qu'y a-t-il au recto de la carte ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La Suisse détient le ballon et ne le rendra pas sans une lettre officielle.",
+          "ask": "Qu'offrez-vous en échange dans votre lettre ?"
+        },
+        {
+          "text": "Le comité des fêtes exige un remplaçant pour samedi et vous accorde 75 euros.",
+          "ask": "Qu'allez-vous construire ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-002",
+      "title": "Deux pères Noël",
+      "charge": "Vous avez remplacé le père Noël de la galerie marchande et tenu le fauteuil à tour de rôle.",
+      "brief": "Le père Noël était grand lundi et petit mardi. L'un promettait des poneys. L'autre demandait aux enfants s'ils avaient pensé aux chaussettes. Les parents comparent les photos.",
+      "place": "Galerie Nord, le chalet enneigé",
+      "time": "Du 14 au 19 décembre",
+      "known": [
+        "Le vrai père Noël a été retrouvé au cinéma avec un mot : « prends ta semaine ».",
+        "Il n'y a qu'un costume rouge, épinglé à deux endroits différents.",
+        "Une lutine nommée Priya dit que vous permutez au stand de crêpes."
+      ],
+      "questions": [
+        "Qui faisait les matinées ?",
+        "Qu'avez-vous payé au vrai père Noël pour qu'il parte ?",
+        "Quelle est la demande la plus étrange d'un enfant ?",
+        "Qu'avez-vous utilisé pour le ventre ?",
+        "Qu'avez-vous dit à Priya la lutine ?",
+        "Où se changeait celui qui n'était pas de service ?"
+      ],
+      "followUps": [
+        "Quel père Noël avait un accent, et lequel ?",
+        "Qu'avez-vous promis à un enfant et devez maintenant livrer ?",
+        "Qu'est-il arrivé à la barbe mercredi ?",
+        "Comment avez-vous chacun nommé les rennes en oubliant leurs noms ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lettre d'enfant",
+          "text": "Nolan, six ans, écrit : « Cher petit père Noël, tu avais dit mardi. On est vendredi. Où est la tortue. »",
+          "ask": "Quel est votre plan pour la tortue ?"
+        },
+        {
+          "tag": "Ticket de pressing",
+          "text": "Un costume rouge, en express. Taches déclarées : sucre d'orge, orangeade et « bébé, divers ».",
+          "ask": "Qui a eu l'incident de l'orangeade ?"
+        },
+        {
+          "tag": "Portrait souvenir",
+          "text": "Un portrait à 39 euros montre le père Noël en plein bâillement, votre ticket de parking collé à la moufle.",
+          "ask": "Quel père Noël portait la moufle au ticket ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La galerie a repris le vrai père Noël et veut garder l'un de vous comme doublure.",
+          "ask": "Lequel de vous a le poste, et pourquoi ?"
+        },
+        {
+          "text": "Quarante-deux enfants ont reçu la même promesse, et leurs parents ont ouvert une liste.",
+          "ask": "Qu'avez-vous promis à tous ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-003",
+      "title": "Garage rôti",
+      "charge": "Vous avez fait frire une dinde et, brièvement, le garage de votre voisin.",
+      "brief": "Les pompiers ont trouvé une volaille de dix kilos en parfait état. Le garage de la famille Hollard a eu moins de chance. Leur canoë aussi.",
+      "place": "Allée des Hollard, qui n'est pas la vôtre",
+      "time": "Jeudi, 13 h 47",
+      "known": [
+        "La dinde est arrivée dans un plat avec une carte au nom d'une autre famille.",
+        "Le mode d'emploi de la friteuse a été retrouvé intact dans la boîte aux lettres.",
+        "L'un de vous portait des lunettes de piscine."
+      ],
+      "questions": [
+        "Pourquoi étiez-vous dans l'allée des Hollard et pas la vôtre ?",
+        "Qui a plongé la dinde ?",
+        "Avec quoi avez-vous transporté la dinde dans l'allée ?",
+        "Qui a appelé les pompiers, et qu'a-t-on répondu ?",
+        "Qu'avez-vous dit à M. Hollard ?",
+        "Avez-vous quand même mangé la dinde, et qui a eu la cuisse ?"
+      ],
+      "followUps": [
+        "Qu'y avait-il dans le garage qu'il regrettera le plus ?",
+        "Qui était au téléphone pendant les faits ?",
+        "Lequel de vous a pris une photo au lieu d'aider ?",
+        "Qu'a réclamé le chef des pompiers en partant ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Ticket quincaillerie",
+          "text": "Table pliante et ruban bleu. La caissière a noté : « Ne plus JAMAIS leur prêter la table d'exposition. »",
+          "ask": "Qu'est-il arrivé à la table d'exposition du magasin ?"
+        },
+        {
+          "tag": "Recette imprimée",
+          "text": "Le cousin Raymond a entouré le service et écrit : « Prenez mon plat. Dites que c'est moi qui l'ai fourni. »",
+          "ask": "Que vous a dit d'autre le cousin Raymond ?"
+        },
+        {
+          "tag": "Cygne fondu",
+          "text": "Le cygne de jardin peint par Mme Hollard est une flaque blanche à bec orange, tournée vers chez vous.",
+          "ask": "Par quoi avez-vous proposé de le remplacer ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Mme Hollard voulait se débarrasser de ce garage depuis des années. Elle vous confie le jury du projet suivant.",
+          "ask": "Que veut Mme Hollard à la place du garage ?"
+        },
+        {
+          "text": "La dinde, servie sur la pelouse, a remporté le vote de dégustation du quartier.",
+          "ask": "Quel est l'assaisonnement secret ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-004",
+      "title": "Œuf numéro 500",
+      "charge": "Vous avez caché cinq cents œufs de Pâques et perdu le plan.",
+      "brief": "La chasse aux œufs de Saint-Gildas en a rendu 212 en avril. Nous sommes en juillet. Il en sort encore des recueils de chants, d'une boîte de vitesses et de la botte d'un diacre.",
+      "place": "Paroisse Saint-Gildas et au-delà",
+      "time": "Des trouvailles chaque jour depuis le 9 avril",
+      "known": [
+        "Certains œufs étaient en plastique et d'autres vraiment pas.",
+        "Le plan a été vu pour la dernière fois couvert de café.",
+        "L'un de vous a annoncé aux enfants un œuf d'or valant 50 euros."
+      ],
+      "questions": [
+        "Où avez-vous caché l'œuf d'or ?",
+        "À quoi ressemblait le plan, et sur quoi était-il dessiné ?",
+        "Combien d'œufs étaient des vrais ?",
+        "Quelle est votre meilleure cachette ?",
+        "Qui a perdu le plan, et où étiez-vous ?",
+        "Qu'avez-vous mis dans les œufs en plastique ?"
+      ],
+      "followUps": [
+        "Quel point de repère avez-vous mal indiqué ?",
+        "Qui de vous est allé là où c'était interdit, et où ?",
+        "Qu'avez-vous dit au curé en avril ?",
+        "Qu'avez-vous mangé en les cachant ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Signalement d'odeur",
+          "text": "La paroisse signale une forte odeur dans l'orgue les jours de chaleur. L'organiste le prend mal.",
+          "ask": "Qu'y a-t-il dans l'orgue, et qui l'y a mis ?"
+        },
+        {
+          "tag": "Bout de plan",
+          "text": "Un coin déchiré montre une croix, les mots « derrière Bernard » et le dessin d'une échelle.",
+          "ask": "Qui est Bernard ?"
+        },
+        {
+          "tag": "Note de garagiste",
+          "text": "Un paroissien a payé 340 euros pour retirer neuf œufs d'un monospace fermé à clé tout le printemps.",
+          "ask": "Comment neuf œufs sont-ils entrés dans un monospace fermé ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Une fillette de neuf ans détient l'œuf d'or et ne l'ouvrira pas avant d'avoir touché 200 euros.",
+          "ask": "Qu'y a-t-il vraiment dans l'œuf d'or ?"
+        },
+        {
+          "text": "Un rouge-gorge couve l'un de vos œufs en plastique depuis six semaines.",
+          "ask": "De quelle couleur est l'œuf, et qu'en sortira-t-il ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-005",
+      "title": "Percepteurs de bonbons",
+      "charge": "Vous avez prélevé un impôt de 30 % sur les bonbons d'Halloween, avec reçus.",
+      "brief": "Les enfants de la rue des Sycomores ont dû passer devant une table tenue par deux agents en cravate. Ils étaient taxés au poids. Plusieurs ont fait appel.",
+      "place": "Angle des Sycomores et de la 3e allée",
+      "time": "31 octobre, de 17 h 45 à 20 h 30",
+      "known": [
+        "Une balance de cuisine et un tampon encreur étaient posés sur la table.",
+        "Un enfant déguisé en hot-dog a été contrôlé deux fois.",
+        "Les grandes tablettes étaient soumises à un taux spécial."
+      ],
+      "questions": [
+        "Comment s'appelait votre administration ?",
+        "Que disait le tampon ?",
+        "Quel bonbon était exonéré ?",
+        "Où sont allés les bonbons saisis ce soir-là ?",
+        "Qu'avez-vous dit au premier parent qui a protesté ?",
+        "Qui se chargeait de la pesée ?"
+      ],
+      "followUps": [
+        "Quelle était la pénalité en cas de retard ?",
+        "Quel déguisement donnait droit à une remise ?",
+        "Qui a été votre meilleur contribuable ?",
+        "Que gardiez-vous dans la boîte en fer fermée à clé ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Reçu carbone",
+          "text": "Un reçu au nom de « Petite Sorcière, env. 7 ans » mentionne « une sucette, saisie, en attente d'examen ».",
+          "ask": "Qu'avait-elle, la sucette ?"
+        },
+        {
+          "tag": "Lettre de recours",
+          "text": "Un certain Théo écrit au crayon que les fraises gélifiées ont été comptées comme revenu, à tort.",
+          "ask": "Qu'avez-vous jugé pour les fraises gélifiées ?"
+        },
+        {
+          "tag": "Carte du dentiste",
+          "text": "Un dentiste de la rue a laissé sa carte sur votre table avec au dos : « Parlons partenariat ».",
+          "ask": "Quel accord avez-vous passé avec le dentiste ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Les enfants se sont syndiqués, hot-dog en tête, et retiennent tous les bonbons jusqu'à une entrevue.",
+          "ask": "Quelle est votre première offre ?"
+        },
+        {
+          "text": "Le trésorier municipal s'étonne : des enfants font la queue pour l'impôt, des adultes n'ouvrent pas leur avis.",
+          "ask": "Quelle est votre méthode de recouvrement ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-006",
+      "title": "Bloqués à trois",
+      "charge": "Vous avez arrêté le décompte du Nouvel An à trois parce que vous n'étiez pas prêts.",
+      "brief": "Quatre cents personnes au Salon du Lac ont compté jusqu'à trois et y sont restées vingt-six minutes, le temps que l'un de vous règle quelque chose.",
+      "place": "Salon du Lac, près de la grande horloge",
+      "time": "31 décembre, 23 h 59, en attente",
+      "known": [
+        "La prise de la grande horloge était dans la poche d'une de vos vestes.",
+        "Un homme tenant une bague avait déjà mis un genou à terre.",
+        "Le DJ dit que vous lui aviez promis deux minutes."
+      ],
+      "questions": [
+        "Pour quoi n'étiez-vous pas prêts ?",
+        "Qui a débranché la prise ?",
+        "Qu'avez-vous dit au micro ?",
+        "Qui deviez-vous embrasser à minuit, soi-disant ?",
+        "Que tenaient les gens quand vous les avez arrêtés ?",
+        "À quel chiffre avez-vous repris ?"
+      ],
+      "followUps": [
+        "Qu'est-ce que l'un de vous avait perdu et cherchait ?",
+        "Que vous a dit l'homme à genoux ?",
+        "Qu'avez-vous donné au DJ pour sa patience ?",
+        "Qui de vous a fini par dire « allez », et pourquoi à ce moment ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Caméra du vestiaire",
+          "text": "On voit l'un de vous, à 23 h 58, foncer au vestiaire une seule chaussure à la main.",
+          "ask": "Où était l'autre chaussure ?"
+        },
+        {
+          "tag": "Note de champagne",
+          "text": "Le bar a facturé à votre table dix-neuf coupes éventées pendant l'attente.",
+          "ask": "Qu'avez-vous dit au barman à propos de la note ?"
+        },
+        {
+          "tag": "Rappel programmé",
+          "text": "Votre téléphone indique à 23 h 59 : « LE TRUC. Tous les deux. Ne pas les laisser compter. »",
+          "ask": "C'était quoi, le truc ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "L'homme à la bague ne peut faire sa demande qu'à un vrai minuit et vous réserve pour l'an prochain.",
+          "ask": "Que lui avez-vous promis pour l'an prochain ?"
+        },
+        {
+          "text": "La moitié de la salle soutient qu'on est encore l'année dernière et refuse de payer son loyer.",
+          "ask": "Que direz-vous pour réparer l'année ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-007",
+      "title": "Bouquet en quatre secondes",
+      "charge": "Vous avez tiré tout le feu d'artifice du 14 juillet en quatre secondes.",
+      "brief": "Le spectacle de la commune devait durer vingt-deux minutes. Il a duré quatre secondes. Les témoins décrivent un éclair énorme et un homme hurlant à propos de son budget.",
+      "place": "Lac d'Harmont, la barge de tir",
+      "time": "14 juillet, 20 h 14",
+      "known": [
+        "Vous avez rejoint la barge à bord d'un dinosaure gonflable.",
+        "Il faisait encore grand jour.",
+        "L'un de vous a été trouvé tenant un chronomètre scellé dans un sachet."
+      ],
+      "questions": [
+        "Que faisiez-vous sur la barge ?",
+        "Que deviez-vous dire quand la grande horloge afficherait zéro ?",
+        "Qui ramait ?",
+        "De quel côté avez-vous sauté ?",
+        "Qu'est-ce que l'artificier vous a crié ?",
+        "De quelle couleur était la plus grosse fusée ?"
+      ],
+      "followUps": [
+        "Qu'aviez-vous emporté à manger là-bas ?",
+        "À quoi ressemblait le dinosaure après ?",
+        "Quelle durée affichait le chronomètre ?",
+        "Qu'avez-vous dit à la foule de faire pour le reste du spectacle ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Chaussette mouillée",
+          "text": "Une chaussette montante avec une étiquette à nom cousue, repêchée dans le lac, sent le cierge magique.",
+          "ask": "Quel nom est écrit sur la chaussette ?"
+        },
+        {
+          "tag": "Pétition pliante",
+          "text": "Quarante habitants ont signé : ils venaient à peine d'ouvrir leur salade de riz.",
+          "ask": "Comment avez-vous présenté vos excuses aux campeurs ?"
+        },
+        {
+          "tag": "Pique à guimauve",
+          "text": "Une pique avec une guimauve à chaque bout a été trouvée près de la chaise vide du présentateur.",
+          "ask": "Qui devait occuper la chaise du présentateur ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Une société de satellites veut sa photo de l'éclair dans le calendrier communal. Légende avant midi.",
+          "ask": "Quelle légende avez-vous envoyée ?"
+        },
+        {
+          "text": "Le maire devait faire sa demande en mariage au mot « bouquet final », et personne ne l'a dit.",
+          "ask": "Qu'avez-vous conseillé au maire ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-008",
+      "title": "Grande carcasse",
+      "charge": "Vous avez pris le squelette de quatre mètres du voisin et le déguisez à chaque fête depuis.",
+      "brief": "Le squelette de M. Abadie a quitté sa pelouse le 2 novembre. On l'a revu en Cupidon, en lutin et en conseiller fiscal, toujours face à la fenêtre de sa cuisine.",
+      "place": "Diverses pelouses, rue des Tilleuls",
+      "time": "Du 2 novembre à ce jour",
+      "known": [
+        "M. Abadie reçoit chaque vendredi une photo du squelette.",
+        "Quelqu'un a acheté un peignoir taille 6XL au magasin d'usine.",
+        "La porte de votre garage ne ferme plus jusqu'en bas."
+      ],
+      "questions": [
+        "Quel nom lui avez-vous donné ?",
+        "Comment l'avez-vous enlevé de la pelouse ?",
+        "Que porte-t-il en ce moment ?",
+        "Où dort-il ?",
+        "Quel costume de fête a été le plus difficile ?",
+        "Qu'avez-vous fait de sa tête quand il ne rentrait pas ?"
+      ],
+      "followUps": [
+        "Avec quoi avez-vous fabriqué son chapeau de lutin ?",
+        "Qui de vous lui parle, et de quoi ?",
+        "Pour qui un policier l'a-t-il pris ?",
+        "Qu'est-il prévu pour la Saint-Jean ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Photo de péage",
+          "text": "À 3 h du matin, votre camionnette transportait un passager très grand, ceinture correctement bouclée.",
+          "ask": "Où alliez-vous tous les trois ?"
+        },
+        {
+          "tag": "Carte de mercerie",
+          "text": "La carte de fidélité à l'un de vos noms donne droit à un cadeau après huit mètres de feutrine rose.",
+          "ask": "Qu'avez-vous choisi comme cadeau ?"
+        },
+        {
+          "tag": "Carte de Saint-Valentin",
+          "text": "M. Abadie a trouvé sur sa porte une carte signée du dessin d'une très grande main.",
+          "ask": "Que disait la carte ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "M. Abadie a acheté un second squelette, qui fixe désormais votre fenêtre.",
+          "ask": "Qu'est-ce que son squelette a fait en premier ?"
+        },
+        {
+          "text": "La mairie demande à votre squelette d'ouvrir le défilé du 8 mai.",
+          "ask": "Comment va-t-il descendre la Grand-Rue ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-009",
+      "title": "Cupidon postal",
+      "charge": "Vous avez mélangé toutes les livraisons de fleurs de la Saint-Valentin d'un code postal.",
+      "brief": "230 bouquets sont arrivés avec la mauvaise carte. Depuis le 14 février, la commune compte neuf ruptures, trois mariages et un orthodontiste très perplexe.",
+      "place": "Fleuriste Tige & Ruban, arrière-boutique",
+      "time": "14 février, de 6 h à 7 h",
+      "known": [
+        "Vous vous êtes proposés pour charger les camionnettes.",
+        "Chaque enveloppe a été décollée à la vapeur d'un fer à repasser.",
+        "Le plus gros bouquet est parti chez un de vos propres ex."
+      ],
+      "questions": [
+        "Qui vous a fait entrer dans l'arrière-boutique ?",
+        "Qui a renversé la boîte de cartes ?",
+        "Que disait la carte du plus gros bouquet ?",
+        "Quelles fleurs avez-vous rapportées chez vous ?",
+        "Qu'avez-vous dit au livreur ?",
+        "Comment avez-vous décidé quelle carte allait où ?"
+      ],
+      "followUps": [
+        "Qui devait recevoir l'orchidée et a eu des œillets ?",
+        "Qu'avez-vous écrit sur une carte quand il en manquait une ?",
+        "Au mariage de qui êtes-vous maintenant témoins ?",
+        "Quel texto votre ex vous a-t-il envoyé ce soir-là ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Orthodontiste",
+          "text": "Le Dr Pellet a reçu : « Je n'ai jamais cessé de penser à tes mains. » Il a annulé ses rendez-vous.",
+          "ask": "À qui cette carte était-elle destinée ?"
+        },
+        {
+          "tag": "Feuille de tournée",
+          "text": "Sur le bloc du livreur, deux adresses sont entourées, avec vos initiales et un petit cœur.",
+          "ask": "Quelles deux adresses avez-vous inversées exprès ?"
+        },
+        {
+          "tag": "Faire-part",
+          "text": "Un couple formé grâce à votre erreur vous invite à raconter debout comment c'est arrivé.",
+          "ask": "Comment le raconterez-vous aux invités ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le fleuriste a reçu 600 commandes de célibataires qui demandent à être mélangés.",
+          "ask": "Comment s'appelle votre système de rencontres ?"
+        },
+        {
+          "text": "Un couple séparé veut se réconcilier avant vendredi, et vous seuls connaissez la carte d'origine.",
+          "ask": "Que disait la carte d'origine ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-010",
+      "title": "Week-end avec Robert",
+      "charge": "Vous avez loué le chameau de la crèche vivante pour le week-end.",
+      "brief": "Robert, le chameau de la paroisse, devait rentrer avant la crèche de 19 h. On l'a vu au lavage auto, au drive du supermarché et chez un coiffeur mixte.",
+      "place": "Église Sainte-Grâce, parking latéral",
+      "time": "Du vendredi 16 h au lundi à l'aube",
+      "known": [
+        "Un roi mage dit avoir reçu 60 euros avec consigne de ne rien demander.",
+        "Robert est revenu avec une coupe plus courte et bien plus nette.",
+        "Votre résidence interdit les animaux et compte une nouvelle trace de sabot."
+      ],
+      "questions": [
+        "Pourquoi vous fallait-il un chameau ?",
+        "Lequel de vous l'a monté, et sur quelle distance ?",
+        "Où Robert a-t-il passé la nuit de samedi ?",
+        "Que lui avez-vous donné à manger ?",
+        "Sur quoi a-t-il craché ?",
+        "Qu'avez-vous dit à l'employée du drive ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous accroché à sa selle ?",
+        "Qui tenait la longe au lavage auto ?",
+        "Qu'est-ce que votre propriétaire a vu ?",
+        "Comment avez-vous baptisé sa nouvelle coiffure ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bon du drive",
+          "text": "L'employée du drive a ajouté une sucette et une carotte. Le bon est signé d'une empreinte de naseaux.",
+          "ask": "Qu'aviez-vous commandé ?"
+        },
+        {
+          "tag": "Incident de crèche",
+          "text": "Vendredi soir, la crèche a employé le dogue allemand d'un voisin sous une couverture marron. Critiques sévères.",
+          "ask": "Qui a eu l'idée du dogue allemand ?"
+        },
+        {
+          "tag": "Facture du chameau",
+          "text": "Le soigneur vous facture un essuie-glace mangé, une haie et « usure morale ».",
+          "ask": "Quelle haie était-ce, et à qui ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Robert refuse de rentrer et n'accepte de marcher que lorsqu'il voit votre voiture.",
+          "ask": "Comment s'organise votre semaine ?"
+        },
+        {
+          "text": "Une noce vous a vus et veut vous réserver, vous et Robert, samedi pour 900 euros.",
+          "ask": "Qu'avez-vous promis à la mariée qu'il sait faire ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-011",
+      "title": "Le Pull du black-out",
+      "charge": "Vous avez gagné le concours du pull moche avec un pull qui a fait sauter le réseau électrique.",
+      "brief": "À 20 h 09, l'un de vous a branché un pull à la fête de fin d'année de la commune. Six quartiers ont été plongés dans le noir. Le jury a proclamé le vainqueur aux bougies.",
+      "place": "Salle des fêtes, près de l'unique prise",
+      "time": "17 décembre, 20 h 09",
+      "known": [
+        "Le pull portait 2 000 ampoules, un mini-four et un train en état de marche.",
+        "Le fil n'atteignait la prise qu'avec le candidat debout sur le tabouret du jury.",
+        "Le premier prix était une lampe de poche."
+      ],
+      "questions": [
+        "Qui le portait ?",
+        "Pourquoi y avait-il un mini-four dessus ?",
+        "Combien de temps a pris la fabrication ?",
+        "Qu'est-ce que le pull a joué une fois branché ?",
+        "Qui l'a branché ?",
+        "Quelle est la dernière chose vue avant le noir ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous fait cuire dans le pull ?",
+        "À quel voisin avez-vous emprunté des décorations ?",
+        "Comment l'agent du réseau l'a-t-il appelé ?",
+        "Quel pull a fini deuxième, et qu'en a dit son propriétaire ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Schéma électrique",
+          "text": "Un plan trouvé dans votre cuisine nomme une manche « SECTEUR » et l'autre « ne pas toucher les deux ».",
+          "ask": "Quelle manche avez-vous touchée ?"
+        },
+        {
+          "tag": "Facture de courant",
+          "text": "Le fournisseur vous réclame 1 400 euros, avec la photo d'un transformateur coiffé d'un petit renne.",
+          "ask": "Comment le renne est-il arrivé là-haut ?"
+        },
+        {
+          "tag": "Mot de tricot",
+          "text": "Une carte de la main de votre grand-mère : « J'ai fait le pull. Les fils, c'est leur idée. »",
+          "ask": "Qu'est-ce que Mamie a tricoté dessus ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le maire veut que le pull allume le sapin de la commune samedi, avec quelqu'un dedans.",
+          "ask": "Lequel de vous le porte, et pourquoi ?"
+        },
+        {
+          "text": "Le petit train roule toujours. Une voisine dit qu'il a quitté le pull et tourne dans sa cave.",
+          "ask": "Que transportait le train en partant ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-012",
+      "title": "Trop hantée pour être contrôlée",
+      "charge": "Vous avez construit une maison hantée si réussie que le contrôleur n'en est pas sorti.",
+      "brief": "M. Kittel, contrôleur de sécurité, est entré dans votre attraction le 28 octobre à 19 h avec son porte-bloc. Sa voiture est toujours là. Le porte-bloc est ressorti par une fente.",
+      "place": "Votre garage, qui a désormais un étage",
+      "time": "Depuis le 28 octobre, 19 h",
+      "known": [
+        "Elle est faite surtout de cartons de déménagement et d'un tapis de course.",
+        "Des rires étouffés en sortent chaque soir à l'heure du dîner.",
+        "On a dit à sa femme qu'il « se débrouille très bien »."
+      ],
+      "questions": [
+        "Qu'y a-t-il dans la première salle ?",
+        "Qu'est-ce qui lui fait le plus peur ?",
+        "Que lui donnez-vous à manger, et comment ça entre ?",
+        "Qui joue le fantôme ?",
+        "Où est la sortie, précisément ?",
+        "Combien lui avez-vous fait payer l'entrée ?"
+      ],
+      "followUps": [
+        "À quoi sert le tapis de course ?",
+        "Qui de vous a vu son visage en dernier, et où ?",
+        "Qu'a-t-il écrit sur le porte-bloc ?",
+        "Qu'avez-vous dit à sa femme ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Babyphone",
+          "text": "Un babyphone de votre cuisine grésille : un homme dit « Allez, allez, une dernière fois, refaites le clown. »",
+          "ask": "Qu'est-ce qu'il fait, le clown ?"
+        },
+        {
+          "tag": "Liste de courses",
+          "text": "Cette semaine : liquide à fumée, quarante chauves-souris, deux dîners pour M. Kittel, ses lunettes.",
+          "ask": "Qu'est-ce que M. Kittel aime au dîner ?"
+        },
+        {
+          "tag": "Avis favorable",
+          "text": "Un certificat de conformité daté du 4 novembre, d'une écriture tremblée, glissé sous la porte du voisin.",
+          "ask": "Que lui avez-vous donné en échange ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un second contrôleur est entré chercher le premier. Il a été promu vampire.",
+          "ask": "Quel costume lui avez-vous donné ?"
+        },
+        {
+          "text": "M. Kittel postule chez vous et a déclaré la maison hantée comme adresse postale.",
+          "ask": "Quel est l'intitulé de son poste ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-013",
+      "title": "Tête de file",
+      "charge": "Vous avez tenu la première place d'une file du Black Friday et l'avez vendue à 41 personnes.",
+      "brief": "Quarante et un clients de Télé Palace croyaient chacun avoir acheté l'unique première place. À l'ouverture des portes, à 5 h, tous ont voulu s'en servir.",
+      "place": "Télé Palace, devant les portes",
+      "time": "Vendredi, 4 h 58",
+      "known": [
+        "Vous aviez un transat, une glacière et un rouleau de tickets de tombola.",
+        "Les prix allaient de 20 euros à une pagaie de canoë très peu servie.",
+        "Une équipe télé a interrogé l'un de vous sous un autre nom."
+      ],
+      "questions": [
+        "À quelle heure avez-vous installé le transat ?",
+        "Quel prix le plus élevé avez-vous obtenu ?",
+        "Qu'est-ce qui rendait la place spéciale, selon vous ?",
+        "Où êtes-vous allés à l'ouverture des portes ?",
+        "Quel nom avez-vous donné à l'équipe télé ?",
+        "Qu'aviez-vous mis pour avoir chaud ?"
+      ],
+      "followUps": [
+        "Quel acheteur avez-vous préféré ?",
+        "Qui a payé avec la pagaie ?",
+        "Qui de vous a écrit les tickets en double ?",
+        "Qu'avez-vous acheté dans le magasin avec l'argent ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Talons de tickets",
+          "text": "Quarante et un talons trouvés dans la doublure d'un de vos manteaux portent tous le numéro 1, en couleurs variées.",
+          "ask": "Qu'offrait chaque couleur en supplément ?"
+        },
+        {
+          "tag": "Glacière",
+          "text": "Votre glacière contient un thermos, des reconnaissances de dette et la photo encadrée du chien d'un client.",
+          "ask": "Pourquoi avez-vous la photo du chien ?"
+        },
+        {
+          "tag": "Chèque de papi",
+          "text": "Un monsieur de 84 ans vous a remis un chèque « pour la télé bleue, selon notre accord ».",
+          "ask": "Que disait exactement votre accord ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Les quarante et un acheteurs font désormais la queue devant chez vous.",
+          "ask": "Qui laissez-vous entrer en premier, et pourquoi ?"
+        },
+        {
+          "text": "Télé Palace veut vous embaucher pour gérer sa file. Il faut un sifflet et un plan.",
+          "ask": "Quelle est la règle numéro un de votre file ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-014",
+      "title": "Deux hivers",
+      "charge": "Vous avez échangé la marmotte météo de la Chandeleur, et il y a eu deux hivers.",
+      "brief": "Le 2 février, Gaston, marmotte officielle du village, est sorti amaigri et a vu deux fois son ombre. Nous sommes en mai. Il a neigé ce matin.",
+      "place": "Val-Marmot, la souche officielle",
+      "time": "2 février, 7 h 25",
+      "known": [
+        "Une cage de transport a été vue sur votre banquette arrière le 1er février.",
+        "La nouvelle marmotte répond à un autre nom.",
+        "Le maire en haut-de-forme dit que l'un de vous a demandé à tenir le chapeau."
+      ],
+      "questions": [
+        "Où avez-vous trouvé la remplaçante ?",
+        "Où est le vrai Gaston à présent ?",
+        "Comment avez-vous distrait l'homme au haut-de-forme ?",
+        "À quelle heure avez-vous fait l'échange ?",
+        "Qu'avez-vous donné à manger à la nouvelle ?",
+        "Comment appelez-vous la remplaçante ?"
+      ],
+      "followUps": [
+        "Qu'est-ce que Gaston a mordu en premier ?",
+        "Qui de vous portait un déguisement, et lequel ?",
+        "Comment saviez-vous que la nouvelle ne filerait pas ?",
+        "Que regarde Gaston sur votre télé ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pelle à neige",
+          "text": "Une pelle neuve est arrivée devant votre porte avec un mot du voisin : « Vous savez ce que vous avez fait. »",
+          "ask": "Comment le voisin le sait-il ?"
+        },
+        {
+          "tag": "Fiche vétérinaire",
+          "text": "Une clinique a reçu « Gaston Martin » pour un léger excès de melon.",
+          "ask": "C'est le nom de qui, Martin, et qui lui a donné du melon ?"
+        },
+        {
+          "tag": "Photo volée",
+          "text": "On y voit deux personnes en peignoir laissant une marmotte dodue chevaucher un aspirateur robot.",
+          "ask": "Qui a eu l'idée de l'aspirateur ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Gaston refuse de quitter votre canapé et annonce désormais la météo à l'intérieur de la maison.",
+          "ask": "Comment vous prévient-il qu'il va pleuvoir ?"
+        },
+        {
+          "text": "La commune veut un troisième hiver pour sa station de ski et vous offre 500 euros.",
+          "ask": "Que faites-vous à la marmotte ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-015",
+      "title": "La Mauvaise Rivière",
+      "charge": "Vous avez teint en vert la mauvaise rivière pour la Saint-Patrick, et elle était en Belgique.",
+      "brief": "Un village belge s'est réveillé avec une rivière vert vif et deux Français tenant des bidons vides. Les canards ne paraissaient verts que photographiés depuis la passerelle.",
+      "place": "Pêcherive, en Belgique, la passerelle",
+      "time": "17 mars, 6 h 30",
+      "known": [
+        "Votre GPS était réglé sur « rue de la Rivière ».",
+        "La douane a noté votre chargement : « articles de fête, liquides ».",
+        "Une dame en canoë dit que l'un de vous a demandé si c'était encore la France."
+      ],
+      "questions": [
+        "Combien de bidons avez-vous vidés ?",
+        "Qu'avez-vous dit au douanier ?",
+        "Qui conduisait au passage de la frontière ?",
+        "Quelle est la première chose que vous avez vue virer au vert ?",
+        "Qu'avez-vous dit à la dame en canoë ?",
+        "Quelle marque de colorant avez-vous lue sur l'étiquette ?"
+      ],
+      "followUps": [
+        "Qu'avez-vous acheté en route ?",
+        "Lequel de vous dormait à la frontière ?",
+        "Que vous a offert le village au petit-déjeuner ?",
+        "Qu'est-ce qui a été teint en plus de la rivière ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carte routière",
+          "text": "Une rivière est entourée trois fois, et l'un de vous a écrit à côté « fais-moi confiance ».",
+          "ask": "Qui a écrit « fais-moi confiance » ?"
+        },
+        {
+          "tag": "Botte verte",
+          "text": "Une botte verte à votre pointure a été retrouvée sur la passerelle, encore poisseuse.",
+          "ask": "Comment la botte est-elle partie ?"
+        },
+        {
+          "tag": "Bulletin communal",
+          "text": "Pêcherive annonce sa Fête de la rivière verte, fondée par « deux voisins visionnaires venus du sud ».",
+          "ask": "Visionnaires en quoi, leur avez-vous dit ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La rivière est redevenue bleue dans la nuit et le village exige son vert avant le week-end.",
+          "ask": "Quelle couleur avez-vous conseillée pour les affiches de la fête ?"
+        },
+        {
+          "text": "La Belgique vous offre un titre honorifique et vous laisse le choisir.",
+          "ask": "Quel titre avez-vous choisi ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-016",
+      "title": "La Belle Carte",
+      "charge": "Vous avez posé chez un photographe pour la carte de vœux d'une autre famille.",
+      "brief": "Les Bertin avaient réservé à 14 h et étaient en retard. Vous portiez des carreaux assortis. La carte est partie chez 140 parents à eux, et c'est la plus réussie à ce jour.",
+      "place": "Studio Flash, décor bottes de paille",
+      "time": "2 décembre, 14 h",
+      "known": [
+        "On avait dit au photographe que l'un de vous était « le cadet, devenu grand ».",
+        "La grand-mère Bertin a fait encadrer la photo.",
+        "Les étiquettes dépassaient encore à l'intérieur de vos pulls."
+      ],
+      "questions": [
+        "Que veniez-vous faire au studio ?",
+        "Qui était debout, qui était assis, et où ?",
+        "Qu'avez-vous dit pour faire sourire tout le monde ?",
+        "Quel nom avez-vous donné au photographe ?",
+        "Que teniez-vous sur la photo ?",
+        "De quelle couleur étaient les carreaux ?"
+      ],
+      "followUps": [
+        "Quel Bertin avez-vous pris sur les genoux ?",
+        "Qu'ont fait les vrais Bertin en entrant ?",
+        "Qui a payé la séance ?",
+        "Lequel de vous a reçu une carte d'eux depuis ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Planche contact",
+          "text": "Sur la vue 14, l'un de vous embrasse le chien des Bertin sur la truffe. Ils ont failli choisir celle-là.",
+          "ask": "Qui a eu l'idée de la vue 14 ?"
+        },
+        {
+          "tag": "Enveloppe",
+          "text": "Tante Lorraine vous envoie 20 euros avec ces mots : « Contente que ça aille mieux. Tu sais. »",
+          "ask": "Qu'est-ce qui allait « mieux » ?"
+        },
+        {
+          "tag": "Groupe familial",
+          "text": "Un cousin Bertin vous a ajoutés au groupe « Corvées du réveillon ». Vous avez hérité du pain.",
+          "ask": "Comment gérez-vous le pain ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Les Bertin vous veulent sur la photo de Pâques et ont déjà acheté vos chemises pastel.",
+          "ask": "Quel rôle tiendrez-vous à Pâques ?"
+        },
+        {
+          "text": "Le vrai cadet rentre de Guyane et voudrait savoir pourquoi vous avez la belle place.",
+          "ask": "Qu'avez-vous dit au vrai cadet ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-017",
+      "title": "Le Secret de Mamie",
+      "charge": "Vous avez présenté une tarte de station-service comme la recette de Mamie, et elle a gagné.",
+      "brief": "Le jury a loué sa « pâte honnête ». Ont suivi un ruban bleu et un contrat pour un livre de cuisine. Mamie ne fait pas de pâtisserie et doit désormais donner un cours.",
+      "place": "Foire agricole, pavillon des saveurs",
+      "time": "Samedi, jury à 11 h 20",
+      "known": [
+        "Une étiquette à 4,99 euros a été trouvée sur la manche de votre chemise.",
+        "La fiche indique « recette transmise depuis le vieux pays ».",
+        "La tarte était dans son moule d'origine, avec un pli ajouté au pouce."
+      ],
+      "questions": [
+        "Quelle station-service, et à quelle pompe ?",
+        "C'était une tarte à quoi ?",
+        "Quel « vieux pays » avez-vous cité ?",
+        "Qui a ajouté le pli au pouce ?",
+        "Quel ingrédient secret avez-vous annoncé au jury ?",
+        "Qu'avez-vous fait du ticket de caisse ?"
+      ],
+      "followUps": [
+        "Qu'a dit Mamie en voyant le ruban pour la première fois ?",
+        "Qui de vous portait le tablier ?",
+        "Qu'avez-vous acheté à la station en plus de la tarte ?",
+        "Comment avez-vous baptisé la recette ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Manuscrit",
+          "text": "La page un commence par « D'abord, rendez-vous au rond-point des Ormes. » L'éditrice a mis un point d'interrogation.",
+          "ask": "Comment réécrivez-vous la page un ?"
+        },
+        {
+          "tag": "La caissière",
+          "text": "Une caissière, Sandrine, a reconnu la photo au ruban et « voudrait sa part ou une mention ».",
+          "ask": "Qu'avez-vous donné à Sandrine ?"
+        },
+        {
+          "tag": "Message de Mamie",
+          "text": "Mamie, très fort : « Je sais pas quel vieux pays. Rappelez-moi avant que la télé arrive. »",
+          "ask": "Qu'avez-vous appris à Mamie à répondre ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Télé Vallée veut que Mamie la refasse en direct vendredi, de A à Z.",
+          "ask": "Comment la tarte toute faite entre-t-elle dans le four ?"
+        },
+        {
+          "text": "La station-service a arrêté cette tarte, et l'éditeur réclame un échantillon.",
+          "ask": "Qui cuisine l'échantillon, et comment ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-018",
+      "title": "Dix euros maximum",
+      "charge": "Vous avez transformé le Père Noël secret du bureau en blanchisserie d'argent sale.",
+      "brief": "Les cadeaux étaient plafonnés à dix euros. Depuis le 1er décembre, 48 000 euros ont transité par 43 pochettes. Hervé, aux expéditions, vient désormais au travail en bateau.",
+      "place": "Cabinet Harcourt, coin fournitures",
+      "time": "Du 1er au 23 décembre",
+      "known": [
+        "Toutes les pochettes contenaient le même papier de soie vert.",
+        "Votre chef a reçu onze bougies identiques.",
+        "Le tirage au sort des noms s'est fait dans la poche de votre manteau."
+      ],
+      "questions": [
+        "Qui vous avait été attribué comme cible à vous ?",
+        "Qu'y avait-il de caché dans les pochettes ?",
+        "Quel code inscriviez-vous sur les étiquettes ?",
+        "Où gardiez-vous la vraie liste ?",
+        "Pourquoi Hervé a-t-il touché autant ?",
+        "Qu'avez-vous dit aux RH pendant la fête ?"
+      ],
+      "followUps": [
+        "Quel parfum de bougie voulait dire « stop » ?",
+        "Quel collègue n'est pas dans le coup et pose des questions ?",
+        "Que vous êtes-vous offert ?",
+        "Qui compte l'argent, et où ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Ticket cadeau",
+          "text": "Au dos du ticket d'un mug rigolo à 9,99 euros, au crayon : « plus comme d'habitude, sous la mousse ».",
+          "ask": "C'est quoi, « comme d'habitude » ?"
+        },
+        {
+          "tag": "Tableur imprimé",
+          "text": "Un tableau « Joie de Noël » a trois colonnes : Sages, Pas sages et Caïmans.",
+          "ask": "Qui est dans la colonne Caïmans ?"
+        },
+        {
+          "tag": "Cake aux fruits",
+          "text": "Un cake aux fruits confits, dans le frigo de la salle de pause, pèse quatre kilos et fait du bruit.",
+          "ask": "Qu'y a-t-il dans le cake ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le contrôleur du fisc a tiré l'un de vos noms et attend un cadeau vendredi, à moins de dix euros.",
+          "ask": "Qu'offrez-vous au contrôleur ?"
+        },
+        {
+          "text": "Votre chef a ouvert la onzième bougie et trouvé quelque chose qu'il compte garder.",
+          "ask": "Qu'a-t-il trouvé ?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "holiday-019",
+      "title": "Table pour deux",
+      "charge": "Vous avez réservé une table de deux pour la fête des Mères et débarqué avec dix-neuf mères.",
+      "brief": "La Bouilloire de Cuivre avait une petite table près des toilettes. Vous êtes entrés avec dix-neuf dames fleuries, dont certaines vous avaient rencontrés au petit-déjeuner.",
+      "place": "Buffet-brunch La Bouilloire de Cuivre",
+      "time": "Fête des Mères, 11 h 30",
+      "known": [
+        "Un minibus a été loué à l'un de vos noms.",
+        "Chaque mère a reçu une version différente sur lequel de vous est son enfant.",
+        "Le stand d'omelettes a fermé à 11 h 52."
+      ],
+      "questions": [
+        "Combien de ces mères sont les vôtres ?",
+        "Où êtes-vous allés chercher les autres ?",
+        "Qu'avez-vous promis comme étant compris ?",
+        "Qui a eu l'unique chaise près de la fenêtre ?",
+        "Qu'avez-vous dit à l'hôtesse d'accueil ?",
+        "Qu'avez-vous offert à chaque mère ?"
+      ],
+      "followUps": [
+        "Quelle mère a déclenché l'incident au stand de gaufres ?",
+        "Qu'a dit votre vraie mère sur le parking ?",
+        "Qui de vous appelle laquelle « maman » ?",
+        "Qui a payé, et comment avez-vous partagé ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Grille de loto",
+          "text": "Trouvée dans le minibus : une mère a gagné au loto pendant que vous conduisiez. Lot inscrit : « le fils ».",
+          "ask": "Qui a-t-elle gagné, et qu'est-ce que ça veut dire ?"
+        },
+        {
+          "tag": "Commande de fleurs",
+          "text": "Dix-neuf bouquets de corsage identiques, au ruban « Meilleure maman du monde (provisoire) ».",
+          "ask": "Qui a écrit « provisoire » ?"
+        },
+        {
+          "tag": "Liste du frigo",
+          "text": "Une des mères a mis votre numéro sur son frigo sous « appeler chaque semaine ». Elle a commencé.",
+          "ask": "De quoi parlez-vous quand elle appelle ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Six des mères veulent recommencer à la fête des Pères, déguisées en pères.",
+          "ask": "Qui emmène les pères déjeuner ?"
+        },
+        {
+          "text": "Votre vraie mère dirige à présent les dix-huit autres et a établi un règlement.",
+          "ask": "Quelle est sa première règle ?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-020",
+      "title": "Pendant qu'ils étaient aux Antilles",
+      "charge": "Vous avez décoré pour Noël la mauvaise maison pendant que ses propriétaires étaient aux Antilles.",
+      "brief": "Les Petitjean ont retrouvé 30 000 ampoules, un traîneau lumineux sur le toit et une crèche gonflable de trois mètres. Leurs voisins, qui vous ont payés, n'ont rien eu.",
+      "place": "418, allée des Trembles, au lieu du 481",
+      "time": "6 décembre, neuf heures d'affilée",
+      "known": [
+        "Vous avez laissé une carte de visite avec une faute au nom de votre propre société.",
+        "Les Petitjean fêtent peu Noël, voire pas du tout.",
+        "Vous avez trouvé leur double de clé sous une grenouille en faïence."
+      ],
+      "questions": [
+        "Quel nom de société figurait sur la carte ?",
+        "Qui a lu le numéro de la maison ?",
+        "Comment avez-vous empêché le traîneau de glisser du toit ?",
+        "Où avez-vous fait la pause déjeuner ?",
+        "Qu'avez-vous fait à l'intérieur de chez eux ?",
+        "Combien avez-vous fait payer le bon client ?"
+      ],
+      "followUps": [
+        "Que s'est-il passé à minuit avec le programmateur des Petitjean ?",
+        "Qu'avez-vous lâché de l'échelle, et où est-ce tombé ?",
+        "Quelle musique ça joue ?",
+        "Qu'avez-vous emprunté dans leur frigo ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Carte des Antilles",
+          "text": "Sur une carte postale de leur frigo, on lit de votre écriture : « Profitez. On a arrosé le flamant. »",
+          "ask": "Pourquoi écriviez-vous sur leur carte postale ?"
+        },
+        {
+          "tag": "Compteur électrique",
+          "text": "Leur compteur a tellement tourné que le fournisseur a envoyé quelqu'un chercher une serre clandestine.",
+          "ask": "Qu'avez-vous dit à l'agent ?"
+        },
+        {
+          "tag": "Texto du client",
+          "text": "Le vrai client écrivait à 17 h : « Vous êtes là ? Je vois des lumières à côté, je suis trop jaloux. »",
+          "ask": "Qu'avez-vous répondu ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Les Petitjean adorent et veulent le garder toute l'année, avec une version d'été.",
+          "ask": "Qu'y aura-t-il sur le toit en juillet ?"
+        },
+        {
+          "text": "Les Petitjean veulent tout retiré avant le coucher du soleil. Vous avez envoyé le mode d'emploi à leur hôtel.",
+          "ask": "Qu'est-ce qui descend en premier, et où ça va ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "family"
+    },
+    {
+      "id": "holiday-021",
+      "title": "Réveillon sous UV",
+      "charge": "Vous avez déplacé un réveillon de trente personnes dans un salon de bronzage et servi la dinde dans une cabine.",
+      "brief": "Le verglas a coupé le courant après la sortie du four. À 18 h, trente parents ont mangé dans un salon de zone commerciale, la volaille sous le capot d'un banc solaire.",
+      "place": "Salon Bronz'Express, cabine 3",
+      "time": "24 décembre, de 12 h 05 à 18 h",
+      "known": [
+        "La carte d'accès du salon, au collègue de quelqu'un, a servi à 12 h 40.",
+        "La farce sent légèrement la noix de coco.",
+        "Votre oncle porte de petites lunettes de protection sur toutes les photos."
+      ],
+      "questions": [
+        "Sur quoi avez-vous posé le plat à dinde dans la cabine ?",
+        "Qu'avez-vous fait cuire dans le seul four ?",
+        "Qui détenait la carte d'accès, et comment l'avez-vous eue ?",
+        "Qu'avez-vous utilisé comme table de service ?",
+        "Qu'a dit Mamie du goût ?",
+        "Quel plat a raté ?"
+      ],
+      "followUps": [
+        "Dans quoi avez-vous emballé la dinde ?",
+        "Qui s'est endormi dans la cabine 1 ?",
+        "Qu'avez-vous laissé à la patronne du salon ?",
+        "Qui de vous a découpé la dinde au salon ?"
+      ],
+      "evidence": [
+        {
+          "tag": "Sonde de cuisson",
+          "text": "Un thermomètre à viande a été retrouvé parmi les échantillons de lotion, affichant encore 74 degrés.",
+          "ask": "Qui a pris la température, et où l'avez-vous posé ?"
+        },
+        {
+          "tag": "Fiche de famille",
+          "text": "Une nouvelle fiche, « La volaille hâlée de Tata Dédée », circule déjà dans la famille.",
+          "ask": "Pourquoi est-ce celle de Tata Dédée ?"
+        },
+        {
+          "tag": "Note du salon",
+          "text": "La patronne vous facture 342 minutes de cabine au tarif illimité, plus une sauce.",
+          "ask": "Comment la sauce est-elle arrivée au plafond ?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La patronne veut proposer des repas de fête l'an prochain. La brochure prévoit une photo et un prix.",
+          "ask": "Quel plat avez-vous choisi pour la photo ?"
+        },
+        {
+          "text": "Le courant n'était coupé que chez vous. Votre voisin de palier proposait sa cuisine dès midi.",
+          "ask": "Pourquoi avez-vous refusé ?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    }
+  ]
+}

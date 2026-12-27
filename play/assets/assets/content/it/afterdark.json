@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "it",
+  "category": "afterdark",
+  "pack": "afterdark",
+  "cases": [
+    {
+      "id": "afterdark-001",
+      "title": "Troppo vestiti",
+      "charge": "Vi hanno cacciati da un villaggio naturista perché eravate troppo vestiti.",
+      "brief": "La direzione del villaggio Solleone segnala due ospiti in giacca a vento e pantaloni da sci, uno dei due col passamontagna. Gli altri soci hanno detto di sentirsi osservati da dietro tutti quegli strati.",
+      "place": "Villaggio Solleone, campo di bocce",
+      "time": "Sabato, ore 12:40, 34 gradi",
+      "known": [
+        "Il modulo di iscrizione l'avete firmato senza leggerlo.",
+        "Uno di voi ha tenuto la sciarpa anche nella zona della vasca.",
+        "Alla reception vi hanno offerto un telo e ne avete chiesto un altro."
+      ],
+      "questions": [
+        "Cosa vi ha convinti a iscrivervi?",
+        "Quanti strati indossavate ciascuno?",
+        "Quale capo vi siete rifiutati di togliere?",
+        "Cosa vi ha detto il direttore?",
+        "Di cosa avete parlato con la coppia alle bocce?",
+        "Dove avete mangiato a mezzogiorno?"
+      ],
+      "followUps": [
+        "Cosa credevate che pubblicizzasse il depliant?",
+        "Chi dei due ha quasi ceduto?",
+        "Chi è svenuto dal caldo, e su chi?",
+        "Cosa avevate nella borsa da spiaggia?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tessera associativa",
+          "text": "La foto sulla tessera vi mostra in dolcevita, con sopra il timbro 'IN SOSPESO' premuto con forza.",
+          "ask": "Cosa è successo al momento della foto?"
+        },
+        {
+          "tag": "Scontrino dell'attrezzatura",
+          "text": "Una maglia termica e due scaldamani sono stati comprati per strada, in luglio.",
+          "ask": "Chi ha insistito per gli scaldamani?"
+        },
+        {
+          "tag": "Lettera di un socio",
+          "text": "Un pensionato di nome Walter scrive: 'Nessuno da anni guardava una zip con un'intensità così.'",
+          "ask": "Cosa vi ha chiesto Walter della zip?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il villaggio vi riaccoglie se venite alla cena di gruppo nello spirito del posto.",
+          "ask": "Cosa portate, e dove lo mettete?"
+        },
+        {
+          "text": "Il vostro capo è socio e ha riconosciuto la vostra voce dal passamontagna.",
+          "ask": "Che scusa avete per lunedì?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-002",
+      "title": "Il brindisi",
+      "charge": "Vi siete imbucati al matrimonio dell'ex e il vostro brindisi ha fatto alzare tutti in piedi.",
+      "brief": "Gli invitati descrivono il discorso come commovente, preciso e troppo informato. Lo sposo ne ha chiesto una copia. La sposa non smette di guardare il marito nuovo.",
+      "place": "Cascina sul Fiume, tavolo degli sposi",
+      "time": "Sabato, ore 19:30",
+      "known": [
+        "L'invito era intestato a un'altra persona.",
+        "Il brindisi ha nominato un neo e poi è andato avanti in fretta.",
+        "Uno di voi ha pianto dentro il cestino del pane."
+      ],
+      "questions": [
+        "L'ex di chi dei due?",
+        "Come è cominciato il brindisi?",
+        "Quale dettaglio privato avete quasi detto?",
+        "Chi teneva il microfono?",
+        "Cosa vi ha detto l'ex muovendo le labbra?",
+        "A che tavolo eravate seduti?"
+      ],
+      "followUps": [
+        "Qual era il soprannome che vi è scappato?",
+        "Chi dei due è stato invitato a ballare, e da chi?",
+        "Cosa vi ha sussurrato la madre dello sposo?",
+        "Cosa avete preso dal tavolo dei regali?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foglietti degli appunti",
+          "text": "Le vostre schede contengono 'NON parlare di Sharm' sottolineato, seguito da un lungo resoconto di Sharm.",
+          "ask": "Cosa è successo a Sharm?"
+        },
+        {
+          "tag": "Conto del bar",
+          "text": "Sei bicchieri di coraggio su un solo conto, a nome 'amico del testimone, pare'.",
+          "ask": "Chi ha detto che eravate amici del testimone?"
+        },
+        {
+          "tag": "Montaggio del video",
+          "text": "Il video del matrimonio si ferma nove secondi sulla faccia dell'ex durante la frase 'e quelle mani'.",
+          "ask": "Cosa stavate dicendo delle mani?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La coppia vi chiede lo stesso brindisi al primo anniversario.",
+          "ask": "Cosa lascerete fuori, stavolta?"
+        },
+        {
+          "text": "Lo sposo dice che quella storia l'ha già sentita, e nella sua versione piangete voi.",
+          "ask": "Cosa è successo davvero, secondo lui?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-003",
+      "title": "Chat sbagliata",
+      "charge": "Avete mandato al gruppo lo screenshot di voi due che parlavate del gruppo.",
+      "brief": "Alle 23:52 'MERENDE LEGGENDARIE' ha ricevuto uno screenshot con la classifica di tutti e sette. Tre sono usciti. Uno ha messo la classifica come foto del gruppo.",
+      "place": "Il vostro divano, un telefono",
+      "time": "Martedì, ore 23:52",
+      "known": [
+        "Lo screenshot mostra la batteria al 4 per cento.",
+        "Una persona è classificata 'dolce ma pesante'.",
+        "Il messaggio è stato cancellato dopo che l'avevano visto in nove, in una chat da sette."
+      ],
+      "questions": [
+        "Chi era all'ultimo posto?",
+        "Chi l'ha mandato, e dal telefono di chi?",
+        "Qual è stata la prima risposta?",
+        "Cosa avete detto che era, per giustificarvi?",
+        "Come avete chiamato Annalisa nello screenshot?",
+        "Cosa avete mangiato aspettando le reazioni?"
+      ],
+      "followUps": [
+        "Chi dei due ha scritto la frase più cattiva?",
+        "Chi sono i due lettori in più?",
+        "Cosa avete mandato subito dopo, per rimediare?",
+        "Qual era il criterio della classifica?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pallini di scrittura",
+          "text": "Per quarantuno minuti si è visto che qualcuno stava scrivendo. Poi è arrivato il messaggio: «Ah, ok.»",
+          "ask": "Chi era, e cosa gli avete scritto in privato?"
+        },
+        {
+          "tag": "Buono del centro benessere",
+          "text": "Avete comprato un massaggio di scuse per chi era ultimo. È per una persona sola, trenta minuti.",
+          "ask": "A chi l'avete dato, e cosa ha detto?"
+        },
+        {
+          "tag": "Note del telefono",
+          "text": "Nelle note c'è una bozza intitolata 'Spiegazione v6 (quella dell'hacker)'.",
+          "ask": "Cosa sostiene la versione sei?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il gruppo ha aperto una chat senza di voi, e qualcuno vi ha aggiunti per sbaglio.",
+          "ask": "Cosa avete letto prima che se ne accorgessero?"
+        },
+        {
+          "text": "La merenda è domenica, i posti sono assegnati, e siete al tavolo con l'ultimo classificato.",
+          "ask": "Cosa dite per prima cosa?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-004",
+      "title": "Occupata",
+      "charge": "Avete usato la vasca idromassaggio dei vicini per quattro mesi, e la casa non era vuota.",
+      "brief": "Si credeva che i Marchetti fossero in Puglia da gennaio. Erano di sopra, con le luci spente, troppo educati per dire qualcosa, e con una bella visuale.",
+      "place": "La terrazza dei Marchetti, dietro",
+      "time": "Mercoledì e sabato, ore 22:00",
+      "known": [
+        "I vostri accappatoi sono appesi alla porta scorrevole dei Marchetti.",
+        "Una candela e una cassa sono state trovate sotto il telo.",
+        "La signora Marchetti conosce i vostri nomignoli."
+      ],
+      "questions": [
+        "Cosa vi ha fatto pensare che fossero via?",
+        "Cosa suonavate dalla cassa?",
+        "Come vi chiamate, là fuori?",
+        "Cosa dicevate dei Marchetti mentre eravate in vasca?",
+        "Che snack avevate portato?",
+        "Come avete scavalcato la recinzione?"
+      ],
+      "followUps": [
+        "Chi dei due ha fatto karaoke, e che canzone?",
+        "Cosa avete preso dal loro frigo?",
+        "Quale litigata hanno sentito due volte?",
+        "Cosa avete fatto quando si è accesa una luce di sopra?"
+      ],
+      "evidence": [
+        {
+          "tag": "Biglietto di ringraziamento",
+          "text": "Un biglietto sotto la porta dice: 'Secondo noi dovreste dirlo a tua madre. Sapete di cosa.' Firmato, i Marchetti.",
+          "ask": "Cosa dovreste dire a vostra madre?"
+        },
+        {
+          "tag": "Fattura del cloro",
+          "text": "I Marchetti vi hanno mandato il conto di quattro mesi di prodotti per la vasca. L'ultima voce è «Tappi per le orecchie».",
+          "ask": "Cosa cercavano di non sentire?"
+        },
+        {
+          "tag": "Costume da bagno",
+          "text": "Un costume da bagno con una bottiglietta di salsa piccante è stato trovato nel filtro.",
+          "ask": "Di chi è il costume, e come siete tornati a casa?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "I Marchetti sentono la vostra mancanza. Vi rivogliono il sabato, con loro dentro.",
+          "ask": "Che scusa avete dato per questo sabato?"
+        },
+        {
+          "text": "Il signor Marchetti ha un quaderno delle vostre conversazioni e vuole sapere come finiva una.",
+          "ask": "Come finiva quella storia?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-005",
+      "title": "Bis alla casa di riposo",
+      "charge": "Avete mandato uno spogliarellista a una casa di riposo, e loro l'hanno riprenotato.",
+      "brief": "'L'agente Tuono' è arrivato a Villa Serena con una radio a cassetta alle 14. Ad aspettarlo c'erano ventisei ospiti e una lista d'attesa. La sposa aspetta ancora.",
+      "place": "Villa Serena, sala delle attività",
+      "time": "Sabato, ore 14:00",
+      "known": [
+        "Il modulo di prenotazione indica l'indirizzo con il numero di stanza di una nonna.",
+        "Un'ospite di nome Dora ha chiesto il patentino e una seconda canzone.",
+        "Il calendario delle attività adesso dice 'Tuono, il giovedì'."
+      ],
+      "questions": [
+        "Chi ha scritto l'indirizzo?",
+        "Quanto avete pagato, e con la carta di chi?",
+        "Cosa avete detto alla sposa?",
+        "Qual è stata la prima canzone?",
+        "Dove eravate seduti durante l'esibizione?",
+        "Con cosa lo ha pagato la nonna?"
+      ],
+      "followUps": [
+        "Quale ospite si è unito al ballo?",
+        "Cosa ha detto l'infermiera della pressione?",
+        "Cosa avete offerto alla sposa, al posto suo?",
+        "Cosa vi ha chiesto Tuono, dopo?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fattura di prenotazione",
+          "text": "Un addebito per 'Agente Tuono, 90 minuti, con bis' è stato approvato due volte dal vostro telefono.",
+          "ask": "Perché l'avete approvato due volte?"
+        },
+        {
+          "tag": "Cartella della tombola",
+          "text": "Una cartella con una banconota spillata nello spazio libero è stata trovata nella vostra borsa.",
+          "ask": "Come siete finiti a giocare?"
+        },
+        {
+          "tag": "Recensione di un'ospite",
+          "text": "Un'ospite scrive: 'Meglio di quello con la fisarmonica. I due che l'hanno prenotato sembravano tesi e poi molto rilassati.'",
+          "ask": "Cosa vi ha rilassati?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "La sposa si è presentata a Villa Serena, ma Dora non è disposta a dividere con lei l'Agente Tuono.",
+          "ask": "Che accordo avete fatto tra loro?"
+        },
+        {
+          "text": "L'agente Tuono dice che è stato assunto a tempo pieno e vi vuole come manager.",
+          "ask": "Qual è il suo nuovo nome d'arte per gli anziani?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-006",
+      "title": "La vostra finestra",
+      "charge": "Per evitare un saluto imbarazzante siete usciti all'alba dalla finestra di casa vostra.",
+      "brief": "Un vicino ha visto uno di voi cadere nelle ortensie alle 6:10, con le scarpe in mano. L'altro era ancora dentro e faceva due caffè.",
+      "place": "Appartamento 2C, la finestra sul retro",
+      "time": "Domenica, ore 6:10",
+      "known": [
+        "Il contratto d'affitto è a nome di chi è sceso dalla finestra.",
+        "Un biglietto sul cuscino dice 'bello, chiudi bene'.",
+        "Chi è sceso ha aspettato due ore in una stazione di servizio."
+      ],
+      "questions": [
+        "Chi dei due è uscito dalla finestra?",
+        "Con cosa avete scritto il biglietto?",
+        "Cosa avete fatto la sera prima?",
+        "Cosa avete detto al tipo della stazione di servizio?",
+        "Cosa avete lasciato che vi ha traditi?",
+        "Come siete rientrati?"
+      ],
+      "followUps": [
+        "Cosa avete detto quando vi siete rivisti?",
+        "Cosa avete comprato alla stazione di servizio?",
+        "Quale scarpa non è arrivata?",
+        "Per chi era il secondo caffè, davvero?"
+      ],
+      "evidence": [
+        {
+          "tag": "Perizia sulle ortensie",
+          "text": "Il padrone di casa ha trovato un buco a forma di persona nelle siepi e un calzino con i tacos disegnati.",
+          "ask": "Di chi è il calzino?"
+        },
+        {
+          "tag": "Cronologia delle corse",
+          "text": "Una corsa è stata prenotata dal vostro indirizzo al vostro indirizzo, con una sosta di due ore.",
+          "ask": "Cosa avete fatto durante la sosta?"
+        },
+        {
+          "tag": "Ordine del caffè",
+          "text": "Un registro dell'assistente vocale: 'Aggiungi alla lista: la panna buona, magari resta'.",
+          "ask": "Chi l'ha detto, e cosa voleva dire con resta?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Anche l'altro se n'è andato da un'altra finestra, e vi siete trovati alla stazione di servizio.",
+          "ask": "Cosa vi siete detti davanti alla pompa?"
+        },
+        {
+          "text": "Il padrone di casa ha aggiunto una clausola contro le uscite dalla finestra e vuole una spiegazione.",
+          "ask": "Qual è la vostra versione ufficiale?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-007",
+      "title": "Quaranta Mattei",
+      "charge": "Avete organizzato una finta serata di incontri al volo per ritrovare un certo Matteo.",
+      "brief": "Il volantino diceva 'Solo Mattei. Voi sapete perché'. Quaranta Mattei si sono presentati al Gatto Ubriaco. Alcuni dicono che non sapevano perché e sono venuti lo stesso.",
+      "place": "Gatto Ubriaco, saletta sul retro",
+      "time": "Giovedì, dalle 19 alle 23",
+      "known": [
+        "Di lui sapevate solo 'avambracci belli, ha una scala'.",
+        "A ogni Matteo è stato dato un adesivo numerato.",
+        "Uno di voi fischiava ogni quattro minuti."
+      ],
+      "questions": [
+        "Cosa è successo la notte in cui avete conosciuto Matteo?",
+        "Chi dei due lo sta cercando?",
+        "Che domanda avete fatto a ogni Matteo?",
+        "Qual era il numero migliore?",
+        "Cosa avete detto ai Mattei che fosse, questa serata?",
+        "Cosa avete bevuto per resistere?"
+      ],
+      "followUps": [
+        "Cosa ha portato in regalo il Matteo numero 17?",
+        "Di chi si è innamorato l'altro?",
+        "Quale dettaglio di Matteo avete ricordato male?",
+        "Cosa facevate pagare all'ingresso?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foglio dei punteggi",
+          "text": "Il vostro foglio valuta gli avambracci da uno a dieci. Il Matteo 23 ha un dieci, un cerchio e un numero scritto col rossetto.",
+          "ask": "Di chi è il rossetto?"
+        },
+        {
+          "tag": "Foto con la scala",
+          "text": "Un Matteo ha mandato una foto sulla scala con la scritta 'intendevi questo?'.",
+          "ask": "Cosa gli avete risposto?"
+        },
+        {
+          "tag": "Giacca di jeans",
+          "text": "Portate in giro una giacca di jeans da uomo, taglia grande, con lo scontrino di un pluviale.",
+          "ask": "Da dove viene quella giacca?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il vero Matteo si chiama Mattia ed è stato al bar tutto il tempo.",
+          "ask": "Cosa vi ha sentito dire?"
+        },
+        {
+          "text": "I Mattei hanno aperto un gruppo e organizzano una rimpatriata con voi come organizzatori.",
+          "ask": "Qual è il tema della serata?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-008",
+      "title": "La chiave è andata",
+      "charge": "Vi hanno ammanettati insieme a una festa, e la chiave è partita con un mago.",
+      "brief": "Il Grande Vincenzo vi ha chiusi insieme alle 22 per un numero, ha preso un altro ingaggio ed è andato a Bari. Sono passate trentanove ore.",
+      "place": "Una festa di compleanno, poi ovunque",
+      "time": "Da sabato, ore 22:00",
+      "known": [
+        "Lunedì siete andati al lavoro insieme.",
+        "Un maglione è stato tagliato e diventato un capo per due.",
+        "Quando uno di voi va in bagno, l'altro deve cantare."
+      ],
+      "questions": [
+        "Quali polsi sono ammanettati?",
+        "Cosa cantate in bagno?",
+        "Chi ha dormito dal lato esterno del letto?",
+        "Cosa avete detto al vostro capo?",
+        "Con cosa avete provato a tagliare la catena?",
+        "Cosa avete mangiato, con una mano a testa?"
+      ],
+      "followUps": [
+        "Chi dei due aveva un appuntamento quella sera, e com'è andata?",
+        "Cosa avete scoperto del vostro complice che rimpiangete?",
+        "Come avete risolto la questione dei pantaloni?",
+        "Cosa ha detto il fabbro quando le ha viste?"
+      ],
+      "evidence": [
+        {
+          "tag": "Scontrino del ferramenta",
+          "text": "Avete comprato un tronchese, una tenda da doccia e un secondo cuscino, tutto insieme.",
+          "ask": "A cosa serviva la tenda?"
+        },
+        {
+          "tag": "Messaggio della cena",
+          "text": "La persona con cui avevate appuntamento vi ha scritto: «Avevo detto di portare chi volevate. Non pensavo che sareste arrivati legati insieme.»",
+          "ask": "Com'è andata la cena in tre?"
+        },
+        {
+          "tag": "Vocale del mago",
+          "text": "Vincenzo, da un bar: 'Dite la parola che vi ho insegnato. Ve la ricordate, la parola?'",
+          "ask": "Qual è la parola?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le manette sono finte. Il pulsante per aprirle c'era fin dall'inizio.",
+          "ask": "Chi dei due sapeva del pulsante?"
+        },
+        {
+          "text": "Il rientro di Vincenzo è rinviato alla cena degli ex compagni di scuola del vostro complice, venerdì.",
+          "ask": "Come vi presentate, l'uno con l'altro?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-009",
+      "title": "Selfie aziendale",
+      "charge": "Avete pubblicato sulla pagina ufficiale dell'azienda un selfie allo specchio che doveva fare colpo su una persona sola.",
+      "brief": "All'00:14 la pagina della Grondaie Aurora ha pubblicato una foto da bagno con la didascalia 'ci sei?'. Ha seimila condivisioni, una delle quali della madre del titolare.",
+      "place": "Un bagno con una buona luce",
+      "time": "Venerdì, ore 00:14",
+      "known": [
+        "Tutti e due risultate amministratori della pagina.",
+        "La foto include una penna aziendale usata come oggetto di scena.",
+        "È rimasta online cinquanta minuti."
+      ],
+      "questions": [
+        "Chi c'è nella foto?",
+        "A chi era destinata?",
+        "Chi ha scattato?",
+        "Quale didascalia avevate provato prima?",
+        "Chi se n'è accorto per primo?",
+        "Cosa avete pubblicato per coprirla?"
+      ],
+      "followUps": [
+        "Quanti scatti ci sono voluti?",
+        "Cosa era appeso all'asta della doccia?",
+        "Quale cliente ha messo mi piace, e cosa ha commentato?",
+        "Cosa avete detto al capo alle 8?"
+      ],
+      "evidence": [
+        {
+          "tag": "Rullino del telefono",
+          "text": "Sul disco aziendale sono finiti quarantasette scatti di prova. Nello scatto numero 31 compare un pluviale.",
+          "ask": "A cosa serviva il pluviale?"
+        },
+        {
+          "tag": "Rapporto delle vendite",
+          "text": "Le richieste di preventivo per le grondaie sono cresciute del 300 per cento. Nove hanno chiesto 'quello allo specchio'.",
+          "ask": "Cosa avete detto a chi chiamava?"
+        },
+        {
+          "tag": "Modulo di segnalazione",
+          "text": "Un modulo compilato da uno di voi descrive l'accaduto come 'una prova di illuminazione'.",
+          "ask": "Per cosa stavate provando la luce?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il titolare vuole la stessa foto sul furgone aziendale, molto grande.",
+          "ask": "Su quale lato, e cosa ci sarà scritto?"
+        },
+        {
+          "text": "Il destinatario previsto l'ha appena vista al telegiornale e ha scritto una parola sola.",
+          "ask": "Qual era la parola?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-010",
+      "title": "In memoria di un quasi",
+      "charge": "Avete organizzato un funerale per una mezza relazione, con rinfresco.",
+      "brief": "Trenta persone vestite di nero si sono riunite per commemorare «Quel che c'era tra me e Damiano». Era durata quattro mesi. C'erano le foto, un vassoio di gamberi e Damiano.",
+      "place": "Sala comune del condominio Le Palme",
+      "time": "Domenica, ore 17:00",
+      "known": [
+        "Il programma la definisce 'finita prima di avere un nome'.",
+        "Damiano è venuto perché ha visto cibo gratis.",
+        "Un'urna conteneva un caricabatterie."
+      ],
+      "questions": [
+        "Chi dei due frequentava Damiano?",
+        "Cosa c'era nell'ultima diapositiva?",
+        "Chi ha tenuto l'orazione?",
+        "Qual è stato l'ultimo messaggio di Damiano?",
+        "Cosa avete bruciato o seppellito?",
+        "Che canzone è passata mentre uscivano?"
+      ],
+      "followUps": [
+        "Cosa ha detto Damiano al microfono aperto?",
+        "Chi dei due ha ordinato i gamberi, e quanti?",
+        "Chi è uscito insieme a Damiano?",
+        "Quale sua abitudine ha avuto un omaggio dedicato?"
+      ],
+      "evidence": [
+        {
+          "tag": "Biglietto del fioraio",
+          "text": "Una corona dice 'Non era pronto per niente di serio', fatturata a voi in due metà.",
+          "ask": "Chi ha scritto quella frase?"
+        },
+        {
+          "tag": "Felpa con cappuccio",
+          "text": "Una felpa da uomo esposta su un cavalletto è stata poi trovata sul vostro divano, usata per dormire.",
+          "ask": "Chi ha dormito nella felpa?"
+        },
+        {
+          "tag": "Libro degli ospiti",
+          "text": "Damiano ha firmato: 'Bella affluenza. Venerdì siamo sempre d'accordo?'",
+          "ask": "Cosa succede venerdì?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Damiano si è commosso e ha chiesto una relazione vera, davanti a tutti.",
+          "ask": "Cosa avete risposto?"
+        },
+        {
+          "text": "Gli ospiti hanno chiesto un funerale per la vostra mezza relazione. Sapete quale.",
+          "ask": "Quale delle due è?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-011",
+      "title": "Roba donata",
+      "charge": "Siete andati a fare il bagno a mezzanotte e i vostri vestiti sono finiti in beneficenza.",
+      "brief": "Una volontaria della raccolta abiti ha etichettato due mucchi incustoditi sul lago. Voi due siete tornati a casa avvolti in due teloni da canoa.",
+      "place": "Lago Lungo, il molo pubblico",
+      "time": "Sabato, ore 00:35",
+      "known": [
+        "Le chiavi della macchina sono andate con i pantaloni.",
+        "Un agente vi ha offerto un passaggio e poi ci ha ripensato.",
+        "A mezzogiorno i vostri jeans erano su un appendiabiti a tre euro."
+      ],
+      "questions": [
+        "Di chi è stata l'idea del bagno, e qual era la sfida?",
+        "Chi si è accorto che i vestiti non c'erano più?",
+        "Con cosa avete tenuto su il telone, ciascuno?",
+        "Per quali vie siete tornati a casa?",
+        "Chi avete incontrato per strada?",
+        "Quanto è costato ricomprare i vestiti?"
+      ],
+      "followUps": [
+        "Cosa ha detto l'agente dal finestrino?",
+        "Chi dei due ha urlato ai pesci?",
+        "Cosa avete gridato al vicino?",
+        "Quale pezzo manca ancora, e chi ce l'ha?"
+      ],
+      "evidence": [
+        {
+          "tag": "Cartellino del banco",
+          "text": "Un cartellino dice 'Due completi, umidi di lago, odore di pesce. In blocco'.",
+          "ask": "Cos'altro c'era nelle tasche?"
+        },
+        {
+          "tag": "Telecamera del portico",
+          "text": "Il filmato del vicino mostra due teloni che passano e uno che si ferma a sistemarsi i capelli.",
+          "ask": "Chi si è fermato a sistemarsi i capelli?"
+        },
+        {
+          "tag": "Nota del sacrestano",
+          "text": "Il sacrestano ha lasciato un biglietto: 'Abbiamo il portafoglio. Abbiamo anche letto il bigliettino dentro.'",
+          "ask": "Cosa c'è scritto sul bigliettino?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il vostro capo ha comprato la vostra camicia e la mette alla riunione di lunedì.",
+          "ask": "Come fate a riaverla?"
+        },
+        {
+          "text": "La parrocchia vi chiede di sfilare alla prossima raccolta abiti.",
+          "ask": "Che completo avete accettato di indossare?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-012",
+      "title": "Perdite analitiche",
+      "charge": "Avete perso a strip poker contro quattro commercialisti, che vi hanno fatto una ricevuta con tutte le voci.",
+      "brief": "Lo studio Fabbri e Lunghi ha incamerato calzini, cintura, orologio e un apparecchio per i denti, ognuno con ammortamento. Siete usciti avvolti in una tovaglia, con la ricevuta.",
+      "place": "Suite 410, albergo delle Terme",
+      "time": "16 aprile, ore 1:00",
+      "known": [
+        "La vostra ricevuta ha dodici voci e un totale parziale.",
+        "Un commercialista non si è tolto nemmeno gli occhiali.",
+        "Avevate detto di essere 'fortissimi a carte'."
+      ],
+      "questions": [
+        "Chi ha proposto la partita?",
+        "Cosa avete perso per primo?",
+        "Qual è stata la mano peggiore?",
+        "Quale commercialista era lo squalo?",
+        "Cosa avete provato a mettere in detrazione?",
+        "Cosa indossavate ancora sotto la tovaglia?"
+      ],
+      "followUps": [
+        "A quanto hanno valutato la vostra biancheria?",
+        "Chi dei due ha bluffato con le scarpe?",
+        "Per cosa era il conto del servizio in camera?",
+        "Cosa hanno proposto di controllare, invece?"
+      ],
+      "evidence": [
+        {
+          "tag": "Pagina del registro",
+          "text": "Sul registro si legge: «Boxer con fantasia ad aragoste. Valore di mercato: 40 centesimi.»",
+          "ask": "Di chi sono i boxer con le aragoste?"
+        },
+        {
+          "tag": "Telecamera dell'ascensore",
+          "text": "L'ascensore mostra uno di voi in discesa con una pianta in vaso tenuta davanti in modo strategico.",
+          "ask": "A che piano siete scesi?"
+        },
+        {
+          "tag": "Modulo fiscale",
+          "text": "Un modulo dichiara i vostri calzini come reddito di un certo Gerardo.",
+          "ask": "Cosa vuole fare Gerardo con i calzini?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Restituiscono tutto se fate il loro stand alla fiera fiscale provinciale.",
+          "ask": "Che costume avete per lo stand?"
+        },
+        {
+          "text": "L'albergo segnala la tovaglia sparita e l'apparecchio dentro la ciotola del punch.",
+          "ask": "Di chi era l'apparecchio, e come è finito lì?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-013",
+      "title": "Stesso incontro",
+      "charge": "Avete fatto match con la stessa persona e vi siete presentati tutti e due all'appuntamento.",
+      "brief": "Nicolò, 31 anni, 'ama camminare e la sincerità', aveva due cene confermate alle 20 nello stesso locale. Il personale ha portato un tavolo, una candela e una terza sedia.",
+      "place": "Trattoria Olivo e Quercia, tavolo d'angolo",
+      "time": "Venerdì, ore 20:00",
+      "known": [
+        "Tutti e due i profili dicono 'livello madrelingua in sarcasmo'.",
+        "Uno di voi ha usato una foto da cui l'altro era stato tagliato.",
+        "Il dolce è arrivato con due cucchiaini e tre persone."
+      ],
+      "questions": [
+        "Chi ha fatto match per primo?",
+        "Qual è stata la frase di apertura di ciascuno?",
+        "Che bugia avete detto sul lavoro?",
+        "Chi sembrava piacere di più a Nicolò?",
+        "Cosa vi siete detti sotto il tavolo?",
+        "Chi ha pagato la cena?"
+      ],
+      "followUps": [
+        "Cosa avete detto del vostro complice per sabotarlo?",
+        "Chi ha avuto il secondo appuntamento?",
+        "Cosa ha detto Nicolò andando in bagno?",
+        "Chi ha mandato un messaggio di buonanotte dal parcheggio?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bozza condivisa",
+          "text": "Una nota sui telefoni mostra un messaggio scritto a quattro mani: 'Ciao tu, figurati se no, ah ah'.",
+          "ask": "Chi ha aggiunto 'ah ah'?"
+        },
+        {
+          "tag": "Racconto del cameriere",
+          "text": "Un cameriere dice che uno di voi ha dato un calcio all'altro così forte che la candela si è spenta.",
+          "ask": "Cosa era appena stato detto?"
+        },
+        {
+          "tag": "Colonia",
+          "text": "Un campioncino di acqua di colonia è stato svuotato in bagno. L'asciugamano sa ancora di profumo.",
+          "ask": "Chi spruzzava, e dove?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Nicolò ha scritto: 'Voi due state chiaramente insieme. Ci sto, se ci state'.",
+          "ask": "Cosa avete risposto?"
+        },
+        {
+          "text": "Nicolò è un cronista di costume e nella rubrica di stasera parla di una persona con 'le mani sudate'.",
+          "ask": "Chi dei due è, e perché?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-014",
+      "title": "Il punch speciale",
+      "charge": "Avete servito il punch del comitato genitori con un bigliettino chiuso sotto ogni bicchiere.",
+      "brief": "Alla riunione per la vendita di dolci, la tesoriera ha letto un bigliettino e ha chiesto al professore di ginnastica di sposarla. La riunione è durata sei ore. A verbale risultano anche due balli lenti.",
+      "place": "Biblioteca della scuola Pascoli",
+      "time": "Martedì, dalle 18 a mezzanotte",
+      "known": [
+        "La ciotola aveva un cartello: 'Leggi il bigliettino prima di riempirti'.",
+        "Il presidente ha fatto un discorso con una scarpa sola.",
+        "Ogni membro del comitato ha confessato un segreto."
+      ],
+      "questions": [
+        "Cosa avete detto che c'era nel punch?",
+        "Il bicchiere di chi ha avuto il bigliettino della proposta?",
+        "Qual è stato il primo segreto raccontato?",
+        "Cosa ha fatto il presidente con la scarpa?",
+        "Per quale mozione avete votato?",
+        "Chi avete accompagnato a casa?"
+      ],
+      "followUps": [
+        "Quale genitore ha baciato quale, sulla guancia?",
+        "Cosa avete confessato voi due?",
+        "Cosa ha risposto il professore di ginnastica?",
+        "Cosa avete messo a verbale?"
+      ],
+      "evidence": [
+        {
+          "tag": "Verbale della riunione",
+          "text": "Il verbale dice: 'Lina chiede di chiudere alle 22:40. Il suo bigliettino dice di dare un'altra ora.'",
+          "ask": "A che ora se n'è andata, alla fine, Lina?"
+        },
+        {
+          "tag": "Busta della spesa",
+          "text": "Una busta nel bagagliaio conteneva succo di mirtillo e un foglio di bigliettini di prova, tutti per la stessa persona.",
+          "ask": "A chi erano indirizzati i bigliettini di prova?"
+        },
+        {
+          "tag": "Videochiamata",
+          "text": "Il dirigente si è collegato e ha registrato uno di voi che ballava un lento sul segnale di prova dell'allarme.",
+          "ask": "Con chi ballavate?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il comitato dice che è stata la riunione migliore di sempre e vi ha votati fornitori fissi.",
+          "ask": "Cosa c'è nel menù del mese prossimo?"
+        },
+        {
+          "text": "La tesoriera vuole ritirare la dichiarazione e ha bisogno che diciate che non è mai successo.",
+          "ask": "Che storia le date?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-015",
+      "title": "Calendario non autorizzato",
+      "charge": "Avete fatto un calendario di pompieri senza dirlo ai vigili del fuoco.",
+      "brief": "'Caserma 9 dopo il turno' è andato esaurito in due giorni. La caserma 9 non ne sa niente. L'uomo di marzo è il titolare di un gommista con un casco preso in prestito.",
+      "place": "Un garage affittato con una scala",
+      "time": "Una lunga domenica di ottobre",
+      "known": [
+        "Le liberatorie sono state firmate su una scatola di pizza. Novembre l'ha firmata a matita.",
+        "Una manichetta è stata presa dal vostro giardino.",
+        "Novembre sembra uno di voi."
+      ],
+      "questions": [
+        "Chi è novembre?",
+        "Cosa avete usato per il fumo?",
+        "Cosa tiene in mano febbraio?",
+        "Da dove venivano le divise?",
+        "Con cosa avete tenuto l'olio lontano dalle divise?",
+        "In cosa vi hanno fatto pagare?"
+      ],
+      "followUps": [
+        "Quale mese è vostro zio?",
+        "Chi si è rifiutato di togliersi la camicia?",
+        "Cosa avete detto loro che era il calendario?",
+        "Quale foto vi siete tenuti?"
+      ],
+      "evidence": [
+        {
+          "tag": "Ordine di olio",
+          "text": "Una cassa di olio per bambini e una macchina del fumo sono state consegnate a casa di vostra madre.",
+          "ask": "Cosa avete detto a vostra madre?"
+        },
+        {
+          "tag": "Dalmata",
+          "text": "Luglio mostra un cane le cui macchie si sono trasferite sul petto del modello.",
+          "ask": "Con cosa avete dipinto le macchie?"
+        },
+        {
+          "tag": "Messaggio del comandante",
+          "text": "Il comandante scrive: 'Mia moglie ne ha comprate due. Dobbiamo parlare di marzo. Ne parla in continuazione.'",
+          "ask": "Cosa direte al comandante di marzo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "I veri vigili vogliono fare quello dell'anno prossimo e chiedono chi è il direttore artistico.",
+          "ask": "Cosa avete promesso al comandante per dicembre?"
+        },
+        {
+          "text": "La tipografia vuole le liberatorie in pulito per la ristampa. La firma di novembre è sparita dalla scatola.",
+          "ask": "Cosa vuole novembre in cambio?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-016",
+      "title": "Il fotografo",
+      "charge": "Avete prenotato la suite nuziale fingendovi appena sposati e vi siete portati dietro un finto fotografo.",
+      "brief": "Il Grand Hotel Riviera ha preparato champagne e petali per la coppia felice. Remo si è presentato senza macchina fotografica e ha ordinato tre colazioni.",
+      "place": "Grand Hotel Riviera, suite 800",
+      "time": "Da venerdì sera a domenica mezzogiorno",
+      "known": [
+        "La foto di nozze alla reception era una foto di fine anno scolastico.",
+        "Remo ha dormito nella vasca da bagno.",
+        "L'albergo ha addebitato un secondo set di accappatoi."
+      ],
+      "questions": [
+        "Chi è Remo, di preciso?",
+        "Quale canzone avete detto che era la vostra?",
+        "Chi ha dormito da quale lato?",
+        "Cosa avete usato come macchina fotografica di Remo?",
+        "Cosa vi ha chiesto la reception per credervi?",
+        "Cosa è finito sul conto del servizio in camera?"
+      ],
+      "followUps": [
+        "Cosa è successo ai petali di rosa?",
+        "Quanto è durato il bacio che vi siete dati davanti al direttore?",
+        "Cosa ha trovato Remo scritto sullo specchio?",
+        "Che nomignolo avete inventato alla reception?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foglietto della colazione",
+          "text": "Un foglietto di Remo: 'Uova per me. Waffle per la coppia felice, che non si parla'.",
+          "ask": "Perché non vi parlavate?"
+        },
+        {
+          "tag": "Rapporto della cameriera",
+          "text": "Le pulizie segnalano un muro di cuscini in mezzo al letto, con sopra una bandierina.",
+          "ask": "Chi ha sfondato il muro?"
+        },
+        {
+          "tag": "Offerta per l'anniversario",
+          "text": "L'albergo ha spedito un buono per il primo anniversario, indirizzato a voi due e a Remo.",
+          "ask": "Cosa farete per l'anniversario?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Le vostre famiglie hanno visto il messaggio di auguri dell'albergo e stanno organizzando un pranzo per festeggiarvi.",
+          "ask": "Cosa avete detto a vostra madre?"
+        },
+        {
+          "text": "Remo ha mandato una fattura per la fotografia, con una sola foto allegata.",
+          "ask": "Cosa c'è nella foto?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-017",
+      "title": "Una felpa sola",
+      "charge": "Siete entrati in casa del vostro ex per riprendere una felpa e ve ne siete andati col divano.",
+      "brief": "Bruno è tornato a casa e ha trovato il tappeto segnato e due cartellini di cuscino. La felpa era ancora appesa al gancio vicino alla porta, dov'è sempre stata.",
+      "place": "Casa di Bruno, terzo piano",
+      "time": "Mercoledì, ore 21:00",
+      "known": [
+        "Un vicino vi ha tenuto la porta e gli è stata offerta una barretta.",
+        "Un divano è stato visto viaggiare su una utilitaria con sopra uno di voi.",
+        "I vostri messaggi a Bruno delle 21:04 dicono 'sei in casa? niente di che'."
+      ],
+      "questions": [
+        "L'ex di chi è Bruno?",
+        "Come avete portato il divano giù?",
+        "Perché non avete preso la felpa?",
+        "Quale cuscino aveva ancora il cartellino del negozio?",
+        "Dov'è il divano adesso?",
+        "Cosa vi ha chiesto il vicino?"
+      ],
+      "followUps": [
+        "Cosa avete detto sul divano, prima di sollevarlo?",
+        "Chi dei due si è seduto a piangere, e per quanto?",
+        "Cosa altro è arrivato dall'appartamento?",
+        "Cosa avete lasciato al suo posto?"
+      ],
+      "evidence": [
+        {
+          "tag": "Copia della chiave",
+          "text": "Un ferramenta vi ha fatto una copia con l'etichetta 'casa di B., emergenze e anche per sicurezza'.",
+          "ask": "Cosa conta come 'per sicurezza'?"
+        },
+        {
+          "tag": "Ritrovamento nel divano",
+          "text": "Un orecchino è stato trovato tra i cuscini. Non è di Bruno e non è vostro, sperate.",
+          "ask": "Di chi è quell'orecchino?"
+        },
+        {
+          "tag": "Annuncio online",
+          "text": "Un divano messo online alle 22: 'Gratis. Con molta storia dentro. Senza Bruno'.",
+          "ask": "Chi ha scritto l'annuncio?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Bruno dice che quel divano lo odiava e vi paga per portarvi anche la poltrona.",
+          "ask": "Quanto chiedete?"
+        },
+        {
+          "text": "Il nuovo compagno di Bruno dice che il divano era suo, e sta arrivando.",
+          "ask": "Cosa gli dite del divano?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-018",
+      "title": "La lettura del mese",
+      "charge": "Avete pubblicato un romanzo piccante sui vicini, e loro lo stanno leggendo al club del libro.",
+      "brief": "'Caldo in via delle Betulle' ha per protagonisti Gigi e Silvana, ribattezzati Gigio e Silvy. I due veri vi hanno invitati a guidare la discussione sul capitolo undici.",
+      "place": "La veranda dei Bianchini",
+      "time": "Primo giovedì del mese, ore 19",
+      "known": [
+        "L'eroe ha lo stesso soffiatore di foglie di Gigi.",
+        "Il vostro pseudonimo è il primo animale più la via.",
+        "Silvana ha sottolineato moltissimo."
+      ],
+      "questions": [
+        "Qual è il vostro pseudonimo?",
+        "Quale faccenda di casa apre il capitolo undici?",
+        "Chi dei due ha scritto le scene in garage?",
+        "Qual è la frase tipica di Gigio?",
+        "Cosa avete detto che pensavate del libro?",
+        "Cosa avete portato al club?"
+      ],
+      "followUps": [
+        "Cosa avete inventato che poi era vero?",
+        "Quale vicino è il cattivo?",
+        "Quale parola avete usato troppo spesso?",
+        "Cosa avete comprato con i diritti?"
+      ],
+      "evidence": [
+        {
+          "tag": "Binocolo",
+          "text": "Un binocolo sul davanzale ha un foglietto: 'Documentazione. Non giudicare'.",
+          "ask": "Cosa avete visto che è finito nel libro?"
+        },
+        {
+          "tag": "Nota della redattrice",
+          "text": "Una nota dice 'Nessuno è così entusiasta del pacciame.' Uno di voi ha risposto 'Lui sì'.",
+          "ask": "Chi ha difeso la scena del pacciame?"
+        },
+        {
+          "tag": "Lettera di Gigi",
+          "text": "Gigi scrive: 'Il giardinaggio a torso nudo non mi dà fastidio. Mi dà fastidio la coda di cavallo.'",
+          "ask": "Perché la coda di cavallo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Una casa di produzione vuole i diritti e Gigi e Silvana vogliono interpretarsi da soli.",
+          "ask": "Con quale scena li fate provare?"
+        },
+        {
+          "text": "Un altro vicino ha pubblicato un seguito. Parla di voi due.",
+          "ask": "Cosa pensate che ci sia nel primo capitolo?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-019",
+      "title": "Mani in pasta",
+      "charge": "Avete tenuto un corso di massaggio per coppie senza alcun titolo, e quattro coppie si sono fidanzate.",
+      "brief": "'Tocco del Destino' si è riunito in una sala yoga dopo la chiusura. Gli allievi pagavano 50 euro per imparare una tecnica che chiamate Lasagna Lenta. Quattro anelli, un reclamo.",
+      "place": "Sala Lotus, la stanza sul retro",
+      "time": "Tre domeniche, ore 19",
+      "known": [
+        "Avete usato olio da frittura comprato all'ingrosso.",
+        "Il vostro attestato ha un bollino dorato di un dentista.",
+        "Uno di voi ha fatto la dimostrazione su un sacco di riso."
+      ],
+      "questions": [
+        "Quali sono i passaggi della Lasagna Lenta?",
+        "In cosa avete detto di essere formati, e dove?",
+        "Che musica avete messo?",
+        "Chi dei due faceva il modello?",
+        "Cosa avete detto per aprire il corso?",
+        "Cosa diceva il reclamo?"
+      ],
+      "followUps": [
+        "Cosa avete fatto quando uno ha chiesto del nervo sciatico?",
+        "Quale coppia ha litigato, e per i gomiti di chi?",
+        "Cosa avete rovesciato, e su chi?",
+        "Com'è stata la quarta proposta?"
+      ],
+      "evidence": [
+        {
+          "tag": "Programma del corso",
+          "text": "La seconda settimana dei vostri appunti dice: 'Prima di iniziare chiedi dove fa male. Se dicono ovunque, porta un altro cuscino.'",
+          "ask": "Quanti cuscini sono serviti all'allievo del tavolo tre?"
+        },
+        {
+          "tag": "Conteggio degli asciugamani",
+          "text": "La proprietaria della sala segnala quaranta asciugamani che sanno forte di rosmarino e aglio.",
+          "ask": "Perché l'olio sa di aglio?"
+        },
+        {
+          "tag": "Invito di nozze",
+          "text": "Una coppia fidanzata vuole che all'altare facciate 'una benedizione con le mani'.",
+          "ask": "Cosa farete all'altare?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Un centro benessere vuole offrire corsi con il vostro metodo e manda una massaggiatrice a vedere come lavorate.",
+          "ask": "Cosa dimostrate, e su chi?"
+        },
+        {
+          "text": "Una delle quattro coppie si è lasciata e ognuno dà la colpa a uno di voi diverso.",
+          "ask": "Cosa gli avete detto in privato?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-020",
+      "title": "Voci dal muro",
+      "charge": "Avete ascoltato l'appuntamento del vicino con un baby monitor e poi gli avete dato consigli da lì.",
+      "brief": "Alle 21:15 un baby monitor sopra il frigo di Carlo ha sussurrato 'chiedile della sorella'. Lui l'ha chiesto. L'appuntamento è durato cinque ore, con due voci che suggerivano.",
+      "place": "La cucina di Carlo, dall'altra parte del muro",
+      "time": "Sabato, dalle 20 all'1",
+      "known": [
+        "Voi due non avete figli.",
+        "Carlo è convinto che sia stata la sua coscienza.",
+        "Il consiglio 'fai la cosa con la candela' è stato seguito."
+      ],
+      "questions": [
+        "Come è finito il monitor nella cucina di Carlo?",
+        "Qual è stato il vostro primo consiglio?",
+        "Chi sussurrava?",
+        "Cosa avete mangiato ascoltando?",
+        "Chi dei due non era d'accordo sulla candela?",
+        "Cosa ha detto lei che vi ha fatto sussultare?"
+      ],
+      "followUps": [
+        "Cosa gli avete detto di raccontare del lavoro?",
+        "Che voce avete usato?",
+        "Quando l'avete spento, e perché non prima?",
+        "Cosa ha detto lei al monitor?"
+      ],
+      "evidence": [
+        {
+          "tag": "Ciotola dei popcorn",
+          "text": "Accanto al muro divisorio sono stati trovati una ciotola di popcorn e due cuscini. Contro il muro c'era un bicchiere.",
+          "ask": "Chi era di turno al bicchiere?"
+        },
+        {
+          "tag": "Cesto regalo",
+          "text": "Carlo ha mandato un cesto a 'l'universo, presso l'appartamento 4B', con dentro una candela profumata.",
+          "ask": "Perché Carlo pensa che l'universo viva qui?"
+        },
+        {
+          "tag": "Scheda di valutazione",
+          "text": "Una scheda valuta l'appuntamento su 'contatto visivo', 'scelta degli snack' e 'onestà in bagno'.",
+          "ask": "Che punteggio aveva Carlo a mezzanotte?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Lei lo sapeva dal primo minuto e ha continuato apposta per sentire i vostri consigli.",
+          "ask": "Cosa vi ha chiesto, direttamente?"
+        },
+        {
+          "text": "Carlo vuole l'aiuto dell'universo anche per il secondo appuntamento, di persona, nascosto sotto il tavolo.",
+          "ask": "Chi va sotto il tavolo?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "mature"
+    },
+    {
+      "id": "afterdark-021",
+      "title": "Tutti e due",
+      "charge": "Vi siete svegliati sposati a Rimini, con la stessa persona, tutti e due.",
+      "brief": "Il comune ha due certificati di matrimonio emessi a un'ora di distanza. Su entrambi c'è il nome di Sam Riva. Sam ha un eritema, due fedi e nessuna intenzione di andarsene.",
+      "place": "Cappella della Riviera, lungomare",
+      "time": "Sabato, alle 2 e di nuovo alle 3",
+      "known": [
+        "Lo stesso testimone ha firmato tutti e due, come 'Pino il barman'.",
+        "Un celebrante aveva la mantella con gli strass. L'altro il cartellino 'IN PROVA'.",
+        "Il bouquet di Sam era il prezzemolo del buffet."
+      ],
+      "questions": [
+        "Chi ha sposato Sam per primo?",
+        "Chi era il testimone del secondo matrimonio?",
+        "Di che cosa è fatta la vostra fede?",
+        "Dove avete passato la notte di nozze?",
+        "Cosa ha detto Sam nelle promesse?",
+        "Con cosa avete pagato la cappella?"
+      ],
+      "followUps": [
+        "Cosa vi siete fatti tatuare, e sul braccio di chi?",
+        "Chi dei due ha fatto obiezione al matrimonio dell'altro?",
+        "Cosa ha detto Sam dell'altro?",
+        "Cosa è successo alla scarpa sinistra?"
+      ],
+      "evidence": [
+        {
+          "tag": "Foto della cappella",
+          "text": "Nella foto del secondo matrimonio il primo coniuge lancia il riso, piange ed è ancora col velo.",
+          "ask": "Perché piangevate?"
+        },
+        {
+          "tag": "Scontrino del buffet",
+          "text": "Un conto delle 4 del mattino elenca 'tre in luna di miele' e un supplemento per 'la discussione sull'aragosta'.",
+          "ask": "Com'è stata la discussione sull'aragosta?"
+        },
+        {
+          "tag": "Vocale di ringraziamento",
+          "text": "La madre di Sam dice che è felicissima e chiede quale dei due è quello vero, perché il servizio di piatti è uno solo.",
+          "ask": "Cosa avete detto alla madre di Sam?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Il secondo certificato è valido e il primo è per una multiproprietà.",
+          "ask": "Chi ha comprato la multiproprietà?"
+        },
+        {
+          "text": "Sam ha chiesto di restare sposato con chi dei due saprà dire qual è il suo cibo preferito.",
+          "ask": "Qual è il cibo preferito di Sam?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "mature"
+    }
+  ]
+}

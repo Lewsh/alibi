@@ -1,0 +1,1185 @@
+{
+  "schema": 1,
+  "version": 1,
+  "lang": "de",
+  "category": "celebrity",
+  "pack": "celebrity",
+  "cases": [
+    {
+      "id": "celebrity-001",
+      "title": "Falsche Person",
+      "charge": "Ihr habt euch als Personenschützer eines Popstars ausgegeben und den ganzen Abend die Falsche bewacht.",
+      "brief": "Sängerin Kiki Valentin spazierte allein und unbehelligt in die Sternhalle. Eine Zahnarzthelferin namens Manuela wurde von zwei Leuten im Sakko überallhin begleitet, auch aufs Klo.",
+      "place": "Sternhalle, Laderampe",
+      "time": "Freitag, 18:30 bis 1 Uhr",
+      "known": [
+        "Eure Ohrstöpsel waren mit nichts verbunden.",
+        "Manuela sollte den Kopf unten halten und tat das sechs Stunden lang.",
+        "Jemand von euch hat einen Mann mit Schmalzkuchen zu Boden gerissen."
+      ],
+      "questions": [
+        "Warum habt ihr Manuela für Kiki gehalten?",
+        "Welchen Decknamen habt ihr ihr gegeben?",
+        "Was habt ihr dem Hallenpersonal gesagt, um reinzukommen?",
+        "Wohin seid ihr mit Manuela zum Essen gegangen?",
+        "Wer hat den Schmalzkuchenmann umgerissen?",
+        "Welche Farbe hatten eure Sakkos?"
+      ],
+      "followUps": [
+        "Worauf musste Manuela ein Autogramm geben?",
+        "In welches Auto habt ihr sie gesetzt, und wem gehört es?",
+        "Was habt ihr am Einlass einkassiert?",
+        "Wer von euch hat bei der Zugabe geweint?"
+      ],
+      "evidence": [
+        {
+          "tag": "Zahnseide",
+          "text": "Manuela schenkte euch je eine Probepackung, darauf: „Danke, dass ihr mich endlich beschützt habt.“",
+          "ask": "Was meinte sie mit „endlich“?"
+        },
+        {
+          "tag": "Funkprotokoll",
+          "text": "21:02 Uhr: „Zielperson wünscht Nachos. Zielperson sagt, sie kann selbst zum Stand laufen.“",
+          "ask": "Was geschah nach den Nachos?"
+        },
+        {
+          "tag": "Sakkofutter",
+          "text": "In einem Sakko hängt noch das Leihetikett eines Bestattungshauses, Rückgabe Montag.",
+          "ask": "Welches Bestattungshaus, und wer ist laut euch gestorben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Kiki Valentin hat gesehen, wie ihr Manuela behandelt habt, und will euch einstellen, ab heute Abend.",
+          "ask": "Was ist eure erste Sicherheitsregel?"
+        },
+        {
+          "text": "Manuela erklärt, sie gehe nur noch mit Personenschutz zur Arbeit.",
+          "ask": "Was macht ihr, während sie Zähne reinigt?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-002",
+      "title": "Beste Nebenrolle",
+      "charge": "Ihr habt einen wichtigen Schauspielpreis geklaut, und seitdem hält er euer Klopapier.",
+      "brief": "Die goldene Statue des Schauspielers Dario Kranich verschwand von der Aftershow der Gala. Wiedererkannt wurde sie auf einem Spiegel-Selfie aus einem sehr kleinen Bad.",
+      "place": "Euer Badezimmer",
+      "time": "Vermisst seit Sonntag, 1:12 Uhr",
+      "known": [
+        "Die Statue trägt zwei Rollen und eine Reserve.",
+        "Das Namensschild ist mit einem Erdbeeraufkleber überklebt.",
+        "Eure Essensgäste haben sie schon gelobt."
+      ],
+      "questions": [
+        "Wie seid ihr auf die Aftershow gekommen?",
+        "Worin habt ihr den Preis rausgetragen?",
+        "Wer hat die erste Rolle draufgesteckt?",
+        "Welche Dankesrede habt ihr im Bad gehalten?",
+        "Worauf steht das Ding?",
+        "Was habt ihr euren Gästen erzählt, was das ist?"
+      ],
+      "followUps": [
+        "Was hat Dario Kranich auf der Feier zu euch gesagt?",
+        "Wer von euch hat ihn im Taxi gehalten?",
+        "Was von der Feier liegt sonst noch bei euch?",
+        "Woher kam der Erdbeeraufkleber?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fahrerbewertung",
+          "text": "Zwei Sterne: „Haben der Jury vom Goldenen Lorbeer und einem Phil gedankt. Zweimal.“",
+          "ask": "Wer ist Phil?"
+        },
+        {
+          "tag": "Galaserviette",
+          "text": "In deinem Mantel steckt eine Serviette: „Schuldschein über 1 (eine) Trophäe“, in seiner Schrift oder gut kopiert.",
+          "ask": "Was habt ihr ihm für den Schuldschein gegeben?"
+        },
+        {
+          "tag": "Klempnerzettel",
+          "text": "Euer Klempner hinterließ: „Schöner Pokal. Sockel nachgezogen. Außerdem Ohrring im Abfluss gefunden.“",
+          "ask": "Wessen Ohrring ist das?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Kranich hat das Selfie gesehen und findet, so nützlich war das Ding noch nie. Er will zu Besuch kommen.",
+          "ask": "Was serviert ihr ihm?"
+        },
+        {
+          "text": "Das Preiskomitee braucht die Statue bis Montag zurück, mit euren Namen graviert.",
+          "ask": "Was steht in der Gravur?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-003",
+      "title": "Gruß aus der Küche",
+      "charge": "Ihr habt einem Starkoch live im Fernsehen erklärt, ihr wärt seine verschollenen Kinder.",
+      "brief": "Koch Marcel Dupont bräunte gerade vor zwei Millionen Zuschauern Butter, als zwei Leute aus dem Publikum mit einem Babyfoto aufstanden. Er weinte ins Risotto.",
+      "place": "Studio 4, „Dupont am Abend“",
+      "time": "Mittwoch, 19:19 Uhr, live",
+      "known": [
+        "Auf dem Babyfoto ist ein Baby, ihr seid zu zweit.",
+        "Eure Mutter war laut euch Fischhändlerin in Marseille.",
+        "Er hat euch seitdem gebeten, vor der Kamera etwas zu kosten."
+      ],
+      "questions": [
+        "Wie hieß eure Mutter?",
+        "Welches Geburtsjahr habt ihr genannt?",
+        "An welches Gericht erinnert ihr euch angeblich?",
+        "Wer ist zuerst aufgestanden?",
+        "Wer von euch hat laut eurer Aussage seine Nase geerbt?",
+        "Was wollt ihr laut euch von ihm?"
+      ],
+      "followUps": [
+        "Welchen Akzent habt ihr versucht?",
+        "Woher stammt das Babyfoto?",
+        "Was hat euch die Aufnahmeleiterin lautlos zugerufen?",
+        "Welches französische Wort ging daneben?"
+      ],
+      "evidence": [
+        {
+          "tag": "Rezept am Arm",
+          "text": "Laut Maske hat sich jemand von euch vor der Sendung sein Soßenrezept mit Kajal auf den Unterarm geschrieben.",
+          "ask": "Was habt ihr beim Rezept weggelassen?"
+        },
+        {
+          "tag": "Studiokarten",
+          "text": "An euren Eintrittskarten zur Aufzeichnung ist die Privatadresse des Kochs festgetackert.",
+          "ask": "Was hattet ihr bei ihm zu Hause vor?"
+        },
+        {
+          "tag": "Messergeschenk",
+          "text": "Er schickte ein Messer für 400 Euro, graviert „Für meine Kinder“, mit euren vermeintlichen Initialen.",
+          "ask": "Wer bekommt das Messer?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ein drittes verschollenes Kind hat sich gemeldet. Es sieht genau aus wie er.",
+          "ask": "Was erzählt ihr eurer neuen Schwester?"
+        },
+        {
+          "text": "Der Koch hat für Sonntag einen Gentest live gebucht, zwischen Fisch und Soufflé.",
+          "ask": "Wie kommt ihr aus dem Sonntag raus?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-004",
+      "title": "Die dritte Hälfte",
+      "charge": "Ihr habt das angebissene Brötchen eines Filmstars verkauft, und dann noch die anderen zwei Hälften.",
+      "brief": "Bieter zahlten für das Mettbrötchen der Schauspielerin Ramona Vahl, liegen gelassen in Izzys Imbiss. Drei Käufer besitzen jetzt je eine Hälfte desselben Brötchens.",
+      "place": "Izzys Imbiss, Nische 6",
+      "time": "Montagmittag, seitdem fortlaufend",
+      "known": [
+        "Alle drei Hälften haben dieselbe Bissform.",
+        "Die dritte Hälfte ist mit Käse.",
+        "Das Echtheitszertifikat ist mit einem Kronkorken gestempelt."
+      ],
+      "questions": [
+        "Wie habt ihr das Brötchen vom Tisch bekommen?",
+        "Was hat die erste Hälfte eingebracht?",
+        "Wer hat die dritte Hälfte geschmiert?",
+        "Wessen Zähne haben die Fälschungen angebissen?",
+        "Wo wurden die Hälften gelagert?",
+        "Was stand im Zertifikat?"
+      ],
+      "followUps": [
+        "Was habt ihr heimlich vom Original gegessen?",
+        "Welcher Käufer kam persönlich vorbei?",
+        "Unter welchem Namen habt ihr die Echtheit bestätigt?",
+        "Mit welchem Senf habt ihr nachgeholfen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bestellzettel",
+          "text": "In deiner Schrift: „Mett, Roggen, soll traurig aussehen. Keine Gurke, Gurke wirkt hoffnungsvoll.“",
+          "ask": "Was hat der Mann an der Theke zu „traurig“ gesagt?"
+        },
+        {
+          "tag": "Gefrierbeutel",
+          "text": "Ein Beutel ist mit „Ramona 2“ beschriftet, dahinter liegt einer mit „Ramona 7“.",
+          "ask": "Wo sind die Hälften drei bis sechs?"
+        },
+        {
+          "tag": "Gutachter-Mail",
+          "text": "Laut Gutachter stammt der Salat auf Hälfte eins von einer Kette, die 2019 dichtgemacht hat.",
+          "ask": "Wie erklärt ihr den Salat?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ramona Vahl sagt, sie war den ganzen Montag beim Fastenwandern im Allgäu.",
+          "ask": "Wer saß dann in Nische 6?"
+        },
+        {
+          "text": "Ein Museum in Castrop will alle Hälften gemeinsam ausstellen und bittet um eure Notizen.",
+          "ask": "Was steht auf der Tafel daneben?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-005",
+      "title": "Sein Leben, eure Worte",
+      "charge": "Ihr habt die Memoiren einer Schlagerlegende geschrieben, ohne ihn zu fragen, und er sagt, alles stimmt.",
+      "brief": "„Stiefel auf dem Armaturenbrett“ von Heinz Rainer Tatje ist ein Bestseller. Tatje, 71, hat kein Wort geschrieben. Er bestätigt jede Seite, auch die erfundenen.",
+      "place": "Euer Küchentisch, ein Laptop",
+      "time": "Januar bis April, nachts",
+      "known": [
+        "Kapitel vier beschreibt einen Esel, den er nie öffentlich erwähnt hat.",
+        "Das Manuskript ging mit seiner Adresse als Absender raus.",
+        "Tatje erzählt jetzt eure Geschichten auf der Bühne."
+      ],
+      "questions": [
+        "Wie heißt der Esel?",
+        "Wer hat das Kapitel über seine erste Frau geschrieben?",
+        "Wo hat er laut euch seinen größten Hit geschrieben?",
+        "Was ist das Seltsamste, das ihr erfunden habt?",
+        "Was habt ihr mit dem Vorschuss gemacht?",
+        "Was habt ihr beim Schreiben gegessen?"
+      ],
+      "followUps": [
+        "Über welches Kapitel habt ihr am längsten gestritten?",
+        "Wie habt ihr den zweiten Esel genannt?",
+        "Wer von euch kann ihn nachmachen, und mit welchem Satz?",
+        "Wofür hat er euch gedankt, ohne zu wissen, warum?"
+      ],
+      "evidence": [
+        {
+          "tag": "Fan-Anruf",
+          "text": "Eine Frau aus Soltau sagt, sie war an der Raststätte aus Kapitel neun, und die Kuchensorte sei falsch.",
+          "ask": "Welche Sorte habt ihr gedruckt?"
+        },
+        {
+          "tag": "Plektrum",
+          "text": "In einer Keksdose kam ein Plektrum mit der Gravur „Danke, ihr Geister“ an eure Tür.",
+          "ask": "Woher weiß er, wo ihr wohnt?"
+        },
+        {
+          "tag": "Randnotiz",
+          "text": "Am Rand steht: „zu traurig, gib ihm einen Hund“, darunter in anderer Schrift: „DREI Hunde.“",
+          "ask": "Was wurde in der Endfassung aus den Hunden?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Tatje will Band zwei und kündigt an, diesmal überhaupt nichts beizusteuern.",
+          "ask": "Wie fängt Band zwei an?"
+        },
+        {
+          "text": "Eine Filmfirma will den Esel. Tatje sagt, der Esel sei echt und stehe in seinem Garten.",
+          "ask": "Was kann der Esel laut eurer Auskunft?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-006",
+      "title": "Ganz stillgehalten",
+      "charge": "Ihr habt sechs Stunden lang als Wachsfiguren in einem Wachsfigurenkabinett gestanden.",
+      "brief": "Saal C im Wachskabinett Marlow hatte zwei neue Exponate: „Unbekanntes Paar, 1990er“. Ein Gast hat eine Person von euch bewertet, drei Sterne für Lebensechtheit.",
+      "place": "Wachskabinett Marlow, Saal C",
+      "time": "Samstag, 10 bis 16 Uhr",
+      "known": [
+        "Die Samtkordel wurde versetzt, damit ihr dahinter steht.",
+        "Eine Museumsführerin hat für eine Person von euch einen Lebenslauf erfunden.",
+        "Eine Figur wurde dabei gesehen, wie sie sich am Knöchel kratzte."
+      ],
+      "questions": [
+        "Welche Pose hat jede Person von euch gehalten?",
+        "Was hattet ihr an?",
+        "Wer seid ihr laut der Museumsführerin?",
+        "Wer hat sich gekratzt, und wann?",
+        "Wo wart ihr auf dem Klo?",
+        "Welche berühmte Wachsfigur stand neben euch?"
+      ],
+      "followUps": [
+        "Was wurde in der Bewertung bemängelt?",
+        "Was hat euch ein Kind in die Hand gedrückt?",
+        "Wer von euch musste niesen, und was habt ihr dann getan?",
+        "Wann habt ihr euch endlich bewegt, und wer hat es gesehen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Besucherfoto",
+          "text": "Auf einem Foto wird jemand von euch mit einem Schmalzkuchen an der Schulter in Szene gesetzt.",
+          "ask": "Hast du ihn gegessen, und wie?"
+        },
+        {
+          "tag": "Putzprotokoll",
+          "text": "„Neue Figur abgestaubt. Figur sagte danke. Für Nachforschungen werde ich nicht bezahlt.“",
+          "ask": "Was habt ihr sonst noch zur Reinigungskraft gesagt?"
+        },
+        {
+          "tag": "Hinweisschild",
+          "text": "Auf eurem Schild steht mit Filzstift: „Nicht berühren. Sehr empfindlich. Hat viel durchgemacht.“",
+          "ask": "Wer hat das Schild geschrieben, und über wen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Das Museum will euch als Dauerexponate, mit neun Minuten Mittagspause.",
+          "ask": "Was verhandelt ihr zuerst?"
+        },
+        {
+          "text": "Eine echte Berühmtheit hat eure Figur für ihren Hausflur gekauft.",
+          "ask": "Wer kommt euch abholen, und was passiert dann?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-007",
+      "title": "Alternatives Ende",
+      "charge": "Ihr habt ein erfundenes Filmende durchsickern lassen, das so gut war, dass das Studio es drehen musste.",
+      "brief": "Laut eurem anonymen Beitrag endet das Weltraumepos „Am Rand der Bahn“ damit, dass der Kapitän eine Bäckerei eröffnet. Die Fans waren begeistert. Nachdreh: 31 Millionen Euro.",
+      "place": "Ein Büchereirechner, Platz 3",
+      "time": "Gepostet Dienstag, 3:02 Uhr",
+      "known": [
+        "Unterzeichnet war mit „Ein sehr echter Insider“.",
+        "Dabei war ein Foto von einer Kulisse aus Müslipackungen.",
+        "Der Regisseur sagt jetzt, die Bäckerei sei seine Idee."
+      ],
+      "questions": [
+        "Wie heißt die Bäckerei in eurem Beitrag?",
+        "Wer spricht den letzten Satz, und wie lautet er?",
+        "Was war angeblich euer Job am Set?",
+        "Wer hat getippt und wer diktiert?",
+        "Was habt ihr als Schaufenster der Bäckerei benutzt?",
+        "Was passiert in eurer Fassung mit dem Außerirdischen?"
+      ],
+      "followUps": [
+        "Was habt ihr um 3 Uhr in der Bücherei getrunken?",
+        "Welchen Teil habt ihr vor dem Posten gelöscht?",
+        "Welcher Schauspieler hat laut euch geweint?",
+        "Wie habt ihr euch in den Antworten genannt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Büchereigebühr",
+          "text": "Auf eurem Konto stehen 6 Euro und der Vermerk: „Bitte keine Storyboards mehr ausdrucken.“",
+          "ask": "Was war auf Storyboard Nummer eins?"
+        },
+        {
+          "tag": "Studiopräsent",
+          "text": "Im Geschenkkorb vom Studiochef liegen ein einzelnes Croissant und eine Verschwiegenheitserklärung.",
+          "ask": "Was habt ihr verlangt, bevor ihr unterschrieben habt?"
+        },
+        {
+          "tag": "Müslikulisse",
+          "text": "Im Altpapier lag eine Kleieflocken-Packung mit gemaltem Bullauge, beschriftet „Szene 80“.",
+          "ask": "Was passiert in Szene 80?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Das Studio hat die Fortsetzung gekauft und braucht von euch bis 9 Uhr die Handlung.",
+          "ask": "Wohin expandiert die Bäckerei?"
+        },
+        {
+          "text": "Ein Mann namens Werner sagt, er habe dieses Ende 2004 geschrieben, auf einer Serviette.",
+          "ask": "Woher kennt ihr Werner?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-008",
+      "title": "Der brave Krümel",
+      "charge": "Ihr habt das Hündchen einer feinen Dame gegen ein gleich aussehendes, besser erzogenes getauscht.",
+      "brief": "Gräfin Lulu von Haberkorn brachte Krümel zum Wohltätigkeitstee. Sie ging mit einem Hund, der auf Kommando Sitz machte, was Krümel in neun Jahren nie getan hat.",
+      "place": "Jachtclub am See, Teezelt",
+      "time": "Sonntag, 15:40 Uhr",
+      "known": [
+        "Der neue Hund kann Pfötchen geben.",
+        "Euer Rucksack hat sich sichtbar von selbst bewegt.",
+        "Jemand von euch hat am Vormittag ein rosa Strasshalsband gekauft."
+      ],
+      "questions": [
+        "Wie heißt der Ersatzhund wirklich?",
+        "Wo habt ihr ihn her?",
+        "Worin habt ihr Krümel rausgetragen?",
+        "Wer hat die Gräfin abgelenkt, und wie?",
+        "Was hat Krümel bei euch zerkaut?",
+        "Welches Leckerli habt ihr benutzt?"
+      ],
+      "followUps": [
+        "Was hat Krümel in eurem Auto gemacht?",
+        "Wer von euch wurde gebissen, und wohin?",
+        "Was habt ihr der Gräfin über die Haltung ihres Hundes gesagt?",
+        "Auf welcher Gesichtshälfte ist der kleine Fleck?"
+      ],
+      "evidence": [
+        {
+          "tag": "Bissbericht",
+          "text": "Die Notaufnahme vermerkt „Biss eines kleinen Hundes in den Daumen“, unter dem Namen einer Seifenfirma.",
+          "ask": "Warum habt ihr diesen Namen angegeben?"
+        },
+        {
+          "tag": "Salonrechnung",
+          "text": "55 Euro, um ein Hundeohr exakt im Ton „geröstete Mandel“ zu färben.",
+          "ask": "Welches Ohr, und warum war das nötig?"
+        },
+        {
+          "tag": "Sofakissen",
+          "text": "Ein zerfetztes Kissen mit dem Wappen des Jachtclubs liegt jetzt in eurem Wohnzimmer.",
+          "ask": "Wie ist das Kissen zu euch gekommen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Gräfin findet den neuen Krümel perfekt und will den alten nicht zurück.",
+          "ask": "Was macht ihr mit dem ursprünglichen Krümel?"
+        },
+        {
+          "text": "Der Ersatzhund hat eine Hundeschau gewonnen und ist jetzt für 80.000 Euro versichert.",
+          "ask": "Was ist sein Siegerkunststück?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-009",
+      "title": "22 Minuten",
+      "charge": "Ihr seid auf die Bühne gegangen und habt einen fremden Preis angenommen, mit sehr langer Rede.",
+      "brief": "Bester Ton ging an einen Mann aus Norwegen, der nicht kommen konnte. Zwei Unbekannte standen 22 Minuten am Pult und dankten ihrem Vermieter.",
+      "place": "Regina-Theater, Bühnenmitte",
+      "time": "Samstag, 21:51 Uhr",
+      "known": [
+        "Das Orchester hat viermal versucht, euch runterzuspielen.",
+        "Jemand von euch hat während der Rede telefoniert.",
+        "Die Trophäe ging hin und her wie eine heiße Auflaufform."
+      ],
+      "questions": [
+        "Wem habt ihr zuerst gedankt?",
+        "Was war laut euch das für ein Ton?",
+        "Wer war am Telefon, und was wollte die Person?",
+        "Wer von euch hat zuerst geweint?",
+        "Was habt ihr zu dem Mann mit dem Taktstock gesagt?",
+        "Wie seid ihr von der Bühne gekommen?"
+      ],
+      "followUps": [
+        "Wie war laut euch eure Kindheit?",
+        "Wen aus der ersten Reihe habt ihr namentlich angesprochen?",
+        "Wozu habt ihr das Publikum aufgefordert?",
+        "Wofür wurde euer Vermieter erwähnt?"
+      ],
+      "evidence": [
+        {
+          "tag": "Teleprompter",
+          "text": "In Minute fünfzehn tippt die Bedienerin ein: BITTE. MEINE TOCHTER WARTET IM AUTO.",
+          "ask": "Was habt ihr dem Teleprompter geantwortet?"
+        },
+        {
+          "tag": "Redezettel",
+          "text": "Auf einem Tischset: „Mama, der Norweger, die Pfannkuchen“. „Der Norweger“ ist durchgestrichen.",
+          "ask": "Was ist die Sache mit den Pfannkuchen?"
+        },
+        {
+          "tag": "Zuschauerpost",
+          "text": "Ein Mann schreibt, wegen eurer Rede habe er nach neun Jahren seinen Bruder angerufen.",
+          "ask": "Was habt ihr über Brüder gesagt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der norwegische Gewinner ist eingeflogen und möchte die ganze Rede noch einmal hören.",
+          "ask": "Wie fängt sie an?"
+        },
+        {
+          "text": "Eure Rede ist als beste Rede nominiert, und heute Abend müsst ihr den Preis annehmen.",
+          "ask": "Wie lautet eure Antwort in zwei Sätzen?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-010",
+      "title": "Keiner wie Günther",
+      "charge": "Ihr habt einen Fanclub für einen Mann gegründet, der nicht berühmt war, und jetzt ist er es.",
+      "brief": "Günther Pfeiffer verkaufte Versicherungen in Paderborn, bis euer Rundbrief kam. Jetzt hat er 80.000 Fans, einen Tourbus und eine Unterlassungsklage gegen einen Doppelgänger.",
+      "place": "Paderborn, vor der Agentur Pfeiffer",
+      "time": "Seit dem 9. März",
+      "known": [
+        "Ihr habt T-Shirts gedruckt: „Das war Günther.“",
+        "Günther erfuhr erst beim zweiten Festumzug davon.",
+        "Eure erste Sitzung war im Hinterzimmer eines Pfannkuchenhauses."
+      ],
+      "questions": [
+        "Wo habt ihr Günther zum ersten Mal gesehen?",
+        "Wofür ist Günther laut Fanclub berühmt?",
+        "Wie geht der Clubhandschlag?",
+        "Wer führt den Vorsitz, und wer die Kasse?",
+        "Was bestellt Günther mittags?",
+        "Was hat Günther gesagt, als er davon erfuhr?"
+      ],
+      "followUps": [
+        "Was bekommt man für den Mitgliedsbeitrag?",
+        "Wer von euch hat Günthers Gesicht dauerhaft irgendwo?",
+        "Wie heißt das Clublied?",
+        "Was ist beim Doppelgängerwettbewerb passiert?"
+      ],
+      "evidence": [
+        {
+          "tag": "Rundbrief Nr. 4",
+          "text": "Ausgabe vier meldet, Günther habe einst „im ersten Versuch eingeparkt, bei Regen, vor Kindern“.",
+          "ask": "Was steht in Ausgabe fünf?"
+        },
+        {
+          "tag": "Umzugsgenehmigung",
+          "text": "Die Genehmigung für eine „Prozession zu Ehren eines Mannes“ ist unterschrieben mit „Günthers Leute“.",
+          "ask": "Welche Wagen fuhren im Zug mit?"
+        },
+        {
+          "tag": "Günthers Zettel",
+          "text": "„Meine Frau hält euch zwei für eine Sekte. Bitte ruft sie an.“",
+          "ask": "Was habt ihr seiner Frau gesagt?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Günther hat euch als Clubspitze entlassen und eine Agentur engagiert.",
+          "ask": "Welches Geheimnis habt ihr gegen Günther in der Hand?"
+        },
+        {
+          "text": "Günther soll eine Preisverleihung moderieren und kann ohne euch gar nichts.",
+          "ask": "Was ist Günthers erster Witz?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-011",
+      "title": "Falsche Adresse, richtige Torte",
+      "charge": "Ihr habt dem Tourbus einer Rockband die falsche Adresse gegeben, und sie hat auf einem Kindergeburtstag gespielt.",
+      "brief": "Die Glühenden Frettchen waren für ein Stadion gebucht. Sie spielten 55 Minuten in einem Garten, für Tyler, der sieben wurde und um weniger Lautstärke bat.",
+      "place": "Farnweg 88, neben dem Trampolin",
+      "time": "Samstag, 14:00 bis 14:55 Uhr",
+      "known": [
+        "Ihr trugt Crew-Westen mit Preisschild.",
+        "Tylers Mutter dachte, sie habe einen Clown gebucht.",
+        "Der Schlagzeuger hat neun Trinkpäckchen geleert."
+      ],
+      "questions": [
+        "Wie seid ihr in den Tourbus gekommen?",
+        "Worauf sollte der Fahrer am Bordstein achten?",
+        "In welcher Beziehung steht ihr zu Tyler?",
+        "Was habt ihr Tylers Mutter gesagt?",
+        "Mit welchem Lied hat die Band angefangen?",
+        "Was hat die Band hinterher gegessen?"
+      ],
+      "followUps": [
+        "Worauf hat der Sänger ein Autogramm gegeben?",
+        "Wer von euch hat Background gesungen, und wie lief es?",
+        "Was hat Tylers Oma beim Solo gemacht?",
+        "Was habt ihr dem Bandmanager versprochen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Songliste",
+          "text": "Handschriftlich ergänzt sind „Happy Birthday (hart)“ und, unterstrichen, „Hüpfburg-Jam“.",
+          "ask": "Was ist beim Hüpfburglied passiert?"
+        },
+        {
+          "tag": "Saftrechnung",
+          "text": "Der Manager berechnet 2300 Euro Tourverzug, abzüglich 8 Euro für vom Kind gestellte Verpflegung.",
+          "ask": "Wie stottert ihr das ab?"
+        },
+        {
+          "tag": "Schulaufsatz",
+          "text": "In Tylers Aufsatz „Mein schönster Tag“ steht, ihr habt gesagt, die Band „schuldet euch noch was“.",
+          "ask": "Was schuldet euch die Band?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Band fand es großartig und spielt nur noch Kindergeburtstage, mit euch als Agentur.",
+          "ask": "Was ist eure Buchungsgebühr?"
+        },
+        {
+          "text": "Tylers Freundin Maja wird Samstag acht, und ihre Mutter hat schon Einladungen gedruckt.",
+          "ask": "Was habt ihr für Maja versprochen?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-012",
+      "title": "Nicht das Stuntteam",
+      "charge": "Ihr habt ein Filmteam glauben lassen, ihr wärt Stuntdoubles, bis der Hubschrauber kam.",
+      "brief": "Am Set von „Brücke der Wut“ bekamen zwei Gäste einer Studioführung Helme und Gurte. Sie unterschrieben Erklärungen, aßen Mittag und protestierten erst in 250 Metern Höhe.",
+      "place": "Filmstudios Meridian, Halle 9",
+      "time": "Montag, 8:00 bis 15:17 Uhr",
+      "known": [
+        "Ihr habt behauptet, gemeinsam in Neuseeland trainiert zu haben.",
+        "Jemand von euch fiel noch vor dem ersten Stunt vom Stuhl.",
+        "Der Hauptdarsteller hat euch um Rat gefragt."
+      ],
+      "questions": [
+        "Was war angeblich euer letzter Film?",
+        "Welchen Rat habt ihr dem Hauptdarsteller gegeben?",
+        "Welchen Namen habt ihr auf die Erklärung geschrieben?",
+        "Wer hat den passenden Gurt bekommen?",
+        "Was gab es für euch am Catering zu essen?",
+        "Was habt ihr gesagt, als ihr den Hubschrauber gesehen habt?"
+      ],
+      "followUps": [
+        "Welche erfundene Verletzung habt ihr geschildert?",
+        "Wer von euch hat sich aufgewärmt, und wie sah das aus?",
+        "Was hat die Regisseurin durchs Megafon gebrüllt?",
+        "Woran habt ihr euch festgehalten, und wie lange?"
+      ],
+      "evidence": [
+        {
+          "tag": "Helmkamera",
+          "text": "Auf dem Ton sagt jemand von euch: „Wenn wir sterben, musst du sagen, es war meine Idee.“",
+          "ask": "Was hat die andere Person geantwortet?"
+        },
+        {
+          "tag": "Gagenzettel",
+          "text": "Ein Beleg über 1100 Euro lautet auf „Chip und Rocco“. Keiner von euch ist Chip.",
+          "ask": "Wer ist Rocco, und wo ist Chip?"
+        },
+        {
+          "tag": "Regienotiz",
+          "text": "Auf dem Rohmaterial steht: „Behalten. Das Geschrei ist unglaublich. Wegen Teil zwei fragen.“",
+          "ask": "Was habt ihr geschrien?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die echten Stuntleute sind da und wollen eure Technik lernen.",
+          "ask": "Wie heißt eure Technik?"
+        },
+        {
+          "text": "Die nächste Szene spielt unter Wasser, und ihr habt beide zugesagt.",
+          "ask": "Wer von euch gesteht, nicht schwimmen zu können, und wie?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-013",
+      "title": "Autogrammstunde",
+      "charge": "Ihr habt als Fußballlegende im Ruhestand dreitausend Autogramme gegeben.",
+      "brief": "Sammler standen Schlange für Bodo Danner, zwölf Jahre Bundesliga. Am Tisch saß jemand von euch. Die andere Person kassierte 40 Euro je Unterschrift.",
+      "place": "Messehalle Fichtenau, Tisch 14",
+      "time": "Samstag, 9 bis 18 Uhr",
+      "known": [
+        "Das Trikot war zwei Nummern zu groß und hatte einen Senffleck.",
+        "Ein Fan fragte nach der Meisterschaft 1991 und bekam eine lange Antwort.",
+        "Der echte Bodo Danner wohnt zwölf Minuten entfernt."
+      ],
+      "questions": [
+        "Wer war Bodo, und wer war der Betreuer?",
+        "Was habt ihr über die Meisterschaft 1991 erzählt?",
+        "Woher kam das Trikot?",
+        "Welches ist laut euch das kaputte Knie?",
+        "Was habt ihr als Kasse benutzt?",
+        "Was habt ihr außer Bällen signiert?"
+      ],
+      "followUps": [
+        "Wie hieß euer langjähriger Mitspieler?",
+        "Welcher Fan hat geweint, und was habt ihr ihm gesagt?",
+        "Was hat Bodo sich zu Mittag bestellt?",
+        "Wie habt ihr Danner falsch geschrieben?"
+      ],
+      "evidence": [
+        {
+          "tag": "Signierter Ball",
+          "text": "Auf einem Ball steht „Auf geht's, liebe Grüße, Bodo“, mit Herzchen und dem Datum eures Jahrestags.",
+          "ask": "Warum habt ihr dieses Datum geschrieben?"
+        },
+        {
+          "tag": "Physiokarte",
+          "text": "Ein Fan gab euch die Karte seines Therapeuten, Spezialgebiet: genau euer erfundenes Knie.",
+          "ask": "Welche Verletzung habt ihr ihm beschrieben?"
+        },
+        {
+          "tag": "Lokalfernsehen",
+          "text": "Eine Reporterin bittet Bodo um einen Schuss. Der Ball landet im Nachostand.",
+          "ask": "Woran habt ihr den Schuss schuld gegeben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Am Ende der Schlange steht der echte Bodo Danner, mit Ball und 40 Euro.",
+          "ask": "Was schreibt ihr auf seinen Ball?"
+        },
+        {
+          "text": "Der Kreisligaverein will Bodo am Freitagabend als Trainer.",
+          "ask": "Wie heißt euer erster Spielzug?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-014",
+      "title": "Onkel Lutz ganz groß",
+      "charge": "Ihr habt Fotografen überzeugt, dass euer Onkel ein Filmstar ist, und jetzt hat er eine Agentin.",
+      "brief": "Lutz Markwart, 64, verkauft Markisen. Nach eurem Tipp folgten ihm elf Fotografen zum Reifenhandel. Er trägt beim Abendbrot Sonnenbrille und „macht keine Nachtdrehs“.",
+      "place": "Reifen Tallmann und Umgebung",
+      "time": "Seit der zweiten Maiwoche",
+      "known": [
+        "Den Fotografen habt ihr den Künstlernamen „Lucian“ genannt.",
+        "Onkel Lutz hat in eurer Einfahrt das Winken geübt.",
+        "Eine Illustrierte meldet, er sei mit „unbekannter Frau“ gesichtet worden: seiner Schwester."
+      ],
+      "questions": [
+        "Durch welchen Film ist Lucian berühmt?",
+        "Wer hat die Fotografen angerufen?",
+        "Was trug Onkel Lutz beim Reifenhandel?",
+        "Was ist sein Markenspruch?",
+        "Was wollte die Agentin als Erstes?",
+        "Was zahlt euch die Familie, damit ihr aufhört?"
+      ],
+      "followUps": [
+        "Für welche Rolle hätte Lutz angeblich den Goldenen Lorbeer verdient?",
+        "Was habt ihr seiner Frau erzählt?",
+        "Was soll er laut euch über seine Kunst sagen?",
+        "Wer von euch trägt ihm das stille Wasser?"
+      ],
+      "evidence": [
+        {
+          "tag": "Werbevertrag",
+          "text": "Im Vertrag für einen Spot für Haftcreme steht: „Neffe und Nichte, je zehn Prozent.“",
+          "ask": "Womit habt ihr die zehn Prozent verdient?"
+        },
+        {
+          "tag": "Titelblatt",
+          "text": "Ein Klatschblatt zeigt Lutz beim Gänsefüttern: „DER STILLE KUMMER DES STARS.“",
+          "ask": "Worum trauert Lutz laut euch?"
+        },
+        {
+          "tag": "Drogeriebon",
+          "text": "Ein Bon für Haarfarbe „Mitternachtsnuss“, unterschrieben von einer Person von euch.",
+          "ask": "Wer hat gefärbt, und wo?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ein Studio hat Lutz die Hauptrolle gegeben und will seine früheren Arbeiten sehen.",
+          "ask": "Was zeigt ihr?"
+        },
+        {
+          "text": "Lutz sagt, er zieht nach Hollywood und nimmt euch als Assistenz mit.",
+          "ask": "Mit welcher Ausrede bleibt ihr hier?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-015",
+      "title": "Moderator raus",
+      "charge": "Ihr habt eine Realityshow so manipuliert, dass der Moderator rausgewählt wurde.",
+      "brief": "Bei „Kochen auf der Insel“ schrieben alle einen Namen auf ihre Kokosnuss. Er lautete Chris Sternberg, der Moderator, der seitdem im Zelt wohnt.",
+      "place": "Drehort auf der Insel, Feuerstelle",
+      "time": "Folge 11, bei Sonnenuntergang",
+      "known": [
+        "Ihr habt am Cateringtisch gearbeitet.",
+        "Alle Kokosnüsse wurden mit demselben lila Filzstift beschriftet.",
+        "Auf dem Parkplatz von Chris steht jetzt euer Name."
+      ],
+      "questions": [
+        "Womit hatte Chris das verdient?",
+        "Wie seid ihr an die Kandidaten rangekommen?",
+        "Womit habt ihr sie bestochen?",
+        "Wer hatte den Stift?",
+        "Was hat Chris beim Gehen gesagt?",
+        "Wer moderiert jetzt?"
+      ],
+      "followUps": [
+        "Was lag in der Woche auf dem Snacktisch?",
+        "Wer hätte Chris beinahe alles verraten?",
+        "Welches Zeichen bedeutete „jetzt“?",
+        "Was habt ihr aus dem Wohnwagen von Chris behalten?"
+      ],
+      "evidence": [
+        {
+          "tag": "Lila Filzstift",
+          "text": "In deiner Schürze steckt ein Stift, riecht noch nach Traube, beschriftet: „EIGENTUM VON CHRIS“.",
+          "ask": "Wann habt ihr seinen Stift genommen?"
+        },
+        {
+          "tag": "Cateringrechnung",
+          "text": "900 Euro für „Not-Nachos, nur Kandidaten, nach Mitternacht“.",
+          "ask": "Was haben die Kandidaten um Mitternacht versprochen?"
+        },
+        {
+          "tag": "Zettel am Zelt",
+          "text": "An seinem Zelt hängt: „Ich weiß, es waren die zwei mit dem Melonenausstecher.“",
+          "ask": "Warum ein Melonenausstecher?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Quote hat sich verdoppelt. Der Sender will, dass ihr als Nächstes den Programmchef rauswählt.",
+          "ask": "Wie bekommt ihr den Programmchef auf die Insel?"
+        },
+        {
+          "text": "Chris kehrt als Kandidat zurück und will mit euch ins Team.",
+          "ask": "Was habt ihr Chris versprochen, damit er schweigt?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-016",
+      "title": "Ihre eigene Wanne",
+      "charge": "Ihr habt die Badewanne eurer Tante als Wanne eines Popstars versteigert.",
+      "brief": "Eine Wanne mit Löwenfüßen brachte 17.400 Euro als die, in der Sunny Delacroix „Sag's mir Dienstag“ schrieb. Bis letzte Woche stand sie bei eurer Tante im Kiefernweg.",
+      "place": "Kiefernweg, oben, dann im Netz",
+      "time": "Eingestellt Montag, 23:59 Uhr",
+      "known": [
+        "Auf dem Angebotsfoto liegen Kerze und Notizbuch auf dem Rand.",
+        "Eure Tante glaubt, die Wanne wird neu emailliert.",
+        "Unter dem Hahn klebt eine blonde Strähne Puppenhaar."
+      ],
+      "questions": [
+        "Welche Farbe soll die Wanne laut eurer Auskunft an die Tante bekommen?",
+        "Wer hat die Wanne die Treppe runtergetragen?",
+        "Womit hat Sunny angeblich den Songtitel auf die Wanne geschrieben?",
+        "Was steht im falschen Zertifikat?",
+        "Was habt ihr von dem Geld gekauft?",
+        "Was steht jetzt noch im Badezimmer?"
+      ],
+      "followUps": [
+        "Was ist auf der Treppe kaputtgegangen?",
+        "Wessen Handschrift ist im Notizbuch?",
+        "Welche Liedzeile habt ihr fürs Angebot erfunden?",
+        "Was wollte der Käufer zum Abfluss wissen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Nachbarfoto",
+          "text": "Die Wanne liegt im Lieferwagen eines Blumenladens, jemand von euch sitzt darin.",
+          "ask": "Wer saß in der Wanne, und warum?"
+        },
+        {
+          "tag": "Käuferbrief",
+          "text": "Der Käufer badet jede Nacht und habe „ihre Nähe gespürt“. Beigelegt: eine Socke, nicht seine.",
+          "ask": "Wessen Socke ist das?"
+        },
+        {
+          "tag": "Tantenpostkarte",
+          "text": "Die Tante schreibt: „Ist meine Wanne fertig? Hendersons kommen zum Duschen.“",
+          "ask": "Was habt ihr zurückgeschrieben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Sunny Delacroix hat davon gehört und sagt, sie habe tatsächlich darin gebadet.",
+          "ask": "Woher kennt sie eure Tante?"
+        },
+        {
+          "text": "Der Käufer bringt die Wanne zum Sonntagsessen mit, um sie eurer Tante zu zeigen. Er ist eingeladen.",
+          "ask": "Wie stellt ihr ihn vor?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-017",
+      "title": "Kinostart im Mai",
+      "charge": "Ihr habt zweihundert Leute für einen Film gecastet, den es nicht gibt.",
+      "brief": "„Die letzte Fähre nach Husum“ hat Plakate, Starttermin, Cateringrechnung und 200 Komparsen mit historischen Hüten. Eine Kamera hat er nicht. Kinos verkaufen Karten.",
+      "place": "Alte Turnhalle am See",
+      "time": "Casting jeden Sonntag, 12 Uhr",
+      "known": [
+        "Für Porträtfotos mit dem Handy habt ihr 12 Euro genommen.",
+        "Ein Komparse hat seine Zahnarztpraxis aufgegeben.",
+        "Der Trailer ist eine Diashow mit Nebelhorn."
+      ],
+      "questions": [
+        "In welchem Jahr spielt der Film?",
+        "Wer führt Regie, und wer produziert?",
+        "Was passiert am Ende der Überfahrt?",
+        "Welcher Schauspieler hat laut euch zugesagt?",
+        "Was habt ihr als Kamera benutzt?",
+        "Wofür habt ihr das Fotogeld ausgegeben?"
+      ],
+      "followUps": [
+        "Wie lautet der eine Satz der Komparsen?",
+        "Was wurde dem Zahnarzt versprochen?",
+        "Woher habt ihr zweihundert Hüte?",
+        "Wer von euch ruft „Schnitt“, und wie?"
+      ],
+      "evidence": [
+        {
+          "tag": "Drehplan",
+          "text": "Für Szene 44 wird verlangt: „Nebel, eine Ziege, wer auf Schwedisch weinen kann.“",
+          "ask": "Wen spielt die Ziege?"
+        },
+        {
+          "tag": "Cateringrechnung",
+          "text": "4100 Euro für Suppe, geliefert an „die Fähre“, also die Garage eures Cousins.",
+          "ask": "Wofür halten die Komparsen die Garage?"
+        },
+        {
+          "tag": "Castingvideo",
+          "text": "Aufnahme Nummer neun: deine eigene Mutter liest für die Schurkenrolle, sehr überzeugend.",
+          "ask": "Warum habt ihr deiner Mutter die Schurkin gegeben?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ein Festival hat den Film allein wegen des Plakats angenommen. Vorführung in zwei Wochen.",
+          "ask": "Was zeigt ihr neunzig Minuten lang?"
+        },
+        {
+          "text": "Ein Studio bietet zwei Millionen und will heute eine Szene sehen.",
+          "ask": "Welche Szene spielt ihr vor?"
+        }
+      ],
+      "difficulty": 3,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-018",
+      "title": "Der Schreibtisch",
+      "charge": "Ihr habt einem Talkmaster den Schreibtisch gestohlen, während er daran saß.",
+      "brief": "In der Werbepause von „Spät mit Ralf Harlander“ rollten zwei Bühnenhelfer den Schreibtisch zur Laderampe raus. Harlander, mitten im Schluck, fuhr zwei Straßen mit.",
+      "place": "Studio 4b, Laderampe",
+      "time": "Donnerstag, 23:46 Uhr",
+      "known": [
+        "Auf euren Overalls stand mit Filzstift „MÖBELSERVICE“.",
+        "Die Tasse von Harlander wurde an einer Tankstelle gefunden.",
+        "Der Schreibtisch steht jetzt in eurem Esszimmer und bietet vier Plätze."
+      ],
+      "questions": [
+        "Was habt ihr Harlander gesagt, was gerade passiert?",
+        "Wer hat geschoben und wer gelenkt?",
+        "Wo ist Harlander ausgestiegen?",
+        "Was habt ihr in der oberen Schublade gefunden?",
+        "Womit hat der Pförtner die Tür aufgehalten?",
+        "Was habt ihr an dem Abend an dem Tisch gegessen?"
+      ],
+      "followUps": [
+        "Was habt ihr beim Abgang in die Kamera gesagt?",
+        "Wer von euch hat sich zuerst auf seinen Stuhl gesetzt?",
+        "Wozu sollte Harlander euch interviewen?",
+        "Wie ging der Tisch durch eure Wohnungstür?"
+      ],
+      "evidence": [
+        {
+          "tag": "Moderationskarte",
+          "text": "In eurem Altpapier: „Ihr zwei habt da also an etwas GEARBEITET?“, mit euren Namen.",
+          "ask": "Woran habt ihr gearbeitet?"
+        },
+        {
+          "tag": "Schubladeninhalt",
+          "text": "Pfefferminz, eine Toupetbürste und ein versiegelter Brief an Harlanders Rivalen aus der Schulzeit.",
+          "ask": "Welcher Name stand auf dem Umschlag?"
+        },
+        {
+          "tag": "Nachbarsnachricht",
+          "text": "Um Mitternacht: „Warum steht ein Mann im Anzug vor eurer Tür und will seinen Schreibtisch?“",
+          "ask": "Wie seid ihr ihn losgeworden?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Harlander will ab Montag die ganze Sendung aus eurem Esszimmer machen.",
+          "ask": "Wer ist euer erster Musikgast?"
+        },
+        {
+          "text": "Die Anwälte des Senders sagen, der Tisch ist für 60.000 Euro versichert und hat einen neuen Kratzer.",
+          "ask": "Wie ist der Kratzer entstanden?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-019",
+      "title": "Unwetterfront",
+      "charge": "Ihr habt zwischen zwei Wettermoderatoren vom Frühstücksradio eine Fehde angezettelt.",
+      "brief": "Bernd Sommer von Welle 5 und Stefan Hagel von Antenne 9 waren jahrelang befreundet. Nach euren Zetteln hat Bernd einen Regenmesser geworfen, und Stefan sagt nie wieder „heiter“.",
+      "place": "Zwei Parkplätze und eine Bäckerei",
+      "time": "Werktags, 5:40 Uhr",
+      "known": [
+        "Jeder bekam einen Zettel mit den Initialen des anderen.",
+        "Ihr habt Stefan eine gemalte Wolke an die Windschutzscheibe geklemmt.",
+        "Beide holen Kaffee in derselben Bäckerei, bei euch."
+      ],
+      "questions": [
+        "Was stand auf dem ersten Zettel?",
+        "Bei welchem Wettermann habt ihr angefangen?",
+        "Was habt ihr Bernd mit dem Kaffee zugesteckt?",
+        "Wo habt ihr euch zum Zuschauen versteckt?",
+        "Wie hat Stefan auf Sendung Bernd genannt?",
+        "Was habt ihr auf die Fehde gewettet, und mit wem?"
+      ],
+      "followUps": [
+        "Was habt ihr auf die Wolke gemalt?",
+        "Wer hat den Zettel in verstellter Schrift geschrieben?",
+        "Wer von euch hat als Hörer im Sender angerufen?",
+        "Was hat die Bäckereiverkäuferin mitgehört?"
+      ],
+      "evidence": [
+        {
+          "tag": "Wettervideo",
+          "text": "Stefan malt im Netz-Video ein wütendes Männchen unter eine Gewitterwolke und schreibt „BERND“ daran.",
+          "ask": "Was habt ihr Stefan an dem Morgen erzählt?"
+        },
+        {
+          "tag": "Druckereiquittung",
+          "text": "Zwei Notizblöcke mit je einem der Gesichter, je 200 Blatt, in Münzen bezahlt.",
+          "ask": "Woher kamen die Münzen?"
+        },
+        {
+          "tag": "Regenschirm",
+          "text": "In eurem Kofferraum liegt ein kaputter Schirm mit dem Logo von Welle 5 und einem Gebissabdruck.",
+          "ask": "Wie ging er kaputt, und wessen Zähne waren das?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Die Fehde hat die Hörerzahlen verdreifacht. Beide Sender zahlen, damit sie weitergeht.",
+          "ask": "Was ist euer nächster Zug?"
+        },
+        {
+          "text": "Bernd und Stefan haben sich versöhnt und wollen mit euch beim Frühstück über die Zettel reden.",
+          "ask": "Was sagt ihr ihnen?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-020",
+      "title": "Versehentlich Vorprogramm",
+      "charge": "Ihr seid im Vorprogramm eines Schlagerstars aufgetreten, weil ihr an der falschen Stelle gestanden habt.",
+      "brief": "Ein Bühnenmeister hielt zwei Leute mit Kühlbox für das „Duo Flussaue“. Sie gingen vor 12.000 Fans raus, spielten dreißig Minuten und mussten eine Zugabe geben.",
+      "place": "Hauptbühne beim Schlagerfest",
+      "time": "Samstag, 19:05 Uhr",
+      "known": [
+        "Keiner von euch kann das Instrument spielen, das man ihm gegeben hat.",
+        "Das echte Duo Flussaue steht noch im Stau.",
+        "Stargast Marlene Tauber sah von der Seite zu, mit Bratwurst."
+      ],
+      "questions": [
+        "Welches Instrument hatte jede Person von euch?",
+        "Wovon handelte euer erstes Lied?",
+        "Was war in der Kühlbox?",
+        "Was habt ihr zwischen den Liedern erzählt?",
+        "Was war die Zugabe?",
+        "Was hat Marlene hinter der Bühne zu euch gesagt?"
+      ],
+      "followUps": [
+        "Was hat sich im Refrain auf „Herz“ gereimt?",
+        "Wer von euch hat die zweite Stimme gesungen, und wie hoch?",
+        "Was hat ein Fan auf die Bühne geworfen?",
+        "Was habt ihr am Fanstand verkauft?"
+      ],
+      "evidence": [
+        {
+          "tag": "Tontechnikzettel",
+          "text": "„Geige wird gehalten wie ein Baby. Nicht abnehmen. Die Babysprache abnehmen.“",
+          "ask": "Was habt ihr in die Geige geflüstert?"
+        },
+        {
+          "tag": "Festivalbändchen",
+          "text": "In eurem Auto hängt ein Bändchen „KÜNSTLER“ an einer Putenkeule.",
+          "ask": "Wessen Putenkeule ist das?"
+        },
+        {
+          "tag": "Klingeltonbericht",
+          "text": "Teenager nutzen euren zweiten Refrain als Klingelton. Einer hat das Summen als Marke angemeldet.",
+          "ask": "Wie geht das Summen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Ein Label bietet euch einen Vertrag, wenn ihr am Freitag dasselbe Programm spielt.",
+          "ask": "Was übt ihr zuerst?"
+        },
+        {
+          "text": "Das echte Duo Flussaue ist da und behauptet, euer Lied sei seins.",
+          "ask": "Was beweist, dass es von euch ist?"
+        }
+      ],
+      "difficulty": 1,
+      "rating": "teen"
+    },
+    {
+      "id": "celebrity-021",
+      "title": "Zwillinge für immer",
+      "charge": "Ihr wurdet in einer Seifenoper als verschollene Zwillinge besetzt und weigert euch zu sterben.",
+      "brief": "Die Zwillinge in „Herzen am Hafen“ waren für eine Folge gebucht. Seitdem stießen die Autoren euch von einer Jacht, in einen Vulkan und in einen Brunnen. Ihr kommt weiter zur Arbeit.",
+      "place": "Studio von „Herzen am Hafen“",
+      "time": "Folge 4012 bis 4061",
+      "known": [
+        "Ihr habt bei eurer eigenen Beerdigung einen Satz improvisiert.",
+        "Die Chefautorin schläft inzwischen in ihrem Auto.",
+        "Eure Figuren teilen sich ein langes, dramatisches Muttermal."
+      ],
+      "questions": [
+        "Wie heißen eure Figuren?",
+        "Was habt ihr bei eurer eigenen Beerdigung gesagt?",
+        "Wie habt ihr den Vulkan überlebt?",
+        "Welcher Zwilling ist der böse?",
+        "Wer malt das Muttermal auf, und auf welche Wange?",
+        "Wo schlaft ihr beide am Set?"
+      ],
+      "followUps": [
+        "Was hat die Autorin geboten, damit ihr geht?",
+        "Wer aus der Besetzung hat wen von euch geohrfeigt, und warum?",
+        "Was habt ihr im Kulissenkamin versteckt?",
+        "Welche Geschichte mit Gedächtnisverlust habt ihr vorgeschlagen?"
+      ],
+      "evidence": [
+        {
+          "tag": "Drehbuchseite",
+          "text": "Seite 30: „ZWILLINGE STERBEN. WIRKLICH. KEINE RÜCKKEHR.“ Mit Kuli ergänzt: „außer“.",
+          "ask": "Außer wenn was?"
+        },
+        {
+          "tag": "Fanpetition",
+          "text": "60.000 Zuschauer wollen, dass die Zwillinge heiraten. Ihr führt jeweils eine eigene Liste.",
+          "ask": "Wer steht auf der Liste deines Komplizen?"
+        },
+        {
+          "tag": "Sicherheitsvideo",
+          "text": "Am Morgen nach dem Brunnen kriecht jemand von euch um 6 Uhr durch die Kulissen-Hundehütte herein.",
+          "ask": "Wie bist du am Pförtner vorbeigekommen?"
+        }
+      ],
+      "twists": [
+        {
+          "text": "Der Sender kürzt die Serie auf fünf Minuten. Gezeigt werden nur die Zwillingsszenen.",
+          "ask": "Was schlagt ihr dem Sender vor?"
+        },
+        {
+          "text": "Die Autoren führen Drillinge ein, und der dritte ist ein echter Schauspieler mit Anwalt.",
+          "ask": "Was macht ihr mit dem dritten Zwilling?"
+        }
+      ],
+      "difficulty": 2,
+      "rating": "teen"
+    }
+  ]
+}
